@@ -7,7 +7,6 @@
 
 An ongoing **byte-exact matching C++20 decompilation** of *The Legend of Zelda: Ocarina of Time Remake* (`v1.1.1`, Nintendo Switch 2, ARM64).
 
-- **Live Progress Dashboard:** [Hyrule Observatory](https://hyrule-decomp-observatory-v2.boopbop1.chatgpt.site/)
 - **Target Executable:** `main` NSO (`Title ID: 0400486024DEC000`, `Build ID: e0f3ccfaf50065ae4ea01eb5aeb13b1a45da3348`)
 - **Total `.text` Size:** `63,201,744` bytes (`63.20 MB`) across `249,484` functions
 
