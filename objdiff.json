@@ -19258,6 +19258,14 @@
       }
     },
     {
+      "name": "src/Game/Templates/sequence_end_ancestor_cast.cpp [-O3 -fPIC -funwind-tables -fno-rtti -fno-exceptions]",
+      "base_path": "build/objdiff/CMakeFiles/unit_965248b90c53fcd4d4873d17e0901c4c9381fc4addd8183668184d6efb17a2d4.dir/src/Game/Templates/sequence_end_ancestor_cast.cpp.obj",
+      "target_path": "build/objdiff/reference/965248b90c53fcd4d4873d17e0901c4c9381fc4addd8183668184d6efb17a2d4.o",
+      "metadata": {
+        "source_path": "src/Game/Templates/sequence_end_ancestor_cast.cpp"
+      }
+    },
+    {
       "name": "src/Game/Templates/sequence_node_ancestor_casts.cpp [-O3 -fPIC -funwind-tables -fno-rtti -fno-exceptions]",
       "base_path": "build/objdiff/CMakeFiles/unit_9a0e959c5f9660e5e811923958b5f1697b78027d8cf2cb011d9f1c2675612c51.dir/src/Game/Templates/sequence_node_ancestor_casts.cpp.obj",
       "target_path": "build/objdiff/reference/9a0e959c5f9660e5e811923958b5f1697b78027d8cf2cb011d9f1c2675612c51.o",
@@ -21415,6 +21423,22 @@
       "target_path": "build/objdiff/reference/32a37b95a465b81aa000e83d98fbec956de87edaa84c2a57638cfeb05bf8b916.o",
       "metadata": {
         "source_path": "src/pp/imported_parameter_record_cast.cpp"
+      }
+    },
+    {
+      "name": "src/pp/inherited_parameter_cast.cpp [-O2 -fPIC -funwind-tables -fno-rtti -fno-exceptions]",
+      "base_path": "build/objdiff/CMakeFiles/unit_137e986bf42114fb68d4cb232a257bf4661495c29043f79ad999243ca45ed858.dir/src/pp/inherited_parameter_cast.cpp.obj",
+      "target_path": "build/objdiff/reference/137e986bf42114fb68d4cb232a257bf4661495c29043f79ad999243ca45ed858.o",
+      "metadata": {
+        "source_path": "src/pp/inherited_parameter_cast.cpp"
+      }
+    },
+    {
+      "name": "src/pp/local_inherited_parameter_cast.cpp [-O2 -fPIC -funwind-tables -fno-rtti -fno-exceptions]",
+      "base_path": "build/objdiff/CMakeFiles/unit_c535f1195a59ad73884a857e9e6f57a3dce0d4e7b3326d13fadbc64ef1842635.dir/src/pp/local_inherited_parameter_cast.cpp.obj",
+      "target_path": "build/objdiff/reference/c535f1195a59ad73884a857e9e6f57a3dce0d4e7b3326d13fadbc64ef1842635.o",
+      "metadata": {
+        "source_path": "src/pp/local_inherited_parameter_cast.cpp"
       }
     },
     {

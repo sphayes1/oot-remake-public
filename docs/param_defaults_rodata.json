@@ -1,7 +1,7 @@
 {
   "format": "param-defaults-rodata-v1",
-  "files": 908,
-  "total_defaults": 8175,
+  "files": 910,
+  "total_defaults": 8309,
   "params": {
     "src/Game/Param/AdjacentRoomsInfoUnit.cpp": {
       "From": {
@@ -23825,6 +23825,596 @@
         "rodata_va": "0x83f222b4"
       }
     },
+    "src/Game/Param/enemy/registration/BongoBongoHandParam.cpp": {
+      "IsLeftHand": {
+        "type": "bool",
+        "value": false,
+        "literal": "false",
+        "rodata_va": "0x83f22351"
+      },
+      "WaitMoveSpeed": {
+        "type": "float",
+        "value": 16.0,
+        "literal": "16.0f",
+        "rodata_va": "0x83f2236c"
+      },
+      "PunchSpeedAfter": {
+        "type": "float",
+        "value": 10.0,
+        "literal": "10.0f",
+        "rodata_va": "0x83f22370"
+      },
+      "AttackAfterSpeedRate": {
+        "type": "float",
+        "value": 0.05,
+        "literal": "0.05f",
+        "rodata_va": "0x83f22374"
+      },
+      "DrummingWaitTime": {
+        "type": "float",
+        "value": 15.0,
+        "literal": "15.0f",
+        "rodata_va": "0x83f22378"
+      },
+      "RushWaitSpeed": {
+        "type": "float",
+        "value": 15.0,
+        "literal": "15.0f",
+        "rodata_va": "0x83f2237c"
+      },
+      "StageRadius": {
+        "type": "float",
+        "value": 15.0,
+        "literal": "15.0f",
+        "rodata_va": "0x83f22380"
+      },
+      "AttackReturnCurverfStTime": {
+        "type": "float",
+        "value": 30.0,
+        "literal": "30.0f",
+        "rodata_va": "0x83f22384"
+      },
+      "AttackReturnCurverfEdTime": {
+        "type": "float",
+        "value": 30.0,
+        "literal": "30.0f",
+        "rodata_va": "0x83f22388"
+      },
+      "AttackReturnOffsetY": {
+        "type": "float",
+        "value": 2.0,
+        "literal": "2.0f",
+        "rodata_va": "0x83f2238c"
+      },
+      "AttackAfterGroundWaitTime": {
+        "type": "float",
+        "value": 60.0,
+        "literal": "60.0f",
+        "rodata_va": "0x83f22390"
+      },
+      "PunchSpeed": {
+        "type": "float",
+        "value": 20.0,
+        "literal": "20.0f",
+        "rodata_va": "0x83f22394"
+      },
+      "PunchSpeedApprochRate": {
+        "type": "float",
+        "value": 0.05,
+        "literal": "0.05f",
+        "rodata_va": "0x83f22398"
+      },
+      "PunchPreWaitTime": {
+        "type": "float",
+        "value": 90.0,
+        "literal": "90.0f",
+        "rodata_va": "0x83f2239c"
+      },
+      "PunchStartMoveSpeed": {
+        "type": "float",
+        "value": 10.0,
+        "literal": "10.0f",
+        "rodata_va": "0x83f223ac"
+      },
+      "PunchStartMoveApprochRate": {
+        "type": "float",
+        "value": 0.1,
+        "literal": "0.1f",
+        "rodata_va": "0x83f223b0"
+      },
+      "PunchAttackAfterInvTime": {
+        "type": "float",
+        "value": 10.0,
+        "literal": "10.0f",
+        "rodata_va": "0x83f223c0"
+      },
+      "PunchOutSideCameraWaitTimeMax": {
+        "type": "float",
+        "value": 180.0,
+        "literal": "180.0f",
+        "rodata_va": "0x83f223c4"
+      },
+      "EasySideCameraWaitTimeMax": {
+        "type": "float",
+        "value": 240.0,
+        "literal": "240.0f",
+        "rodata_va": "0x83f223c8"
+      },
+      "CrushOffsetY": {
+        "type": "float",
+        "value": 5.0,
+        "literal": "5.0f",
+        "rodata_va": "0x83f223cc"
+      },
+      "CrushMoveSpeed": {
+        "type": "float",
+        "value": 30.0,
+        "literal": "30.0f",
+        "rodata_va": "0x83f223dc"
+      },
+      "CrushMoveSpeedApprochRate": {
+        "type": "float",
+        "value": 0.05,
+        "literal": "0.05f",
+        "rodata_va": "0x83f223e0"
+      },
+      "CrashPreAttackWaitTime": {
+        "type": "float",
+        "value": 30.0,
+        "literal": "30.0f",
+        "rodata_va": "0x83f223e4"
+      },
+      "CrashPreAttackSpeed": {
+        "type": "float",
+        "value": -30.0,
+        "literal": "-30.0f",
+        "rodata_va": "0x83f223e8"
+      },
+      "CrashPreAttackSpeedApprochRate": {
+        "type": "float",
+        "value": 0.05,
+        "literal": "0.05f",
+        "rodata_va": "0x83f223ec"
+      },
+      "CrashEndWaitTime": {
+        "type": "float",
+        "value": 60.0,
+        "literal": "60.0f",
+        "rodata_va": "0x83f223f0"
+      },
+      "SwipeTargetOffset": {
+        "type": "float",
+        "value": 5.0,
+        "literal": "5.0f",
+        "rodata_va": "0x83f223f4"
+      },
+      "SwipeTargetOffsetZ": {
+        "type": "float",
+        "value": -6.0,
+        "literal": "-6.0f",
+        "rodata_va": "0x83f223f8"
+      },
+      "SwipeTargetOffsetY": {
+        "type": "float",
+        "value": 0.5,
+        "literal": "0.5f",
+        "rodata_va": "0x83f223fc"
+      },
+      "SwipeMoveSpeed": {
+        "type": "float",
+        "value": 30.0,
+        "literal": "30.0f",
+        "rodata_va": "0x83f22400"
+      },
+      "SwipeMoveSpeedApprochRate": {
+        "type": "float",
+        "value": 0.05,
+        "literal": "0.05f",
+        "rodata_va": "0x83f22404"
+      },
+      "SwipePreAttackWaitTime": {
+        "type": "float",
+        "value": 45.0,
+        "literal": "45.0f",
+        "rodata_va": "0x83f22408"
+      },
+      "SwipeAttackSpeed": {
+        "type": "float",
+        "value": 30.0,
+        "literal": "30.0f",
+        "rodata_va": "0x83f2240c"
+      },
+      "SwipeAttackSpeedApprochRate": {
+        "type": "float",
+        "value": 0.2,
+        "literal": "0.2f",
+        "rodata_va": "0x83f22410"
+      },
+      "SwipeAttackDistance": {
+        "type": "float",
+        "value": 40.0,
+        "literal": "40.0f",
+        "rodata_va": "0x83f22414"
+      },
+      "SwipeEndWaitTime": {
+        "type": "float",
+        "value": 60.0,
+        "literal": "60.0f",
+        "rodata_va": "0x83f22418"
+      },
+      "SwipePreAttackCameraCheckTime": {
+        "type": "float",
+        "value": 120.0,
+        "literal": "120.0f",
+        "rodata_va": "0x83f2241c"
+      },
+      "SwipePreAttackCameraAfterWait": {
+        "type": "float",
+        "value": 30.0,
+        "literal": "30.0f",
+        "rodata_va": "0x83f22420"
+      },
+      "NigiNigiOffsetY": {
+        "type": "float",
+        "value": 2.0,
+        "literal": "2.0f",
+        "rodata_va": "0x83f22424"
+      },
+      "NigiNigiMoveSpeed": {
+        "type": "float",
+        "value": 10.0,
+        "literal": "10.0f",
+        "rodata_va": "0x83f22428"
+      },
+      "NigiNigiMoveSpeedApprochRate": {
+        "type": "float",
+        "value": 0.05,
+        "literal": "0.05f",
+        "rodata_va": "0x83f2242c"
+      },
+      "NigiNigiNearLength": {
+        "type": "float",
+        "value": 5.0,
+        "literal": "5.0f",
+        "rodata_va": "0x83f22430"
+      },
+      "NigiNigiEndWaitTime": {
+        "type": "float",
+        "value": 60.0,
+        "literal": "60.0f",
+        "rodata_va": "0x83f22440"
+      },
+      "NigiNigiSqueezeTime": {
+        "type": "float",
+        "value": 180.0,
+        "literal": "180.0f",
+        "rodata_va": "0x83f22444"
+      },
+      "NigiNigiCatchCameraRadius": {
+        "type": "float",
+        "value": 7.0,
+        "literal": "7.0f",
+        "rodata_va": "0x83f22454"
+      },
+      "NigiNigiRidePointSpeed": {
+        "type": "float",
+        "value": 30.0,
+        "literal": "30.0f",
+        "rodata_va": "0x83f22458"
+      },
+      "NigiNigiInvincibleWaitTime": {
+        "type": "float",
+        "value": 30.0,
+        "literal": "30.0f",
+        "rodata_va": "0x83f2245c"
+      },
+      "CatctOffsetY": {
+        "type": "float",
+        "value": 2.0,
+        "literal": "2.0f",
+        "rodata_va": "0x83f22460"
+      },
+      "CatchMoveSpeed": {
+        "type": "float",
+        "value": 10.0,
+        "literal": "10.0f",
+        "rodata_va": "0x83f22464"
+      },
+      "CatchMoveSpeedApprochRate": {
+        "type": "float",
+        "value": 0.05,
+        "literal": "0.05f",
+        "rodata_va": "0x83f22468"
+      },
+      "CatchNearLength": {
+        "type": "float",
+        "value": 5.0,
+        "literal": "5.0f",
+        "rodata_va": "0x83f2246c"
+      },
+      "CatchEndWaitTime": {
+        "type": "float",
+        "value": 60.0,
+        "literal": "60.0f",
+        "rodata_va": "0x83f2247c"
+      },
+      "CatchSqueezeTime": {
+        "type": "float",
+        "value": 180.0,
+        "literal": "180.0f",
+        "rodata_va": "0x83f22480"
+      },
+      "ClapTargetOffsetY": {
+        "type": "float",
+        "value": 1.0,
+        "literal": "1.0f",
+        "rodata_va": "0x83f22484"
+      },
+      "ClapTargetOffsetSide": {
+        "type": "float",
+        "value": 8.0,
+        "literal": "8.0f",
+        "rodata_va": "0x83f22488"
+      },
+      "ClapTargetOffsetFront": {
+        "type": "float",
+        "value": 3.0,
+        "literal": "3.0f",
+        "rodata_va": "0x83f2248c"
+      },
+      "ClapMoveSpeed": {
+        "type": "float",
+        "value": 30.0,
+        "literal": "30.0f",
+        "rodata_va": "0x83f22490"
+      },
+      "ClapMoveSpeedApprochRate": {
+        "type": "float",
+        "value": 0.05,
+        "literal": "0.05f",
+        "rodata_va": "0x83f22494"
+      },
+      "ClapAttackSpeed": {
+        "type": "float",
+        "value": 20.0,
+        "literal": "20.0f",
+        "rodata_va": "0x83f22498"
+      },
+      "ClapAttackApprochRate": {
+        "type": "float",
+        "value": 0.1,
+        "literal": "0.1f",
+        "rodata_va": "0x83f2249c"
+      },
+      "ClapAttackPreWaitTime": {
+        "type": "float",
+        "value": 60.0,
+        "literal": "60.0f",
+        "rodata_va": "0x83f224a0"
+      },
+      "ClapSandwitchEndTime": {
+        "type": "float",
+        "value": 90.0,
+        "literal": "90.0f",
+        "rodata_va": "0x83f224a4"
+      },
+      "ClapLeaveHandSpeed": {
+        "type": "float",
+        "value": 20.0,
+        "literal": "20.0f",
+        "rodata_va": "0x83f224a8"
+      },
+      "ClapLeaveHandSpeedApprochRate": {
+        "type": "float",
+        "value": 0.2,
+        "literal": "0.2f",
+        "rodata_va": "0x83f224ac"
+      },
+      "ClapAttackOffset": {
+        "type": "float",
+        "value": 12.0,
+        "literal": "12.0f",
+        "rodata_va": "0x83f224b0"
+      },
+      "ClapCatchCameraRadius": {
+        "type": "float",
+        "value": 7.0,
+        "literal": "7.0f",
+        "rodata_va": "0x83f224c0"
+      },
+      "DamageSlamHight": {
+        "type": "float",
+        "value": 8.0,
+        "literal": "8.0f",
+        "rodata_va": "0x83f224c4"
+      },
+      "DamageSlamFloatSpeed": {
+        "type": "float",
+        "value": 10.0,
+        "literal": "10.0f",
+        "rodata_va": "0x83f224c8"
+      },
+      "DamageSlamFloatSpeedRate": {
+        "type": "float",
+        "value": 0.1,
+        "literal": "0.1f",
+        "rodata_va": "0x83f224cc"
+      },
+      "DamagePreWait": {
+        "type": "float",
+        "value": 30.0,
+        "literal": "30.0f",
+        "rodata_va": "0x83f224d0"
+      },
+      "DamageAttackSpeed": {
+        "type": "float",
+        "value": -90.0,
+        "literal": "-90.0f",
+        "rodata_va": "0x83f224d4"
+      },
+      "DamageAttackSpeedApprochRate": {
+        "type": "float",
+        "value": 0.1,
+        "literal": "0.1f",
+        "rodata_va": "0x83f224d8"
+      },
+      "DamageEndWaitTime": {
+        "type": "float",
+        "value": 90.0,
+        "literal": "90.0f",
+        "rodata_va": "0x83f224dc"
+      },
+      "DamageWaitTime": {
+        "type": "float",
+        "value": 720.0,
+        "literal": "720.0f",
+        "rodata_va": "0x83f224e0"
+      },
+      "DamageSmashApprochRate": {
+        "type": "float",
+        "value": 0.1,
+        "literal": "0.1f",
+        "rodata_va": "0x83f224f0"
+      },
+      "DamageSmashSpeed": {
+        "type": "float",
+        "value": 30.0,
+        "literal": "30.0f",
+        "rodata_va": "0x83f22518"
+      },
+      "DamageSmashDownSpeed": {
+        "type": "float",
+        "value": -30.0,
+        "literal": "-30.0f",
+        "rodata_va": "0x83f2251c"
+      },
+      "DamageSmashDownApprochRate": {
+        "type": "float",
+        "value": 0.1,
+        "literal": "0.1f",
+        "rodata_va": "0x83f22520"
+      },
+      "DamageSmashStopTime": {
+        "type": "float",
+        "value": 30.0,
+        "literal": "30.0f",
+        "rodata_va": "0x83f22524"
+      },
+      "ThrowOffsetAngle": {
+        "type": "float",
+        "value": 15.0,
+        "literal": "15.0f",
+        "rodata_va": "0x83f22528"
+      },
+      "JumpReturnSpeed": {
+        "type": "float",
+        "value": 30.0,
+        "literal": "30.0f",
+        "rodata_va": "0x83f22538"
+      },
+      "JumpReturnApprochRate": {
+        "type": "float",
+        "value": 0.1,
+        "literal": "0.1f",
+        "rodata_va": "0x83f2253c"
+      },
+      "JumpReturnAttackSpeed": {
+        "type": "float",
+        "value": -90.0,
+        "literal": "-90.0f",
+        "rodata_va": "0x83f2254c"
+      },
+      "JumpReturnAttackApprochRate": {
+        "type": "float",
+        "value": 0.1,
+        "literal": "0.1f",
+        "rodata_va": "0x83f22550"
+      },
+      "MinSafeDistance": {
+        "type": "float",
+        "value": 5.0,
+        "literal": "5.0f",
+        "rodata_va": "0x83f22554"
+      },
+      "OutOfStageWaitRandRangeMin": {
+        "type": "float",
+        "value": 0.0,
+        "literal": "0.0f",
+        "rodata_va": "0x83f22558"
+      },
+      "OutOfStageWaitRandRange": {
+        "type": "float",
+        "value": 30.0,
+        "literal": "30.0f",
+        "rodata_va": "0x83f2255c"
+      },
+      "OutOfStageWaitRandRangeMinAfter": {
+        "type": "float",
+        "value": 0.0,
+        "literal": "0.0f",
+        "rodata_va": "0x83f22560"
+      },
+      "OutOfStageWaitRandRangeAfter": {
+        "type": "float",
+        "value": 30.0,
+        "literal": "30.0f",
+        "rodata_va": "0x83f22564"
+      },
+      "InvincibleStartTime": {
+        "type": "float",
+        "value": 30.0,
+        "literal": "30.0f",
+        "rodata_va": "0x83f22568"
+      },
+      "InvincibleEndTime": {
+        "type": "float",
+        "value": 30.0,
+        "literal": "30.0f",
+        "rodata_va": "0x83f2256c"
+      },
+      "IsRerutnDebugDraw": {
+        "type": "bool",
+        "value": false,
+        "literal": "false",
+        "rodata_va": "0x83f22570"
+      },
+      "WaitMoveApprochRate": {
+        "type": "float",
+        "value": 0.1,
+        "literal": "0.1f",
+        "rodata_va": "0x83f22574"
+      },
+      "WaitDelayBB": {
+        "type": "float",
+        "value": 15.0,
+        "literal": "15.0f",
+        "rodata_va": "0x83f22578"
+      },
+      "WaitDelayBBMin": {
+        "type": "float",
+        "value": 0.0,
+        "literal": "0.0f",
+        "rodata_va": "0x83f2257c"
+      },
+      "LandWaitMoveSpeed": {
+        "type": "float",
+        "value": 22.0,
+        "literal": "22.0f",
+        "rodata_va": "0x83f22580"
+      },
+      "FrozenReturnWaitSpeed": {
+        "type": "float",
+        "value": 20.0,
+        "literal": "20.0f",
+        "rodata_va": "0x83f22584"
+      },
+      "RetrunRotApproachRate": {
+        "type": "float",
+        "value": 0.14,
+        "literal": "0.14f",
+        "rodata_va": "0x83f22594"
+      }
+    },
     "src/Game/Param/enemy/registration/DekuStickDropParam.cpp": {
       "MaxSpeedInStun": {
         "type": "float",
@@ -25105,6 +25695,224 @@
         "value": 7.5,
         "literal": "7.5f",
         "rodata_va": "0x83f1e774"
+      }
+    },
+    "src/Game/Param/enemy/registration/PoeParam.cpp": {
+      "ChargeAttackTime": {
+        "type": "float",
+        "value": 180.0,
+        "literal": "180.0f",
+        "rodata_va": "0x83f1e828"
+      },
+      "ChargeAttackMoveSpeed": {
+        "type": "float",
+        "value": 3.5,
+        "literal": "3.5f",
+        "rodata_va": "0x83f1e82c"
+      },
+      "ChargeAttackSpeedApproachRate": {
+        "type": "float",
+        "value": 1.0,
+        "literal": "1.0f",
+        "rodata_va": "0x83f1e830"
+      },
+      "ChargeAttackChargeTime": {
+        "type": "float",
+        "value": 30.0,
+        "literal": "30.0f",
+        "rodata_va": "0x83f1e834"
+      },
+      "ChargeAttackChargeTurnSpeed": {
+        "type": "float",
+        "value": 180.0,
+        "literal": "180.0f",
+        "rodata_va": "0x83f1e838"
+      },
+      "BackwardsWalkMinSpeed": {
+        "type": "float",
+        "value": -1.0,
+        "literal": "-1.0f",
+        "rodata_va": "0x83f1e83c"
+      },
+      "BackwardsWalkMaxSpeed": {
+        "type": "float",
+        "value": -1.0,
+        "literal": "-1.0f",
+        "rodata_va": "0x83f1e840"
+      },
+      "WarpDistToTarget": {
+        "type": "float",
+        "value": 6.0,
+        "literal": "6.0f",
+        "rodata_va": "0x83f1e844"
+      },
+      "VanishTime": {
+        "type": "float",
+        "value": 900.0,
+        "literal": "900.0f",
+        "rodata_va": "0x83f1e848"
+      },
+      "VanishDistToBattleTarget": {
+        "type": "float",
+        "value": -1.0,
+        "literal": "-1.0f",
+        "rodata_va": "0x83f1e84c"
+      },
+      "RangedAttackKeepDist": {
+        "type": "float",
+        "value": 5.0,
+        "literal": "5.0f",
+        "rodata_va": "0x83f1e850"
+      },
+      "RangedAttackInterval": {
+        "type": "float",
+        "value": 180.0,
+        "literal": "180.0f",
+        "rodata_va": "0x83f1e854"
+      },
+      "MoveSpeedContactToForbid": {
+        "type": "float",
+        "value": 3.5,
+        "literal": "3.5f",
+        "rodata_va": "0x83f1e858"
+      },
+      "KnockBackAfterAttackVelocity": {
+        "type": "float",
+        "value": 0.0,
+        "literal": "0.0f",
+        "rodata_va": "0x83f1e85c"
+      },
+      "KnockBackReduceLinearVelRate": {
+        "type": "float",
+        "value": 0.0,
+        "literal": "0.0f",
+        "rodata_va": "0x83f1e860"
+      },
+      "GetUpFadeInFrame": {
+        "type": "int",
+        "value": 50,
+        "literal": "50",
+        "rodata_va": "0x83f1e864"
+      },
+      "AppearFadeInFrame": {
+        "type": "int",
+        "value": 135,
+        "literal": "135",
+        "rodata_va": "0x83f1e868"
+      },
+      "DisappearFadeOutFrame": {
+        "type": "int",
+        "value": 135,
+        "literal": "135",
+        "rodata_va": "0x83f1e86c"
+      },
+      "RangedAttackInitSpeed": {
+        "type": "float",
+        "value": 1.0,
+        "literal": "1.0f",
+        "rodata_va": "0x83f1e870"
+      },
+      "ChargeAttackRotApproachRate": {
+        "type": "float",
+        "value": 0.0,
+        "literal": "0.0f",
+        "rodata_va": "0x83f1e874"
+      },
+      "RushAttackMaxContineNum": {
+        "type": "int",
+        "value": 1,
+        "literal": "1",
+        "rodata_va": "0x83f1e878"
+      },
+      "ModelAlpha": {
+        "type": "float",
+        "value": 1.0,
+        "literal": "1.0f",
+        "rodata_va": "0x83f1e87c"
+      },
+      "BattleTargetFacingAngleAtAppear": {
+        "type": "float",
+        "value": 60.0,
+        "literal": "60.0f",
+        "rodata_va": "0x83f1e880"
+      },
+      "ChargeAttackGuardableAngle": {
+        "type": "float",
+        "value": -1.0,
+        "literal": "-1.0f",
+        "rodata_va": "0x83f1e884"
+      },
+      "RushAttackStartDist": {
+        "type": "float",
+        "value": 3.0,
+        "literal": "3.0f",
+        "rodata_va": "0x83f1e888"
+      },
+      "RushAttackEndSpeedApproachRate": {
+        "type": "float",
+        "value": 0.14,
+        "literal": "0.14f",
+        "rodata_va": "0x83f1e88c"
+      },
+      "RushAttackMidSpeedApproachRate": {
+        "type": "float",
+        "value": 0.01,
+        "literal": "0.01f",
+        "rodata_va": "0x83f1e890"
+      },
+      "DisappearShortStartFrame": {
+        "type": "float",
+        "value": 32.0,
+        "literal": "32.0f",
+        "rodata_va": "0x83f1e894"
+      },
+      "IsChangeHintOnVisibility": {
+        "type": "bool",
+        "value": false,
+        "literal": "false",
+        "rodata_va": "0x83f1e898"
+      },
+      "StartMoveApproachRatio": {
+        "type": "float",
+        "value": 0.05,
+        "literal": "0.05f",
+        "rodata_va": "0x83f1e89c"
+      },
+      "BasicAttackHeightOffset": {
+        "type": "float",
+        "value": 0.5,
+        "literal": "0.5f",
+        "rodata_va": "0x83f1e8a0"
+      },
+      "ModelAlphaZeroDistFromCamera": {
+        "type": "float",
+        "value": 1.0,
+        "literal": "1.0f",
+        "rodata_va": "0x83f1e8a4"
+      },
+      "KeepDistance": {
+        "type": "float",
+        "value": 10.0,
+        "literal": "10.0f",
+        "rodata_va": "0x83f1e8a8"
+      },
+      "RandomWalkStartFrameMin": {
+        "type": "int",
+        "value": 0,
+        "literal": "0",
+        "rodata_va": "0x83f1e8ac"
+      },
+      "RandomWalkStartFrameMax": {
+        "type": "int",
+        "value": 90,
+        "literal": "90",
+        "rodata_va": "0x83f1e8b0"
+      },
+      "IsGuardableForBomb": {
+        "type": "bool",
+        "value": true,
+        "literal": "true",
+        "rodata_va": "0x83f1e8b4"
       }
     },
     "src/Game/Param/enemy/registration/RedeadParam.cpp": {

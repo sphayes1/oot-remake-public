@@ -150,15 +150,15 @@ inline __attribute__((always_inline)) const pp::Curve& defaultCurve(
     return *__builtin_launder(reinterpret_cast<const pp::Curve*>(storage));
 }
 
-extern const bool IsLeftHand;
+extern const bool IsLeftHand;  // retail default: false (@ 0x83f22351)
 extern const sead::Vector3f WaitOffset;
 extern const sead::Vector3f WaitOffsetDown;
-extern const float WaitMoveSpeed;
-extern const float PunchSpeedAfter;
-extern const float AttackAfterSpeedRate;
-extern const float DrummingWaitTime;
-extern const float RushWaitSpeed;
-extern const float StageRadius;
+extern const float WaitMoveSpeed;  // retail default: 16.0f (@ 0x83f2236c)
+extern const float PunchSpeedAfter;  // retail default: 10.0f (@ 0x83f22370)
+extern const float AttackAfterSpeedRate;  // retail default: 0.05f (@ 0x83f22374)
+extern const float DrummingWaitTime;  // retail default: 15.0f (@ 0x83f22378)
+extern const float RushWaitSpeed;  // retail default: 15.0f (@ 0x83f2237c)
+extern const float StageRadius;  // retail default: 15.0f (@ 0x83f22380)
 extern const float AttackReturnCurverfStPoints[6];
 alignas(pp::Curve) extern unsigned char AttackReturnCurverfStStorage[sizeof(pp::Curve)];
 extern long long AttackReturnCurverfStGuard;
@@ -171,88 +171,88 @@ extern long long PunchAttackReturnCurverfStGuard;
 __attribute__((always_inline)) inline const pp::Curve& getPunchAttackReturnCurverfSt() {
     return defaultCurve(PunchAttackReturnCurverfStStorage, PunchAttackReturnCurverfStGuard, 10, PunchAttackReturnCurverfStPoints);
 }
-extern const float AttackReturnCurverfStTime;
+extern const float AttackReturnCurverfStTime;  // retail default: 30.0f (@ 0x83f22384)
 extern const float AttackReturnCurverfEdPoints[6];
 alignas(pp::Curve) extern unsigned char AttackReturnCurverfEdStorage[sizeof(pp::Curve)];
 extern long long AttackReturnCurverfEdGuard;
 __attribute__((always_inline)) inline const pp::Curve& getAttackReturnCurverfEd() {
     return defaultCurve(AttackReturnCurverfEdStorage, AttackReturnCurverfEdGuard, 10, AttackReturnCurverfEdPoints);
 }
-extern const float AttackReturnCurverfEdTime;
-extern const float AttackReturnOffsetY;
-extern const float AttackAfterGroundWaitTime;
-extern const float PunchSpeed;
-extern const float PunchSpeedApprochRate;
-extern const float PunchPreWaitTime;
+extern const float AttackReturnCurverfEdTime;  // retail default: 30.0f (@ 0x83f22388)
+extern const float AttackReturnOffsetY;  // retail default: 2.0f (@ 0x83f2238c)
+extern const float AttackAfterGroundWaitTime;  // retail default: 60.0f (@ 0x83f22390)
+extern const float PunchSpeed;  // retail default: 20.0f (@ 0x83f22394)
+extern const float PunchSpeedApprochRate;  // retail default: 0.05f (@ 0x83f22398)
+extern const float PunchPreWaitTime;  // retail default: 90.0f (@ 0x83f2239c)
 extern const sead::Vector3f PunchOffset;
-extern const float PunchStartMoveSpeed;
-extern const float PunchStartMoveApprochRate;
+extern const float PunchStartMoveSpeed;  // retail default: 10.0f (@ 0x83f223ac)
+extern const float PunchStartMoveApprochRate;  // retail default: 0.1f (@ 0x83f223b0)
 extern const sead::Vector3f PunchAttackPosOffset;
-extern const float PunchAttackAfterInvTime;
-extern const float PunchOutSideCameraWaitTimeMax;
-extern const float EasySideCameraWaitTimeMax;
-extern const float CrushOffsetY;
+extern const float PunchAttackAfterInvTime;  // retail default: 10.0f (@ 0x83f223c0)
+extern const float PunchOutSideCameraWaitTimeMax;  // retail default: 180.0f (@ 0x83f223c4)
+extern const float EasySideCameraWaitTimeMax;  // retail default: 240.0f (@ 0x83f223c8)
+extern const float CrushOffsetY;  // retail default: 5.0f (@ 0x83f223cc)
 extern const sead::Vector3f CrushOffsetVec;
-extern const float CrushMoveSpeed;
-extern const float CrushMoveSpeedApprochRate;
-extern const float CrashPreAttackWaitTime;
-extern const float CrashPreAttackSpeed;
-extern const float CrashPreAttackSpeedApprochRate;
-extern const float CrashEndWaitTime;
-extern const float SwipeTargetOffset;
-extern const float SwipeTargetOffsetZ;
-extern const float SwipeTargetOffsetY;
-extern const float SwipeMoveSpeed;
-extern const float SwipeMoveSpeedApprochRate;
-extern const float SwipePreAttackWaitTime;
-extern const float SwipeAttackSpeed;
-extern const float SwipeAttackSpeedApprochRate;
-extern const float SwipeAttackDistance;
-extern const float SwipeEndWaitTime;
-extern const float SwipePreAttackCameraCheckTime;
-extern const float SwipePreAttackCameraAfterWait;
-extern const float NigiNigiOffsetY;
-extern const float NigiNigiMoveSpeed;
-extern const float NigiNigiMoveSpeedApprochRate;
-extern const float NigiNigiNearLength;
+extern const float CrushMoveSpeed;  // retail default: 30.0f (@ 0x83f223dc)
+extern const float CrushMoveSpeedApprochRate;  // retail default: 0.05f (@ 0x83f223e0)
+extern const float CrashPreAttackWaitTime;  // retail default: 30.0f (@ 0x83f223e4)
+extern const float CrashPreAttackSpeed;  // retail default: -30.0f (@ 0x83f223e8)
+extern const float CrashPreAttackSpeedApprochRate;  // retail default: 0.05f (@ 0x83f223ec)
+extern const float CrashEndWaitTime;  // retail default: 60.0f (@ 0x83f223f0)
+extern const float SwipeTargetOffset;  // retail default: 5.0f (@ 0x83f223f4)
+extern const float SwipeTargetOffsetZ;  // retail default: -6.0f (@ 0x83f223f8)
+extern const float SwipeTargetOffsetY;  // retail default: 0.5f (@ 0x83f223fc)
+extern const float SwipeMoveSpeed;  // retail default: 30.0f (@ 0x83f22400)
+extern const float SwipeMoveSpeedApprochRate;  // retail default: 0.05f (@ 0x83f22404)
+extern const float SwipePreAttackWaitTime;  // retail default: 45.0f (@ 0x83f22408)
+extern const float SwipeAttackSpeed;  // retail default: 30.0f (@ 0x83f2240c)
+extern const float SwipeAttackSpeedApprochRate;  // retail default: 0.2f (@ 0x83f22410)
+extern const float SwipeAttackDistance;  // retail default: 40.0f (@ 0x83f22414)
+extern const float SwipeEndWaitTime;  // retail default: 60.0f (@ 0x83f22418)
+extern const float SwipePreAttackCameraCheckTime;  // retail default: 120.0f (@ 0x83f2241c)
+extern const float SwipePreAttackCameraAfterWait;  // retail default: 30.0f (@ 0x83f22420)
+extern const float NigiNigiOffsetY;  // retail default: 2.0f (@ 0x83f22424)
+extern const float NigiNigiMoveSpeed;  // retail default: 10.0f (@ 0x83f22428)
+extern const float NigiNigiMoveSpeedApprochRate;  // retail default: 0.05f (@ 0x83f2242c)
+extern const float NigiNigiNearLength;  // retail default: 5.0f (@ 0x83f22430)
 extern const sead::Vector3f NigiNigiAttackOffset;
-extern const float NigiNigiEndWaitTime;
-extern const float NigiNigiSqueezeTime;
+extern const float NigiNigiEndWaitTime;  // retail default: 60.0f (@ 0x83f22440)
+extern const float NigiNigiSqueezeTime;  // retail default: 180.0f (@ 0x83f22444)
 extern const sead::Vector3f NigiNigiCatchCameraOffset;
-extern const float NigiNigiCatchCameraRadius;
-extern const float NigiNigiRidePointSpeed;
-extern const float NigiNigiInvincibleWaitTime;
-extern const float CatctOffsetY;
-extern const float CatchMoveSpeed;
-extern const float CatchMoveSpeedApprochRate;
-extern const float CatchNearLength;
+extern const float NigiNigiCatchCameraRadius;  // retail default: 7.0f (@ 0x83f22454)
+extern const float NigiNigiRidePointSpeed;  // retail default: 30.0f (@ 0x83f22458)
+extern const float NigiNigiInvincibleWaitTime;  // retail default: 30.0f (@ 0x83f2245c)
+extern const float CatctOffsetY;  // retail default: 2.0f (@ 0x83f22460)
+extern const float CatchMoveSpeed;  // retail default: 10.0f (@ 0x83f22464)
+extern const float CatchMoveSpeedApprochRate;  // retail default: 0.05f (@ 0x83f22468)
+extern const float CatchNearLength;  // retail default: 5.0f (@ 0x83f2246c)
 extern const sead::Vector3f CatchAttackOffset;
-extern const float CatchEndWaitTime;
-extern const float CatchSqueezeTime;
-extern const float ClapTargetOffsetY;
-extern const float ClapTargetOffsetSide;
-extern const float ClapTargetOffsetFront;
-extern const float ClapMoveSpeed;
-extern const float ClapMoveSpeedApprochRate;
-extern const float ClapAttackSpeed;
-extern const float ClapAttackApprochRate;
-extern const float ClapAttackPreWaitTime;
-extern const float ClapSandwitchEndTime;
-extern const float ClapLeaveHandSpeed;
-extern const float ClapLeaveHandSpeedApprochRate;
-extern const float ClapAttackOffset;
+extern const float CatchEndWaitTime;  // retail default: 60.0f (@ 0x83f2247c)
+extern const float CatchSqueezeTime;  // retail default: 180.0f (@ 0x83f22480)
+extern const float ClapTargetOffsetY;  // retail default: 1.0f (@ 0x83f22484)
+extern const float ClapTargetOffsetSide;  // retail default: 8.0f (@ 0x83f22488)
+extern const float ClapTargetOffsetFront;  // retail default: 3.0f (@ 0x83f2248c)
+extern const float ClapMoveSpeed;  // retail default: 30.0f (@ 0x83f22490)
+extern const float ClapMoveSpeedApprochRate;  // retail default: 0.05f (@ 0x83f22494)
+extern const float ClapAttackSpeed;  // retail default: 20.0f (@ 0x83f22498)
+extern const float ClapAttackApprochRate;  // retail default: 0.1f (@ 0x83f2249c)
+extern const float ClapAttackPreWaitTime;  // retail default: 60.0f (@ 0x83f224a0)
+extern const float ClapSandwitchEndTime;  // retail default: 90.0f (@ 0x83f224a4)
+extern const float ClapLeaveHandSpeed;  // retail default: 20.0f (@ 0x83f224a8)
+extern const float ClapLeaveHandSpeedApprochRate;  // retail default: 0.2f (@ 0x83f224ac)
+extern const float ClapAttackOffset;  // retail default: 12.0f (@ 0x83f224b0)
 extern const sead::Vector3f ClapCatchCameraOffset;
-extern const float ClapCatchCameraRadius;
-extern const float DamageSlamHight;
-extern const float DamageSlamFloatSpeed;
-extern const float DamageSlamFloatSpeedRate;
-extern const float DamagePreWait;
-extern const float DamageAttackSpeed;
-extern const float DamageAttackSpeedApprochRate;
-extern const float DamageEndWaitTime;
-extern const float DamageWaitTime;
+extern const float ClapCatchCameraRadius;  // retail default: 7.0f (@ 0x83f224c0)
+extern const float DamageSlamHight;  // retail default: 8.0f (@ 0x83f224c4)
+extern const float DamageSlamFloatSpeed;  // retail default: 10.0f (@ 0x83f224c8)
+extern const float DamageSlamFloatSpeedRate;  // retail default: 0.1f (@ 0x83f224cc)
+extern const float DamagePreWait;  // retail default: 30.0f (@ 0x83f224d0)
+extern const float DamageAttackSpeed;  // retail default: -90.0f (@ 0x83f224d4)
+extern const float DamageAttackSpeedApprochRate;  // retail default: 0.1f (@ 0x83f224d8)
+extern const float DamageEndWaitTime;  // retail default: 90.0f (@ 0x83f224dc)
+extern const float DamageWaitTime;  // retail default: 720.0f (@ 0x83f224e0)
 extern const sead::Vector3f DamgeOffset;
-extern const float DamageSmashApprochRate;
+extern const float DamageSmashApprochRate;  // retail default: 0.1f (@ 0x83f224f0)
 extern const float DamageSmashCurvefPoints[9];
 alignas(pp::Curve) extern unsigned char DamageSmashCurvefStorage[sizeof(pp::Curve)];
 extern long long DamageSmashCurvefGuard;
@@ -262,34 +262,34 @@ __attribute__((always_inline)) inline const pp::Curve& getDamageSmashCurvef() {
 extern const sead::Vector3f FrozenOffset;
 extern const sead::Vector3f FrozenPunchOffset;
 extern const sead::Vector3f DamageSmashOffsetPos;
-extern const float DamageSmashSpeed;
-extern const float DamageSmashDownSpeed;
-extern const float DamageSmashDownApprochRate;
-extern const float DamageSmashStopTime;
-extern const float ThrowOffsetAngle;
+extern const float DamageSmashSpeed;  // retail default: 30.0f (@ 0x83f22518)
+extern const float DamageSmashDownSpeed;  // retail default: -30.0f (@ 0x83f2251c)
+extern const float DamageSmashDownApprochRate;  // retail default: 0.1f (@ 0x83f22520)
+extern const float DamageSmashStopTime;  // retail default: 30.0f (@ 0x83f22524)
+extern const float ThrowOffsetAngle;  // retail default: 15.0f (@ 0x83f22528)
 extern const sead::SafeString ItemDropBone;
 extern const sead::Vector3f ItemDropOffset;
-extern const float JumpReturnSpeed;
-extern const float JumpReturnApprochRate;
+extern const float JumpReturnSpeed;  // retail default: 30.0f (@ 0x83f22538)
+extern const float JumpReturnApprochRate;  // retail default: 0.1f (@ 0x83f2253c)
 extern const sead::Vector3f JumpReturnOffset;
-extern const float JumpReturnAttackSpeed;
-extern const float JumpReturnAttackApprochRate;
-extern const float MinSafeDistance;
-extern const float OutOfStageWaitRandRangeMin;
-extern const float OutOfStageWaitRandRange;
-extern const float OutOfStageWaitRandRangeMinAfter;
-extern const float OutOfStageWaitRandRangeAfter;
-extern const float InvincibleStartTime;
-extern const float InvincibleEndTime;
-extern const bool IsRerutnDebugDraw;
-extern const float WaitMoveApprochRate;
-extern const float WaitDelayBB;
-extern const float WaitDelayBBMin;
-extern const float LandWaitMoveSpeed;
-extern const float FrozenReturnWaitSpeed;
+extern const float JumpReturnAttackSpeed;  // retail default: -90.0f (@ 0x83f2254c)
+extern const float JumpReturnAttackApprochRate;  // retail default: 0.1f (@ 0x83f22550)
+extern const float MinSafeDistance;  // retail default: 5.0f (@ 0x83f22554)
+extern const float OutOfStageWaitRandRangeMin;  // retail default: 0.0f (@ 0x83f22558)
+extern const float OutOfStageWaitRandRange;  // retail default: 30.0f (@ 0x83f2255c)
+extern const float OutOfStageWaitRandRangeMinAfter;  // retail default: 0.0f (@ 0x83f22560)
+extern const float OutOfStageWaitRandRangeAfter;  // retail default: 30.0f (@ 0x83f22564)
+extern const float InvincibleStartTime;  // retail default: 30.0f (@ 0x83f22568)
+extern const float InvincibleEndTime;  // retail default: 30.0f (@ 0x83f2256c)
+extern const bool IsRerutnDebugDraw;  // retail default: false (@ 0x83f22570)
+extern const float WaitMoveApprochRate;  // retail default: 0.1f (@ 0x83f22574)
+extern const float WaitDelayBB;  // retail default: 15.0f (@ 0x83f22578)
+extern const float WaitDelayBBMin;  // retail default: 0.0f (@ 0x83f2257c)
+extern const float LandWaitMoveSpeed;  // retail default: 22.0f (@ 0x83f22580)
+extern const float FrozenReturnWaitSpeed;  // retail default: 20.0f (@ 0x83f22584)
 extern const sead::SafeString BowLockOnCameraBoneName;
 extern const sead::Vector3f BowLockOnCameraOffset;
-extern const float RetrunRotApproachRate;
+extern const float RetrunRotApproachRate;  // retail default: 0.14f (@ 0x83f22594)
 }
 
 namespace {
