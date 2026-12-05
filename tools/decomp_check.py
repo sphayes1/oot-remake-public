@@ -1009,6 +1009,7 @@ def main():
     parser.add_argument("--constant-bindings-json", type=Path, help="JSON mapping fixed-width mergeable constant entities to retail address and SHA-256")
     parser.add_argument("--callsite-bindings-json", type=Path, help="JSON mapping every candidate direct-branch relocation offset to its independently identified retail callsite VA")
     parser.add_argument('--local-call-bindings-json', type=Path, help='Opt-in full-section local CALL26 targets with independently pinned original FDEs')
+    parser.add_argument('--allow-fde-less-local-calls', action='store_true', help='Opt-in: allow local CALL26 verification on audited FDE-less spans using target_sha256 pinning')
     parser.add_argument("--reject-indirect-branches", action="store_true", help="Reject detected indirect calls or branches in either compared span")
     parser.add_argument("--candidate-obj", type=Path, help="Optional precompiled candidate object for batch TU verification")
     args = parser.parse_args()
@@ -1158,12 +1159,12 @@ def main():
         from partition_main import Nso, extent_table
         original_nso = Nso(str(reference)); text_start, text_size, _ = original_nso.segments[0]
         raw_extents = extent_table(original_nso, text_start, text_start + text_size)
-        if raw_extents.get(args.module_offset) != args.span_size:
+        if not args.allow_fde_less_local_calls and raw_extents.get(args.module_offset) != args.span_size:
             raise ValueError('Local call isolation requires the exact caller FDE')
         local_extents = {}
         for item in local_calls.values():
             off = item['target'] - 0x80020000
-            if raw_extents.get(off) != item['target_size']:
+            if not args.allow_fde_less_local_calls and raw_extents.get(off) != item['target_size']:
                 raise ValueError('Local call target FDE absent or wrong size')
             code, _ = read_nso_text(reference, args.reference_sha256, off, item['target_size'])
             if digest(code) != item['target_sha256']:

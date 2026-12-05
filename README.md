@@ -1,7 +1,7 @@
 # The Legend of Zelda: Ocarina of Time Remake (Switch 2) — Decompilation
 
-![Matched Code](https://img.shields.io/badge/matched-8.26%25-2ea043?style=flat-square)
-![Exact Functions](https://img.shields.io/badge/exact%20functions-17,311-1f6feb?style=flat-square)
+![Matched Code](https://img.shields.io/badge/matched-8.28%25-2ea043?style=flat-square)
+![Exact Functions](https://img.shields.io/badge/exact%20functions-17,388-1f6feb?style=flat-square)
 ![Target](https://img.shields.io/badge/target-Switch%202%20ARM64%20v1.1.1-e60012?style=flat-square)
 ![Language](https://img.shields.io/badge/C%2B%2B-C%2B%2B20%20%2F%20Clang%2022-00599C?style=flat-square)
 
@@ -23,8 +23,8 @@ An ongoing **byte-exact matching C++20 decompilation** of *The Legend of Zelda: 
 | Category | Exact Functions | Matched `.text` Bytes | Share of `main` `.text` |
 | --- | ---: | ---: | ---: |
 | C++20 Game & Engine (`src/` + `lib/`) | **12,876** | **4,356,324 B** (4.356 MB) | 6.893% |
-| Public Open-Source Middleware (`tools/upstream_matches.json`) | **4,435** | **862,756 B** (0.863 MB) | 1.365% |
-| **Total Verified Byte-Exact** | **17,311** | **5,219,080 B** (5.219 MB) | **8.258%** |
+| Public Open-Source Middleware (`tools/upstream_matches.json`) | **4,512** | **879,668 B** (0.880 MB) | 1.392% |
+| **Total Verified Byte-Exact** | **17,388** | **5,235,992 B** (5.236 MB) | **8.285%** |
 
 - **Reconstructed Source Tree:** `2,525` C++20 translation units under [`src/`](src/) and `1,925` headers under [`lib/`](lib/).
 - **Retail Parameter Defaults:** `8,309` scalar defaults from `.rodata` annotated inline across `910` parameter tables under [`src/Game/Param/`](src/Game/Param/) (and indexed in [`docs/param_defaults_rodata.json`](docs/param_defaults_rodata.json)).

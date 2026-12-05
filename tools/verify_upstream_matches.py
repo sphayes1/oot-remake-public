@@ -365,6 +365,8 @@ def main():
                         binding_path = tmp / (m['va'] + '-' + field + '.json')
                         binding_path.write_text(json.dumps(m[field]), encoding='utf-8')
                         cmd += ['--' + field.replace('_', '-') + '-json', str(binding_path)]
+                if m.get('fde_less') and 'local_call_bindings' in m:
+                    cmd.append('--allow-fde-less-local-calls')
             elif any(k in m for k in ('symbols', 'data_bindings', 'reloc_data_bindings', 'string_bindings',
                                       'constant_bindings', 'callsite_bindings', 'local_call_bindings')):
                 raise ValueError('Bindings require linked mode: ' + m['va'])

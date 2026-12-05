@@ -127257,6 +127257,46 @@
     {
       "library": "curl-7.64.1",
       "source": "lib/hostip.c",
+      "symbol": "Curl_fetch_addr",
+      "va": "0x824c925c",
+      "size": 136,
+      "source_sha256": "035dfc4d1d3b5912e6b6c9b0c80f70fd705201d14a8e27f58693eb37a7ffedfd",
+      "compiler_override": "22.1.8-switch2",
+      "fde_less": true,
+      "span_audit": "Unwind gap 0x824c21f4..0x824fc600. Complete upstream function section 0x824c925c..0x824c92e4 ends in unconditional control flow. A retail BL/B targets the start.",
+      "extra_flags": [
+        "-Os",
+        "-DHAVE_CONFIG_H",
+        "-DCURLX_NO_MEMORY_CALLBACKS=1",
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fno-strict-aliasing",
+        "-fhosted",
+        "-DOPENSSL_NO_ENGINE=1"
+      ],
+      "link": true,
+      "symbols": {
+        "Curl_share_lock": 2186064812,
+        "Curl_share_unlock": 2186064888
+      },
+      "callsite_bindings": {
+        "0x38": "0x824c9294",
+        "0x48": "0x824c92a4",
+        "0x70": "0x824c92cc"
+      },
+      "local_call_bindings": {
+        "0x48": {
+          "section": ".text.fetch_addr",
+          "symbol": "fetch_addr",
+          "target": "0x824c92e4",
+          "target_size": 280,
+          "target_sha256": "9350ed930a9de2271c380efb35b3244a26c45a7f8b3d053361eb3a89cf7d944c"
+        }
+      }
+    },
+    {
+      "library": "curl-7.64.1",
+      "source": "lib/hostip.c",
       "symbol": "create_hostcache_id",
       "va": "0x824c95e0",
       "size": 112,
@@ -128065,6 +128105,87 @@
     {
       "library": "curl-7.64.1",
       "source": "lib/cookie.c",
+      "symbol": "remove_expired",
+      "va": "0x824cc528",
+      "size": 156,
+      "source_sha256": "d6fddab4e129e06b7ee61a238dbef2acd88962769467718863d4fe0db4eca72d",
+      "compiler_override": "22.1.8-switch2",
+      "fde_less": true,
+      "span_audit": "Unwind gap 0x824c21f4..0x824fc600. Complete upstream function section 0x824cc528..0x824cc5c4 ends in unconditional control flow. A retail BL/B targets the start.",
+      "extra_flags": [
+        "-Os",
+        "-DHAVE_CONFIG_H",
+        "-DCURLX_NO_MEMORY_CALLBACKS=1",
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fno-strict-aliasing",
+        "-fhosted",
+        "-DOPENSSL_NO_ENGINE=1"
+      ],
+      "link": true,
+      "symbols": {
+        "time": 2186041612
+      },
+      "callsite_bindings": {
+        "0x20": "0x824cc548",
+        "0x70": "0x824cc598"
+      },
+      "local_call_bindings": {
+        "0x70": {
+          "section": ".text.freecookie",
+          "symbol": "freecookie",
+          "target": "0x824cc310",
+          "target_size": 104,
+          "target_sha256": "a545ed340ab8f5d3a512aa1eb978980deed4df4bc060f027c187d5b8e48cb396"
+        }
+      }
+    },
+    {
+      "library": "curl-7.64.1",
+      "source": "lib/cookie.c",
+      "symbol": "cookiehash",
+      "va": "0x824cc5c4",
+      "size": 196,
+      "source_sha256": "d6fddab4e129e06b7ee61a238dbef2acd88962769467718863d4fe0db4eca72d",
+      "compiler_override": "22.1.8-switch2",
+      "fde_less": true,
+      "span_audit": "Unwind gap 0x824c21f4..0x824fc600. Complete upstream function section 0x824cc5c4..0x824cc688 ends in unconditional control flow. A retail BL/B targets the start.",
+      "extra_flags": [
+        "-Os",
+        "-DHAVE_CONFIG_H",
+        "-DCURLX_NO_MEMORY_CALLBACKS=1",
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fno-strict-aliasing",
+        "-fhosted",
+        "-DOPENSSL_NO_ENGINE=1"
+      ],
+      "link": true,
+      "symbols": {
+        "strlen": 2210799328,
+        "Curl_memrchr": 2186077604,
+        "Curl_raw_toupper": 2186034884
+      },
+      "callsite_bindings": {
+        "0x1c": "0x824cc5e0",
+        "0x30": "0x824cc5f4",
+        "0x44": "0x824cc608",
+        "0x58": "0x824cc61c",
+        "0x90": "0x824cc654"
+      },
+      "local_call_bindings": {
+        "0x1c": {
+          "section": ".text.isip",
+          "symbol": "isip",
+          "target": "0x824cc440",
+          "target_size": 92,
+          "target_sha256": "5a4e26cdd6311a25c6eff8bd5306457ee8cf65ae9c510eb14240ffcbce7fc3a7"
+        }
+      }
+    },
+    {
+      "library": "curl-7.64.1",
+      "source": "lib/cookie.c",
       "symbol": "Curl_get_line",
       "va": "0x824cc688",
       "size": 148,
@@ -128132,6 +128253,45 @@
         "0x24": "0x824cc6ac",
         "0x38": "0x824cc6c0",
         "0x70": "0x824cc6f8"
+      }
+    },
+    {
+      "library": "curl-7.64.1",
+      "source": "lib/cookie.c",
+      "symbol": "Curl_cookie_cleanup",
+      "va": "0x824cc71c",
+      "size": 104,
+      "source_sha256": "d6fddab4e129e06b7ee61a238dbef2acd88962769467718863d4fe0db4eca72d",
+      "compiler_override": "22.1.8-switch2",
+      "fde_less": true,
+      "span_audit": "Unwind gap 0x824c21f4..0x824fc600. Complete upstream function section 0x824cc71c..0x824cc784 ends in unconditional control flow. A retail BL/B targets the start.",
+      "extra_flags": [
+        "-Os",
+        "-DHAVE_CONFIG_H",
+        "-DCURLX_NO_MEMORY_CALLBACKS=1",
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fno-strict-aliasing",
+        "-fhosted",
+        "-DOPENSSL_NO_ENGINE=1"
+      ],
+      "link": true,
+      "symbols": {
+        "free": 2186027520
+      },
+      "callsite_bindings": {
+        "0x20": "0x824cc73c",
+        "0x34": "0x824cc750",
+        "0x60": "0x824cc77c"
+      },
+      "local_call_bindings": {
+        "0x34": {
+          "section": ".text.freecookie",
+          "symbol": "freecookie",
+          "target": "0x824cc310",
+          "target_size": 104,
+          "target_sha256": "a545ed340ab8f5d3a512aa1eb978980deed4df4bc060f027c187d5b8e48cb396"
+        }
       }
     },
     {
@@ -128216,6 +128376,74 @@
         "0x68": "0x824ccb58",
         "0x7c": "0x824ccb6c",
         "0x94": "0x824ccb84"
+      }
+    },
+    {
+      "library": "curl-7.64.1",
+      "source": "lib/cookie.c",
+      "symbol": "Curl_cookie_freelist",
+      "va": "0x824ccbc8",
+      "size": 52,
+      "source_sha256": "d6fddab4e129e06b7ee61a238dbef2acd88962769467718863d4fe0db4eca72d",
+      "compiler_override": "22.1.8-switch2",
+      "fde_less": true,
+      "span_audit": "Unwind gap 0x824c21f4..0x824fc600. Complete upstream function section 0x824ccbc8..0x824ccbfc ends in unconditional control flow. A retail BL/B targets the start.",
+      "extra_flags": [
+        "-Os",
+        "-DHAVE_CONFIG_H",
+        "-DCURLX_NO_MEMORY_CALLBACKS=1",
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fno-strict-aliasing",
+        "-fhosted",
+        "-DOPENSSL_NO_ENGINE=1"
+      ],
+      "link": true,
+      "callsite_bindings": {
+        "0x18": "0x824ccbe0"
+      },
+      "local_call_bindings": {
+        "0x18": {
+          "section": ".text.freecookie",
+          "symbol": "freecookie",
+          "target": "0x824cc310",
+          "target_size": 104,
+          "target_sha256": "a545ed340ab8f5d3a512aa1eb978980deed4df4bc060f027c187d5b8e48cb396"
+        }
+      }
+    },
+    {
+      "library": "curl-7.64.1",
+      "source": "lib/cookie.c",
+      "symbol": "Curl_cookie_clearall",
+      "va": "0x824ccbfc",
+      "size": 96,
+      "source_sha256": "d6fddab4e129e06b7ee61a238dbef2acd88962769467718863d4fe0db4eca72d",
+      "compiler_override": "22.1.8-switch2",
+      "fde_less": true,
+      "span_audit": "Unwind gap 0x824c21f4..0x824fc600. Complete upstream function section 0x824ccbfc..0x824ccc5c ends in unconditional control flow. A retail BL/B targets the start.",
+      "extra_flags": [
+        "-Os",
+        "-DHAVE_CONFIG_H",
+        "-DCURLX_NO_MEMORY_CALLBACKS=1",
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fno-strict-aliasing",
+        "-fhosted",
+        "-DOPENSSL_NO_ENGINE=1"
+      ],
+      "link": true,
+      "callsite_bindings": {
+        "0x2c": "0x824ccc28"
+      },
+      "local_call_bindings": {
+        "0x2c": {
+          "section": ".text.freecookie",
+          "symbol": "freecookie",
+          "target": "0x824cc310",
+          "target_size": 104,
+          "target_sha256": "a545ed340ab8f5d3a512aa1eb978980deed4df4bc060f027c187d5b8e48cb396"
+        }
       }
     },
     {
@@ -128799,6 +129027,58 @@
     },
     {
       "library": "curl-7.64.1",
+      "source": "lib/conncache.c",
+      "symbol": "Curl_conncache_close_all_connections",
+      "va": "0x824cee50",
+      "size": 132,
+      "source_sha256": "28266eb0235ff27a61592980a480c1c2eb2cecb549bfabb549f3acc409b103e7",
+      "compiler_override": "22.1.8-switch2",
+      "fde_less": true,
+      "span_audit": "Unwind gap 0x824c21f4..0x824fc600. Complete upstream function section 0x824cee50..0x824ceed4 ends in unconditional control flow. A retail BL/B targets the start.",
+      "extra_flags": [
+        "-Os",
+        "-DHAVE_CONFIG_H",
+        "-DCURLX_NO_MEMORY_CALLBACKS=1",
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fno-strict-aliasing",
+        "-fhosted",
+        "-DOPENSSL_NO_ENGINE=1"
+      ],
+      "link": true,
+      "symbols": {
+        "Curl_conncontrol": 2186121392,
+        "Curl_disconnect": 2186081496,
+        "Curl_hostcache_clean": 2186057988,
+        "Curl_close": 2186080176
+      },
+      "callsite_bindings": {
+        "0x14": "0x824cee64",
+        "0x30": "0x824cee80",
+        "0x40": "0x824cee90",
+        "0x48": "0x824cee98",
+        "0x60": "0x824ceeb0",
+        "0x74": "0x824ceec4"
+      },
+      "local_call_bindings": {
+        "0x14": {
+          "section": ".text.conncache_find_first_connection",
+          "symbol": "conncache_find_first_connection",
+          "target": "0x824ceed4",
+          "target_size": 64,
+          "target_sha256": "6b4bca08b8bfe62a14de6dac745535b933d4013b2ceba4872fa90fc7378034aa"
+        },
+        "0x48": {
+          "section": ".text.conncache_find_first_connection",
+          "symbol": "conncache_find_first_connection",
+          "target": "0x824ceed4",
+          "target_size": 64,
+          "target_sha256": "6b4bca08b8bfe62a14de6dac745535b933d4013b2ceba4872fa90fc7378034aa"
+        }
+      }
+    },
+    {
+      "library": "curl-7.64.1",
       "source": "lib/url.c",
       "symbol": "Curl_free_request_state",
       "va": "0x824cf148",
@@ -129002,6 +129282,40 @@
     {
       "library": "curl-7.64.1",
       "source": "lib/url.c",
+      "symbol": "call_extract_if_dead",
+      "va": "0x824d2e24",
+      "size": 64,
+      "source_sha256": "348de0da752f80aacb5f1d3558df5abb2c20cf2ff8ab1a85e7797fa6db1686d7",
+      "compiler_override": "22.1.8-switch2",
+      "fde_less": true,
+      "span_audit": "Unwind gap 0x824c21f4..0x824fc600. Complete upstream function section 0x824d2e24..0x824d2e64 ends in unconditional control flow. Function begins with pacibsp.",
+      "extra_flags": [
+        "-Os",
+        "-DHAVE_CONFIG_H",
+        "-DCURLX_NO_MEMORY_CALLBACKS=1",
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fno-strict-aliasing",
+        "-fhosted",
+        "-DOPENSSL_NO_ENGINE=1"
+      ],
+      "link": true,
+      "callsite_bindings": {
+        "0x1c": "0x824d2e40"
+      },
+      "local_call_bindings": {
+        "0x1c": {
+          "section": ".text.extract_if_dead",
+          "symbol": "extract_if_dead",
+          "target": "0x824d2e64",
+          "target_size": 184,
+          "target_sha256": "01921f06e2f588b429b21bfca41d47f21aae8d58e0cd75716e328b74a2047325"
+        }
+      }
+    },
+    {
+      "library": "curl-7.64.1",
+      "source": "lib/url.c",
       "symbol": "get_protocol_family",
       "va": "0x824d2f1c",
       "size": 432,
@@ -129175,6 +129489,53 @@
       },
       "callsite_bindings": {
         "0x24": "0x824d31d8"
+      }
+    },
+    {
+      "library": "curl-7.64.1",
+      "source": "lib/mime.c",
+      "symbol": "curl_mime_free",
+      "va": "0x824d31f0",
+      "size": 88,
+      "source_sha256": "349914a7ce2d8673744911a133436927f6ede9943a4e5f8dcf75eb69503f5262",
+      "compiler_override": "22.1.8-switch2",
+      "fde_less": true,
+      "span_audit": "Unwind gap 0x824c21f4..0x824fc600. Complete upstream function section 0x824d31f0..0x824d3248 ends in unconditional control flow. A retail BL/B targets the start.",
+      "extra_flags": [
+        "-Os",
+        "-DHAVE_CONFIG_H",
+        "-DCURLX_NO_MEMORY_CALLBACKS=1",
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fno-strict-aliasing",
+        "-fhosted",
+        "-DOPENSSL_NO_ENGINE=1"
+      ],
+      "link": true,
+      "symbols": {
+        "free": 2186027520
+      },
+      "callsite_bindings": {
+        "0x18": "0x824d3208",
+        "0x30": "0x824d3220",
+        "0x38": "0x824d3228",
+        "0x50": "0x824d3240"
+      },
+      "local_call_bindings": {
+        "0x18": {
+          "section": ".text.mime_subparts_unbind",
+          "symbol": "mime_subparts_unbind",
+          "target": "0x824d3248",
+          "target_size": 104,
+          "target_sha256": "0c4095514cdfc383cbf73c1f2459a5ea48448b7e91e59fa26ddb691e273bd969"
+        },
+        "0x30": {
+          "section": ".text.Curl_mime_cleanpart",
+          "symbol": "Curl_mime_cleanpart",
+          "target": "0x824d3120",
+          "target_size": 148,
+          "target_sha256": "598d0a1f77a992f2b6a7d9776580ad6fe0bebbd256948d2d6d62f5331a827a7d"
+        }
       }
     },
     {
@@ -129751,6 +130112,131 @@
     {
       "library": "curl-7.64.1",
       "source": "lib/mime.c",
+      "symbol": "mime_subparts_read",
+      "va": "0x824d3d68",
+      "size": 524,
+      "source_sha256": "349914a7ce2d8673744911a133436927f6ede9943a4e5f8dcf75eb69503f5262",
+      "compiler_override": "22.1.8-switch2",
+      "fde_less": true,
+      "span_audit": "Unwind gap 0x824c21f4..0x824fc600. Complete upstream function section 0x824d3d68..0x824d3f74 ends in unconditional control flow. Function begins with pacibsp.",
+      "extra_flags": [
+        "-Os",
+        "-DHAVE_CONFIG_H",
+        "-DCURLX_NO_MEMORY_CALLBACKS=1",
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fno-strict-aliasing",
+        "-fhosted",
+        "-DOPENSSL_NO_ENGINE=1"
+      ],
+      "link": true,
+      "symbols": {
+        "memcpy": 2210800496,
+        "strlen": 2210799328
+      },
+      "callsite_bindings": {
+        "0x94": "0x824d3dfc",
+        "0xf4": "0x824d3e5c",
+        "0x10c": "0x824d3e74",
+        "0x17c": "0x824d3ee4"
+      },
+      "local_call_bindings": {
+        "0x94": {
+          "section": ".text.readback_part",
+          "symbol": "readback_part",
+          "target": "0x824d4064",
+          "target_size": 936,
+          "target_sha256": "20145c193840d07c4a7d97c8eb8bbf3033289d997ca967970ea07ba5131bd8f5"
+        }
+      },
+      "string_bindings": {
+        ".rodata.str1.1": {
+          "0x226": {
+            "address": "0x83e04149",
+            "sha256": "dd4c7c95c559be71796ef4d9377d9dd991e317c186e10fb499ea2fab7b50720a"
+          },
+          "0x22b": {
+            "address": "0x83d5be79",
+            "sha256": "426520180ee94ef36224225e32706bc9f2be242acf51bb23d69fea7e6d92a20a"
+          },
+          "0x22e": {
+            "address": "0x83dc2599",
+            "sha256": "1f637e48ff2c74c88e888259ad2938528272e3d1c0d8ed4ce134da92f286b1de"
+          }
+        }
+      }
+    },
+    {
+      "library": "curl-7.64.1",
+      "source": "lib/mime.c",
+      "symbol": "mime_subparts_seek",
+      "va": "0x824d3f74",
+      "size": 124,
+      "source_sha256": "349914a7ce2d8673744911a133436927f6ede9943a4e5f8dcf75eb69503f5262",
+      "compiler_override": "22.1.8-switch2",
+      "fde_less": true,
+      "span_audit": "Unwind gap 0x824c21f4..0x824fc600. Complete upstream function section 0x824d3f74..0x824d3ff0 ends in unconditional control flow. Function begins with pacibsp.",
+      "extra_flags": [
+        "-Os",
+        "-DHAVE_CONFIG_H",
+        "-DCURLX_NO_MEMORY_CALLBACKS=1",
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fno-strict-aliasing",
+        "-fhosted",
+        "-DOPENSSL_NO_ENGINE=1"
+      ],
+      "link": true,
+      "callsite_bindings": {
+        "0x3c": "0x824d3fb0"
+      },
+      "local_call_bindings": {
+        "0x3c": {
+          "section": ".text.mime_part_rewind",
+          "symbol": "mime_part_rewind",
+          "target": "0x824d4430",
+          "target_size": 140,
+          "target_sha256": "0e8a2cafe84a2d8001dec72019bd3f0e42ec9aafd1e6f8e2afc7e4819281cfbe"
+        }
+      }
+    },
+    {
+      "library": "curl-7.64.1",
+      "source": "lib/mime.c",
+      "symbol": "Curl_mime_rewind",
+      "va": "0x824d440c",
+      "size": 36,
+      "source_sha256": "349914a7ce2d8673744911a133436927f6ede9943a4e5f8dcf75eb69503f5262",
+      "compiler_override": "22.1.8-switch2",
+      "fde_less": true,
+      "span_audit": "Unwind gap 0x824c21f4..0x824fc600. Complete upstream function section 0x824d440c..0x824d4430 ends in unconditional control flow. A retail BL/B targets the start.",
+      "extra_flags": [
+        "-Os",
+        "-DHAVE_CONFIG_H",
+        "-DCURLX_NO_MEMORY_CALLBACKS=1",
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fno-strict-aliasing",
+        "-fhosted",
+        "-DOPENSSL_NO_ENGINE=1"
+      ],
+      "link": true,
+      "callsite_bindings": {
+        "0xc": "0x824d4418"
+      },
+      "local_call_bindings": {
+        "0xc": {
+          "section": ".text.mime_part_rewind",
+          "symbol": "mime_part_rewind",
+          "target": "0x824d4430",
+          "target_size": 140,
+          "target_sha256": "0e8a2cafe84a2d8001dec72019bd3f0e42ec9aafd1e6f8e2afc7e4819281cfbe"
+        }
+      }
+    },
+    {
+      "library": "curl-7.64.1",
+      "source": "lib/mime.c",
       "symbol": "Curl_mime_contenttype",
       "va": "0x824d46b8",
       "size": 140,
@@ -129858,6 +130344,254 @@
             "address": "0x83d35663",
             "sha256": "d4d4fedb04e17f714c93357e47f377857f291c4063e7c618323c4f6829104aba"
           }
+        }
+      }
+    },
+    {
+      "library": "curl-7.64.1",
+      "source": "lib/mime.c",
+      "symbol": "Curl_mime_prepare_headers",
+      "va": "0x824d4744",
+      "size": 932,
+      "source_sha256": "349914a7ce2d8673744911a133436927f6ede9943a4e5f8dcf75eb69503f5262",
+      "compiler_override": "22.1.8-switch2",
+      "fde_less": true,
+      "span_audit": "Unwind gap 0x824c21f4..0x824fc600. Complete upstream function section 0x824d4744..0x824d4ae8 ends in unconditional control flow. A retail BL/B targets the start.",
+      "extra_flags": [
+        "-Os",
+        "-DHAVE_CONFIG_H",
+        "-DCURLX_NO_MEMORY_CALLBACKS=1",
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fno-strict-aliasing",
+        "-fhosted",
+        "-DOPENSSL_NO_ENGINE=1"
+      ],
+      "link": true,
+      "symbols": {
+        "curl_slist_free_all": 2186075732,
+        "Curl_strcasecompare": 2186034908,
+        "curl_strequal": 2186035292,
+        "free": 2186027520,
+        "Curl_strncasecompare": 2186035072,
+        "Curl_mime_prepare_headers": 2186102596
+      },
+      "callsite_bindings": {
+        "0x3c": "0x824d4780",
+        "0x68": "0x824d47ac",
+        "0x94": "0x824d47d8",
+        "0xa0": "0x824d47e4",
+        "0xd0": "0x824d4814",
+        "0x110": "0x824d4854",
+        "0x144": "0x824d4888",
+        "0x17c": "0x824d48c0",
+        "0x1b4": "0x824d48f8",
+        "0x1d8": "0x824d491c",
+        "0x1f8": "0x824d493c",
+        "0x264": "0x824d49a8",
+        "0x270": "0x824d49b4",
+        "0x278": "0x824d49bc",
+        "0x298": "0x824d49dc",
+        "0x2b4": "0x824d49f8",
+        "0x2f0": "0x824d4a34",
+        "0x31c": "0x824d4a60",
+        "0x344": "0x824d4a88"
+      },
+      "local_call_bindings": {
+        "0x68": {
+          "section": ".text.search_header",
+          "symbol": "search_header",
+          "target": "0x824d4ae8",
+          "target_size": 96,
+          "target_sha256": "0776a1b84d88b091e3bc2fba545e20fccd4d1920f890b164717dff73fc5ede8e"
+        },
+        "0x94": {
+          "section": ".text.Curl_mime_contenttype",
+          "symbol": "Curl_mime_contenttype",
+          "target": "0x824d46b8",
+          "target_size": 140,
+          "target_sha256": "1e5c2bf392d9c631376531a01a49cdb9165bceca541e9e1ce2f574a0ff42bd84"
+        },
+        "0xa0": {
+          "section": ".text.Curl_mime_contenttype",
+          "symbol": "Curl_mime_contenttype",
+          "target": "0x824d46b8",
+          "target_size": 140,
+          "target_sha256": "1e5c2bf392d9c631376531a01a49cdb9165bceca541e9e1ce2f574a0ff42bd84"
+        },
+        "0xd0": {
+          "section": ".text.Curl_mime_contenttype",
+          "symbol": "Curl_mime_contenttype",
+          "target": "0x824d46b8",
+          "target_size": 140,
+          "target_sha256": "1e5c2bf392d9c631376531a01a49cdb9165bceca541e9e1ce2f574a0ff42bd84"
+        },
+        "0x144": {
+          "section": ".text.search_header",
+          "symbol": "search_header",
+          "target": "0x824d4ae8",
+          "target_size": 96,
+          "target_sha256": "0776a1b84d88b091e3bc2fba545e20fccd4d1920f890b164717dff73fc5ede8e"
+        },
+        "0x17c": {
+          "section": ".text.Curl_mime_add_header",
+          "symbol": "Curl_mime_add_header",
+          "target": "0x824d45fc",
+          "target_size": 188,
+          "target_sha256": "7772f9f6ff40241a8f70a779557801aed9120b05d1cde0af5f85b9219ef2a7bd"
+        },
+        "0x1d8": {
+          "section": ".text.escape_string",
+          "symbol": "escape_string",
+          "target": "0x824d4b48",
+          "target_size": 160,
+          "target_sha256": "886e885e9dcd40bab751d34aa110d65ea3e7cfc9f1a5a8baeed60e90f81936fe"
+        },
+        "0x1f8": {
+          "section": ".text.escape_string",
+          "symbol": "escape_string",
+          "target": "0x824d4b48",
+          "target_size": 160,
+          "target_sha256": "886e885e9dcd40bab751d34aa110d65ea3e7cfc9f1a5a8baeed60e90f81936fe"
+        },
+        "0x264": {
+          "section": ".text.Curl_mime_add_header",
+          "symbol": "Curl_mime_add_header",
+          "target": "0x824d45fc",
+          "target_size": 188,
+          "target_sha256": "7772f9f6ff40241a8f70a779557801aed9120b05d1cde0af5f85b9219ef2a7bd"
+        },
+        "0x2b4": {
+          "section": ".text.search_header",
+          "symbol": "search_header",
+          "target": "0x824d4ae8",
+          "target_size": 96,
+          "target_sha256": "0776a1b84d88b091e3bc2fba545e20fccd4d1920f890b164717dff73fc5ede8e"
+        },
+        "0x344": {
+          "section": ".text.Curl_mime_add_header",
+          "symbol": "Curl_mime_add_header",
+          "target": "0x824d45fc",
+          "target_size": 188,
+          "target_sha256": "7772f9f6ff40241a8f70a779557801aed9120b05d1cde0af5f85b9219ef2a7bd"
+        }
+      },
+      "string_bindings": {
+        ".rodata.str1.1": {
+          "0x1f": {
+            "address": "0x83d9c27b",
+            "sha256": "f93f2bfdba76300a985d7df270ddfd431c5864ee25dd830651e15f98346bee28"
+          },
+          "0xd2": {
+            "address": "0x83cf77e3",
+            "sha256": "d00ea5eb2796519f05f64de1e079941ba1f7d527bf7c2362cb8ff7cd9e9e3034"
+          },
+          "0xc2": {
+            "address": "0x83da8f3d",
+            "sha256": "61fa92399e54b4bb661efb156e8bc8cbd696e07f107fda386ca8403200e58d48"
+          },
+          "0x78": {
+            "address": "0x83dcfad6",
+            "sha256": "a952e8b7cdf8669fbdefbab59cdba5984d86811794348226adb5387f16155c22"
+          },
+          "0xeb": {
+            "address": "0x83cb7e9b",
+            "sha256": "a6aa5bc99842ab24e1611b3f498e64ad193191a0374ab16fc01667ff01bbb343"
+          },
+          "0x248": {
+            "address": "0x83ddd47b",
+            "sha256": "dccafd0f48446dc6e18b0f9dae47f1e442d4bf35a72ed90d9d81ac272fb2ee0c"
+          },
+          "0x142": {
+            "address": "0x83cfdd43",
+            "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+          },
+          "0x233": {
+            "address": "0x83d8fd36",
+            "sha256": "d8aee3b204fe600904de9b266bf646f811026ce71962f78a6248fb470fdca3e1"
+          },
+          "0x10a": {
+            "address": "0x83ce849d",
+            "sha256": "72be2960332274dc79009b72a4f5f7b0c87aea569484ad4c2de6d96125ca8b5a"
+          },
+          "0x139": {
+            "address": "0x83d692a9",
+            "sha256": "298399bad987323882d08c75da2155a62530b960176d3520853c812dd87917e3"
+          },
+          "0x145": {
+            "address": "0x83d7633f",
+            "sha256": "48fdace4ffb84d50e488bddf40a8a3d608187b983158e5b24e8fdcb619f42ef1"
+          },
+          "0x115": {
+            "address": "0x83d69285",
+            "sha256": "cac0de6a601117a9233ea7a40be8b6927fe996f65128b9d986fbfc3aef209370"
+          },
+          "0x143": {
+            "address": "0x83db1014",
+            "sha256": "37aa3970b6801c9d286464f7d86e50bf41c88e54c7b4d08f3ff61935b3f59c3c"
+          },
+          "0xff": {
+            "address": "0x83d02f1a",
+            "sha256": "f2bb65bbb32090cacc61afa03425c68b14feaa437bd1d7676ff551dab7680d8c"
+          },
+          "0x152": {
+            "address": "0x83cb7eaf",
+            "sha256": "0ad5b1cffa34fa53aeaccf42837d0369db1eaa6940e8b469a1bc580645f5d3a9"
+          },
+          "0x18f": {
+            "address": "0x83d35673",
+            "sha256": "b28a8e8611187bfe18f7d674fd1efb575c6b0c70c749e77721d76b147d5fbc01"
+          },
+          "0x1a3": {
+            "address": "0x83df70e3",
+            "sha256": "ae4082a1c4dea8e0f191578de360ce4c850bdd67e35d06f234d7e4dbf403c211"
+          },
+          "0x171": {
+            "address": "0x83dc257b",
+            "sha256": "8519ee00647202caba27122f8881e5f1a7d90365e3fb7e23cf1deaea1e537e2a"
+          },
+          "0x16c": {
+            "address": "0x83da8f4d",
+            "sha256": "8fe364dea3d20705ed76d0221164616668c83638ca3b711e635d5ee68ae0821b"
+          }
+        }
+      }
+    },
+    {
+      "library": "curl-7.64.1",
+      "source": "lib/mime.c",
+      "symbol": "search_header",
+      "va": "0x824d4ae8",
+      "size": 96,
+      "source_sha256": "349914a7ce2d8673744911a133436927f6ede9943a4e5f8dcf75eb69503f5262",
+      "compiler_override": "22.1.8-switch2",
+      "fde_less": true,
+      "span_audit": "Unwind gap 0x824c21f4..0x824fc600. Complete upstream function section 0x824d4ae8..0x824d4b48 ends in unconditional control flow. A retail BL/B targets the start.",
+      "extra_flags": [
+        "-Os",
+        "-DHAVE_CONFIG_H",
+        "-DCURLX_NO_MEMORY_CALLBACKS=1",
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fno-strict-aliasing",
+        "-fhosted",
+        "-DOPENSSL_NO_ENGINE=1"
+      ],
+      "link": true,
+      "symbols": {
+        "strlen": 2210799328
+      },
+      "callsite_bindings": {
+        "0x20": "0x824d4b08",
+        "0x38": "0x824d4b20"
+      },
+      "local_call_bindings": {
+        "0x38": {
+          "section": ".text.match_header",
+          "symbol": "match_header",
+          "target": "0x824d4bec",
+          "target_size": 88,
+          "target_sha256": "1edf08dad24d71677ffe1f0f62239bcda392481a0a14bd551569a391cbe99502"
         }
       }
     },
@@ -130326,6 +131060,53 @@
     },
     {
       "library": "curl-7.64.1",
+      "source": "lib/asyn-thread.c",
+      "symbol": "destroy_async_data",
+      "va": "0x824d72c8",
+      "size": 140,
+      "source_sha256": "6e9889d0013c4e3a07cb7ac70445e1a8513b0abb3a13ad502d1f33ea5b7580c9",
+      "compiler_override": "22.1.8-switch2",
+      "fde_less": true,
+      "span_audit": "Unwind gap 0x824c21f4..0x824fc600. Complete upstream function section 0x824d72c8..0x824d7354 ends in unconditional control flow. A retail BL/B targets the start.",
+      "extra_flags": [
+        "-Os",
+        "-DHAVE_CONFIG_H",
+        "-DCURLX_NO_MEMORY_CALLBACKS=1",
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fno-strict-aliasing",
+        "-fhosted",
+        "-DOPENSSL_NO_ENGINE=1"
+      ],
+      "link": true,
+      "symbols": {
+        "pthread_mutex_lock": 2210815008,
+        "pthread_mutex_unlock": 2210815024,
+        "Curl_thread_join": 2186030720,
+        "free": 2186027520,
+        "Curl_thread_destroy": 2186030716
+      },
+      "callsite_bindings": {
+        "0x28": "0x824d72f0",
+        "0x3c": "0x824d7304",
+        "0x50": "0x824d7318",
+        "0x58": "0x824d7320",
+        "0x60": "0x824d7328",
+        "0x68": "0x824d7330",
+        "0x74": "0x824d733c"
+      },
+      "local_call_bindings": {
+        "0x58": {
+          "section": ".text.destroy_thread_sync_data",
+          "symbol": "destroy_thread_sync_data",
+          "target": "0x824d795c",
+          "target_size": 88,
+          "target_sha256": "b1659f8bcad63708133e4af9be1d88f6697c4c0df59699ff2f37ad68de2293a0"
+        }
+      }
+    },
+    {
+      "library": "curl-7.64.1",
       "source": "lib/connect.c",
       "symbol": "Curl_closesocket",
       "va": "0x824d84bc",
@@ -130515,6 +131296,66 @@
           "0x0": {
             "address": "0x83dc25d6",
             "sha256": "5b936a9d5b8c2d90587c4c4649d2129cd93ba2d3ad75ba42d955b691cc6b2988"
+          }
+        }
+      }
+    },
+    {
+      "library": "curl-7.64.1",
+      "source": "lib/http2.c",
+      "symbol": "h2_process_pending_input",
+      "va": "0x824d96b8",
+      "size": 244,
+      "source_sha256": "a1917a3c63540cfeb596986d2ffd02ba311a002793fe4dfd791e4536468bdc17",
+      "compiler_override": "22.1.8-switch2",
+      "fde_less": true,
+      "span_audit": "Unwind gap 0x824c21f4..0x824fc600. Complete upstream function section 0x824d96b8..0x824d97ac ends in unconditional control flow. A retail BL/B targets the start.",
+      "extra_flags": [
+        "-Os",
+        "-DHAVE_CONFIG_H",
+        "-DCURLX_NO_MEMORY_CALLBACKS=1",
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fno-strict-aliasing",
+        "-fhosted",
+        "-DOPENSSL_NO_ENGINE=1"
+      ],
+      "link": true,
+      "symbols": {
+        "nghttp2_session_mem_recv": 2186210012,
+        "nghttp2_strerror": 2186181476,
+        "Curl_failf": 2186072800,
+        "Curl_conncontrol": 2186121392
+      },
+      "callsite_bindings": {
+        "0x40": "0x824d96f8",
+        "0x64": "0x824d971c",
+        "0x7c": "0x824d9734",
+        "0x9c": "0x824d9754",
+        "0xc8": "0x824d9780",
+        "0xe8": "0x824d97a0"
+      },
+      "local_call_bindings": {
+        "0x9c": {
+          "section": ".text.h2_session_send",
+          "symbol": "h2_session_send",
+          "target": "0x824da560",
+          "target_size": 140,
+          "target_sha256": "3f513024ed12f9c820213d844fae35e8f7d4f941d5aea1cca687cb513acef0df"
+        },
+        "0xc8": {
+          "section": ".text.should_close_session",
+          "symbol": "should_close_session",
+          "target": "0x824da5f4",
+          "target_size": 84,
+          "target_sha256": "57af62b105de2bc942e20e7277d3c390ca59181e91bc64dec7b25e09e5ee08c8"
+        }
+      },
+      "string_bindings": {
+        ".rodata.str1.1": {
+          "0x361": {
+            "address": "0x83d4f1d4",
+            "sha256": "da33abe651602c302e836cb0ffd33d3246103ab5f6073531ba9045ce19cbd899"
           }
         }
       }
@@ -131434,6 +132275,85 @@
     {
       "library": "curl-7.64.1",
       "source": "lib/content_encoding.c",
+      "symbol": "deflate_unencode_write",
+      "va": "0x824e1f10",
+      "size": 40,
+      "source_sha256": "9cf50411ccac3454a780a5f7309a3fdf73b98ac45e3e0003a2fdb1e2c82bdaa3",
+      "compiler_override": "22.1.8-switch2",
+      "fde_less": true,
+      "span_audit": "Unwind gap 0x824c21f4..0x824fc600. Complete upstream function section 0x824e1f10..0x824e1f38 ends in unconditional control flow. Immediately follows prior unconditional terminator or alignment padding.",
+      "extra_flags": [
+        "-Os",
+        "-DHAVE_CONFIG_H",
+        "-DCURLX_NO_MEMORY_CALLBACKS=1",
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fno-strict-aliasing",
+        "-fhosted",
+        "-DOPENSSL_NO_ENGINE=1"
+      ],
+      "link": true,
+      "callsite_bindings": {
+        "0x1c": "0x824e1f2c",
+        "0x24": "0x824e1f34"
+      },
+      "local_call_bindings": {
+        "0x1c": {
+          "section": ".text.process_trailer",
+          "symbol": "process_trailer",
+          "target": "0x824e1f84",
+          "target_size": 88,
+          "target_sha256": "4db38d0d96a7b816778ebfe366f73ede6aa2363cec9927df5f888aae7dd9b787",
+          "rel_type": "R_AARCH64_JUMP26"
+        },
+        "0x24": {
+          "section": ".text.inflate_stream",
+          "symbol": "inflate_stream",
+          "target": "0x824e1fdc",
+          "target_size": 532,
+          "target_sha256": "b7e19a0afbe3e2434de9c789a4fb9547eb713ece7961fdb6ccba6a8f92e4b8e1",
+          "rel_type": "R_AARCH64_JUMP26"
+        }
+      }
+    },
+    {
+      "library": "curl-7.64.1",
+      "source": "lib/content_encoding.c",
+      "symbol": "deflate_close_writer",
+      "va": "0x824e1f38",
+      "size": 20,
+      "source_sha256": "9cf50411ccac3454a780a5f7309a3fdf73b98ac45e3e0003a2fdb1e2c82bdaa3",
+      "compiler_override": "22.1.8-switch2",
+      "fde_less": true,
+      "span_audit": "Unwind gap 0x824c21f4..0x824fc600. Complete upstream function section 0x824e1f38..0x824e1f4c ends in unconditional control flow. Immediately follows prior unconditional terminator or alignment padding.",
+      "extra_flags": [
+        "-Os",
+        "-DHAVE_CONFIG_H",
+        "-DCURLX_NO_MEMORY_CALLBACKS=1",
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fno-strict-aliasing",
+        "-fhosted",
+        "-DOPENSSL_NO_ENGINE=1"
+      ],
+      "link": true,
+      "callsite_bindings": {
+        "0x10": "0x824e1f48"
+      },
+      "local_call_bindings": {
+        "0x10": {
+          "section": ".text.exit_zlib",
+          "symbol": "exit_zlib",
+          "target": "0x824e21ec",
+          "target_size": 124,
+          "target_sha256": "c33452639469431152577fffe2e227d8178a320e834f1c6a96e43d05cf0b40f1",
+          "rel_type": "R_AARCH64_JUMP26"
+        }
+      }
+    },
+    {
+      "library": "curl-7.64.1",
+      "source": "lib/content_encoding.c",
       "symbol": "process_zlib_error",
       "va": "0x824e1f60",
       "size": 36,
@@ -131521,6 +132441,116 @@
         }
       },
       "compiler_override": "22.1.8"
+    },
+    {
+      "library": "curl-7.64.1",
+      "source": "lib/content_encoding.c",
+      "symbol": "process_trailer",
+      "va": "0x824e1f84",
+      "size": 88,
+      "source_sha256": "9cf50411ccac3454a780a5f7309a3fdf73b98ac45e3e0003a2fdb1e2c82bdaa3",
+      "compiler_override": "22.1.8-switch2",
+      "fde_less": true,
+      "span_audit": "Unwind gap 0x824c21f4..0x824fc600. Complete upstream function section 0x824e1f84..0x824e1fdc ends in unconditional control flow. A retail BL/B targets the start.",
+      "extra_flags": [
+        "-Os",
+        "-DHAVE_CONFIG_H",
+        "-DCURLX_NO_MEMORY_CALLBACKS=1",
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fno-strict-aliasing",
+        "-fhosted",
+        "-DOPENSSL_NO_ENGINE=1"
+      ],
+      "link": true,
+      "callsite_bindings": {
+        "0x54": "0x824e1fd8"
+      },
+      "local_call_bindings": {
+        "0x54": {
+          "section": ".text.exit_zlib",
+          "symbol": "exit_zlib",
+          "target": "0x824e21ec",
+          "target_size": 124,
+          "target_sha256": "c33452639469431152577fffe2e227d8178a320e834f1c6a96e43d05cf0b40f1",
+          "rel_type": "R_AARCH64_JUMP26"
+        }
+      }
+    },
+    {
+      "library": "curl-7.64.1",
+      "source": "lib/content_encoding.c",
+      "symbol": "exit_zlib",
+      "va": "0x824e21ec",
+      "size": 124,
+      "source_sha256": "9cf50411ccac3454a780a5f7309a3fdf73b98ac45e3e0003a2fdb1e2c82bdaa3",
+      "compiler_override": "22.1.8-switch2",
+      "fde_less": true,
+      "span_audit": "Unwind gap 0x824c21f4..0x824fc600. Complete upstream function section 0x824e21ec..0x824e2268 ends in unconditional control flow. A retail BL/B targets the start.",
+      "extra_flags": [
+        "-Os",
+        "-DHAVE_CONFIG_H",
+        "-DCURLX_NO_MEMORY_CALLBACKS=1",
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fno-strict-aliasing",
+        "-fhosted",
+        "-DOPENSSL_NO_ENGINE=1"
+      ],
+      "link": true,
+      "symbols": {
+        "free": 2186027520,
+        "inflateEnd": 2183903728
+      },
+      "callsite_bindings": {
+        "0x34": "0x824e2220",
+        "0x48": "0x824e2234",
+        "0x5c": "0x824e2248"
+      },
+      "local_call_bindings": {
+        "0x5c": {
+          "section": ".text.process_zlib_error",
+          "symbol": "process_zlib_error",
+          "target": "0x824e1f60",
+          "target_size": 36,
+          "target_sha256": "834e8aff5db488dd0b559cd1b1197c29fd5aec13344315fc9e6c95396e12d4c6"
+        }
+      }
+    },
+    {
+      "library": "curl-7.64.1",
+      "source": "lib/content_encoding.c",
+      "symbol": "deflate_close_writer",
+      "va": "0x824e2554",
+      "size": 20,
+      "source_sha256": "9cf50411ccac3454a780a5f7309a3fdf73b98ac45e3e0003a2fdb1e2c82bdaa3",
+      "compiler_override": "22.1.8-switch2",
+      "fde_less": true,
+      "span_audit": "Unwind gap 0x824c21f4..0x824fc600. Complete upstream function section 0x824e2554..0x824e2568 ends in unconditional control flow. Immediately follows prior unconditional terminator or alignment padding.",
+      "extra_flags": [
+        "-Os",
+        "-DHAVE_CONFIG_H",
+        "-DCURLX_NO_MEMORY_CALLBACKS=1",
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fno-strict-aliasing",
+        "-fhosted",
+        "-DOPENSSL_NO_ENGINE=1"
+      ],
+      "link": true,
+      "callsite_bindings": {
+        "0x10": "0x824e2564"
+      },
+      "local_call_bindings": {
+        "0x10": {
+          "section": ".text.exit_zlib",
+          "symbol": "exit_zlib",
+          "target": "0x824e21ec",
+          "target_size": 124,
+          "target_sha256": "c33452639469431152577fffe2e227d8178a320e834f1c6a96e43d05cf0b40f1",
+          "rel_type": "R_AARCH64_JUMP26"
+        }
+      }
     },
     {
       "library": "curl-7.64.1",
@@ -131822,6 +132852,44 @@
     {
       "library": "curl-7.64.1",
       "source": "lib/urlapi.c",
+      "symbol": "curl_url_cleanup",
+      "va": "0x824e2894",
+      "size": 52,
+      "source_sha256": "5305c89da5f85fa4581f4a26a43f9f3fea3882750e9a9436f2e96fe56d691b1d",
+      "compiler_override": "22.1.8-switch2",
+      "fde_less": true,
+      "span_audit": "Unwind gap 0x824c21f4..0x824fc600. Complete upstream function section 0x824e2894..0x824e28c8 ends in unconditional control flow. A retail BL/B targets the start.",
+      "extra_flags": [
+        "-Os",
+        "-DHAVE_CONFIG_H",
+        "-DCURLX_NO_MEMORY_CALLBACKS=1",
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fno-strict-aliasing",
+        "-fhosted",
+        "-DOPENSSL_NO_ENGINE=1"
+      ],
+      "link": true,
+      "symbols": {
+        "free": 2186027520
+      },
+      "callsite_bindings": {
+        "0x18": "0x824e28ac",
+        "0x2c": "0x824e28c0"
+      },
+      "local_call_bindings": {
+        "0x18": {
+          "section": ".text.free_urlhandle",
+          "symbol": "free_urlhandle",
+          "target": "0x824e28c8",
+          "target_size": 112,
+          "target_sha256": "2b43fe1a6f38a6a09e9806082fd3fd2b0431a2fa8315f9adb95295c40767587d"
+        }
+      }
+    },
+    {
+      "library": "curl-7.64.1",
+      "source": "lib/urlapi.c",
       "symbol": "free_urlhandle",
       "va": "0x824e28c8",
       "size": 112,
@@ -131854,6 +132922,56 @@
         "0x50": "0x824e2918",
         "0x58": "0x824e2920",
         "0x6c": "0x824e2934"
+      }
+    },
+    {
+      "library": "curl-7.64.1",
+      "source": "lib/urlapi.c",
+      "symbol": "curl_url_dup",
+      "va": "0x824e2938",
+      "size": 268,
+      "source_sha256": "5305c89da5f85fa4581f4a26a43f9f3fea3882750e9a9436f2e96fe56d691b1d",
+      "compiler_override": "22.1.8-switch2",
+      "fde_less": true,
+      "span_audit": "Unwind gap 0x824c21f4..0x824fc600. Complete upstream function section 0x824e2938..0x824e2a44 ends in unconditional control flow. A retail BL/B targets the start.",
+      "extra_flags": [
+        "-Os",
+        "-DHAVE_CONFIG_H",
+        "-DCURLX_NO_MEMORY_CALLBACKS=1",
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fno-strict-aliasing",
+        "-fhosted",
+        "-DOPENSSL_NO_ENGINE=1"
+      ],
+      "link": true,
+      "symbols": {
+        "calloc": 2186027556,
+        "strdup": 2186027544,
+        "free": 2186027520
+      },
+      "callsite_bindings": {
+        "0x1c": "0x824e2954",
+        "0x30": "0x824e2968",
+        "0x44": "0x824e297c",
+        "0x58": "0x824e2990",
+        "0x6c": "0x824e29a4",
+        "0x80": "0x824e29b8",
+        "0x94": "0x824e29cc",
+        "0xa8": "0x824e29e0",
+        "0xbc": "0x824e29f4",
+        "0xd0": "0x824e2a08",
+        "0xec": "0x824e2a24",
+        "0xf4": "0x824e2a2c"
+      },
+      "local_call_bindings": {
+        "0xec": {
+          "section": ".text.free_urlhandle",
+          "symbol": "free_urlhandle",
+          "target": "0x824e28c8",
+          "target_size": 112,
+          "target_sha256": "2b43fe1a6f38a6a09e9806082fd3fd2b0431a2fa8315f9adb95295c40767587d"
+        }
       }
     },
     {
@@ -132525,6 +133643,43 @@
     {
       "library": "nghttp2-1.38.0",
       "source": "lib/nghttp2_submit.c",
+      "symbol": "nghttp2_submit_request",
+      "va": "0x824e66b4",
+      "size": 216,
+      "source_sha256": "0cf7cdcfeaca05d59a61fdad8f8a09080545e943310343585225af3c6043d3d6",
+      "compiler_override": "22.1.8-switch2",
+      "fde_less": true,
+      "span_audit": "Unwind gap 0x824c21f4..0x824fc600. Complete upstream function section 0x824e66b4..0x824e678c ends in unconditional control flow. A retail BL/B targets the start.",
+      "extra_flags": [
+        "-Os",
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-fPIC",
+        "-mtune=cortex-x2"
+      ],
+      "link": true,
+      "symbols": {
+        "nghttp2_priority_spec_check_default": 2186176740
+      },
+      "callsite_bindings": {
+        "0x58": "0x824e670c",
+        "0xd4": "0x824e6788"
+      },
+      "local_call_bindings": {
+        "0xd4": {
+          "section": ".text.submit_headers_shared_nva",
+          "symbol": "submit_headers_shared_nva",
+          "target": "0x824e6364",
+          "target_size": 384,
+          "target_sha256": "d82106b215b6eba7be9696d718ff07b80e6af5c285048e433f18e811f4da2f79",
+          "rel_type": "R_AARCH64_JUMP26"
+        }
+      }
+    },
+    {
+      "library": "nghttp2-1.38.0",
+      "source": "lib/nghttp2_submit.c",
       "symbol": "nghttp2_pack_settings_payload",
       "va": "0x824e6844",
       "size": 124,
@@ -133020,6 +134175,52 @@
     {
       "library": "nghttp2-1.38.0",
       "source": "lib/nghttp2_frame.c",
+      "symbol": "nghttp2_frame_pack_headers",
+      "va": "0x824e6c18",
+      "size": 188,
+      "source_sha256": "b5dcc90ffd782291ca1f90ec61d3704d25b7e1cac90416a71d8f09d041aefe54",
+      "compiler_override": "22.1.8-switch2",
+      "fde_less": true,
+      "span_audit": "Unwind gap 0x824c21f4..0x824fc600. Complete upstream function section 0x824e6c18..0x824e6cd4 ends in unconditional control flow. A retail BL/B targets the start.",
+      "extra_flags": [
+        "-Os",
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fno-strict-aliasing",
+        "-fhosted",
+        "-fPIC"
+      ],
+      "link": true,
+      "symbols": {
+        "nghttp2_hd_deflate_hd_bufs": 2186183424,
+        "nghttp2_bufs_len": 2186193196
+      },
+      "callsite_bindings": {
+        "0x58": "0x824e6c70",
+        "0x84": "0x824e6c9c",
+        "0x90": "0x824e6ca8",
+        "0xa0": "0x824e6cb8"
+      },
+      "local_call_bindings": {
+        "0x84": {
+          "section": ".text.nghttp2_frame_pack_priority_spec",
+          "symbol": "nghttp2_frame_pack_priority_spec",
+          "target": "0x824e6cd4",
+          "target_size": 76,
+          "target_sha256": "2478031e581bc2c394bc129b2f1e7f2497b26a0ee329e19e86683751dd3dc742"
+        },
+        "0xa0": {
+          "section": ".text.frame_pack_headers_shared",
+          "symbol": "frame_pack_headers_shared",
+          "target": "0x824e6d20",
+          "target_size": 276,
+          "target_sha256": "ceabf95a281f4410fc730d9cacaf4b9a5bf207a019ad905fde4e01aef4df432d"
+        }
+      }
+    },
+    {
+      "library": "nghttp2-1.38.0",
+      "source": "lib/nghttp2_frame.c",
       "symbol": "nghttp2_frame_pack_priority_spec",
       "va": "0x824e6cd4",
       "size": 76,
@@ -133314,6 +134515,46 @@
         "0x54": "0x824e7108",
         "0x7c": "0x824e7130",
         "0x8c": "0x824e7140"
+      }
+    },
+    {
+      "library": "nghttp2-1.38.0",
+      "source": "lib/nghttp2_frame.c",
+      "symbol": "nghttp2_frame_pack_push_promise",
+      "va": "0x824e7180",
+      "size": 148,
+      "source_sha256": "b5dcc90ffd782291ca1f90ec61d3704d25b7e1cac90416a71d8f09d041aefe54",
+      "compiler_override": "22.1.8-switch2",
+      "fde_less": true,
+      "span_audit": "Unwind gap 0x824c21f4..0x824fc600. Complete upstream function section 0x824e7180..0x824e7214 ends in unconditional control flow. A retail BL/B targets the start.",
+      "extra_flags": [
+        "-Os",
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fno-strict-aliasing",
+        "-fhosted",
+        "-fPIC"
+      ],
+      "link": true,
+      "symbols": {
+        "nghttp2_hd_deflate_hd_bufs": 2186183424,
+        "nghttp2_put_uint32be": 2186181028,
+        "nghttp2_bufs_len": 2186193196
+      },
+      "callsite_bindings": {
+        "0x3c": "0x824e71bc",
+        "0x60": "0x824e71e0",
+        "0x6c": "0x824e71ec",
+        "0x7c": "0x824e71fc"
+      },
+      "local_call_bindings": {
+        "0x7c": {
+          "section": ".text.frame_pack_headers_shared",
+          "symbol": "frame_pack_headers_shared",
+          "target": "0x824e6d20",
+          "target_size": 276,
+          "target_sha256": "ceabf95a281f4410fc730d9cacaf4b9a5bf207a019ad905fde4e01aef4df432d"
+        }
       }
     },
     {
@@ -134222,6 +135463,41 @@
     {
       "library": "nghttp2-1.38.0",
       "source": "lib/nghttp2_hd.c",
+      "symbol": "nghttp2_hd_deflate_init2",
+      "va": "0x824e7f68",
+      "size": 116,
+      "source_sha256": "d1d179d3507ba4302553bcd13f72ae1d2efd4ab857b9c9c852ac8839570b1a46",
+      "compiler_override": "22.1.8-switch2",
+      "fde_less": true,
+      "span_audit": "Unwind gap 0x824c21f4..0x824fc600. Complete upstream function section 0x824e7f68..0x824e7fdc ends in unconditional control flow. A retail BL/B targets the start.",
+      "extra_flags": [
+        "-Os",
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-fPIC"
+      ],
+      "link": true,
+      "symbols": {
+        "memset": 2210800480
+      },
+      "callsite_bindings": {
+        "0x20": "0x824e7f88",
+        "0x38": "0x824e7fa0"
+      },
+      "local_call_bindings": {
+        "0x20": {
+          "section": ".text.hd_context_init",
+          "symbol": "hd_context_init",
+          "target": "0x824e7fdc",
+          "target_size": 100,
+          "target_sha256": "1d98aaf920b2e3ca06bf535dff0194b5e0fc1adc6a137a2d372f7c61afbf6bda"
+        }
+      }
+    },
+    {
+      "library": "nghttp2-1.38.0",
+      "source": "lib/nghttp2_hd.c",
       "symbol": "hd_context_free",
       "va": "0x824e80b0",
       "size": 128,
@@ -134246,6 +135522,107 @@
         "0x44": "0x824e80f4",
         "0x50": "0x824e8100",
         "0x7c": "0x824e812c"
+      }
+    },
+    {
+      "library": "nghttp2-1.38.0",
+      "source": "lib/nghttp2_hd.c",
+      "symbol": "nghttp2_hd_inflate_free",
+      "va": "0x824e8130",
+      "size": 76,
+      "source_sha256": "d1d179d3507ba4302553bcd13f72ae1d2efd4ab857b9c9c852ac8839570b1a46",
+      "compiler_override": "22.1.8-switch2",
+      "fde_less": true,
+      "span_audit": "Unwind gap 0x824c21f4..0x824fc600. Complete upstream function section 0x824e8130..0x824e817c ends in unconditional control flow. A retail BL/B targets the start.",
+      "extra_flags": [
+        "-Os",
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-fPIC"
+      ],
+      "link": true,
+      "symbols": {
+        "nghttp2_rcbuf_decref": 2186192344
+      },
+      "callsite_bindings": {
+        "0x18": "0x824e8148",
+        "0x20": "0x824e8150",
+        "0x2c": "0x824e815c",
+        "0x34": "0x824e8164",
+        "0x48": "0x824e8178"
+      },
+      "local_call_bindings": {
+        "0x48": {
+          "section": ".text.hd_context_free",
+          "symbol": "hd_context_free",
+          "target": "0x824e80b0",
+          "target_size": 128,
+          "target_sha256": "52fbbc34b4442c6e7afebbdb5de8dc416b018f87a38e8f4bb0bab2040096ae94",
+          "rel_type": "R_AARCH64_JUMP26"
+        }
+      }
+    },
+    {
+      "library": "nghttp2-1.38.0",
+      "source": "lib/nghttp2_hd.c",
+      "symbol": "nghttp2_hd_deflate_change_table_size",
+      "va": "0x824e817c",
+      "size": 72,
+      "source_sha256": "d1d179d3507ba4302553bcd13f72ae1d2efd4ab857b9c9c852ac8839570b1a46",
+      "compiler_override": "22.1.8-switch2",
+      "fde_less": true,
+      "span_audit": "Unwind gap 0x824c21f4..0x824fc600. Complete upstream function section 0x824e817c..0x824e81c4 ends in unconditional control flow. A retail BL/B targets the start.",
+      "extra_flags": [
+        "-Os",
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-fPIC"
+      ],
+      "link": true,
+      "callsite_bindings": {
+        "0x38": "0x824e81b4"
+      },
+      "local_call_bindings": {
+        "0x38": {
+          "section": ".text.hd_context_shrink_table_size",
+          "symbol": "hd_context_shrink_table_size",
+          "target": "0x824e81c4",
+          "target_size": 232,
+          "target_sha256": "7e1e23480d4e5cf2c8ea468f2e7a05df14cbcda88bd21370274774e4b4ff14a1"
+        }
+      }
+    },
+    {
+      "library": "nghttp2-1.38.0",
+      "source": "lib/nghttp2_hd.c",
+      "symbol": "nghttp2_hd_inflate_change_table_size",
+      "va": "0x824e82b0",
+      "size": 80,
+      "source_sha256": "d1d179d3507ba4302553bcd13f72ae1d2efd4ab857b9c9c852ac8839570b1a46",
+      "compiler_override": "22.1.8-switch2",
+      "fde_less": true,
+      "span_audit": "Unwind gap 0x824c21f4..0x824fc600. Complete upstream function section 0x824e82b0..0x824e8300 ends in unconditional control flow. A retail BL/B targets the start.",
+      "extra_flags": [
+        "-Os",
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-fPIC"
+      ],
+      "link": true,
+      "callsite_bindings": {
+        "0x38": "0x824e82e8"
+      },
+      "local_call_bindings": {
+        "0x38": {
+          "section": ".text.hd_context_shrink_table_size",
+          "symbol": "hd_context_shrink_table_size",
+          "target": "0x824e81c4",
+          "target_size": 232,
+          "target_sha256": "7e1e23480d4e5cf2c8ea468f2e7a05df14cbcda88bd21370274774e4b4ff14a1"
+        }
       }
     },
     {
@@ -134315,6 +135692,50 @@
       "callsite_bindings": {
         "0x18": "0x824e9160",
         "0x20": "0x824e9168"
+      }
+    },
+    {
+      "library": "nghttp2-1.38.0",
+      "source": "lib/nghttp2_hd.c",
+      "symbol": "emit_newname_block",
+      "va": "0x824e92d0",
+      "size": 116,
+      "source_sha256": "d1d179d3507ba4302553bcd13f72ae1d2efd4ab857b9c9c852ac8839570b1a46",
+      "compiler_override": "22.1.8-switch2",
+      "fde_less": true,
+      "span_audit": "Unwind gap 0x824c21f4..0x824fc600. Complete upstream function section 0x824e92d0..0x824e9344 ends in unconditional control flow. A retail BL/B targets the start.",
+      "extra_flags": [
+        "-Os",
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-fPIC"
+      ],
+      "link": true,
+      "symbols": {
+        "nghttp2_bufs_addb": 2186193540
+      },
+      "callsite_bindings": {
+        "0x30": "0x824e9300",
+        "0x44": "0x824e9314",
+        "0x70": "0x824e9340"
+      },
+      "local_call_bindings": {
+        "0x44": {
+          "section": ".text.emit_string",
+          "symbol": "emit_string",
+          "target": "0x824ea3a8",
+          "target_size": 296,
+          "target_sha256": "026170bd2c34ae4e42bcb7175e53ed1cbc50b43c6a4a5543114e8c4ff39abc09"
+        },
+        "0x70": {
+          "section": ".text.emit_string",
+          "symbol": "emit_string",
+          "target": "0x824ea3a8",
+          "target_size": 296,
+          "target_sha256": "026170bd2c34ae4e42bcb7175e53ed1cbc50b43c6a4a5543114e8c4ff39abc09",
+          "rel_type": "R_AARCH64_JUMP26"
+        }
       }
     },
     {
@@ -134546,6 +135967,38 @@
     {
       "library": "nghttp2-1.38.0",
       "source": "lib/nghttp2_buf.c",
+      "symbol": "nghttp2_bufs_init3",
+      "va": "0x824ea710",
+      "size": 172,
+      "source_sha256": "068f0a4e277299e8ee97fc12a66aac6c3aee9470fdddee00737da991dd82d9d5",
+      "compiler_override": "22.1.8-switch2",
+      "fde_less": true,
+      "span_audit": "Unwind gap 0x824c21f4..0x824fc600. Complete upstream function section 0x824ea710..0x824ea7bc ends in unconditional control flow. A retail BL/B targets the start.",
+      "extra_flags": [
+        "-Os",
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fno-strict-aliasing",
+        "-fhosted",
+        "-fPIC"
+      ],
+      "link": true,
+      "callsite_bindings": {
+        "0x54": "0x824ea764"
+      },
+      "local_call_bindings": {
+        "0x54": {
+          "section": ".text.buf_chain_new",
+          "symbol": "buf_chain_new",
+          "target": "0x824ea7bc",
+          "target_size": 124,
+          "target_sha256": "e42f8813cdf756f39ab2e18b61b89b83ed7d3b4a36967adc99137b0c41a02b12"
+        }
+      }
+    },
+    {
+      "library": "nghttp2-1.38.0",
+      "source": "lib/nghttp2_buf.c",
       "symbol": "nghttp2_bufs_free",
       "va": "0x824ea8c8",
       "size": 100,
@@ -134586,6 +136039,135 @@
         "-fhosted",
         "-fPIC"
       ]
+    },
+    {
+      "library": "nghttp2-1.38.0",
+      "source": "lib/nghttp2_buf.c",
+      "symbol": "nghttp2_bufs_add",
+      "va": "0x824ea958",
+      "size": 144,
+      "source_sha256": "068f0a4e277299e8ee97fc12a66aac6c3aee9470fdddee00737da991dd82d9d5",
+      "compiler_override": "22.1.8-switch2",
+      "fde_less": true,
+      "span_audit": "Unwind gap 0x824c21f4..0x824fc600. Complete upstream function section 0x824ea958..0x824ea9e8 ends in unconditional control flow. A retail BL/B targets the start.",
+      "extra_flags": [
+        "-Os",
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-fPIC"
+      ],
+      "link": true,
+      "symbols": {
+        "nghttp2_cpymem": 2186182168
+      },
+      "callsite_bindings": {
+        "0x40": "0x824ea998",
+        "0x5c": "0x824ea9b4"
+      },
+      "local_call_bindings": {
+        "0x40": {
+          "section": ".text.bufs_alloc_chain",
+          "symbol": "bufs_alloc_chain",
+          "target": "0x824ea9e8",
+          "target_size": 140,
+          "target_sha256": "c804ef71d588072a107292510f7a4a301987ff3ae3bf89822b03d1b14c502878"
+        }
+      }
+    },
+    {
+      "library": "nghttp2-1.38.0",
+      "source": "lib/nghttp2_buf.c",
+      "symbol": "bufs_alloc_chain",
+      "va": "0x824ea9e8",
+      "size": 156,
+      "source_sha256": "068f0a4e277299e8ee97fc12a66aac6c3aee9470fdddee00737da991dd82d9d5",
+      "compiler_override": "22.1.8-switch2",
+      "fde_less": true,
+      "span_audit": "Unwind gap 0x824c21f4..0x824fc600. Complete upstream function section 0x824ea9e8..0x824eaa84 ends in unconditional control flow. A retail BL/B targets the start.",
+      "extra_flags": [
+        "-Os",
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fno-strict-aliasing",
+        "-fhosted",
+        "-fPIC"
+      ],
+      "link": true,
+      "callsite_bindings": {
+        "0x48": "0x824eaa30"
+      },
+      "local_call_bindings": {
+        "0x48": {
+          "section": ".text.buf_chain_new",
+          "symbol": "buf_chain_new",
+          "target": "0x824ea7bc",
+          "target_size": 124,
+          "target_sha256": "e42f8813cdf756f39ab2e18b61b89b83ed7d3b4a36967adc99137b0c41a02b12"
+        }
+      }
+    },
+    {
+      "library": "nghttp2-1.38.0",
+      "source": "lib/nghttp2_buf.c",
+      "symbol": "nghttp2_bufs_addb",
+      "va": "0x824eaa84",
+      "size": 96,
+      "source_sha256": "068f0a4e277299e8ee97fc12a66aac6c3aee9470fdddee00737da991dd82d9d5",
+      "compiler_override": "22.1.8-switch2",
+      "fde_less": true,
+      "span_audit": "Unwind gap 0x824c21f4..0x824fc600. Complete upstream function section 0x824eaa84..0x824eaae4 ends in unconditional control flow. A retail BL/B targets the start.",
+      "extra_flags": [
+        "-Os",
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-fPIC"
+      ],
+      "link": true,
+      "callsite_bindings": {
+        "0x40": "0x824eaac4"
+      },
+      "local_call_bindings": {
+        "0x40": {
+          "section": ".text.bufs_alloc_chain",
+          "symbol": "bufs_alloc_chain",
+          "target": "0x824ea9e8",
+          "target_size": 140,
+          "target_sha256": "c804ef71d588072a107292510f7a4a301987ff3ae3bf89822b03d1b14c502878"
+        }
+      }
+    },
+    {
+      "library": "nghttp2-1.38.0",
+      "source": "lib/nghttp2_buf.c",
+      "symbol": "nghttp2_bufs_addb_hold",
+      "va": "0x824eaae4",
+      "size": 88,
+      "source_sha256": "068f0a4e277299e8ee97fc12a66aac6c3aee9470fdddee00737da991dd82d9d5",
+      "compiler_override": "22.1.8-switch2",
+      "fde_less": true,
+      "span_audit": "Unwind gap 0x824c21f4..0x824fc600. Complete upstream function section 0x824eaae4..0x824eab3c ends in unconditional control flow. A retail BL/B targets the start.",
+      "extra_flags": [
+        "-Os",
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-fPIC"
+      ],
+      "link": true,
+      "callsite_bindings": {
+        "0x38": "0x824eab1c"
+      },
+      "local_call_bindings": {
+        "0x38": {
+          "section": ".text.bufs_alloc_chain",
+          "symbol": "bufs_alloc_chain",
+          "target": "0x824ea9e8",
+          "target_size": 140,
+          "target_sha256": "c804ef71d588072a107292510f7a4a301987ff3ae3bf89822b03d1b14c502878"
+        }
+      }
     },
     {
       "library": "nghttp2-1.38.0",
@@ -134766,6 +136348,37 @@
       },
       "callsite_bindings": {
         "0xc": "0x824eb1cc"
+      }
+    },
+    {
+      "library": "nghttp2-1.38.0",
+      "source": "lib/nghttp2_session.c",
+      "symbol": "nghttp2_session_client_new3",
+      "va": "0x824eb1f8",
+      "size": 72,
+      "source_sha256": "1a99551d33d391b2c0f4b755588570dfdc6552e449a924c758c1c57f95750720",
+      "compiler_override": "22.1.8-switch2",
+      "fde_less": true,
+      "span_audit": "Unwind gap 0x824c21f4..0x824fc600. Complete upstream function section 0x824eb1f8..0x824eb240 ends in unconditional control flow. A retail BL/B targets the start.",
+      "extra_flags": [
+        "-Os",
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-fPIC"
+      ],
+      "link": true,
+      "callsite_bindings": {
+        "0x24": "0x824eb21c"
+      },
+      "local_call_bindings": {
+        "0x24": {
+          "section": ".text.session_new",
+          "symbol": "session_new",
+          "target": "0x824eb240",
+          "target_size": 952,
+          "target_sha256": "36d8107fe97ce414cc4d9ab01804adab1b15bb3d2356b320a9db0616b3e033e8"
+        }
       }
     },
     {
@@ -135094,6 +136707,1026 @@
     {
       "library": "nghttp2-1.38.0",
       "source": "lib/nghttp2_session.c",
+      "symbol": "nghttp2_session_mem_send_internal",
+      "va": "0x824ec590",
+      "size": 2492,
+      "source_sha256": "1a99551d33d391b2c0f4b755588570dfdc6552e449a924c758c1c57f95750720",
+      "compiler_override": "22.1.8-switch2",
+      "fde_less": true,
+      "span_audit": "Unwind gap 0x824c21f4..0x824fc600. Complete upstream function section 0x824ec590..0x824ecf4c ends in unconditional control flow. A retail BL/B targets the start.",
+      "extra_flags": [
+        "-Os",
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-fPIC"
+      ],
+      "link": true,
+      "symbols": {
+        "nghttp2_map_find": 2186222648,
+        "nghttp2_stream_detach_item": 2186223528,
+        "nghttp2_frame_pack_rst_stream": 2186178328,
+        "nghttp2_frame_pack_window_update": 2186179452,
+        "nghttp2_frame_pack_priority": 2186178240,
+        "nghttp2_frame_pack_ping": 2186179148,
+        "nghttp2_frame_pack_settings": 2186178452,
+        "nghttp2_frame_pack_altsvc": 2186179580,
+        "nghttp2_frame_pack_goaway": 2186179236,
+        "nghttp2_hd_deflate_bound": 2186184944,
+        "nghttp2_frame_pack_push_promise": 2186178944,
+        "nghttp2_frame_pack_origin": 2186179720,
+        "nghttp2_stream_defer_item": 2186223600,
+        "nghttp2_outbound_item_free": 2186194980,
+        "nghttp2_mem_free": 2186182292,
+        "nghttp2_frame_pack_frame_hd": 2186176824,
+        "nghttp2_http_record_request_method": 2186228516,
+        "nghttp2_frame_pack_headers": 2186177560
+      },
+      "callsite_bindings": {
+        "0x2c": "0x824ec5bc",
+        "0x7c": "0x824ec60c",
+        "0x88": "0x824ec618",
+        "0xbc": "0x824ec64c",
+        "0xec": "0x824ec67c",
+        "0x118": "0x824ec6a8",
+        "0x188": "0x824ec718",
+        "0x1a0": "0x824ec730",
+        "0x1ac": "0x824ec73c",
+        "0x1bc": "0x824ec74c",
+        "0x1cc": "0x824ec75c",
+        "0x1e0": "0x824ec770",
+        "0x230": "0x824ec7c0",
+        "0x248": "0x824ec7d8",
+        "0x278": "0x824ec808",
+        "0x298": "0x824ec828",
+        "0x2a8": "0x824ec838",
+        "0x2d4": "0x824ec864",
+        "0x2f4": "0x824ec884",
+        "0x304": "0x824ec894",
+        "0x314": "0x824ec8a4",
+        "0x354": "0x824ec8e4",
+        "0x368": "0x824ec8f8",
+        "0x394": "0x824ec924",
+        "0x3a4": "0x824ec934",
+        "0x3c4": "0x824ec954",
+        "0x3d8": "0x824ec968",
+        "0x3e0": "0x824ec970",
+        "0x404": "0x824ec994",
+        "0x438": "0x824ec9c8",
+        "0x454": "0x824ec9e4",
+        "0x464": "0x824ec9f4",
+        "0x47c": "0x824eca0c",
+        "0x488": "0x824eca18",
+        "0x4bc": "0x824eca4c",
+        "0x518": "0x824ecaa8",
+        "0x54c": "0x824ecadc",
+        "0x59c": "0x824ecb2c",
+        "0x5ac": "0x824ecb3c",
+        "0x5c4": "0x824ecb54",
+        "0x5e4": "0x824ecb74",
+        "0x5fc": "0x824ecb8c",
+        "0x620": "0x824ecbb0",
+        "0x640": "0x824ecbd0",
+        "0x680": "0x824ecc10",
+        "0x708": "0x824ecc98",
+        "0x71c": "0x824eccac",
+        "0x728": "0x824eccb8",
+        "0x734": "0x824eccc4",
+        "0x750": "0x824ecce0",
+        "0x788": "0x824ecd18",
+        "0x79c": "0x824ecd2c",
+        "0x80c": "0x824ecd9c",
+        "0x818": "0x824ecda8",
+        "0x840": "0x824ecdd0",
+        "0x850": "0x824ecde0",
+        "0x920": "0x824eceb0",
+        "0x934": "0x824ecec4",
+        "0x97c": "0x824ecf0c",
+        "0x988": "0x824ecf18"
+      },
+      "local_call_bindings": {
+        "0x2c": {
+          "section": ".text.nghttp2_session_adjust_idle_stream",
+          "symbol": "nghttp2_session_adjust_idle_stream",
+          "target": "0x824ec41c",
+          "target_size": 160,
+          "target_sha256": "392b316bca66659d902bfdca2cdfe60ba4fe3fbbc0c8616b40bd0d9333d5d899"
+        },
+        "0x7c": {
+          "section": ".text.session_after_frame_sent1",
+          "symbol": "session_after_frame_sent1",
+          "target": "0x824ecf4c",
+          "target_size": 1024,
+          "target_sha256": "12d98c4822c3ce2ee1acb2514ebbe2547b6f4625ad2de07c6cba564265bfe883"
+        },
+        "0x88": {
+          "section": ".text.session_after_frame_sent2",
+          "symbol": "session_after_frame_sent2",
+          "target": "0x824f13c0",
+          "target_size": 208,
+          "target_sha256": "ed1f56d2586c9813b0c06f091439a3042e357c69b9b38b57cf37ef117056c2ed"
+        },
+        "0xbc": {
+          "section": ".text.nghttp2_session_pop_next_ob_item",
+          "symbol": "nghttp2_session_pop_next_ob_item",
+          "target": "0x824ec504",
+          "target_size": 140,
+          "target_sha256": "9c1a94353721d380887dedbe76e3ff393c13de74359b0cf8d7139b13380c1cd6"
+        },
+        "0x1a0": {
+          "section": ".text.nghttp2_session_add_rst_stream",
+          "symbol": "nghttp2_session_add_rst_stream",
+          "target": "0x824ec07c",
+          "target_size": 276,
+          "target_sha256": "30297f420e7f9a1c9a5fc0b39fe0c970dcd64748d03be8e54a11a8ad38142bdc"
+        },
+        "0x1ac": {
+          "section": ".text.session_is_closing",
+          "symbol": "session_is_closing",
+          "target": "0x824ec4b8",
+          "target_size": 76,
+          "target_sha256": "d10c5b3c7e048eaf4b720c9c95df5c72d85878457b3f6e9e2fdaf97bb5faff27"
+        },
+        "0x1cc": {
+          "section": ".text.session_is_closing",
+          "symbol": "session_is_closing",
+          "target": "0x824ec4b8",
+          "target_size": 76,
+          "target_sha256": "d10c5b3c7e048eaf4b720c9c95df5c72d85878457b3f6e9e2fdaf97bb5faff27"
+        },
+        "0x278": {
+          "section": ".text.session_predicate_push_response_headers_send",
+          "symbol": "session_predicate_push_response_headers_send",
+          "target": "0x824f1538",
+          "target_size": 112,
+          "target_sha256": "dd66ed68c4ea65d528bd4a2651151d9379831d5469718ada7aeb5d6531f9a61a"
+        },
+        "0x298": {
+          "section": ".text.session_is_closing",
+          "symbol": "session_is_closing",
+          "target": "0x824ec4b8",
+          "target_size": 76,
+          "target_sha256": "d10c5b3c7e048eaf4b720c9c95df5c72d85878457b3f6e9e2fdaf97bb5faff27"
+        },
+        "0x2f4": {
+          "section": ".text.session_is_closing",
+          "symbol": "session_is_closing",
+          "target": "0x824ec4b8",
+          "target_size": 76,
+          "target_sha256": "d10c5b3c7e048eaf4b720c9c95df5c72d85878457b3f6e9e2fdaf97bb5faff27"
+        },
+        "0x354": {
+          "section": ".text.session_is_closing",
+          "symbol": "session_is_closing",
+          "target": "0x824ec4b8",
+          "target_size": 76,
+          "target_sha256": "d10c5b3c7e048eaf4b720c9c95df5c72d85878457b3f6e9e2fdaf97bb5faff27"
+        },
+        "0x3c4": {
+          "section": ".text.nghttp2_session_predicate_data_send",
+          "symbol": "nghttp2_session_predicate_data_send",
+          "target": "0x824f1490",
+          "target_size": 168,
+          "target_sha256": "8f6330214a69a38dcfad1e71c7841b499cd1ea3e45835c9cc872c585b7ce801c"
+        },
+        "0x404": {
+          "section": ".text.session_is_closing",
+          "symbol": "session_is_closing",
+          "target": "0x824ec4b8",
+          "target_size": 76,
+          "target_sha256": "d10c5b3c7e048eaf4b720c9c95df5c72d85878457b3f6e9e2fdaf97bb5faff27"
+        },
+        "0x464": {
+          "section": ".text.session_headers_add_pad",
+          "symbol": "session_headers_add_pad",
+          "target": "0x824f15a8",
+          "target_size": 112,
+          "target_sha256": "2471956fab91cc343a690ef87b2d7137fcefb6efc096bb7ac3a1f911dd60cb4f"
+        },
+        "0x47c": {
+          "section": ".text.session_after_frame_sent1",
+          "symbol": "session_after_frame_sent1",
+          "target": "0x824ecf4c",
+          "target_size": 1024,
+          "target_sha256": "12d98c4822c3ce2ee1acb2514ebbe2547b6f4625ad2de07c6cba564265bfe883"
+        },
+        "0x488": {
+          "section": ".text.session_after_frame_sent2",
+          "symbol": "session_after_frame_sent2",
+          "target": "0x824f13c0",
+          "target_size": 208,
+          "target_sha256": "ed1f56d2586c9813b0c06f091439a3042e357c69b9b38b57cf37ef117056c2ed"
+        },
+        "0x4bc": {
+          "section": ".text.nghttp2_session_open_stream",
+          "symbol": "nghttp2_session_open_stream",
+          "target": "0x824ebc1c",
+          "target_size": 716,
+          "target_sha256": "3c3715258aa5b45df10893876bee3f6645ddd281ff8b4475e34680dbe2fc7315"
+        },
+        "0x518": {
+          "section": ".text.nghttp2_session_pack_data",
+          "symbol": "nghttp2_session_pack_data",
+          "target": "0x824f0d9c",
+          "target_size": 556,
+          "target_sha256": "50dce3d3c3b809c736f6dc6ccde8f933f37be904582cc02904eaf3facc2af571"
+        },
+        "0x54c": {
+          "section": ".text.session_is_closing",
+          "symbol": "session_is_closing",
+          "target": "0x824ec4b8",
+          "target_size": 76,
+          "target_sha256": "d10c5b3c7e048eaf4b720c9c95df5c72d85878457b3f6e9e2fdaf97bb5faff27"
+        },
+        "0x59c": {
+          "section": ".text.session_is_closing",
+          "symbol": "session_is_closing",
+          "target": "0x824ec4b8",
+          "target_size": 76,
+          "target_sha256": "d10c5b3c7e048eaf4b720c9c95df5c72d85878457b3f6e9e2fdaf97bb5faff27"
+        },
+        "0x5fc": {
+          "section": ".text.nghttp2_session_add_rst_stream",
+          "symbol": "nghttp2_session_add_rst_stream",
+          "target": "0x824ec07c",
+          "target_size": 276,
+          "target_sha256": "30297f420e7f9a1c9a5fc0b39fe0c970dcd64748d03be8e54a11a8ad38142bdc"
+        },
+        "0x620": {
+          "section": ".text.session_is_closing",
+          "symbol": "session_is_closing",
+          "target": "0x824ec4b8",
+          "target_size": 76,
+          "target_sha256": "d10c5b3c7e048eaf4b720c9c95df5c72d85878457b3f6e9e2fdaf97bb5faff27"
+        },
+        "0x640": {
+          "section": ".text.session_is_closing",
+          "symbol": "session_is_closing",
+          "target": "0x824ec4b8",
+          "target_size": 76,
+          "target_sha256": "d10c5b3c7e048eaf4b720c9c95df5c72d85878457b3f6e9e2fdaf97bb5faff27"
+        },
+        "0x680": {
+          "section": ".text.session_is_closing",
+          "symbol": "session_is_closing",
+          "target": "0x824ec4b8",
+          "target_size": 76,
+          "target_sha256": "d10c5b3c7e048eaf4b720c9c95df5c72d85878457b3f6e9e2fdaf97bb5faff27"
+        },
+        "0x708": {
+          "section": ".text.nghttp2_session_close_stream",
+          "symbol": "nghttp2_session_close_stream",
+          "target": "0x824ec190",
+          "target_size": 404,
+          "target_sha256": "bc4393d9b0e3909fe22a18bc716786c1b0127aee3c961fa16c1fdbce47f442ee"
+        },
+        "0x734": {
+          "section": ".text.active_outbound_item_reset",
+          "symbol": "active_outbound_item_reset",
+          "target": "0x824eb87c",
+          "target_size": 72,
+          "target_sha256": "62ce78f11687575ef5f640b2d40c7ffd99b233df1a55bca3f7be3d051ec8a19e"
+        },
+        "0x750": {
+          "section": ".text.session_terminate_session",
+          "symbol": "session_terminate_session",
+          "target": "0x824eb134",
+          "target_size": 140,
+          "target_sha256": "64d778a7d771358ec383b470f8662daa291fa9d1e6f31cf52927a68fbb9bd35d"
+        },
+        "0x850": {
+          "section": ".text.session_headers_add_pad",
+          "symbol": "session_headers_add_pad",
+          "target": "0x824f15a8",
+          "target_size": 112,
+          "target_sha256": "2471956fab91cc343a690ef87b2d7137fcefb6efc096bb7ac3a1f911dd60cb4f"
+        },
+        "0x920": {
+          "section": ".text.nghttp2_session_close_stream",
+          "symbol": "nghttp2_session_close_stream",
+          "target": "0x824ec190",
+          "target_size": 404,
+          "target_sha256": "bc4393d9b0e3909fe22a18bc716786c1b0127aee3c961fa16c1fdbce47f442ee"
+        },
+        "0x934": {
+          "section": ".text.active_outbound_item_reset",
+          "symbol": "active_outbound_item_reset",
+          "target": "0x824eb87c",
+          "target_size": 72,
+          "target_sha256": "62ce78f11687575ef5f640b2d40c7ffd99b233df1a55bca3f7be3d051ec8a19e"
+        }
+      },
+      "data_bindings": {
+        ".rodata.nghttp2_session_mem_send_internal": {
+          "address": "0x83f04998",
+          "sha256": "074ea05d7f529c0c5d12bf5ba5c54cadfd4464d3af54f96f208e63a91d51157b"
+        }
+      }
+    },
+    {
+      "library": "nghttp2-1.38.0",
+      "source": "lib/nghttp2_session.c",
+      "symbol": "session_after_frame_sent1",
+      "va": "0x824ecf4c",
+      "size": 1024,
+      "source_sha256": "1a99551d33d391b2c0f4b755588570dfdc6552e449a924c758c1c57f95750720",
+      "compiler_override": "22.1.8-switch2",
+      "fde_less": true,
+      "span_audit": "Unwind gap 0x824c21f4..0x824fc600. Complete upstream function section 0x824ecf4c..0x824ed34c ends in unconditional control flow. A retail BL/B targets the start.",
+      "extra_flags": [
+        "-Os",
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fno-strict-aliasing",
+        "-fhosted",
+        "-fPIC"
+      ],
+      "link": true,
+      "symbols": {
+        "nghttp2_bufs_next_present": 2186193892,
+        "nghttp2_map_find": 2186222648,
+        "nghttp2_stream_detach_item": 2186223528,
+        "nghttp2_stream_shutdown": 2186223088,
+        "nghttp2_submit_data": 2186176396
+      },
+      "callsite_bindings": {
+        "0x30": "0x824ecf7c",
+        "0x48": "0x824ecf94",
+        "0xf8": "0x824ed044",
+        "0x128": "0x824ed074",
+        "0x150": "0x824ed09c",
+        "0x164": "0x824ed0b0",
+        "0x174": "0x824ed0c0",
+        "0x188": "0x824ed0d4",
+        "0x1b8": "0x824ed104",
+        "0x1d0": "0x824ed11c",
+        "0x23c": "0x824ed188",
+        "0x274": "0x824ed1c0",
+        "0x294": "0x824ed1e0",
+        "0x2b0": "0x824ed1fc",
+        "0x318": "0x824ed264",
+        "0x35c": "0x824ed2a8",
+        "0x3a0": "0x824ed2ec",
+        "0x3c0": "0x824ed30c",
+        "0x3e4": "0x824ed330"
+      },
+      "local_call_bindings": {
+        "0xf8": {
+          "section": ".text.nghttp2_session_get_stream",
+          "symbol": "nghttp2_session_get_stream",
+          "target": "0x824eb1c0",
+          "target_size": 56,
+          "target_sha256": "a9b20887e4971ed6a69d3158130699700d05cacb9f465619ab801eb5e0d6f47c"
+        },
+        "0x128": {
+          "section": ".text.session_update_recv_stream_window_size",
+          "symbol": "session_update_recv_stream_window_size",
+          "target": "0x824f0aa0",
+          "target_size": 164,
+          "target_sha256": "5a3010e2af4db8e9f6ad7aa30f1a890bca0df744b3636cebce056ae39de923b6"
+        },
+        "0x164": {
+          "section": ".text.nghttp2_session_reprioritize_stream",
+          "symbol": "nghttp2_session_reprioritize_stream",
+          "target": "0x824eba84",
+          "target_size": 400,
+          "target_sha256": "7c56b30048cad8ae8d0cf5117f410a7f7789e2f2e3009f30226eafc677d8f780"
+        },
+        "0x174": {
+          "section": ".text.nghttp2_session_adjust_idle_stream",
+          "symbol": "nghttp2_session_adjust_idle_stream",
+          "target": "0x824ec41c",
+          "target_size": 156,
+          "target_sha256": "dbffc6fb7336cca28d67c108dd56a07d0ff7a43ff70897d82b398fc8c8b2c4a9"
+        },
+        "0x188": {
+          "section": ".text.nghttp2_session_close_stream",
+          "symbol": "nghttp2_session_close_stream",
+          "target": "0x824ec190",
+          "target_size": 412,
+          "target_sha256": "dc0136f4cd8c4a7561bc2a5454b171941bc38bc3c7ab18496ff4b4c3f59dbfb3"
+        },
+        "0x1b8": {
+          "section": ".text.session_close_stream_on_goaway",
+          "symbol": "session_close_stream_on_goaway",
+          "target": "0x824ee6e8",
+          "target_size": 136,
+          "target_sha256": "1fb8a111d0d8ce16747b794fae60c4d51e16dd49ba285c492ba1de3082b83ff7"
+        },
+        "0x294": {
+          "section": ".text.nghttp2_session_close_stream",
+          "symbol": "nghttp2_session_close_stream",
+          "target": "0x824ec190",
+          "target_size": 412,
+          "target_sha256": "dc0136f4cd8c4a7561bc2a5454b171941bc38bc3c7ab18496ff4b4c3f59dbfb3"
+        },
+        "0x2b0": {
+          "section": ".text.session_update_recv_connection_window_size",
+          "symbol": "session_update_recv_connection_window_size",
+          "target": "0x824f0938",
+          "target_size": 160,
+          "target_sha256": "322bf200f29a524e362a9ffe9ac9fe6ffbdd111bbf20d2617bef28f603f7b5ad"
+        },
+        "0x318": {
+          "section": ".text.session_update_consumed_size",
+          "symbol": "session_update_consumed_size",
+          "target": "0x824f189c",
+          "target_size": 220,
+          "target_sha256": "5d818f5e028b0ffc0826ba87dba450f06fa6534fd00aea121b06e0b0fcaa0cc0"
+        },
+        "0x35c": {
+          "section": ".text.nghttp2_session_open_stream",
+          "symbol": "nghttp2_session_open_stream",
+          "target": "0x824ebc1c",
+          "target_size": 720,
+          "target_sha256": "d79fcb1c41169ebdc23f0fa453ee4dc0fd35d342b63d8db576ef5e814a9c6d7a"
+        },
+        "0x3c0": {
+          "section": ".text.nghttp2_session_close_stream",
+          "symbol": "nghttp2_session_close_stream",
+          "target": "0x824ec190",
+          "target_size": 412,
+          "target_sha256": "dc0136f4cd8c4a7561bc2a5454b171941bc38bc3c7ab18496ff4b4c3f59dbfb3"
+        }
+      }
+    },
+    {
+      "library": "nghttp2-1.38.0",
+      "source": "lib/nghttp2_session.c",
+      "symbol": "nghttp2_session_send",
+      "va": "0x824ed34c",
+      "size": 172,
+      "source_sha256": "1a99551d33d391b2c0f4b755588570dfdc6552e449a924c758c1c57f95750720",
+      "compiler_override": "22.1.8-switch2",
+      "fde_less": true,
+      "span_audit": "Unwind gap 0x824c21f4..0x824fc600. Complete upstream function section 0x824ed34c..0x824ed3f8 ends in unconditional control flow. A retail BL/B targets the start.",
+      "extra_flags": [
+        "-Os",
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-fPIC"
+      ],
+      "link": true,
+      "callsite_bindings": {
+        "0x24": "0x824ed370"
+      },
+      "local_call_bindings": {
+        "0x24": {
+          "section": ".text.nghttp2_session_mem_send_internal",
+          "symbol": "nghttp2_session_mem_send_internal",
+          "target": "0x824ec590",
+          "target_size": 2492,
+          "target_sha256": "12d6a16bdc4232b1ad848469d766909e75678ddb0ecfa04a8609c86985c15ab5"
+        }
+      }
+    },
+    {
+      "library": "nghttp2-1.38.0",
+      "source": "lib/nghttp2_session.c",
+      "symbol": "nghttp2_session_on_request_headers_received",
+      "va": "0x824ed3f8",
+      "size": 464,
+      "source_sha256": "1a99551d33d391b2c0f4b755588570dfdc6552e449a924c758c1c57f95750720",
+      "compiler_override": "22.1.8-switch2",
+      "fde_less": true,
+      "span_audit": "Unwind gap 0x824c21f4..0x824fc600. Complete upstream function section 0x824ed3f8..0x824ed5c8 ends in unconditional control flow. A retail BL/B targets the start.",
+      "extra_flags": [
+        "-Os",
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-fPIC"
+      ],
+      "link": true,
+      "symbols": {
+        "nghttp2_map_find": 2186222648
+      },
+      "callsite_bindings": {
+        "0xac": "0x824ed4a4",
+        "0xd4": "0x824ed4cc",
+        "0x118": "0x824ed510",
+        "0x158": "0x824ed550",
+        "0x164": "0x824ed55c",
+        "0x1b8": "0x824ed5b0"
+      },
+      "local_call_bindings": {
+        "0xd4": {
+          "section": ".text.session_handle_invalid_connection",
+          "symbol": "session_handle_invalid_connection",
+          "target": "0x824ed9a0",
+          "target_size": 124,
+          "target_sha256": "5f6e5d15ab2cc55980ab4dae71b9ed5aafae325fd36cda5436c62a1a7e191cfc"
+        },
+        "0x118": {
+          "section": ".text.session_handle_invalid_connection",
+          "symbol": "session_handle_invalid_connection",
+          "target": "0x824ed9a0",
+          "target_size": 124,
+          "target_sha256": "5f6e5d15ab2cc55980ab4dae71b9ed5aafae325fd36cda5436c62a1a7e191cfc"
+        },
+        "0x158": {
+          "section": ".text.nghttp2_session_open_stream",
+          "symbol": "nghttp2_session_open_stream",
+          "target": "0x824ebc1c",
+          "target_size": 716,
+          "target_sha256": "3c3715258aa5b45df10893876bee3f6645ddd281ff8b4475e34680dbe2fc7315"
+        },
+        "0x164": {
+          "section": ".text.nghttp2_session_adjust_closed_stream",
+          "symbol": "nghttp2_session_adjust_closed_stream",
+          "target": "0x824ec38c",
+          "target_size": 144,
+          "target_sha256": "ab794de5d970a9a1c8b66faa6206e2f736516d836a81ef27b9364a5a8637cd86"
+        },
+        "0x1b8": {
+          "section": ".text.session_handle_invalid_stream2",
+          "symbol": "session_handle_invalid_stream2",
+          "target": "0x824f1618",
+          "target_size": 124,
+          "target_sha256": "365e85b5ba66ad24077e1d2b68c293b6cf38fe438d6bcbf5f30779d60943eaed"
+        }
+      },
+      "string_bindings": {
+        ".rodata.str1.1": {
+          "0xb4": {
+            "address": "0x83df7218",
+            "sha256": "2f4cc8c792aad681a8bedd4737f71d67c03d5ff889c7aa48cdbeb39ab6212ed6"
+          },
+          "0x0": {
+            "address": "0x83e0426d",
+            "sha256": "09e3d67beae06103b93e9a3d477cc2898383d9df0d4409c9a5cfa0c62ee95b06"
+          },
+          "0x49": {
+            "address": "0x83dcfc69",
+            "sha256": "37119d50998c7f75d0188aed13a8a07aa75ed6941526a25d6b0e12e899928fc3"
+          },
+          "0x6c": {
+            "address": "0x83d29275",
+            "sha256": "5ec863d45d2342690c946d94cd9ffb9c6dff31acdfe8689f3c3aa37a3c922d96"
+          },
+          "0x20": {
+            "address": "0x83d8fe9e",
+            "sha256": "7c650f95ccbb1a2575504a47aac023ae891bea2835ce96e7c986d8afb64edef3"
+          },
+          "0x83": {
+            "address": "0x83de9e22",
+            "sha256": "0689b5829a2972ed25c15a95e36685bbf11a34c9ca21fa6f6b9a8ecb6afff65f"
+          }
+        }
+      }
+    },
+    {
+      "library": "nghttp2-1.38.0",
+      "source": "lib/nghttp2_session.c",
+      "symbol": "nghttp2_session_on_response_headers_received",
+      "va": "0x824ed5c8",
+      "size": 136,
+      "source_sha256": "1a99551d33d391b2c0f4b755588570dfdc6552e449a924c758c1c57f95750720",
+      "compiler_override": "22.1.8-switch2",
+      "fde_less": true,
+      "span_audit": "Unwind gap 0x824c21f4..0x824fc600. Complete upstream function section 0x824ed5c8..0x824ed650 ends in unconditional control flow. A retail BL/B targets the start.",
+      "extra_flags": [
+        "-Os",
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-fPIC"
+      ],
+      "link": true,
+      "callsite_bindings": {
+        "0x68": "0x824ed630"
+      },
+      "local_call_bindings": {
+        "0x68": {
+          "section": ".text.session_handle_invalid_connection",
+          "symbol": "session_handle_invalid_connection",
+          "target": "0x824ed9a0",
+          "target_size": 124,
+          "target_sha256": "5f6e5d15ab2cc55980ab4dae71b9ed5aafae325fd36cda5436c62a1a7e191cfc"
+        }
+      },
+      "string_bindings": {
+        ".rodata.str1.1": {
+          "0xd6": {
+            "address": "0x83db5451",
+            "sha256": "96193d500c562ea5dc2621e91ab3ce7386e0ede270b438e432b4c001f596d84e"
+          },
+          "0x6c": {
+            "address": "0x83d29275",
+            "sha256": "5ec863d45d2342690c946d94cd9ffb9c6dff31acdfe8689f3c3aa37a3c922d96"
+          }
+        }
+      }
+    },
+    {
+      "library": "nghttp2-1.38.0",
+      "source": "lib/nghttp2_session.c",
+      "symbol": "nghttp2_session_on_push_response_headers_received",
+      "va": "0x824ed650",
+      "size": 316,
+      "source_sha256": "1a99551d33d391b2c0f4b755588570dfdc6552e449a924c758c1c57f95750720",
+      "compiler_override": "22.1.8-switch2",
+      "fde_less": true,
+      "span_audit": "Unwind gap 0x824c21f4..0x824fc600. Complete upstream function section 0x824ed650..0x824ed78c ends in unconditional control flow. A retail BL/B targets the start.",
+      "extra_flags": [
+        "-Os",
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-fPIC"
+      ],
+      "link": true,
+      "symbols": {
+        "nghttp2_stream_promise_fulfilled": 2186223860
+      },
+      "callsite_bindings": {
+        "0x80": "0x824ed6d0",
+        "0xb4": "0x824ed704",
+        "0x12c": "0x824ed77c"
+      },
+      "local_call_bindings": {
+        "0x80": {
+          "section": ".text.session_handle_invalid_connection",
+          "symbol": "session_handle_invalid_connection",
+          "target": "0x824ed9a0",
+          "target_size": 124,
+          "target_sha256": "5f6e5d15ab2cc55980ab4dae71b9ed5aafae325fd36cda5436c62a1a7e191cfc"
+        },
+        "0x12c": {
+          "section": ".text.session_handle_invalid_stream2",
+          "symbol": "session_handle_invalid_stream2",
+          "target": "0x824f1618",
+          "target_size": 124,
+          "target_sha256": "365e85b5ba66ad24077e1d2b68c293b6cf38fe438d6bcbf5f30779d60943eaed"
+        }
+      },
+      "string_bindings": {
+        ".rodata.str1.1": {
+          "0x11d": {
+            "address": "0x83d9c7f3",
+            "sha256": "33b09b7beebda4dc114048d4bce985e785dc4c66b566f4c1469ae86ae33ea8b2"
+          },
+          "0xf7": {
+            "address": "0x83d6950e",
+            "sha256": "11ef4bf184327e38d5b5f4174ce138611ea4dd85fd45b6c50cd2f662320ff5ec"
+          },
+          "0x157": {
+            "address": "0x83d9c82d",
+            "sha256": "3e61b79ceedce2fdafd75df02e6cc6015f07c338eb900854855669e5f7ad6f2a"
+          }
+        }
+      }
+    },
+    {
+      "library": "nghttp2-1.38.0",
+      "source": "lib/nghttp2_session.c",
+      "symbol": "nghttp2_session_on_headers_received",
+      "va": "0x824ed78c",
+      "size": 176,
+      "source_sha256": "1a99551d33d391b2c0f4b755588570dfdc6552e449a924c758c1c57f95750720",
+      "compiler_override": "22.1.8-switch2",
+      "fde_less": true,
+      "span_audit": "Unwind gap 0x824c21f4..0x824fc600. Complete upstream function section 0x824ed78c..0x824ed83c ends in unconditional control flow. A retail BL/B targets the start.",
+      "extra_flags": [
+        "-Os",
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-fPIC"
+      ],
+      "link": true,
+      "callsite_bindings": {
+        "0x80": "0x824ed80c"
+      },
+      "local_call_bindings": {
+        "0x80": {
+          "section": ".text.session_handle_invalid_connection",
+          "symbol": "session_handle_invalid_connection",
+          "target": "0x824ed9a0",
+          "target_size": 124,
+          "target_sha256": "5f6e5d15ab2cc55980ab4dae71b9ed5aafae325fd36cda5436c62a1a7e191cfc"
+        }
+      },
+      "string_bindings": {
+        ".rodata.str1.1": {
+          "0x18e": {
+            "address": "0x83ca9abc",
+            "sha256": "295865b21e45f39a401ac927009a43d02e39bbdea49d273ffa009ac975fde30a"
+          },
+          "0x6c": {
+            "address": "0x83d29275",
+            "sha256": "5ec863d45d2342690c946d94cd9ffb9c6dff31acdfe8689f3c3aa37a3c922d96"
+          }
+        }
+      }
+    },
+    {
+      "library": "nghttp2-1.38.0",
+      "source": "lib/nghttp2_session.c",
+      "symbol": "nghttp2_session_on_priority_received",
+      "va": "0x824ed83c",
+      "size": 356,
+      "source_sha256": "1a99551d33d391b2c0f4b755588570dfdc6552e449a924c758c1c57f95750720",
+      "compiler_override": "22.1.8-switch2",
+      "fde_less": true,
+      "span_audit": "Unwind gap 0x824c21f4..0x824fc600. Complete upstream function section 0x824ed83c..0x824ed9a0 ends in unconditional control flow. A retail BL/B targets the start.",
+      "extra_flags": [
+        "-Os",
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-fPIC"
+      ],
+      "link": true,
+      "symbols": {
+        "nghttp2_map_find": 2186222648
+      },
+      "callsite_bindings": {
+        "0x58": "0x824ed894",
+        "0x80": "0x824ed8bc",
+        "0x90": "0x824ed8cc",
+        "0xa4": "0x824ed8e0",
+        "0xb4": "0x824ed8f0",
+        "0x12c": "0x824ed968",
+        "0x138": "0x824ed974"
+      },
+      "local_call_bindings": {
+        "0x58": {
+          "section": ".text.session_terminate_session",
+          "symbol": "session_terminate_session",
+          "target": "0x824eb134",
+          "target_size": 140,
+          "target_sha256": "64d778a7d771358ec383b470f8662daa291fa9d1e6f31cf52927a68fbb9bd35d",
+          "rel_type": "R_AARCH64_JUMP26"
+        },
+        "0x80": {
+          "section": ".text.session_handle_invalid_connection",
+          "symbol": "session_handle_invalid_connection",
+          "target": "0x824ed9a0",
+          "target_size": 124,
+          "target_sha256": "5f6e5d15ab2cc55980ab4dae71b9ed5aafae325fd36cda5436c62a1a7e191cfc",
+          "rel_type": "R_AARCH64_JUMP26"
+        },
+        "0xa4": {
+          "section": ".text.nghttp2_session_reprioritize_stream",
+          "symbol": "nghttp2_session_reprioritize_stream",
+          "target": "0x824eba84",
+          "target_size": 400,
+          "target_sha256": "7c56b30048cad8ae8d0cf5117f410a7f7789e2f2e3009f30226eafc677d8f780"
+        },
+        "0xb4": {
+          "section": ".text.nghttp2_session_adjust_idle_stream",
+          "symbol": "nghttp2_session_adjust_idle_stream",
+          "target": "0x824ec41c",
+          "target_size": 160,
+          "target_sha256": "392b316bca66659d902bfdca2cdfe60ba4fe3fbbc0c8616b40bd0d9333d5d899"
+        },
+        "0x12c": {
+          "section": ".text.nghttp2_session_open_stream",
+          "symbol": "nghttp2_session_open_stream",
+          "target": "0x824ebc1c",
+          "target_size": 716,
+          "target_sha256": "3c3715258aa5b45df10893876bee3f6645ddd281ff8b4475e34680dbe2fc7315"
+        },
+        "0x138": {
+          "section": ".text.nghttp2_session_adjust_idle_stream",
+          "symbol": "nghttp2_session_adjust_idle_stream",
+          "target": "0x824ec41c",
+          "target_size": 160,
+          "target_sha256": "392b316bca66659d902bfdca2cdfe60ba4fe3fbbc0c8616b40bd0d9333d5d899"
+        }
+      },
+      "string_bindings": {
+        ".rodata.str1.1": {
+          "0x1bf": {
+            "address": "0x83db5472",
+            "sha256": "ea147e0d5c35b7b4e138aa34c95c6682a476a1e58fd9f2d647451e9bf7ea9505"
+          },
+          "0x1a6": {
+            "address": "0x83d5bffe",
+            "sha256": "d7620f581a733306500148a13f3d705db4430f26cc8b31d545c2542e12fbb821"
+          }
+        }
+      }
+    },
+    {
+      "library": "nghttp2-1.38.0",
+      "source": "lib/nghttp2_session.c",
+      "symbol": "session_handle_invalid_connection",
+      "va": "0x824ed9a0",
+      "size": 124,
+      "source_sha256": "1a99551d33d391b2c0f4b755588570dfdc6552e449a924c758c1c57f95750720",
+      "compiler_override": "22.1.8-switch2",
+      "fde_less": true,
+      "span_audit": "Unwind gap 0x824c21f4..0x824fc600. Complete upstream function section 0x824ed9a0..0x824eda1c ends in unconditional control flow. A retail BL/B targets the start.",
+      "extra_flags": [
+        "-Os",
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-fPIC"
+      ],
+      "link": true,
+      "callsite_bindings": {
+        "0x54": "0x824ed9f4",
+        "0x78": "0x824eda18"
+      },
+      "local_call_bindings": {
+        "0x54": {
+          "section": ".text.get_error_code_from_lib_error_code",
+          "symbol": "get_error_code_from_lib_error_code",
+          "target": "0x824f1694",
+          "target_size": 132,
+          "target_sha256": "fe502d714a89013f85262a02b4d9b1b4577e101be21765de7fdaf88f05effbd5"
+        },
+        "0x78": {
+          "section": ".text.session_terminate_session",
+          "symbol": "session_terminate_session",
+          "target": "0x824eb134",
+          "target_size": 140,
+          "target_sha256": "64d778a7d771358ec383b470f8662daa291fa9d1e6f31cf52927a68fbb9bd35d",
+          "rel_type": "R_AARCH64_JUMP26"
+        }
+      }
+    },
+    {
+      "library": "nghttp2-1.38.0",
+      "source": "lib/nghttp2_session.c",
+      "symbol": "nghttp2_session_on_rst_stream_received",
+      "va": "0x824eda1c",
+      "size": 236,
+      "source_sha256": "1a99551d33d391b2c0f4b755588570dfdc6552e449a924c758c1c57f95750720",
+      "compiler_override": "22.1.8-switch2",
+      "fde_less": true,
+      "span_audit": "Unwind gap 0x824c21f4..0x824fc600. Complete upstream function section 0x824eda1c..0x824edb08 ends in unconditional control flow. A retail BL/B targets the start.",
+      "extra_flags": [
+        "-Os",
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-fPIC"
+      ],
+      "link": true,
+      "symbols": {
+        "nghttp2_map_find": 2186222648,
+        "nghttp2_stream_shutdown": 2186223088
+      },
+      "callsite_bindings": {
+        "0x78": "0x824eda94",
+        "0x80": "0x824eda9c",
+        "0xa0": "0x824edabc",
+        "0xd4": "0x824edaf0"
+      },
+      "local_call_bindings": {
+        "0x78": {
+          "section": ".text.session_handle_invalid_connection",
+          "symbol": "session_handle_invalid_connection",
+          "target": "0x824ed9a0",
+          "target_size": 124,
+          "target_sha256": "5f6e5d15ab2cc55980ab4dae71b9ed5aafae325fd36cda5436c62a1a7e191cfc",
+          "rel_type": "R_AARCH64_JUMP26"
+        },
+        "0xd4": {
+          "section": ".text.nghttp2_session_close_stream",
+          "symbol": "nghttp2_session_close_stream",
+          "target": "0x824ec190",
+          "target_size": 404,
+          "target_sha256": "bc4393d9b0e3909fe22a18bc716786c1b0127aee3c961fa16c1fdbce47f442ee"
+        }
+      },
+      "string_bindings": {
+        ".rodata.str1.1": {
+          "0x1d0": {
+            "address": "0x83cd1879",
+            "sha256": "60b8fe3d5ce9b505d8099927b192c13df2f195a6e4a3df775eb374a616b80a67"
+          },
+          "0x1eb": {
+            "address": "0x83d421a7",
+            "sha256": "6fa4a298f4013d76960922e6f5aa1f25f3e7aea973178b83a4bc7d3fd0898959"
+          }
+        }
+      }
+    },
+    {
+      "library": "nghttp2-1.38.0",
+      "source": "lib/nghttp2_session.c",
+      "symbol": "nghttp2_session_add_settings",
+      "va": "0x824ee080",
+      "size": 580,
+      "source_sha256": "1a99551d33d391b2c0f4b755588570dfdc6552e449a924c758c1c57f95750720",
+      "compiler_override": "22.1.8-switch2",
+      "fde_less": true,
+      "span_audit": "Unwind gap 0x824c21f4..0x824fc600. Complete upstream function section 0x824ee080..0x824ee2c4 ends in unconditional control flow. A retail BL/B targets the start.",
+      "extra_flags": [
+        "-Os",
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-fPIC"
+      ],
+      "link": true,
+      "symbols": {
+        "nghttp2_iv_check": 2186180636,
+        "nghttp2_mem_malloc": 2186182276,
+        "nghttp2_frame_iv_copy": 2186180192,
+        "nghttp2_mem_free": 2186182292,
+        "nghttp2_outbound_item_init": 2186194960,
+        "nghttp2_frame_settings_init": 2186177196,
+        "nghttp2_frame_settings_free": 2186177236
+      },
+      "callsite_bindings": {
+        "0x38": "0x824ee0b8",
+        "0x48": "0x824ee0c8",
+        "0x64": "0x824ee0e4",
+        "0x7c": "0x824ee0fc",
+        "0x98": "0x824ee118",
+        "0xac": "0x824ee12c",
+        "0xb8": "0x824ee138",
+        "0xc4": "0x824ee144",
+        "0x12c": "0x824ee1ac",
+        "0x140": "0x824ee1c0",
+        "0x14c": "0x824ee1cc",
+        "0x160": "0x824ee1e0",
+        "0x16c": "0x824ee1ec",
+        "0x178": "0x824ee1f8"
+      },
+      "local_call_bindings": {
+        "0x14c": {
+          "section": ".text.nghttp2_session_add_item",
+          "symbol": "nghttp2_session_add_item",
+          "target": "0x824ebef4",
+          "target_size": 384,
+          "target_sha256": "0249563895f68ace180d140ba7ba4654b84851341236e23893178f0e75114960"
+        },
+        "0x160": {
+          "section": ".text.inflight_settings_del",
+          "symbol": "inflight_settings_del",
+          "target": "0x824eb76c",
+          "target_size": 68,
+          "target_sha256": "4c915affa3cb3e98ed08961fcba80cdbca9f4ca189c226a34cda2c7953564f36"
+        }
+      }
+    },
+    {
+      "library": "nghttp2-1.38.0",
+      "source": "lib/nghttp2_session.c",
+      "symbol": "nghttp2_session_on_ping_received",
+      "va": "0x824ee4a4",
+      "size": 172,
+      "source_sha256": "1a99551d33d391b2c0f4b755588570dfdc6552e449a924c758c1c57f95750720",
+      "compiler_override": "22.1.8-switch2",
+      "fde_less": true,
+      "span_audit": "Unwind gap 0x824c21f4..0x824fc600. Complete upstream function section 0x824ee4a4..0x824ee550 ends in unconditional control flow. A retail BL/B targets the start.",
+      "extra_flags": [
+        "-Os",
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-fPIC"
+      ],
+      "link": true,
+      "callsite_bindings": {
+        "0x40": "0x824ee4e4",
+        "0x58": "0x824ee4fc",
+        "0xa0": "0x824ee544"
+      },
+      "local_call_bindings": {
+        "0x40": {
+          "section": ".text.session_handle_invalid_connection",
+          "symbol": "session_handle_invalid_connection",
+          "target": "0x824ed9a0",
+          "target_size": 124,
+          "target_sha256": "5f6e5d15ab2cc55980ab4dae71b9ed5aafae325fd36cda5436c62a1a7e191cfc",
+          "rel_type": "R_AARCH64_JUMP26"
+        },
+        "0x58": {
+          "section": ".text.session_is_closing",
+          "symbol": "session_is_closing",
+          "target": "0x824ec4b8",
+          "target_size": 76,
+          "target_sha256": "d10c5b3c7e048eaf4b720c9c95df5c72d85878457b3f6e9e2fdaf97bb5faff27"
+        },
+        "0xa0": {
+          "section": ".text.nghttp2_session_add_ping",
+          "symbol": "nghttp2_session_add_ping",
+          "target": "0x824ee550",
+          "target_size": 192,
+          "target_sha256": "157ae73ea44defcd972a2195bace37713caf852e3a67fd35982a4a5a437c6c49"
+        }
+      },
+      "string_bindings": {
+        ".rodata.str1.1": {
+          "0x437": {
+            "address": "0x83cb7ff0",
+            "sha256": "6b6a7d461ab85540dad78c2195c291e0094e09b904efbef7d01addf4e3b1f6ac"
+          }
+        }
+      }
+    },
+    {
+      "library": "nghttp2-1.38.0",
+      "source": "lib/nghttp2_session.c",
       "symbol": "nghttp2_session_add_ping",
       "va": "0x824ee550",
       "size": 192,
@@ -135124,6 +137757,124 @@
         "0x6c": "0x824ee5bc",
         "0x7c": "0x824ee5cc",
         "0x88": "0x824ee5d8"
+      }
+    },
+    {
+      "library": "nghttp2-1.38.0",
+      "source": "lib/nghttp2_session.c",
+      "symbol": "nghttp2_session_on_goaway_received",
+      "va": "0x824ee610",
+      "size": 216,
+      "source_sha256": "1a99551d33d391b2c0f4b755588570dfdc6552e449a924c758c1c57f95750720",
+      "compiler_override": "22.1.8-switch2",
+      "fde_less": true,
+      "span_audit": "Unwind gap 0x824c21f4..0x824fc600. Complete upstream function section 0x824ee610..0x824ee6e8 ends in unconditional control flow. A retail BL/B targets the start.",
+      "extra_flags": [
+        "-Os",
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-fPIC"
+      ],
+      "link": true,
+      "callsite_bindings": {
+        "0x78": "0x824ee688",
+        "0xd4": "0x824ee6e4"
+      },
+      "local_call_bindings": {
+        "0x78": {
+          "section": ".text.session_handle_invalid_connection",
+          "symbol": "session_handle_invalid_connection",
+          "target": "0x824ed9a0",
+          "target_size": 124,
+          "target_sha256": "5f6e5d15ab2cc55980ab4dae71b9ed5aafae325fd36cda5436c62a1a7e191cfc",
+          "rel_type": "R_AARCH64_JUMP26"
+        },
+        "0xd4": {
+          "section": ".text.session_close_stream_on_goaway",
+          "symbol": "session_close_stream_on_goaway",
+          "target": "0x824ee6e8",
+          "target_size": 136,
+          "target_sha256": "1fb8a111d0d8ce16747b794fae60c4d51e16dd49ba285c492ba1de3082b83ff7",
+          "rel_type": "R_AARCH64_JUMP26"
+        }
+      },
+      "string_bindings": {
+        ".rodata.str1.1": {
+          "0x44c": {
+            "address": "0x83ddd5e8",
+            "sha256": "226b2eb6451fca90ed91235c2f5b07b878d2b25da99fcd9d67de3b534ffd967a"
+          },
+          "0x463": {
+            "address": "0x83d7647d",
+            "sha256": "c210b70f501a9261805430cf145a23217e085b7d193a56e9bc13d71f74106f14"
+          }
+        }
+      }
+    },
+    {
+      "library": "nghttp2-1.38.0",
+      "source": "lib/nghttp2_session.c",
+      "symbol": "nghttp2_session_on_window_update_received",
+      "va": "0x824ee770",
+      "size": 440,
+      "source_sha256": "1a99551d33d391b2c0f4b755588570dfdc6552e449a924c758c1c57f95750720",
+      "compiler_override": "22.1.8-switch2",
+      "fde_less": true,
+      "span_audit": "Unwind gap 0x824c21f4..0x824fc600. Complete upstream function section 0x824ee770..0x824ee928 ends in unconditional control flow. A retail BL/B targets the start.",
+      "extra_flags": [
+        "-Os",
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-fPIC"
+      ],
+      "link": true,
+      "symbols": {
+        "nghttp2_map_find": 2186222648,
+        "nghttp2_stream_check_deferred_by_flow_control": 2186223744,
+        "nghttp2_stream_resume_deferred_item": 2186223668
+      },
+      "callsite_bindings": {
+        "0x8c": "0x824ee7fc",
+        "0x158": "0x824ee8c8",
+        "0x180": "0x824ee8f0",
+        "0x198": "0x824ee908",
+        "0x1a8": "0x824ee918"
+      },
+      "local_call_bindings": {
+        "0x158": {
+          "section": ".text.session_handle_invalid_stream2",
+          "symbol": "session_handle_invalid_stream2",
+          "target": "0x824f1618",
+          "target_size": 124,
+          "target_sha256": "365e85b5ba66ad24077e1d2b68c293b6cf38fe438d6bcbf5f30779d60943eaed",
+          "rel_type": "R_AARCH64_JUMP26"
+        },
+        "0x180": {
+          "section": ".text.session_handle_invalid_connection",
+          "symbol": "session_handle_invalid_connection",
+          "target": "0x824ed9a0",
+          "target_size": 124,
+          "target_sha256": "5f6e5d15ab2cc55980ab4dae71b9ed5aafae325fd36cda5436c62a1a7e191cfc",
+          "rel_type": "R_AARCH64_JUMP26"
+        }
+      },
+      "string_bindings": {
+        ".rodata.str1.1": {
+          "0x672": {
+            "address": "0x83d5c017",
+            "sha256": "9c13d440531145c4d559ccac754b1459b56a806f59fbd65e0bc80c07b67d70e1"
+          },
+          "0x68f": {
+            "address": "0x83ddd5ff",
+            "sha256": "4b4c872c2e07e6cdc7030bbbe43148b911196b6897f9523505ebb687545373de"
+          },
+          "0x648": {
+            "address": "0x83d1bf71",
+            "sha256": "98f75002feb357f2b9b257118ac411a30e98557e7cae2c8ca51502971a94d597"
+          }
+        }
       }
     },
     {
@@ -135212,6 +137963,152 @@
     {
       "library": "nghttp2-1.38.0",
       "source": "lib/nghttp2_session.c",
+      "symbol": "session_on_data_received_fail_fast",
+      "va": "0x824f0594",
+      "size": 332,
+      "source_sha256": "1a99551d33d391b2c0f4b755588570dfdc6552e449a924c758c1c57f95750720",
+      "compiler_override": "22.1.8-switch2",
+      "fde_less": true,
+      "span_audit": "Unwind gap 0x824c21f4..0x824fc600. Complete upstream function section 0x824f0594..0x824f06e0 ends in unconditional control flow. A retail BL/B targets the start.",
+      "extra_flags": [
+        "-Os",
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-fPIC"
+      ],
+      "link": true,
+      "symbols": {
+        "nghttp2_map_find": 2186222648
+      },
+      "callsite_bindings": {
+        "0x70": "0x824f0604",
+        "0x94": "0x824f0628",
+        "0x10c": "0x824f06a0"
+      },
+      "local_call_bindings": {
+        "0x10c": {
+          "section": ".text.session_terminate_session",
+          "symbol": "session_terminate_session",
+          "target": "0x824eb134",
+          "target_size": 140,
+          "target_sha256": "64d778a7d771358ec383b470f8662daa291fa9d1e6f31cf52927a68fbb9bd35d"
+        }
+      },
+      "string_bindings": {
+        ".rodata.str1.1": {
+          "0x6b1": {
+            "address": "0x83e2d062",
+            "sha256": "46e7f6fc2a7349213b9bfd889759b6ae527979b7b9c763d29d5f69fbd3291bf5"
+          },
+          "0x6c6": {
+            "address": "0x83dcfc8c",
+            "sha256": "1e3cf329455f009ad2746f066fe598a7879b7dc7d1a1eac9bd597ae6e8066173"
+          },
+          "0x6db": {
+            "address": "0x83d2928c",
+            "sha256": "ef945d4af6f26c234be5892bf55117d19d046cf8dd405c4655640c0c8c8ca4e2"
+          },
+          "0x72b": {
+            "address": "0x83da90da",
+            "sha256": "c49e33f574e68ebdadd327ac9781b5d998e5746ed973027c47530f087667d8ba"
+          },
+          "0x6ef": {
+            "address": "0x83cc56e2",
+            "sha256": "111756e70d265383697c6213ce73bc434fcc8d82a8808319b76c38f39874e211"
+          },
+          "0x713": {
+            "address": "0x83d8392d",
+            "sha256": "53e6a9fd0c3be73149dd8b77069bc81c2100ec2672497192042fef33263ac3cd"
+          }
+        }
+      }
+    },
+    {
+      "library": "nghttp2-1.38.0",
+      "source": "lib/nghttp2_session.c",
+      "symbol": "session_process_headers_frame",
+      "va": "0x824f06e0",
+      "size": 280,
+      "source_sha256": "1a99551d33d391b2c0f4b755588570dfdc6552e449a924c758c1c57f95750720",
+      "compiler_override": "22.1.8-switch2",
+      "fde_less": true,
+      "span_audit": "Unwind gap 0x824c21f4..0x824fc600. Complete upstream function section 0x824f06e0..0x824f07f8 ends in unconditional control flow. A retail BL/B targets the start.",
+      "extra_flags": [
+        "-Os",
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-fPIC"
+      ],
+      "link": true,
+      "symbols": {
+        "nghttp2_frame_unpack_headers_payload": 2186178172,
+        "nghttp2_map_find": 2186222648
+      },
+      "callsite_bindings": {
+        "0x1c": "0x824f06fc",
+        "0x44": "0x824f0724",
+        "0x50": "0x824f0730",
+        "0x98": "0x824f0778",
+        "0xb8": "0x824f0798",
+        "0xf4": "0x824f07d4",
+        "0x114": "0x824f07f4"
+      },
+      "local_call_bindings": {
+        "0x44": {
+          "section": ".text.session_terminate_session",
+          "symbol": "session_terminate_session",
+          "target": "0x824eb134",
+          "target_size": 140,
+          "target_sha256": "64d778a7d771358ec383b470f8662daa291fa9d1e6f31cf52927a68fbb9bd35d",
+          "rel_type": "R_AARCH64_JUMP26"
+        },
+        "0x98": {
+          "section": ".text.nghttp2_session_on_request_headers_received",
+          "symbol": "nghttp2_session_on_request_headers_received",
+          "target": "0x824ed3f8",
+          "target_size": 464,
+          "target_sha256": "3b5c42cb942b01b26c3c5e7af736688d69b87f05a169aa89f071d056c017a2f4",
+          "rel_type": "R_AARCH64_JUMP26"
+        },
+        "0xb8": {
+          "section": ".text.nghttp2_session_on_push_response_headers_received",
+          "symbol": "nghttp2_session_on_push_response_headers_received",
+          "target": "0x824ed650",
+          "target_size": 316,
+          "target_sha256": "cd9f15e9b2f07be7157040bd35a3cfb6d61be46ff4d79183085feceb0dec346f",
+          "rel_type": "R_AARCH64_JUMP26"
+        },
+        "0xf4": {
+          "section": ".text.nghttp2_session_on_headers_received",
+          "symbol": "nghttp2_session_on_headers_received",
+          "target": "0x824ed78c",
+          "target_size": 176,
+          "target_sha256": "8fe5740e3ab7a9f80e3f11947c1c19d32a5bf8b5060c715841dec0f91599ee9b",
+          "rel_type": "R_AARCH64_JUMP26"
+        },
+        "0x114": {
+          "section": ".text.nghttp2_session_on_response_headers_received",
+          "symbol": "nghttp2_session_on_response_headers_received",
+          "target": "0x824ed5c8",
+          "target_size": 136,
+          "target_sha256": "25fac75b596bbcdcb88938472f814ac1f8540e7156e6ade0aa83f4a0c22cf2dc",
+          "rel_type": "R_AARCH64_JUMP26"
+        }
+      },
+      "string_bindings": {
+        ".rodata.str1.1": {
+          "0x744": {
+            "address": "0x83e11c4f",
+            "sha256": "f5cab2e491005cfae6fd2e319fc64a91f25c5c5589844ef0c79c37d303c12137"
+          }
+        }
+      }
+    },
+    {
+      "library": "nghttp2-1.38.0",
+      "source": "lib/nghttp2_session.c",
       "symbol": "session_process_priority_frame",
       "va": "0x824f07f8",
       "size": 56,
@@ -135266,6 +138163,59 @@
     {
       "library": "nghttp2-1.38.0",
       "source": "lib/nghttp2_session.c",
+      "symbol": "session_process_push_promise_frame",
+      "va": "0x824f0868",
+      "size": 96,
+      "source_sha256": "1a99551d33d391b2c0f4b755588570dfdc6552e449a924c758c1c57f95750720",
+      "compiler_override": "22.1.8-switch2",
+      "fde_less": true,
+      "span_audit": "Unwind gap 0x824c21f4..0x824fc600. Complete upstream function section 0x824f0868..0x824f08c8 ends in unconditional control flow. A retail BL/B targets the start.",
+      "extra_flags": [
+        "-Os",
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-fPIC"
+      ],
+      "link": true,
+      "symbols": {
+        "nghttp2_frame_unpack_push_promise_payload": 2186179092
+      },
+      "callsite_bindings": {
+        "0x1c": "0x824f0884",
+        "0x44": "0x824f08ac",
+        "0x5c": "0x824f08c4"
+      },
+      "local_call_bindings": {
+        "0x44": {
+          "section": ".text.session_terminate_session",
+          "symbol": "session_terminate_session",
+          "target": "0x824eb134",
+          "target_size": 140,
+          "target_sha256": "64d778a7d771358ec383b470f8662daa291fa9d1e6f31cf52927a68fbb9bd35d",
+          "rel_type": "R_AARCH64_JUMP26"
+        },
+        "0x5c": {
+          "section": ".text.nghttp2_session_on_push_promise_received",
+          "symbol": "nghttp2_session_on_push_promise_received",
+          "target": "0x824ee2c4",
+          "target_size": 472,
+          "target_sha256": "fa1847589ef3eec5c5b950fbe64bfe6e72119a46f0a4438006e1c50b1a5e95b8",
+          "rel_type": "R_AARCH64_JUMP26"
+        }
+      },
+      "string_bindings": {
+        ".rodata.str1.1": {
+          "0x75e": {
+            "address": "0x83d421d7",
+            "sha256": "238693637cc231a0b6d65f8a6be07cbe0cfa746dda04fca044c1abd2f1ece415"
+          }
+        }
+      }
+    },
+    {
+      "library": "nghttp2-1.38.0",
+      "source": "lib/nghttp2_session.c",
       "symbol": "session_process_priority_frame",
       "va": "0x824f08c8",
       "size": 56,
@@ -135315,6 +138265,93 @@
       "callsite_bindings": {
         "0x1c": "0x824f091c",
         "0x34": "0x824f0934"
+      }
+    },
+    {
+      "library": "nghttp2-1.38.0",
+      "source": "lib/nghttp2_session.c",
+      "symbol": "session_update_recv_connection_window_size",
+      "va": "0x824f0938",
+      "size": 160,
+      "source_sha256": "1a99551d33d391b2c0f4b755588570dfdc6552e449a924c758c1c57f95750720",
+      "compiler_override": "22.1.8-switch2",
+      "fde_less": true,
+      "span_audit": "Unwind gap 0x824c21f4..0x824fc600. Complete upstream function section 0x824f0938..0x824f09d8 ends in unconditional control flow. A retail BL/B targets the start.",
+      "extra_flags": [
+        "-Os",
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-fPIC"
+      ],
+      "link": true,
+      "symbols": {
+        "nghttp2_should_send_window_update": 2186181452
+      },
+      "callsite_bindings": {
+        "0x4c": "0x824f0984",
+        "0x78": "0x824f09b0",
+        "0x90": "0x824f09c8"
+      },
+      "local_call_bindings": {
+        "0x4c": {
+          "section": ".text.session_terminate_session",
+          "symbol": "session_terminate_session",
+          "target": "0x824eb134",
+          "target_size": 140,
+          "target_sha256": "64d778a7d771358ec383b470f8662daa291fa9d1e6f31cf52927a68fbb9bd35d",
+          "rel_type": "R_AARCH64_JUMP26"
+        },
+        "0x90": {
+          "section": ".text.nghttp2_session_add_window_update",
+          "symbol": "nghttp2_session_add_window_update",
+          "target": "0x824f0d00",
+          "target_size": 156,
+          "target_sha256": "9f9165d4babf3f32fb5f20552db2bc9cb1563ee387624c1a593056be5c9017be"
+        }
+      }
+    },
+    {
+      "library": "nghttp2-1.38.0",
+      "source": "lib/nghttp2_session.c",
+      "symbol": "nghttp2_session_consume",
+      "va": "0x824f09d8",
+      "size": 200,
+      "source_sha256": "1a99551d33d391b2c0f4b755588570dfdc6552e449a924c758c1c57f95750720",
+      "compiler_override": "22.1.8-switch2",
+      "fde_less": true,
+      "span_audit": "Unwind gap 0x824c21f4..0x824fc600. Complete upstream function section 0x824f09d8..0x824f0aa0 ends in unconditional control flow. A retail BL/B targets the start.",
+      "extra_flags": [
+        "-Os",
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-fPIC"
+      ],
+      "link": true,
+      "symbols": {
+        "nghttp2_map_find": 2186222648
+      },
+      "callsite_bindings": {
+        "0x58": "0x824f0a30",
+        "0x6c": "0x824f0a44",
+        "0xac": "0x824f0a84"
+      },
+      "local_call_bindings": {
+        "0x58": {
+          "section": ".text.session_update_consumed_size",
+          "symbol": "session_update_consumed_size",
+          "target": "0x824f189c",
+          "target_size": 220,
+          "target_sha256": "5d818f5e028b0ffc0826ba87dba450f06fa6534fd00aea121b06e0b0fcaa0cc0"
+        },
+        "0xac": {
+          "section": ".text.session_update_consumed_size",
+          "symbol": "session_update_consumed_size",
+          "target": "0x824f189c",
+          "target_size": 220,
+          "target_sha256": "5d818f5e028b0ffc0826ba87dba450f06fa6534fd00aea121b06e0b0fcaa0cc0"
+        }
       }
     },
     {
@@ -135544,6 +138581,224 @@
     {
       "library": "nghttp2-1.38.0",
       "source": "lib/nghttp2_session.c",
+      "symbol": "nghttp2_session_upgrade",
+      "va": "0x824f11c8",
+      "size": 84,
+      "source_sha256": "1a99551d33d391b2c0f4b755588570dfdc6552e449a924c758c1c57f95750720",
+      "compiler_override": "22.1.8-switch2",
+      "fde_less": true,
+      "span_audit": "Unwind gap 0x824c21f4..0x824fc600. Complete upstream function section 0x824f11c8..0x824f121c ends in unconditional control flow. A retail BL/B targets the start.",
+      "extra_flags": [
+        "-Os",
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-fPIC"
+      ],
+      "link": true,
+      "symbols": {
+        "nghttp2_map_find": 2186222648
+      },
+      "callsite_bindings": {
+        "0x14": "0x824f11dc",
+        "0x28": "0x824f11f0"
+      },
+      "local_call_bindings": {
+        "0x14": {
+          "section": ".text.nghttp2_session_upgrade_internal",
+          "symbol": "nghttp2_session_upgrade_internal",
+          "target": "0x824f121c",
+          "target_size": 392,
+          "target_sha256": "6622b9f70446a4cae007bb3f188eeadaa07dca1c097f18188a6032cc197aa540"
+        }
+      }
+    },
+    {
+      "library": "nghttp2-1.38.0",
+      "source": "lib/nghttp2_session.c",
+      "symbol": "session_after_frame_sent2",
+      "va": "0x824f13c0",
+      "size": 208,
+      "source_sha256": "1a99551d33d391b2c0f4b755588570dfdc6552e449a924c758c1c57f95750720",
+      "compiler_override": "22.1.8-switch2",
+      "fde_less": true,
+      "span_audit": "Unwind gap 0x824c21f4..0x824fc600. Complete upstream function section 0x824f13c0..0x824f1490 ends in unconditional control flow. A retail BL/B targets the start.",
+      "extra_flags": [
+        "-Os",
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-fPIC"
+      ],
+      "link": true,
+      "symbols": {
+        "nghttp2_bufs_next_present": 2186193892,
+        "nghttp2_map_find": 2186222648,
+        "nghttp2_stream_detach_item": 2186223528
+      },
+      "callsite_bindings": {
+        "0x30": "0x824f13f0",
+        "0x5c": "0x824f141c",
+        "0x7c": "0x824f143c",
+        "0xa8": "0x824f1468",
+        "0xb8": "0x824f1478"
+      },
+      "local_call_bindings": {
+        "0x5c": {
+          "section": ".text.active_outbound_item_reset",
+          "symbol": "active_outbound_item_reset",
+          "target": "0x824eb87c",
+          "target_size": 72,
+          "target_sha256": "62ce78f11687575ef5f640b2d40c7ffd99b233df1a55bca3f7be3d051ec8a19e"
+        },
+        "0xa8": {
+          "section": ".text.nghttp2_session_predicate_data_send",
+          "symbol": "nghttp2_session_predicate_data_send",
+          "target": "0x824f1490",
+          "target_size": 168,
+          "target_sha256": "8f6330214a69a38dcfad1e71c7841b499cd1ea3e45835c9cc872c585b7ce801c"
+        }
+      }
+    },
+    {
+      "library": "nghttp2-1.38.0",
+      "source": "lib/nghttp2_session.c",
+      "symbol": "nghttp2_session_predicate_data_send",
+      "va": "0x824f1490",
+      "size": 168,
+      "source_sha256": "1a99551d33d391b2c0f4b755588570dfdc6552e449a924c758c1c57f95750720",
+      "compiler_override": "22.1.8-switch2",
+      "fde_less": true,
+      "span_audit": "Unwind gap 0x824c21f4..0x824fc600. Complete upstream function section 0x824f1490..0x824f1538 ends in unconditional control flow. A retail BL/B targets the start.",
+      "extra_flags": [
+        "-Os",
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-fPIC"
+      ],
+      "link": true,
+      "callsite_bindings": {
+        "0x1c": "0x824f14ac"
+      },
+      "local_call_bindings": {
+        "0x1c": {
+          "section": ".text.session_is_closing",
+          "symbol": "session_is_closing",
+          "target": "0x824ec4b8",
+          "target_size": 76,
+          "target_sha256": "d10c5b3c7e048eaf4b720c9c95df5c72d85878457b3f6e9e2fdaf97bb5faff27"
+        }
+      }
+    },
+    {
+      "library": "nghttp2-1.38.0",
+      "source": "lib/nghttp2_session.c",
+      "symbol": "session_predicate_push_response_headers_send",
+      "va": "0x824f1538",
+      "size": 112,
+      "source_sha256": "1a99551d33d391b2c0f4b755588570dfdc6552e449a924c758c1c57f95750720",
+      "compiler_override": "22.1.8-switch2",
+      "fde_less": true,
+      "span_audit": "Unwind gap 0x824c21f4..0x824fc600. Complete upstream function section 0x824f1538..0x824f15a8 ends in unconditional control flow. A retail BL/B targets the start.",
+      "extra_flags": [
+        "-Os",
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-fPIC"
+      ],
+      "link": true,
+      "callsite_bindings": {
+        "0x18": "0x824f1550"
+      },
+      "local_call_bindings": {
+        "0x18": {
+          "section": ".text.session_is_closing",
+          "symbol": "session_is_closing",
+          "target": "0x824ec4b8",
+          "target_size": 76,
+          "target_sha256": "d10c5b3c7e048eaf4b720c9c95df5c72d85878457b3f6e9e2fdaf97bb5faff27"
+        }
+      }
+    },
+    {
+      "library": "nghttp2-1.38.0",
+      "source": "lib/nghttp2_session.c",
+      "symbol": "session_headers_add_pad",
+      "va": "0x824f15a8",
+      "size": 112,
+      "source_sha256": "1a99551d33d391b2c0f4b755588570dfdc6552e449a924c758c1c57f95750720",
+      "compiler_override": "22.1.8-switch2",
+      "fde_less": true,
+      "span_audit": "Unwind gap 0x824c21f4..0x824fc600. Complete upstream function section 0x824f15a8..0x824f1618 ends in unconditional control flow. A retail BL/B targets the start.",
+      "extra_flags": [
+        "-Os",
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-fPIC"
+      ],
+      "link": true,
+      "symbols": {
+        "nghttp2_frame_add_pad": 2186180780
+      },
+      "callsite_bindings": {
+        "0x30": "0x824f15d8",
+        "0x54": "0x824f15fc"
+      },
+      "local_call_bindings": {
+        "0x30": {
+          "section": ".text.session_call_select_padding",
+          "symbol": "session_call_select_padding",
+          "target": "0x824f0fc8",
+          "target_size": 108,
+          "target_sha256": "b660a5fc7d75674e2c4673586b6583228b140fb03c97dd58fbbcdd45ebd5954f"
+        }
+      }
+    },
+    {
+      "library": "nghttp2-1.38.0",
+      "source": "lib/nghttp2_session.c",
+      "symbol": "session_handle_invalid_stream2",
+      "va": "0x824f1618",
+      "size": 124,
+      "source_sha256": "1a99551d33d391b2c0f4b755588570dfdc6552e449a924c758c1c57f95750720",
+      "compiler_override": "22.1.8-switch2",
+      "fde_less": true,
+      "span_audit": "Unwind gap 0x824c21f4..0x824fc600. Complete upstream function section 0x824f1618..0x824f1694 ends in unconditional control flow. A retail BL/B targets the start.",
+      "extra_flags": [
+        "-Os",
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-fPIC"
+      ],
+      "link": true,
+      "callsite_bindings": {
+        "0x28": "0x824f1640",
+        "0x38": "0x824f1650"
+      },
+      "local_call_bindings": {
+        "0x28": {
+          "section": ".text.get_error_code_from_lib_error_code",
+          "symbol": "get_error_code_from_lib_error_code",
+          "target": "0x824f1694",
+          "target_size": 132,
+          "target_sha256": "fe502d714a89013f85262a02b4d9b1b4577e101be21765de7fdaf88f05effbd5"
+        },
+        "0x38": {
+          "section": ".text.nghttp2_session_add_rst_stream",
+          "symbol": "nghttp2_session_add_rst_stream",
+          "target": "0x824ec07c",
+          "target_size": 276,
+          "target_sha256": "30297f420e7f9a1c9a5fc0b39fe0c970dcd64748d03be8e54a11a8ad38142bdc"
+        }
+      }
+    },
+    {
+      "library": "nghttp2-1.38.0",
+      "source": "lib/nghttp2_session.c",
       "symbol": "get_error_code_from_lib_error_code",
       "va": "0x824f1694",
       "size": 132,
@@ -135641,6 +138896,50 @@
     },
     {
       "library": "nghttp2-1.38.0",
+      "source": "lib/nghttp2_session.c",
+      "symbol": "session_update_consumed_size",
+      "va": "0x824f189c",
+      "size": 220,
+      "source_sha256": "1a99551d33d391b2c0f4b755588570dfdc6552e449a924c758c1c57f95750720",
+      "compiler_override": "22.1.8-switch2",
+      "fde_less": true,
+      "span_audit": "Unwind gap 0x824c21f4..0x824fc600. Complete upstream function section 0x824f189c..0x824f1978 ends in unconditional control flow. A retail BL/B targets the start.",
+      "extra_flags": [
+        "-Os",
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-fPIC"
+      ],
+      "link": true,
+      "symbols": {
+        "nghttp2_should_send_window_update": 2186181452
+      },
+      "callsite_bindings": {
+        "0x54": "0x824f18f0",
+        "0xa0": "0x824f193c",
+        "0xb8": "0x824f1954"
+      },
+      "local_call_bindings": {
+        "0x54": {
+          "section": ".text.session_terminate_session",
+          "symbol": "session_terminate_session",
+          "target": "0x824eb134",
+          "target_size": 140,
+          "target_sha256": "64d778a7d771358ec383b470f8662daa291fa9d1e6f31cf52927a68fbb9bd35d",
+          "rel_type": "R_AARCH64_JUMP26"
+        },
+        "0xb8": {
+          "section": ".text.nghttp2_session_add_window_update",
+          "symbol": "nghttp2_session_add_window_update",
+          "target": "0x824f0d00",
+          "target_size": 156,
+          "target_sha256": "9f9165d4babf3f32fb5f20552db2bc9cb1563ee387624c1a593056be5c9017be"
+        }
+      }
+    },
+    {
+      "library": "nghttp2-1.38.0",
       "source": "lib/nghttp2_map.c",
       "symbol": "nghttp2_map_init",
       "va": "0x824f1978",
@@ -135704,6 +139003,51 @@
     {
       "library": "nghttp2-1.38.0",
       "source": "lib/nghttp2_map.c",
+      "symbol": "nghttp2_map_insert",
+      "va": "0x824f1ae8",
+      "size": 240,
+      "source_sha256": "9c88845ca924d14355d6f70fda6387a4fe52c786a4b1d00e281c752fc288de8a",
+      "compiler_override": "22.1.8-switch2",
+      "fde_less": true,
+      "span_audit": "Unwind gap 0x824c21f4..0x824fc600. Complete upstream function section 0x824f1ae8..0x824f1bd8 ends in unconditional control flow. A retail BL/B targets the start.",
+      "extra_flags": [
+        "-Os",
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-fPIC"
+      ],
+      "link": true,
+      "symbols": {
+        "nghttp2_mem_calloc": 2186182328,
+        "nghttp2_mem_free": 2186182292
+      },
+      "callsite_bindings": {
+        "0x4c": "0x824f1b34",
+        "0x80": "0x824f1b68",
+        "0xa0": "0x824f1b88",
+        "0xc0": "0x824f1ba8"
+      },
+      "local_call_bindings": {
+        "0x80": {
+          "section": ".text.insert",
+          "symbol": "insert",
+          "target": "0x824f1bd8",
+          "target_size": 96,
+          "target_sha256": "e5530db3259d068bd73661f6877970c1ba238fd449a85909f47e41bb53ca4d4a"
+        },
+        "0xc0": {
+          "section": ".text.insert",
+          "symbol": "insert",
+          "target": "0x824f1bd8",
+          "target_size": 96,
+          "target_sha256": "e5530db3259d068bd73661f6877970c1ba238fd449a85909f47e41bb53ca4d4a"
+        }
+      }
+    },
+    {
+      "library": "nghttp2-1.38.0",
+      "source": "lib/nghttp2_map.c",
       "symbol": "insert",
       "va": "0x824f1bd8",
       "size": 96,
@@ -135754,6 +139098,139 @@
         "-fhosted",
         "-fPIC"
       ]
+    },
+    {
+      "library": "nghttp2-1.38.0",
+      "source": "lib/nghttp2_stream.c",
+      "symbol": "nghttp2_stream_attach_item",
+      "va": "0x824f1f70",
+      "size": 56,
+      "source_sha256": "ae806777240148c99d47cd58541c2da698afacb99add4df9617b8eeb313afb54",
+      "compiler_override": "22.1.8-switch2",
+      "fde_less": true,
+      "span_audit": "Unwind gap 0x824c21f4..0x824fc600. Complete upstream function section 0x824f1f70..0x824f1fa8 ends in unconditional control flow. A retail BL/B targets the start.",
+      "extra_flags": [
+        "-Os",
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-fPIC"
+      ],
+      "link": true,
+      "callsite_bindings": {
+        "0x20": "0x824f1f90"
+      },
+      "local_call_bindings": {
+        "0x20": {
+          "section": ".text.stream_obq_push",
+          "symbol": "stream_obq_push",
+          "target": "0x824f222c",
+          "target_size": 156,
+          "target_sha256": "c5aeabe4dc37259d247f8d83cc485e80c1765f2af4a0fbd5b842a60a2a178815"
+        }
+      }
+    },
+    {
+      "library": "nghttp2-1.38.0",
+      "source": "lib/nghttp2_stream.c",
+      "symbol": "nghttp2_stream_detach_item",
+      "va": "0x824f1fa8",
+      "size": 72,
+      "source_sha256": "ae806777240148c99d47cd58541c2da698afacb99add4df9617b8eeb313afb54",
+      "compiler_override": "22.1.8-switch2",
+      "fde_less": true,
+      "span_audit": "Unwind gap 0x824c21f4..0x824fc600. Complete upstream function section 0x824f1fa8..0x824f1ff0 ends in unconditional control flow. A retail BL/B targets the start.",
+      "extra_flags": [
+        "-Os",
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-fPIC"
+      ],
+      "link": true,
+      "symbols": {
+        "nghttp2_pq_empty": 2186226280
+      },
+      "callsite_bindings": {
+        "0x28": "0x824f1fd0",
+        "0x34": "0x824f1fdc"
+      },
+      "local_call_bindings": {
+        "0x34": {
+          "section": ".text.stream_obq_remove",
+          "symbol": "stream_obq_remove",
+          "target": "0x824f2464",
+          "target_size": 116,
+          "target_sha256": "18f22091381039f12a8cb43e86493f745bd32bf6011245320b483b14846c0dd4"
+        }
+      }
+    },
+    {
+      "library": "nghttp2-1.38.0",
+      "source": "lib/nghttp2_stream.c",
+      "symbol": "nghttp2_stream_defer_item",
+      "va": "0x824f1ff0",
+      "size": 68,
+      "source_sha256": "ae806777240148c99d47cd58541c2da698afacb99add4df9617b8eeb313afb54",
+      "compiler_override": "22.1.8-switch2",
+      "fde_less": true,
+      "span_audit": "Unwind gap 0x824c21f4..0x824fc600. Complete upstream function section 0x824f1ff0..0x824f2034 ends in unconditional control flow. A retail BL/B targets the start.",
+      "extra_flags": [
+        "-Os",
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-fPIC"
+      ],
+      "link": true,
+      "symbols": {
+        "nghttp2_pq_empty": 2186226280
+      },
+      "callsite_bindings": {
+        "0x24": "0x824f2014",
+        "0x30": "0x824f2020"
+      },
+      "local_call_bindings": {
+        "0x30": {
+          "section": ".text.stream_obq_remove",
+          "symbol": "stream_obq_remove",
+          "target": "0x824f2464",
+          "target_size": 116,
+          "target_sha256": "18f22091381039f12a8cb43e86493f745bd32bf6011245320b483b14846c0dd4"
+        }
+      }
+    },
+    {
+      "library": "nghttp2-1.38.0",
+      "source": "lib/nghttp2_stream.c",
+      "symbol": "nghttp2_stream_resume_deferred_item",
+      "va": "0x824f2034",
+      "size": 44,
+      "source_sha256": "ae806777240148c99d47cd58541c2da698afacb99add4df9617b8eeb313afb54",
+      "compiler_override": "22.1.8-switch2",
+      "fde_less": true,
+      "span_audit": "Unwind gap 0x824c21f4..0x824fc600. Complete upstream function section 0x824f2034..0x824f2060 ends in unconditional control flow. A retail BL/B targets the start.",
+      "extra_flags": [
+        "-Os",
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-fPIC"
+      ],
+      "link": true,
+      "callsite_bindings": {
+        "0x28": "0x824f205c"
+      },
+      "local_call_bindings": {
+        "0x28": {
+          "section": ".text.stream_obq_push",
+          "symbol": "stream_obq_push",
+          "target": "0x824f222c",
+          "target_size": 156,
+          "target_sha256": "c5aeabe4dc37259d247f8d83cc485e80c1765f2af4a0fbd5b842a60a2a178815",
+          "rel_type": "R_AARCH64_JUMP26"
+        }
+      }
     },
     {
       "library": "nghttp2-1.38.0",
@@ -135866,6 +139343,86 @@
     {
       "library": "nghttp2-1.38.0",
       "source": "lib/nghttp2_stream.c",
+      "symbol": "nghttp2_stream_dep_insert",
+      "va": "0x824f212c",
+      "size": 176,
+      "source_sha256": "ae806777240148c99d47cd58541c2da698afacb99add4df9617b8eeb313afb54",
+      "compiler_override": "22.1.8-switch2",
+      "fde_less": true,
+      "span_audit": "Unwind gap 0x824c21f4..0x824fc600. Complete upstream function section 0x824f212c..0x824f21dc ends in unconditional control flow. A retail BL/B targets the start.",
+      "extra_flags": [
+        "-Os",
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fno-strict-aliasing",
+        "-fhosted",
+        "-fPIC"
+      ],
+      "link": true,
+      "symbols": {
+        "nghttp2_pq_empty": 2186226280
+      },
+      "callsite_bindings": {
+        "0x4c": "0x824f2178",
+        "0x74": "0x824f21a0",
+        "0x84": "0x824f21b0"
+      },
+      "local_call_bindings": {
+        "0x4c": {
+          "section": ".text.stream_obq_move",
+          "symbol": "stream_obq_move",
+          "target": "0x824f21dc",
+          "target_size": 80,
+          "target_sha256": "f08d8cb2cc88c09d2a23de06c7348ddbc6937a116ad16404de4c6644789d8553"
+        },
+        "0x84": {
+          "section": ".text.stream_obq_push",
+          "symbol": "stream_obq_push",
+          "target": "0x824f222c",
+          "target_size": 156,
+          "target_sha256": "c5aeabe4dc37259d247f8d83cc485e80c1765f2af4a0fbd5b842a60a2a178815"
+        }
+      }
+    },
+    {
+      "library": "nghttp2-1.38.0",
+      "source": "lib/nghttp2_stream.c",
+      "symbol": "stream_obq_move",
+      "va": "0x824f21dc",
+      "size": 80,
+      "source_sha256": "ae806777240148c99d47cd58541c2da698afacb99add4df9617b8eeb313afb54",
+      "compiler_override": "22.1.8-switch2",
+      "fde_less": true,
+      "span_audit": "Unwind gap 0x824c21f4..0x824fc600. Complete upstream function section 0x824f21dc..0x824f222c ends in unconditional control flow. A retail BL/B targets the start.",
+      "extra_flags": [
+        "-Os",
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-fPIC"
+      ],
+      "link": true,
+      "symbols": {
+        "nghttp2_pq_remove": 2186226084
+      },
+      "callsite_bindings": {
+        "0x28": "0x824f2204",
+        "0x44": "0x824f2220"
+      },
+      "local_call_bindings": {
+        "0x44": {
+          "section": ".text.stream_obq_push",
+          "symbol": "stream_obq_push",
+          "target": "0x824f222c",
+          "target_size": 156,
+          "target_sha256": "c5aeabe4dc37259d247f8d83cc485e80c1765f2af4a0fbd5b842a60a2a178815",
+          "rel_type": "R_AARCH64_JUMP26"
+        }
+      }
+    },
+    {
+      "library": "nghttp2-1.38.0",
+      "source": "lib/nghttp2_stream.c",
       "symbol": "nghttp2_stream_dep_add",
       "va": "0x824f22c8",
       "size": 44,
@@ -135907,6 +139464,117 @@
       "callsite_bindings": {
         "0x2c": "0x824f2490",
         "0x58": "0x824f24bc"
+      }
+    },
+    {
+      "library": "nghttp2-1.38.0",
+      "source": "lib/nghttp2_stream.c",
+      "symbol": "nghttp2_stream_dep_insert_subtree",
+      "va": "0x824f24d8",
+      "size": 224,
+      "source_sha256": "ae806777240148c99d47cd58541c2da698afacb99add4df9617b8eeb313afb54",
+      "compiler_override": "22.1.8-switch2",
+      "fde_less": true,
+      "span_audit": "Unwind gap 0x824c21f4..0x824fc600. Complete upstream function section 0x824f24d8..0x824f25b8 ends in unconditional control flow. A retail BL/B targets the start.",
+      "extra_flags": [
+        "-Os",
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fno-strict-aliasing",
+        "-fhosted",
+        "-fPIC"
+      ],
+      "link": true,
+      "symbols": {
+        "nghttp2_pq_empty": 2186226280
+      },
+      "callsite_bindings": {
+        "0x8c": "0x824f2564",
+        "0xb4": "0x824f258c",
+        "0xc4": "0x824f259c"
+      },
+      "local_call_bindings": {
+        "0x8c": {
+          "section": ".text.stream_obq_move",
+          "symbol": "stream_obq_move",
+          "target": "0x824f21dc",
+          "target_size": 80,
+          "target_sha256": "f08d8cb2cc88c09d2a23de06c7348ddbc6937a116ad16404de4c6644789d8553"
+        },
+        "0xc4": {
+          "section": ".text.stream_obq_push",
+          "symbol": "stream_obq_push",
+          "target": "0x824f222c",
+          "target_size": 156,
+          "target_sha256": "c5aeabe4dc37259d247f8d83cc485e80c1765f2af4a0fbd5b842a60a2a178815"
+        }
+      }
+    },
+    {
+      "library": "nghttp2-1.38.0",
+      "source": "lib/nghttp2_stream.c",
+      "symbol": "nghttp2_stream_dep_add_subtree",
+      "va": "0x824f25b8",
+      "size": 128,
+      "source_sha256": "ae806777240148c99d47cd58541c2da698afacb99add4df9617b8eeb313afb54",
+      "compiler_override": "22.1.8-switch2",
+      "fde_less": true,
+      "span_audit": "Unwind gap 0x824c21f4..0x824fc600. Complete upstream function section 0x824f25b8..0x824f2638 ends in unconditional control flow. A retail BL/B targets the start.",
+      "extra_flags": [
+        "-Os",
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fno-strict-aliasing",
+        "-fhosted",
+        "-fPIC"
+      ],
+      "link": true,
+      "symbols": {
+        "nghttp2_pq_empty": 2186226280
+      },
+      "callsite_bindings": {
+        "0x58": "0x824f2610",
+        "0x68": "0x824f2620"
+      },
+      "local_call_bindings": {
+        "0x68": {
+          "section": ".text.stream_obq_push",
+          "symbol": "stream_obq_push",
+          "target": "0x824f222c",
+          "target_size": 156,
+          "target_sha256": "c5aeabe4dc37259d247f8d83cc485e80c1765f2af4a0fbd5b842a60a2a178815"
+        }
+      }
+    },
+    {
+      "library": "nghttp2-1.38.0",
+      "source": "lib/nghttp2_stream.c",
+      "symbol": "nghttp2_stream_dep_remove_subtree",
+      "va": "0x824f2638",
+      "size": 124,
+      "source_sha256": "ae806777240148c99d47cd58541c2da698afacb99add4df9617b8eeb313afb54",
+      "compiler_override": "22.1.8-switch2",
+      "fde_less": true,
+      "span_audit": "Unwind gap 0x824c21f4..0x824fc600. Complete upstream function section 0x824f2638..0x824f26b4 ends in unconditional control flow. A retail BL/B targets the start.",
+      "extra_flags": [
+        "-Os",
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-fPIC"
+      ],
+      "link": true,
+      "callsite_bindings": {
+        "0x64": "0x824f269c"
+      },
+      "local_call_bindings": {
+        "0x64": {
+          "section": ".text.stream_obq_remove",
+          "symbol": "stream_obq_remove",
+          "target": "0x824f2464",
+          "target_size": 116,
+          "target_sha256": "18f22091381039f12a8cb43e86493f745bd32bf6011245320b483b14846c0dd4"
+        }
       }
     },
     {
@@ -135999,6 +139667,42 @@
     {
       "library": "nghttp2-1.38.0",
       "source": "lib/nghttp2_pq.c",
+      "symbol": "nghttp2_pq_push",
+      "va": "0x824f2790",
+      "size": 148,
+      "source_sha256": "41e6e8d2149fa45099dd3322c4f8fe221f3e4fbd67dde0ef763349f405007a34",
+      "compiler_override": "22.1.8-switch2",
+      "fde_less": true,
+      "span_audit": "Unwind gap 0x824c21f4..0x824fc600. Complete upstream function section 0x824f2790..0x824f2824 ends in unconditional control flow. A retail BL/B targets the start.",
+      "extra_flags": [
+        "-Os",
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fno-strict-aliasing",
+        "-fhosted",
+        "-fPIC"
+      ],
+      "link": true,
+      "symbols": {
+        "nghttp2_mem_realloc": 2186182352
+      },
+      "callsite_bindings": {
+        "0x44": "0x824f27d4",
+        "0x74": "0x824f2804"
+      },
+      "local_call_bindings": {
+        "0x74": {
+          "section": ".text.bubble_up",
+          "symbol": "bubble_up",
+          "target": "0x824f2824",
+          "target_size": 124,
+          "target_sha256": "02721528e641cf912547eec34d5410a4f78504d09eac68993c6718d6dd9ed6f2"
+        }
+      }
+    },
+    {
+      "library": "nghttp2-1.38.0",
+      "source": "lib/nghttp2_pq.c",
       "symbol": "nghttp2_pq_top",
       "va": "0x824f28a4",
       "size": 28,
@@ -136013,6 +139717,39 @@
         "-fhosted",
         "-fPIC"
       ]
+    },
+    {
+      "library": "nghttp2-1.38.0",
+      "source": "lib/nghttp2_pq.c",
+      "symbol": "nghttp2_pq_pop",
+      "va": "0x824f28c0",
+      "size": 60,
+      "source_sha256": "41e6e8d2149fa45099dd3322c4f8fe221f3e4fbd67dde0ef763349f405007a34",
+      "compiler_override": "22.1.8-switch2",
+      "fde_less": true,
+      "span_audit": "Unwind gap 0x824c21f4..0x824fc600. Complete upstream function section 0x824f28c0..0x824f28fc ends in unconditional control flow. A retail BL/B targets the start.",
+      "extra_flags": [
+        "-Os",
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fno-strict-aliasing",
+        "-fhosted",
+        "-fPIC"
+      ],
+      "link": true,
+      "callsite_bindings": {
+        "0x34": "0x824f28f4"
+      },
+      "local_call_bindings": {
+        "0x34": {
+          "section": ".text.bubble_down",
+          "symbol": "bubble_down",
+          "target": "0x824f28fc",
+          "target_size": 168,
+          "target_sha256": "3f005f7e164831d1d023c579d6c4b407e07d3711f915f933b8731f06e4f40327",
+          "rel_type": "R_AARCH64_JUMP26"
+        }
+      }
     },
     {
       "library": "nghttp2-1.38.0",
@@ -136032,6 +139769,57 @@
         "-fhosted",
         "-fPIC"
       ]
+    },
+    {
+      "library": "nghttp2-1.38.0",
+      "source": "lib/nghttp2_pq.c",
+      "symbol": "nghttp2_pq_remove",
+      "va": "0x824f29a4",
+      "size": 196,
+      "source_sha256": "41e6e8d2149fa45099dd3322c4f8fe221f3e4fbd67dde0ef763349f405007a34",
+      "compiler_override": "22.1.8-switch2",
+      "fde_less": true,
+      "span_audit": "Unwind gap 0x824c21f4..0x824fc600. Complete upstream function section 0x824f29a4..0x824f2a68 ends in unconditional control flow. A retail BL/B targets the start.",
+      "extra_flags": [
+        "-Os",
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fno-strict-aliasing",
+        "-fhosted",
+        "-fPIC"
+      ],
+      "link": true,
+      "callsite_bindings": {
+        "0x4c": "0x824f29f0",
+        "0xac": "0x824f2a50",
+        "0xc0": "0x824f2a64"
+      },
+      "local_call_bindings": {
+        "0x4c": {
+          "section": ".text.nghttp2_pq_pop",
+          "symbol": "nghttp2_pq_pop",
+          "target": "0x824f28c0",
+          "target_size": 60,
+          "target_sha256": "fbe6e574314b3c2168c28bbacdc3baf0121129bdeef5dba38527ecdf4edec5bc",
+          "rel_type": "R_AARCH64_JUMP26"
+        },
+        "0xac": {
+          "section": ".text.bubble_down",
+          "symbol": "bubble_down",
+          "target": "0x824f28fc",
+          "target_size": 168,
+          "target_sha256": "3f005f7e164831d1d023c579d6c4b407e07d3711f915f933b8731f06e4f40327",
+          "rel_type": "R_AARCH64_JUMP26"
+        },
+        "0xc0": {
+          "section": ".text.bubble_up",
+          "symbol": "bubble_up",
+          "target": "0x824f2824",
+          "target_size": 124,
+          "target_sha256": "02721528e641cf912547eec34d5410a4f78504d09eac68993c6718d6dd9ed6f2",
+          "rel_type": "R_AARCH64_JUMP26"
+        }
+      }
     },
     {
       "library": "nghttp2-1.38.0",
@@ -136272,6 +140060,56 @@
             "address": "0x83cfdd43",
             "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
           }
+        }
+      }
+    },
+    {
+      "library": "curl-7.64.1",
+      "source": "lib/doh.c",
+      "symbol": "doh_decode",
+      "va": "0x824fa320",
+      "size": 824,
+      "source_sha256": "21d28f639d64c4b4e36d3149ebb924a303ff99c09d7f55b80f4faf0b6b7a2904",
+      "compiler_override": "22.1.8-switch2",
+      "fde_less": true,
+      "span_audit": "Unwind gap 0x824c21f4..0x824fc600. Complete upstream function section 0x824fa320..0x824fa658 ends in unconditional control flow. A retail BL/B targets the start.",
+      "extra_flags": [
+        "-Os",
+        "-DHAVE_CONFIG_H",
+        "-DCURLX_NO_MEMORY_CALLBACKS=1",
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fno-strict-aliasing",
+        "-fhosted",
+        "-DOPENSSL_NO_ENGINE=1"
+      ],
+      "link": true,
+      "callsite_bindings": {
+        "0x1e8": "0x824fa508",
+        "0x23c": "0x824fa55c",
+        "0x2a4": "0x824fa5c4"
+      },
+      "local_call_bindings": {
+        "0x1e8": {
+          "section": ".text.rdata",
+          "symbol": "rdata",
+          "target": "0x824fa7c4",
+          "target_size": 452,
+          "target_sha256": "a379600054faa2c8c069afa96768db91b8f2356cd0b9636cd5ea336748555b5f"
+        },
+        "0x23c": {
+          "section": ".text.skipqname",
+          "symbol": "skipqname",
+          "target": "0x824fa75c",
+          "target_size": 104,
+          "target_sha256": "6ae5b249acd8b2ee6ff3babb4befe25e666ee2777d1b210b2641748bda81cac7"
+        },
+        "0x2a4": {
+          "section": ".text.skipqname",
+          "symbol": "skipqname",
+          "target": "0x824fa75c",
+          "target_size": 104,
+          "target_sha256": "6ae5b249acd8b2ee6ff3babb4befe25e666ee2777d1b210b2641748bda81cac7"
         }
       }
     },
