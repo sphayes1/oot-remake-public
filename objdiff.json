@@ -18194,6 +18194,78 @@
       }
     },
     {
+      "name": "src/Game/Templates/auto_node_parameters_01.cpp [-O3 -funwind-tables]",
+      "base_path": "build/objdiff/CMakeFiles/unit_1261401652b7c7d6e0837458cc5e1530dc944356aba1e0a9e19c80521710f8c3.dir/src/Game/Templates/auto_node_parameters_01.cpp.obj",
+      "target_path": "build/objdiff/reference/1261401652b7c7d6e0837458cc5e1530dc944356aba1e0a9e19c80521710f8c3.o",
+      "metadata": {
+        "source_path": "src/Game/Templates/auto_node_parameters_01.cpp"
+      }
+    },
+    {
+      "name": "src/Game/Templates/auto_node_parameters_02.cpp [-O3 -funwind-tables]",
+      "base_path": "build/objdiff/CMakeFiles/unit_9b11b6ed945c70895c47599e688d62f3905110d75b93662bf54be7bb291d9b39.dir/src/Game/Templates/auto_node_parameters_02.cpp.obj",
+      "target_path": "build/objdiff/reference/9b11b6ed945c70895c47599e688d62f3905110d75b93662bf54be7bb291d9b39.o",
+      "metadata": {
+        "source_path": "src/Game/Templates/auto_node_parameters_02.cpp"
+      }
+    },
+    {
+      "name": "src/Game/Templates/auto_node_parameters_03.cpp [-O3 -funwind-tables]",
+      "base_path": "build/objdiff/CMakeFiles/unit_1a00048f993e9ba4297a1156d3a95bfeb20edc53ed79e0986e8b2b91506ccb26.dir/src/Game/Templates/auto_node_parameters_03.cpp.obj",
+      "target_path": "build/objdiff/reference/1a00048f993e9ba4297a1156d3a95bfeb20edc53ed79e0986e8b2b91506ccb26.o",
+      "metadata": {
+        "source_path": "src/Game/Templates/auto_node_parameters_03.cpp"
+      }
+    },
+    {
+      "name": "src/Game/Templates/auto_node_parameters_04.cpp [-O3 -funwind-tables]",
+      "base_path": "build/objdiff/CMakeFiles/unit_9be061d4913aee38d7ccf2e33be3cda9db0b3c162056c2311f4eed40b6554ed1.dir/src/Game/Templates/auto_node_parameters_04.cpp.obj",
+      "target_path": "build/objdiff/reference/9be061d4913aee38d7ccf2e33be3cda9db0b3c162056c2311f4eed40b6554ed1.o",
+      "metadata": {
+        "source_path": "src/Game/Templates/auto_node_parameters_04.cpp"
+      }
+    },
+    {
+      "name": "src/Game/Templates/auto_node_parameters_05.cpp [-O3 -funwind-tables]",
+      "base_path": "build/objdiff/CMakeFiles/unit_516d27641a96ac8c703fc4c4934008880261d9fb7f5b7e1f1491b6f494915786.dir/src/Game/Templates/auto_node_parameters_05.cpp.obj",
+      "target_path": "build/objdiff/reference/516d27641a96ac8c703fc4c4934008880261d9fb7f5b7e1f1491b6f494915786.o",
+      "metadata": {
+        "source_path": "src/Game/Templates/auto_node_parameters_05.cpp"
+      }
+    },
+    {
+      "name": "src/Game/Templates/auto_node_parameters_06.cpp [-O3 -funwind-tables]",
+      "base_path": "build/objdiff/CMakeFiles/unit_d5253d9608e484b4a92f2e2aead2299f589fa40f4da447a52f4c8fb2a0f6dffc.dir/src/Game/Templates/auto_node_parameters_06.cpp.obj",
+      "target_path": "build/objdiff/reference/d5253d9608e484b4a92f2e2aead2299f589fa40f4da447a52f4c8fb2a0f6dffc.o",
+      "metadata": {
+        "source_path": "src/Game/Templates/auto_node_parameters_06.cpp"
+      }
+    },
+    {
+      "name": "src/Game/Templates/auto_node_parameters_07.cpp [-O3 -funwind-tables]",
+      "base_path": "build/objdiff/CMakeFiles/unit_f0d2576f72261ed049e6a6580a14bd90c9bc04b249a944b8bd45886d85b25da2.dir/src/Game/Templates/auto_node_parameters_07.cpp.obj",
+      "target_path": "build/objdiff/reference/f0d2576f72261ed049e6a6580a14bd90c9bc04b249a944b8bd45886d85b25da2.o",
+      "metadata": {
+        "source_path": "src/Game/Templates/auto_node_parameters_07.cpp"
+      }
+    },
+    {
+      "name": "src/Game/Templates/auto_node_parameters_08.cpp [-O3 -funwind-tables]",
+      "base_path": "build/objdiff/CMakeFiles/unit_7c22c614c0baaf3d6be3513d21bfb555eda67a385e63541d91c64573d8349f07.dir/src/Game/Templates/auto_node_parameters_08.cpp.obj",
+      "target_path": "build/objdiff/reference/7c22c614c0baaf3d6be3513d21bfb555eda67a385e63541d91c64573d8349f07.o",
+      "metadata": {
+        "source_path": "src/Game/Templates/auto_node_parameters_08.cpp"
+      }
+    },
+    {
+      "name": "src/Game/Templates/auto_node_parameters_09.cpp [-O3 -funwind-tables]",
+      "base_path": "build/objdiff/CMakeFiles/unit_b8d13765813cc5e7f7e69d976e7ed8fa7ef3487746a183d4116223e02955ba38.dir/src/Game/Templates/auto_node_parameters_09.cpp.obj",
+      "target_path": "build/objdiff/reference/b8d13765813cc5e7f7e69d976e7ed8fa7ef3487746a183d4116223e02955ba38.o",
+      "metadata": {
+        "source_path": "src/Game/Templates/auto_node_parameters_09.cpp"
+      }
+    },
+    {
       "name": "src/Game/Templates/behavior_field_registrations.cpp [-O3 -fPIC -fno-exceptions -fno-rtti -funwind-tables -mllvm -enable-misched=false]",
       "base_path": "build/objdiff/CMakeFiles/unit_6d684b11e195cccd3ba42a335326b2c84c35e06fd0c716133731dbee04f037f8.dir/src/Game/Templates/behavior_field_registrations.cpp.obj",
       "target_path": "build/objdiff/reference/6d684b11e195cccd3ba42a335326b2c84c35e06fd0c716133731dbee04f037f8.o",
