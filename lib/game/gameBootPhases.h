@@ -1,0 +1,154 @@
+#pragma once
+
+namespace game {
+
+extern "C" {
+void boot_stage0_hook_80d6e530();
+void boot_stage0_hook_80d6e540();
+void boot_stage0_hook_80d6e4f0();
+void boot_stage0_hook_80d6e550();
+void boot_stage0_hook_80d6e4e0();
+
+void boot_stage1_hook_80d6e5e0();
+void boot_stage1_hook_80d6e5f0();
+void boot_stage1_hook_80d6e590();
+void boot_stage1_hook_80d6e600();
+void boot_stage1_hook_80d6e580();
+void boot_stage1_hook_80d6e610();
+void boot_stage1_hook_80d6e570();
+void boot_stage1_hook_80d6e620();
+void boot_stage1_hook_80d6e560();
+void boot_stage1_hook_80d6e630();
+
+void boot_stage2_hook_80d6e3d0();
+void boot_stage2_hook_80d6e3e0();
+void boot_stage2_hook_80d6e340();
+void boot_stage2_hook_80d6e3f0();
+void boot_stage2_hook_80d6e330();
+void boot_stage2_hook_80d6e400();
+void boot_stage2_hook_80d6e320();
+void boot_stage2_hook_80d6e410();
+void boot_stage2_hook_80d6e310();
+void boot_stage2_hook_80d6e420();
+void boot_stage2_hook_80d6e300();
+void boot_stage2_hook_80d6e430();
+void boot_stage2_hook_80d6e2f0();
+void boot_stage2_hook_80d6e440();
+void boot_stage2_hook_80d6e2e0();
+void boot_stage2_hook_80d6e450();
+void boot_stage2_hook_80d6e2d0();
+void boot_stage2_hook_80d6e460();
+void boot_stage2_hook_80d6e2c0();
+void boot_stage2_hook_80d6e470();
+void boot_stage2_hook_80d6e2b0();
+void boot_stage2_hook_80d6e480();
+void boot_stage2_hook_80d6e2a0();
+void boot_stage2_hook_80d6e490();
+void boot_stage2_hook_80d6e290();
+void boot_stage2_hook_80d6e4a0();
+
+void boot_stage3_hook_80d6e9a0();
+void boot_stage3_hook_80d6e9b0();
+void boot_stage3_hook_80d6e860();
+void boot_stage3_hook_80d6e9c0();
+void boot_stage3_hook_80d6e850();
+void boot_stage3_hook_80d6e9d0();
+void boot_stage3_hook_80d6e840();
+void boot_stage3_hook_80d6e9e0();
+void boot_stage3_hook_80d6e830();
+void boot_stage3_hook_80d6e9f0();
+void boot_stage3_hook_80d6e820();
+void boot_stage3_hook_80d6ea00();
+void boot_stage3_hook_80d6e810();
+void boot_stage3_hook_80d6ea10();
+void boot_stage3_hook_80d6e800();
+void boot_stage3_hook_80d6ea20();
+void boot_stage3_hook_80d6e7f0();
+void boot_stage3_hook_80d6ea30();
+void boot_stage3_hook_80d6e7e0();
+void boot_stage3_hook_80d6ea40();
+void boot_stage3_hook_80d6e7d0();
+void boot_stage3_hook_80d6ea50();
+void boot_stage3_hook_80d6e7c0();
+void boot_stage3_hook_80d6ea60();
+void boot_stage3_hook_80d6e7b0();
+void boot_stage3_hook_80d6ea70();
+void boot_stage3_hook_80d6e7a0();
+void boot_stage3_hook_80d6ea80();
+void boot_stage3_hook_80d6e790();
+void boot_stage3_hook_80d6ea90();
+void boot_stage3_hook_80d6e780();
+void boot_stage3_hook_80d6eaa0();
+void boot_stage3_hook_80d6e770();
+void boot_stage3_hook_80d6eab0();
+void boot_stage3_hook_80d6e760();
+void boot_stage3_hook_80d6eac0();
+void boot_stage3_hook_80d6e750();
+void boot_stage3_hook_80d6ead0();
+void boot_stage3_hook_80d6e740();
+void boot_stage3_hook_80d6eae0();
+void boot_stage3_hook_80d6e730();
+void boot_stage3_hook_80d6eaf0();
+void boot_stage3_hook_80d6e720();
+void boot_stage3_hook_80d6eb00();
+void boot_stage3_hook_80d6e710();
+void boot_stage3_hook_80d6eb10();
+void boot_stage3_hook_80d6e700();
+void boot_stage3_hook_80d6eb20();
+void boot_stage3_hook_80d6e6f0();
+void boot_stage3_hook_80d6eb30();
+void boot_stage3_hook_80d6e6e0();
+void boot_stage3_hook_80d6eb40();
+void boot_stage3_hook_80d6e6d0();
+void boot_stage3_hook_80d6eb50();
+void boot_stage3_hook_80d6e6c0();
+void boot_stage3_hook_80d6eb60();
+void boot_stage3_hook_80d6e6b0();
+void boot_stage3_hook_80d6eb70();
+void boot_stage3_hook_80d6e6a0();
+void boot_stage3_hook_80d6eb80();
+void boot_stage3_hook_80d6e690();
+void boot_stage3_hook_80d6eb90();
+void boot_stage3_hook_80d6e680();
+void boot_stage3_hook_80d6eba0();
+void boot_stage3_hook_80d6e670();
+void boot_stage3_hook_80d6ebb0();
+void boot_stage3_hook_80d6e660();
+void boot_stage3_hook_80d6ebc0();
+void boot_stage3_hook_80d6e650();
+void boot_stage3_hook_80d6ebd0();
+void boot_stage3_hook_80d6e640();
+
+void boot_phase_a_helper_80d5fa00();
+void boot_phase_a_helper_80d67b90();
+
+void boot_phase_b_hook_80df3b70();
+void boot_phase_b_hook_80df3b80();
+void boot_phase_b_hook_80df3b40();
+
+void boot_phase_c_hook_80d83fe0();
+void boot_phase_c_hook_80d83ff0();
+void boot_phase_c_hook_80d83f80();
+void boot_phase_c_hook_80d84000();
+void boot_phase_c_hook_80d83f70();
+void boot_phase_c_hook_80d84010();
+void boot_phase_c_hook_80d83f60();
+void boot_phase_c_hook_80d84020();
+void boot_phase_c_hook_80d83f50();
+void boot_phase_c_hook_80d84030();
+void boot_phase_c_hook_80d83f40();
+void boot_phase_c_hook_80d84040();
+void boot_phase_c_hook_80d83f30();
+void boot_phase_c_hook_80d84050();
+void boot_phase_c_hook_80d83f20();
+}
+
+void initBootPhaseAStage0();
+void initBootPhaseAStage1();
+void initBootPhaseAStage2();
+void initBootPhaseAStage3();
+void initBootPhaseA();
+void initBootPhaseB();
+void initBootPhaseC();
+
+}  // namespace game

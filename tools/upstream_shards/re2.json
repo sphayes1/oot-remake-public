@@ -1,0 +1,102 @@
+{
+  "format": "upstream-shard-v1",
+  "lane": "upstream-b",
+  "library": "RE2",
+  "archives": {
+    "RE2": {
+      "path": "../oot-remake-foundation/build/public-sources/re2-aecba111.tar.gz",
+      "sha256": "9f385e146410a8150b6f4cb1a57eab7ec806ced48d427554b1e754877ff26c3e"
+    }
+  },
+  "external_include_trees": {},
+  "freestanding_headers_sha256": {},
+  "matches": [
+    {
+      "library": "RE2",
+      "source": "re2/regexp.cc",
+      "symbol": "_ZN3re216CharClassBuilderC2Ev",
+      "va": "0x823dace0",
+      "size": 32,
+      "source_sha256": "e0da583a752c70e3754d7cecf4f7f46212dd99984062d11b591b3ab04888dd16",
+      "compiler_override": "21.1.8",
+      "file_prefix": "external/grpc++grpc_local_deps+com_github_google_re2",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ]
+    },
+    {
+      "library": "RE2",
+      "source": "re2/regexp.cc",
+      "symbol": "_ZN3re216CharClassBuilder12AddCharClassEPS0_",
+      "va": "0x823db1e0",
+      "size": 132,
+      "source_sha256": "e0da583a752c70e3754d7cecf4f7f46212dd99984062d11b591b3ab04888dd16",
+      "compiler_override": "21.1.8",
+      "file_prefix": "external/grpc++grpc_local_deps+com_github_google_re2",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ],
+      "link": true,
+      "symbols": {
+        "_ZN3re216CharClassBuilder8AddRangeEii": 2185080064
+      },
+      "callsite_bindings": {
+        "0x38": "0x823db218"
+      }
+    },
+    {
+      "library": "RE2",
+      "source": "re2/regexp.cc",
+      "symbol": "_ZN3re216CharClassBuilder8ContainsEi",
+      "va": "0x823db280",
+      "size": 88,
+      "source_sha256": "e0da583a752c70e3754d7cecf4f7f46212dd99984062d11b591b3ab04888dd16",
+      "compiler_override": "21.1.8",
+      "file_prefix": "external/grpc++grpc_local_deps+com_github_google_re2",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ]
+    },
+    {
+      "library": "RE2",
+      "source": "util/rune.cc",
+      "symbol": "_ZN3re210runetocharEPcPKi",
+      "va": "0x823dbf50",
+      "size": 188,
+      "source_sha256": "62e36adc7f0d0687e3cd0f7bbeb629b1abfc0ac32aa3f938a99e46d7d7db4b66",
+      "compiler_override": "21.1.8",
+      "file_prefix": "external/grpc++grpc_local_deps+com_github_google_re2",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ]
+    },
+    {
+      "library": "RE2",
+      "source": "re2/compile.cc",
+      "symbol": "_ZN3re28Compiler3CatENS_4FragES1_",
+      "va": "0x823e0140",
+      "size": 352,
+      "source_sha256": "ef23c0a0598d6af899f99ce4c44defcc608f0f377c82507d87c5568540696294",
+      "compiler_override": "21.1.8",
+      "file_prefix": "external/grpc++grpc_local_deps+com_github_google_re2",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,943 @@
+{
+  "format": "upstream-shard-v1",
+  "lane": "task5-zero-quota",
+  "library": "HarfBuzz-7.3.0",
+  "archives": {},
+  "external_include_trees": {},
+  "freestanding_headers_sha256": {},
+  "matches": [
+    {
+      "library": "HarfBuzz-7.3.0",
+      "source": "src/harfbuzz.cc",
+      "symbol": "_ZNK3AAT4trak5applyEPNS_22hb_aat_apply_context_tE",
+      "va": "0x81574dc0",
+      "size": 764,
+      "source_sha256": "3adccea80270767236356e8c7cdf6fe1c601801ea983904416cc0608e07abff1",
+      "compiler_override": "22.1.8-switch2",
+      "extra_flags": [
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-fno-strict-aliasing",
+        "-fvisibility-inlines-hidden",
+        "-DHB_NO_MT",
+        "-UNDEBUG"
+      ],
+      "link": true,
+      "symbols": {
+        "_ZNK3AAT9TrackData12get_trackingEPKvf": 2170151104
+      },
+      "callsite_bindings": {
+        "0x6c": "0x81574e2c",
+        "0x100": "0x81574ec0"
+      },
+      "data_bindings": {
+        ".rodata._hb_NullPool": {
+          "address": "0x83e87a08",
+          "sha256": "20aa497d9bd4c19e851e3df6e386700faada213db38acf7679f6365832830b3d"
+        }
+      }
+    },
+    {
+      "library": "HarfBuzz-7.3.0",
+      "source": "src/harfbuzz.cc",
+      "symbol": "hb_buffer_serialize_unicode",
+      "va": "0x81575940",
+      "size": 1208,
+      "source_sha256": "3adccea80270767236356e8c7cdf6fe1c601801ea983904416cc0608e07abff1",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "D:/home/Project/Owl/App/Lib/NintendoWare/ui/Externals/harfbuzz/harfbuzz-7.3.0",
+      "extra_flags": [
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-fvisibility-inlines-hidden",
+        "-DHB_NO_MT",
+        "-UNDEBUG"
+      ],
+      "link": true,
+      "symbols": {
+        "snprintf": 2210807232,
+        "memcpy": 2210800496,
+        "__assert_fail": 2210800512
+      },
+      "callsite_bindings": {
+        "0x120": "0x81575a60",
+        "0x144": "0x81575a84",
+        "0x184": "0x81575ac4",
+        "0x244": "0x81575b84",
+        "0x268": "0x81575ba8",
+        "0x2bc": "0x81575bfc",
+        "0x324": "0x81575c64",
+        "0x364": "0x81575ca4",
+        "0x3f4": "0x81575d34",
+        "0x448": "0x81575d88",
+        "0x4b4": "0x81575df4"
+      },
+      "string_bindings": {
+        ".rodata.str1.1": {
+          "0x7dd": {
+            "address": "0x83cccab2",
+            "sha256": "123aa4942084ed1cac3a98b9710c350b299dfcd67ba074dc07c098f0c8c3c551"
+          },
+          "0x6e2": {
+            "address": "0x83d167fd",
+            "sha256": "fa096de865135134d6c46a91f8dfe1cd0735e81cad79942c744364170bc71a1d"
+          },
+          "0x34e": {
+            "address": "0x83dca6da",
+            "sha256": "08de224b25f03e58891d3bb901715b147f0f3cef885186f33c9604a4c5fe1617"
+          },
+          "0x70b": {
+            "address": "0x83e1925e",
+            "sha256": "d01158e0d876facd543806665f40676f3fba398201cdfb29c9d023db81e51300"
+          },
+          "0x75f": {
+            "address": "0x83e34264",
+            "sha256": "dd70d216a96f076bdf3a4c4d546b64aa18dcafde055cd61f19b2920b73d8cd59"
+          },
+          "0x675": {
+            "address": "0x83daff21",
+            "sha256": "d8f7944a12e012a38e3bd0d0b45d8fbf5bd14e9e7a366f0da2fa3a7b142ebb13"
+          },
+          "0x7ce": {
+            "address": "0x83e2679e",
+            "sha256": "e379e8ba8e6b41d8cdb48ad911b213a7664cc540a869898eed178602a9b215ec"
+          }
+        }
+      }
+    },
+    {
+      "library": "HarfBuzz-7.3.0",
+      "source": "src/harfbuzz.cc",
+      "symbol": "hb_font_get_glyph_contour_point_for_origin",
+      "va": "0x8157ced0",
+      "size": 240,
+      "source_sha256": "3adccea80270767236356e8c7cdf6fe1c601801ea983904416cc0608e07abff1",
+      "compiler_override": "22.1.8-switch2",
+      "extra_flags": [
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-fno-strict-aliasing",
+        "-fvisibility-inlines-hidden",
+        "-DHB_NO_MT",
+        "-UNDEBUG"
+      ],
+      "link": true,
+      "symbols": {
+        "_ZN9hb_font_t32get_glyph_h_origin_with_fallbackEjPiS0_": 2170163680,
+        "_ZN9hb_font_t32get_glyph_v_origin_with_fallbackEjPiS0_": 2170164112
+      },
+      "callsite_bindings": {
+        "0xa8": "0x8157cf78",
+        "0xe8": "0x8157cfb8"
+      }
+    },
+    {
+      "library": "HarfBuzz-7.3.0",
+      "source": "src/harfbuzz.cc",
+      "symbol": "_ZNK2OT6Layout4GSUB10get_lookupEj",
+      "va": "0x81582020",
+      "size": 92,
+      "source_sha256": "3adccea80270767236356e8c7cdf6fe1c601801ea983904416cc0608e07abff1",
+      "compiler_override": "22.1.8-switch2",
+      "extra_flags": [
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-fvisibility-inlines-hidden",
+        "-DHB_NO_MT",
+        "-UNDEBUG"
+      ],
+      "link": true,
+      "data_bindings": {
+        ".rodata._hb_NullPool": {
+          "address": "0x83e87a08",
+          "sha256": "20aa497d9bd4c19e851e3df6e386700faada213db38acf7679f6365832830b3d"
+        }
+      }
+    },
+    {
+      "library": "HarfBuzz-7.3.0",
+      "source": "src/harfbuzz.cc",
+      "symbol": "_ZNK2OT6Layout4GSUB10get_lookupEj",
+      "va": "0x81582080",
+      "size": 92,
+      "source_sha256": "3adccea80270767236356e8c7cdf6fe1c601801ea983904416cc0608e07abff1",
+      "compiler_override": "22.1.8-switch2",
+      "extra_flags": [
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-fvisibility-inlines-hidden",
+        "-DHB_NO_MT",
+        "-UNDEBUG"
+      ],
+      "link": true,
+      "data_bindings": {
+        ".rodata._hb_NullPool": {
+          "address": "0x83e87a08",
+          "sha256": "20aa497d9bd4c19e851e3df6e386700faada213db38acf7679f6365832830b3d"
+        }
+      }
+    },
+    {
+      "library": "HarfBuzz-7.3.0",
+      "source": "src/harfbuzz.cc",
+      "symbol": "_ZL9parse_tagPPKcS0_Pj",
+      "va": "0x8159f300",
+      "size": 476,
+      "source_sha256": "3adccea80270767236356e8c7cdf6fe1c601801ea983904416cc0608e07abff1",
+      "compiler_override": "22.1.8-switch2",
+      "extra_flags": [
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-fno-strict-aliasing",
+        "-fvisibility-inlines-hidden",
+        "-DHB_NO_MT",
+        "-UNDEBUG"
+      ],
+      "link": true,
+      "symbols": {
+        "memset": 2210800480
+      },
+      "callsite_bindings": {
+        "0x174": "0x8159f474"
+      }
+    },
+    {
+      "library": "HarfBuzz-7.3.0",
+      "source": "src/harfbuzz.cc",
+      "symbol": "_ZN12hb_hashmap_tIPKN22hb_serialize_context_t8object_tEjLb0EE13set_with_hashIS3_jEEbOT_jOT0_b",
+      "va": "0x815a0ec0",
+      "size": 376,
+      "source_sha256": "3adccea80270767236356e8c7cdf6fe1c601801ea983904416cc0608e07abff1",
+      "compiler_override": "22.1.8-switch2",
+      "extra_flags": [
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-fno-strict-aliasing",
+        "-fvisibility-inlines-hidden",
+        "-DHB_NO_MT",
+        "-UNDEBUG"
+      ],
+      "link": true,
+      "symbols": {
+        "_ZN12hb_hashmap_tIPKN22hb_serialize_context_t8object_tEjLb0EE6resizeEj": 2170162464,
+        "_ZNK12hb_hashmap_tIPKN22hb_serialize_context_t8object_tEjLb0EE13item_for_hashERKS3_j": 2170162144,
+        "memcmp": 2210799360
+      },
+      "callsite_bindings": {
+        "0x54": "0x815a0f14",
+        "0x68": "0x815a0f28",
+        "0xb0": "0x815a0f70",
+        "0xd0": "0x815a0f90"
+      }
+    },
+    {
+      "library": "HarfBuzz-7.3.0",
+      "source": "src/harfbuzz.cc",
+      "symbol": "_ZNK2OT7VarData9get_deltaEjPKijRKNS_13VarRegionListEPf",
+      "va": "0x815a17a0",
+      "size": 448,
+      "source_sha256": "3adccea80270767236356e8c7cdf6fe1c601801ea983904416cc0608e07abff1",
+      "compiler_override": "22.1.8-switch2",
+      "extra_flags": [
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-fvisibility-inlines-hidden",
+        "-DHB_NO_MT",
+        "-UNDEBUG"
+      ],
+      "link": true,
+      "symbols": {
+        "_ZNK2OT13VarRegionList8evaluateEjPKijPf": 2170165600
+      },
+      "callsite_bindings": {
+        "0xc8": "0x815a1868",
+        "0x120": "0x815a18c0",
+        "0x17c": "0x815a191c"
+      }
+    },
+    {
+      "library": "HarfBuzz-7.3.0",
+      "source": "src/harfbuzz.cc",
+      "symbol": "_ZN3CFF18dict_interpreter_tINS_25cff1_private_dict_opset_tENS_31cff1_private_dict_values_base_tINS_10dict_val_tEEENS_12interp_env_tINS_8number_tEEEE9interpretERS4_",
+      "va": "0x815b4de0",
+      "size": 196,
+      "source_sha256": "3adccea80270767236356e8c7cdf6fe1c601801ea983904416cc0608e07abff1",
+      "compiler_override": "22.1.8-switch2",
+      "extra_flags": [
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-fno-strict-aliasing",
+        "-fvisibility-inlines-hidden",
+        "-DHB_NO_MT",
+        "-UNDEBUG"
+      ],
+      "link": true,
+      "symbols": {
+        "_ZN3CFF25cff1_private_dict_opset_t10process_opEjRNS_12interp_env_tINS_8number_tEEERNS_31cff1_private_dict_values_base_tINS_10dict_val_tEEE": 2170249568
+      },
+      "callsite_bindings": {
+        "0x84": "0x815b4e64"
+      },
+      "data_bindings": {
+        ".rodata._hb_NullPool": {
+          "address": "0x83e87a08",
+          "sha256": "20aa497d9bd4c19e851e3df6e386700faada213db38acf7679f6365832830b3d"
+        }
+      }
+    },
+    {
+      "library": "HarfBuzz-7.3.0",
+      "source": "src/harfbuzz.cc",
+      "symbol": "_ZNK2OT9ColorStop14get_color_stopEPNS_18hb_paint_context_tEP15hb_color_stop_tjRKNS_17VarStoreInstancerE",
+      "va": "0x815ba630",
+      "size": 612,
+      "source_sha256": "3adccea80270767236356e8c7cdf6fe1c601801ea983904416cc0608e07abff1",
+      "compiler_override": "22.1.8-switch2",
+      "extra_flags": [
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-fno-strict-aliasing",
+        "-fvisibility-inlines-hidden",
+        "-DHB_NO_MT",
+        "-UNDEBUG"
+      ],
+      "link": true,
+      "symbols": {
+        "_ZNK2OT16DeltaSetIndexMap3mapEj": 2170164896,
+        "_ZNK2OT7VarData9get_deltaEjPKijRKNS_13VarRegionListEPf": 2170165152,
+        "hb_ot_color_palette_get_colors": 2170029568
+      },
+      "callsite_bindings": {
+        "0x4c": "0x815ba67c",
+        "0xb4": "0x815ba6e4",
+        "0xf0": "0x815ba720",
+        "0x158": "0x815ba788",
+        "0x1c4": "0x815ba7f4"
+      },
+      "data_bindings": {
+        ".rodata._hb_NullPool": {
+          "address": "0x83e87a08",
+          "sha256": "20aa497d9bd4c19e851e3df6e386700faada213db38acf7679f6365832830b3d"
+        }
+      }
+    },
+    {
+      "library": "HarfBuzz-7.3.0",
+      "source": "src/harfbuzz.cc",
+      "symbol": "_ZNK2OT12KernSubTableINS_21KernAATSubTableHeaderEE8dispatchIN3AAT22hb_aat_apply_context_tEJEEENT_8return_tEPS6_DpOT0_",
+      "va": "0x815c4bc0",
+      "size": 460,
+      "source_sha256": "3adccea80270767236356e8c7cdf6fe1c601801ea983904416cc0608e07abff1",
+      "compiler_override": "22.1.8-switch2",
+      "extra_flags": [
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-fvisibility-inlines-hidden",
+        "-DHB_NO_MT",
+        "-UNDEBUG"
+      ],
+      "link": true,
+      "symbols": {
+        "_ZNK2OT17hb_kern_machine_tINS_19KernSubTableFormat3INS_21KernAATSubTableHeaderEEEE4kernEP9hb_font_tP11hb_buffer_tjb": 2170314752,
+        "_ZNK2OT17hb_kern_machine_tIN3AAT19KerxSubTableFormat0INS_21KernAATSubTableHeaderEE13accelerator_tEE4kernEP9hb_font_tP11hb_buffer_tjb": 2170310048,
+        "_ZNK2OT17hb_kern_machine_tIN3AAT19KerxSubTableFormat2INS_21KernAATSubTableHeaderEE13accelerator_tEE4kernEP9hb_font_tP11hb_buffer_tjb": 2170313120,
+        "_ZN3AAT16StateTableDriverINS_13ObsoleteTypesEvE5driveINS_19KerxSubTableFormat1IN2OT21KernAATSubTableHeaderEE16driver_context_tEEEvPT_PNS_22hb_aat_apply_context_tE": 2170311584,
+        "_ZNK9hb_face_t15load_num_glyphsEv": 2170149648
+      },
+      "callsite_bindings": {
+        "0x90": "0x815c4c50",
+        "0xe8": "0x815c4ca8",
+        "0x12c": "0x815c4cec",
+        "0x1a4": "0x815c4d64",
+        "0x1c0": "0x815c4d80"
+      }
+    },
+    {
+      "library": "HarfBuzz-7.3.0",
+      "source": "src/harfbuzz.cc",
+      "symbol": "_ZL33handle_variation_selector_clusterPK31hb_ot_shape_normalize_context_tjb",
+      "va": "0x815d05a0",
+      "size": 624,
+      "source_sha256": "3adccea80270767236356e8c7cdf6fe1c601801ea983904416cc0608e07abff1",
+      "compiler_override": "22.1.8-switch2",
+      "extra_flags": [
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-fno-strict-aliasing",
+        "-fvisibility-inlines-hidden",
+        "-DHB_NO_MT",
+        "-UNDEBUG"
+      ],
+      "link": true,
+      "symbols": {
+        "_ZN11hb_buffer_t10next_glyphEv": 2170079008,
+        "_ZN11hb_buffer_t14replace_glyphsIjEEbjjPKT_": 2170356416
+      },
+      "callsite_bindings": {
+        "0xb8": "0x815d0658",
+        "0x114": "0x815d06b4",
+        "0x160": "0x815d0700",
+        "0x1a4": "0x815d0744",
+        "0x254": "0x815d07f4"
+      }
+    },
+    {
+      "library": "HarfBuzz-7.3.0",
+      "source": "src/harfbuzz.cc",
+      "symbol": "_ZN2OT6Lookup9serializeEP22hb_serialize_context_tjjj",
+      "va": "0x815d2f90",
+      "size": 440,
+      "source_sha256": "3adccea80270767236356e8c7cdf6fe1c601801ea983904416cc0608e07abff1",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "D:/home/Project/Owl/App/Lib/NintendoWare/ui/Externals/harfbuzz/harfbuzz-7.3.0",
+      "extra_flags": [
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-fvisibility-inlines-hidden",
+        "-DHB_NO_MT",
+        "-UNDEBUG"
+      ],
+      "link": true,
+      "symbols": {
+        "memset": 2210800480,
+        "_ZN2OT7ArrayOfINS_6OffsetINS_7IntTypeItLj2EEELb1EEES3_E9serializeEP22hb_serialize_context_tjb": 2170370080,
+        "_ZN22hb_serialize_context_t6extendIN2OT6LookupEJEEEPT_S4_DpOT0_": 2170370592,
+        "__assert_fail": 2210800512
+      },
+      "callsite_bindings": {
+        "0x8c": "0x815d301c",
+        "0xcc": "0x815d305c",
+        "0xe4": "0x815d3074",
+        "0x174": "0x815d3104",
+        "0x194": "0x815d3124",
+        "0x1b4": "0x815d3144"
+      },
+      "string_bindings": {
+        ".rodata.str1.1": {
+          "0xade": {
+            "address": "0x83d96a7a",
+            "sha256": "1c0f8f33c5c22b2544185ad1e63cff5b60c8551abf36a3636cb4f1c664b60d5b"
+          },
+          "0xa6c": {
+            "address": "0x83e19267",
+            "sha256": "ee9ad728cf00d0c006eebee7e1e4133c199888dc4772d477877e090f590928e0"
+          },
+          "0xafa": {
+            "address": "0x83df13ba",
+            "sha256": "12f616e675fceccd8fcec87dd10cc051059cc81dde1287f278fe410eea64328c"
+          },
+          "0xb06": {
+            "address": "0x83d561ed",
+            "sha256": "4d563babfdf7e542c65ecfa352528b857040d06582c358643636e62046dd7c57"
+          },
+          "0xb21": {
+            "address": "0x83d1680b",
+            "sha256": "b4929ad7969c1e685ac1579c48a01c1fd30de642531880feb809bfe730e50c26"
+          }
+        }
+      }
+    },
+    {
+      "library": "HarfBuzz-7.3.0",
+      "source": "src/harfbuzz.cc",
+      "symbol": "_ZN22hb_serialize_context_t11pop_discardEv",
+      "va": "0x815d3710",
+      "size": 268,
+      "source_sha256": "3adccea80270767236356e8c7cdf6fe1c601801ea983904416cc0608e07abff1",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "D:/home/Project/Owl/App/Lib/NintendoWare/ui/Externals/harfbuzz/harfbuzz-7.3.0",
+      "extra_flags": [
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-fno-strict-aliasing",
+        "-fvisibility-inlines-hidden",
+        "-DHB_NO_MT",
+        "-UNDEBUG"
+      ],
+      "link": true,
+      "symbols": {
+        "_ZN22hb_serialize_context_t21discard_stale_objectsEv": 2170375392,
+        "free": 2169756080,
+        "__assert_fail": 2210800512
+      },
+      "callsite_bindings": {
+        "0x7c": "0x815d378c",
+        "0x94": "0x815d37a4",
+        "0xac": "0x815d37bc",
+        "0xe8": "0x815d37f8",
+        "0x108": "0x815d3818"
+      },
+      "string_bindings": {
+        ".rodata.str1.1": {
+          "0x120b": {
+            "address": "0x83dd759e",
+            "sha256": "1eefccf70214c9e616de2ab9f55b75d7f818dc7f3b500378a318340b2c2c262f"
+          },
+          "0xa6c": {
+            "address": "0x83e19267",
+            "sha256": "ee9ad728cf00d0c006eebee7e1e4133c199888dc4772d477877e090f590928e0"
+          },
+          "0x121d": {
+            "address": "0x83e0b80b",
+            "sha256": "51738cbc7cb4f825dd0f7fa3b8c5cfd95308116e1fc73de130877c623f53a0ba"
+          },
+          "0x1224": {
+            "address": "0x83ca4374",
+            "sha256": "ef712c8d0c791c3c48dd7db24db7cd3468e6f52281b616d7bdbffe0582f54975"
+          }
+        }
+      }
+    },
+    {
+      "library": "HarfBuzz-7.3.0",
+      "source": "src/harfbuzz.cc",
+      "symbol": "_ZN2OT7ArrayOfINS_6OffsetINS_7IntTypeItLj2EEELb1EEES3_E9serializeEP22hb_serialize_context_tjb",
+      "va": "0x815d3820",
+      "size": 508,
+      "source_sha256": "3adccea80270767236356e8c7cdf6fe1c601801ea983904416cc0608e07abff1",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "D:/home/Project/Owl/App/Lib/NintendoWare/ui/Externals/harfbuzz/harfbuzz-7.3.0",
+      "extra_flags": [
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-fvisibility-inlines-hidden",
+        "-DHB_NO_MT",
+        "-UNDEBUG"
+      ],
+      "link": true,
+      "symbols": {
+        "memset": 2210800480,
+        "__assert_fail": 2210800512
+      },
+      "callsite_bindings": {
+        "0x88": "0x815d38a8",
+        "0x11c": "0x815d393c",
+        "0x1b8": "0x815d39d8",
+        "0x1d8": "0x815d39f8",
+        "0x1f8": "0x815d3a18"
+      },
+      "string_bindings": {
+        ".rodata.str1.1": {
+          "0xade": {
+            "address": "0x83d96a7a",
+            "sha256": "1c0f8f33c5c22b2544185ad1e63cff5b60c8551abf36a3636cb4f1c664b60d5b"
+          },
+          "0xa6c": {
+            "address": "0x83e19267",
+            "sha256": "ee9ad728cf00d0c006eebee7e1e4133c199888dc4772d477877e090f590928e0"
+          },
+          "0xafa": {
+            "address": "0x83df13ba",
+            "sha256": "12f616e675fceccd8fcec87dd10cc051059cc81dde1287f278fe410eea64328c"
+          },
+          "0xb06": {
+            "address": "0x83d561ed",
+            "sha256": "4d563babfdf7e542c65ecfa352528b857040d06582c358643636e62046dd7c57"
+          },
+          "0xb21": {
+            "address": "0x83d1680b",
+            "sha256": "b4929ad7969c1e685ac1579c48a01c1fd30de642531880feb809bfe730e50c26"
+          }
+        }
+      }
+    },
+    {
+      "library": "HarfBuzz-7.3.0",
+      "source": "src/harfbuzz.cc",
+      "symbol": "_ZN2OT7ArrayOfINS_6OffsetINS_7IntTypeItLj2EEELb1EEES3_E9serializeEP22hb_serialize_context_tjb",
+      "va": "0x815d4820",
+      "size": 508,
+      "source_sha256": "3adccea80270767236356e8c7cdf6fe1c601801ea983904416cc0608e07abff1",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "D:/home/Project/Owl/App/Lib/NintendoWare/ui/Externals/harfbuzz/harfbuzz-7.3.0",
+      "extra_flags": [
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-fvisibility-inlines-hidden",
+        "-DHB_NO_MT",
+        "-UNDEBUG"
+      ],
+      "link": true,
+      "symbols": {
+        "memset": 2210800480,
+        "__assert_fail": 2210800512
+      },
+      "callsite_bindings": {
+        "0x88": "0x815d48a8",
+        "0x11c": "0x815d493c",
+        "0x1b8": "0x815d49d8",
+        "0x1d8": "0x815d49f8",
+        "0x1f8": "0x815d4a18"
+      },
+      "string_bindings": {
+        ".rodata.str1.1": {
+          "0xade": {
+            "address": "0x83d96a7a",
+            "sha256": "1c0f8f33c5c22b2544185ad1e63cff5b60c8551abf36a3636cb4f1c664b60d5b"
+          },
+          "0xa6c": {
+            "address": "0x83e19267",
+            "sha256": "ee9ad728cf00d0c006eebee7e1e4133c199888dc4772d477877e090f590928e0"
+          },
+          "0xafa": {
+            "address": "0x83df13ba",
+            "sha256": "12f616e675fceccd8fcec87dd10cc051059cc81dde1287f278fe410eea64328c"
+          },
+          "0xb06": {
+            "address": "0x83d561ed",
+            "sha256": "4d563babfdf7e542c65ecfa352528b857040d06582c358643636e62046dd7c57"
+          },
+          "0xb21": {
+            "address": "0x83d1680b",
+            "sha256": "b4929ad7969c1e685ac1579c48a01c1fd30de642531880feb809bfe730e50c26"
+          }
+        }
+      }
+    },
+    {
+      "library": "HarfBuzz-7.3.0",
+      "source": "src/harfbuzz.cc",
+      "symbol": "_ZN12hb_hashmap_tIPKN22hb_serialize_context_t8object_tEjLb0EE13set_with_hashIS3_jEEbOT_jOT0_b",
+      "va": "0x815d5170",
+      "size": 376,
+      "source_sha256": "3adccea80270767236356e8c7cdf6fe1c601801ea983904416cc0608e07abff1",
+      "compiler_override": "22.1.8-switch2",
+      "extra_flags": [
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-fno-strict-aliasing",
+        "-fvisibility-inlines-hidden",
+        "-DHB_NO_MT",
+        "-UNDEBUG"
+      ],
+      "link": true,
+      "symbols": {
+        "_ZN12hb_hashmap_tIPKN22hb_serialize_context_t8object_tEjLb0EE6resizeEj": 2170162464,
+        "_ZNK12hb_hashmap_tIPKN22hb_serialize_context_t8object_tEjLb0EE13item_for_hashERKS3_j": 2170162144,
+        "memcmp": 2210799360
+      },
+      "callsite_bindings": {
+        "0x54": "0x815d51c4",
+        "0x68": "0x815d51d8",
+        "0xb0": "0x815d5220",
+        "0xd0": "0x815d5240"
+      }
+    },
+    {
+      "library": "HarfBuzz-7.3.0",
+      "source": "src/harfbuzz.cc",
+      "symbol": "_ZN2OT6Layout9GSUB_impl13LigatureSubst9serializeEP22hb_serialize_context_t17hb_sorted_array_tIKNS_11HBGlyphID16EE10hb_array_tIKjES9_IS7_ESB_SC_",
+      "va": "0x815d5410",
+      "size": 420,
+      "source_sha256": "3adccea80270767236356e8c7cdf6fe1c601801ea983904416cc0608e07abff1",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "D:/home/Project/Owl/App/Lib/NintendoWare/ui/Externals/harfbuzz/harfbuzz-7.3.0",
+      "extra_flags": [
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-fvisibility-inlines-hidden",
+        "-DHB_NO_MT",
+        "-UNDEBUG"
+      ],
+      "link": true,
+      "symbols": {
+        "memset": 2210800480,
+        "_ZN2OT6Layout9GSUB_impl22LigatureSubstFormat1_2INS0_10SmallTypesEE9serializeEP22hb_serialize_context_t17hb_sorted_array_tIKNS_11HBGlyphID16EE10hb_array_tIKjESB_IS9_ESD_SE_": 2170377664,
+        "__assert_fail": 2210800512
+      },
+      "callsite_bindings": {
+        "0xac": "0x815d54bc",
+        "0x10c": "0x815d551c",
+        "0x160": "0x815d5570",
+        "0x180": "0x815d5590",
+        "0x1a0": "0x815d55b0"
+      },
+      "string_bindings": {
+        ".rodata.str1.1": {
+          "0xade": {
+            "address": "0x83d96a7a",
+            "sha256": "1c0f8f33c5c22b2544185ad1e63cff5b60c8551abf36a3636cb4f1c664b60d5b"
+          },
+          "0xa6c": {
+            "address": "0x83e19267",
+            "sha256": "ee9ad728cf00d0c006eebee7e1e4133c199888dc4772d477877e090f590928e0"
+          },
+          "0xafa": {
+            "address": "0x83df13ba",
+            "sha256": "12f616e675fceccd8fcec87dd10cc051059cc81dde1287f278fe410eea64328c"
+          },
+          "0xb06": {
+            "address": "0x83d561ed",
+            "sha256": "4d563babfdf7e542c65ecfa352528b857040d06582c358643636e62046dd7c57"
+          },
+          "0xb21": {
+            "address": "0x83d1680b",
+            "sha256": "b4929ad7969c1e685ac1579c48a01c1fd30de642531880feb809bfe730e50c26"
+          }
+        }
+      }
+    },
+    {
+      "library": "HarfBuzz-7.3.0",
+      "source": "src/harfbuzz.cc",
+      "symbol": "_ZN2OT7ArrayOfINS_6OffsetINS_7IntTypeItLj2EEELb1EEES3_E9serializeEP22hb_serialize_context_tjb",
+      "va": "0x815d58c0",
+      "size": 508,
+      "source_sha256": "3adccea80270767236356e8c7cdf6fe1c601801ea983904416cc0608e07abff1",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "D:/home/Project/Owl/App/Lib/NintendoWare/ui/Externals/harfbuzz/harfbuzz-7.3.0",
+      "extra_flags": [
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-fvisibility-inlines-hidden",
+        "-DHB_NO_MT",
+        "-UNDEBUG"
+      ],
+      "link": true,
+      "symbols": {
+        "memset": 2210800480,
+        "__assert_fail": 2210800512
+      },
+      "callsite_bindings": {
+        "0x88": "0x815d5948",
+        "0x11c": "0x815d59dc",
+        "0x1b8": "0x815d5a78",
+        "0x1d8": "0x815d5a98",
+        "0x1f8": "0x815d5ab8"
+      },
+      "string_bindings": {
+        ".rodata.str1.1": {
+          "0xade": {
+            "address": "0x83d96a7a",
+            "sha256": "1c0f8f33c5c22b2544185ad1e63cff5b60c8551abf36a3636cb4f1c664b60d5b"
+          },
+          "0xa6c": {
+            "address": "0x83e19267",
+            "sha256": "ee9ad728cf00d0c006eebee7e1e4133c199888dc4772d477877e090f590928e0"
+          },
+          "0xafa": {
+            "address": "0x83df13ba",
+            "sha256": "12f616e675fceccd8fcec87dd10cc051059cc81dde1287f278fe410eea64328c"
+          },
+          "0xb06": {
+            "address": "0x83d561ed",
+            "sha256": "4d563babfdf7e542c65ecfa352528b857040d06582c358643636e62046dd7c57"
+          },
+          "0xb21": {
+            "address": "0x83d1680b",
+            "sha256": "b4929ad7969c1e685ac1579c48a01c1fd30de642531880feb809bfe730e50c26"
+          }
+        }
+      }
+    },
+    {
+      "library": "HarfBuzz-7.3.0",
+      "source": "src/harfbuzz.cc",
+      "symbol": "_ZN2OT7ArrayOfINS_6OffsetINS_7IntTypeItLj2EEELb1EEES3_E9serializeEP22hb_serialize_context_tjb",
+      "va": "0x815d6060",
+      "size": 508,
+      "source_sha256": "3adccea80270767236356e8c7cdf6fe1c601801ea983904416cc0608e07abff1",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "D:/home/Project/Owl/App/Lib/NintendoWare/ui/Externals/harfbuzz/harfbuzz-7.3.0",
+      "extra_flags": [
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-fvisibility-inlines-hidden",
+        "-DHB_NO_MT",
+        "-UNDEBUG"
+      ],
+      "link": true,
+      "symbols": {
+        "memset": 2210800480,
+        "__assert_fail": 2210800512
+      },
+      "callsite_bindings": {
+        "0x88": "0x815d60e8",
+        "0x11c": "0x815d617c",
+        "0x1b8": "0x815d6218",
+        "0x1d8": "0x815d6238",
+        "0x1f8": "0x815d6258"
+      },
+      "string_bindings": {
+        ".rodata.str1.1": {
+          "0xade": {
+            "address": "0x83d96a7a",
+            "sha256": "1c0f8f33c5c22b2544185ad1e63cff5b60c8551abf36a3636cb4f1c664b60d5b"
+          },
+          "0xa6c": {
+            "address": "0x83e19267",
+            "sha256": "ee9ad728cf00d0c006eebee7e1e4133c199888dc4772d477877e090f590928e0"
+          },
+          "0xafa": {
+            "address": "0x83df13ba",
+            "sha256": "12f616e675fceccd8fcec87dd10cc051059cc81dde1287f278fe410eea64328c"
+          },
+          "0xb06": {
+            "address": "0x83d561ed",
+            "sha256": "4d563babfdf7e542c65ecfa352528b857040d06582c358643636e62046dd7c57"
+          },
+          "0xb21": {
+            "address": "0x83d1680b",
+            "sha256": "b4929ad7969c1e685ac1579c48a01c1fd30de642531880feb809bfe730e50c26"
+          }
+        }
+      }
+    },
+    {
+      "library": "HarfBuzz-7.3.0",
+      "source": "src/harfbuzz.cc",
+      "symbol": "_ZNK2OT12ChainRuleSetINS_6Layout10SmallTypesEE5applyEPNS_21hb_ot_apply_context_tERKNS_30ChainContextApplyLookupContextE",
+      "va": "0x815dcac0",
+      "size": 248,
+      "source_sha256": "3adccea80270767236356e8c7cdf6fe1c601801ea983904416cc0608e07abff1",
+      "compiler_override": "22.1.8-switch2",
+      "extra_flags": [
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-fvisibility-inlines-hidden",
+        "-DHB_NO_MT",
+        "-UNDEBUG"
+      ],
+      "link": true,
+      "callsite_bindings": {
+        "0xc0": "0x815dcb80"
+      },
+      "local_call_bindings": {
+        "0xc0": {
+          "section": ".text._ZN2OTL26chain_context_apply_lookupINS_7IntTypeItLj2EEEEEbPNS_21hb_ot_apply_context_tEjPKT_jS7_jS7_jPKNS_12LookupRecordERKNS_30ChainContextApplyLookupContextE",
+          "symbol": "_ZN2OTL26chain_context_apply_lookupINS_7IntTypeItLj2EEEEEbPNS_21hb_ot_apply_context_tEjPKT_jS7_jS7_jPKNS_12LookupRecordERKNS_30ChainContextApplyLookupContextE",
+          "target": "0x815dcbc0",
+          "target_size": 392,
+          "target_sha256": "d76330f2d69ab274353344b90afa4b888ad465fef8ce7137061929e9959349e1"
+        }
+      },
+      "data_bindings": {
+        ".rodata._hb_NullPool": {
+          "address": "0x83e87a08",
+          "sha256": "20aa497d9bd4c19e851e3df6e386700faada213db38acf7679f6365832830b3d"
+        }
+      }
+    },
+    {
+      "library": "HarfBuzz-7.3.0",
+      "source": "src/harfbuzz.cc",
+      "symbol": "_ZNK3AAT12KerxSubTable8dispatchINS_22hb_aat_apply_context_tEJEEENT_8return_tEPS3_DpOT0_",
+      "va": "0x815f3550",
+      "size": 592,
+      "source_sha256": "3adccea80270767236356e8c7cdf6fe1c601801ea983904416cc0608e07abff1",
+      "compiler_override": "22.1.8-switch2",
+      "extra_flags": [
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-fno-strict-aliasing",
+        "-fvisibility-inlines-hidden",
+        "-DHB_NO_MT",
+        "-UNDEBUG"
+      ],
+      "link": true,
+      "symbols": {
+        "_ZNK2OT17hb_kern_machine_tIN3AAT19KerxSubTableFormat6INS1_18KerxSubTableHeaderEE13accelerator_tEE4kernEP9hb_font_tP11hb_buffer_tjb": 2170508928,
+        "_ZNK2OT17hb_kern_machine_tIN3AAT19KerxSubTableFormat2INS1_18KerxSubTableHeaderEE13accelerator_tEE4kernEP9hb_font_tP11hb_buffer_tjb": 2170504288,
+        "_ZN3AAT16StateTableDriverINS_13ExtendedTypesENS_19KerxSubTableFormat4INS_18KerxSubTableHeaderEE9EntryDataEE5driveINS4_16driver_context_tEEEvPT_PNS_22hb_aat_apply_context_tE": 2170505984,
+        "_ZNK2OT17hb_kern_machine_tIN3AAT19KerxSubTableFormat0INS1_18KerxSubTableHeaderEE13accelerator_tEE4kernEP9hb_font_tP11hb_buffer_tjb": 2170501024,
+        "_ZN3AAT16StateTableDriverINS_13ExtendedTypesENS_12Format1EntryILb1EE9EntryDataEE5driveINS_19KerxSubTableFormat1INS_18KerxSubTableHeaderEE16driver_context_tEEEvPT_PNS_22hb_aat_apply_context_tE": 2170502656,
+        "_ZNK9hb_face_t15load_num_glyphsEv": 2170149648
+      },
+      "callsite_bindings": {
+        "0x80": "0x815f35d0",
+        "0xfc": "0x815f364c",
+        "0x160": "0x815f36b0",
+        "0x1a8": "0x815f36f8",
+        "0x21c": "0x815f376c",
+        "0x238": "0x815f3788",
+        "0x244": "0x815f3794"
+      }
+    },
+    {
+      "library": "HarfBuzz-7.3.0",
+      "source": "src/harfbuzz.cc",
+      "symbol": "_ZNK17hb_data_wrapper_tI9hb_face_tLj36EE11call_createI9hb_blob_t22hb_table_lazy_loader_tIN2OT4CPALELj36ELb1EEEEPT_v",
+      "va": "0x81601280",
+      "size": 140,
+      "source_sha256": "3adccea80270767236356e8c7cdf6fe1c601801ea983904416cc0608e07abff1",
+      "compiler_override": "22.1.8-switch2",
+      "extra_flags": [
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-fno-strict-aliasing",
+        "-fvisibility-inlines-hidden",
+        "-DHB_NO_MT",
+        "-UNDEBUG"
+      ],
+      "link": true,
+      "symbols": {
+        "_ZN21hb_sanitize_context_t13sanitize_blobIN2OT4CPALEEEP9hb_blob_tS4_": 2170557440
+      },
+      "callsite_bindings": {
+        "0x60": "0x816012e0",
+        "0x7c": "0x816012fc"
+      },
+      "data_bindings": {
+        ".rodata._hb_NullPool": {
+          "address": "0x83e87a08",
+          "sha256": "20aa497d9bd4c19e851e3df6e386700faada213db38acf7679f6365832830b3d"
+        }
+      }
+    },
+    {
+      "library": "HarfBuzz-7.3.0",
+      "source": "src/harfbuzz.cc",
+      "symbol": "_ZNK17hb_data_wrapper_tI9hb_face_tLj35EE11call_createI9hb_blob_t22hb_table_lazy_loader_tIN2OT4COLRELj35ELb1EEEEPT_v",
+      "va": "0x81601a10",
+      "size": 140,
+      "source_sha256": "3adccea80270767236356e8c7cdf6fe1c601801ea983904416cc0608e07abff1",
+      "compiler_override": "22.1.8-switch2",
+      "extra_flags": [
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-fno-strict-aliasing",
+        "-fvisibility-inlines-hidden",
+        "-DHB_NO_MT",
+        "-UNDEBUG"
+      ],
+      "link": true,
+      "symbols": {
+        "_ZN21hb_sanitize_context_t13sanitize_blobIN2OT4COLREEEP9hb_blob_tS4_": 2170559360
+      },
+      "callsite_bindings": {
+        "0x60": "0x81601a70",
+        "0x7c": "0x81601a8c"
+      },
+      "data_bindings": {
+        ".rodata._hb_NullPool": {
+          "address": "0x83e87a08",
+          "sha256": "20aa497d9bd4c19e851e3df6e386700faada213db38acf7679f6365832830b3d"
+        }
+      }
+    }
+  ]
+}

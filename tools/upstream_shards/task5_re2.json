@@ -1,0 +1,617 @@
+{
+  "format": "upstream-shard-v1",
+  "lane": "task5-zero-quota",
+  "library": "RE2",
+  "archives": {},
+  "external_include_trees": {},
+  "freestanding_headers_sha256": {},
+  "matches": [
+    {
+      "library": "RE2",
+      "source": "re2/parse.cc",
+      "symbol": "_ZN3re26Regexp10ParseStateC2ENS0_10ParseFlagsERKNS_11StringPieceEPNS_12RegexpStatusE",
+      "va": "0x823d1f30",
+      "size": 40,
+      "source_sha256": "c0090c3db56fa41501ea0993399f29d4e898a7d7d29aef2b70f7c8dc1871372f",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/grpc++grpc_local_deps+com_github_google_re2",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ]
+    },
+    {
+      "library": "RE2",
+      "source": "re2/parse.cc",
+      "symbol": "_ZN3re216CharClassBuilder13AddRangeFlagsEiiNS_6Regexp10ParseFlagsE",
+      "va": "0x823d4d60",
+      "size": 152,
+      "source_sha256": "c0090c3db56fa41501ea0993399f29d4e898a7d7d29aef2b70f7c8dc1871372f",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/grpc++grpc_local_deps+com_github_google_re2",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ],
+      "link": true,
+      "symbols": {
+        "_ZN3re216CharClassBuilder8AddRangeEii": 2185080064
+      },
+      "callsite_bindings": {
+        "0x48": "0x823d4da8",
+        "0x54": "0x823d4db4",
+        "0x5c": "0x823d4dbc",
+        "0x88": "0x823d4de8",
+        "0x90": "0x823d4df0"
+      },
+      "local_call_bindings": {
+        "0x5c": {
+          "section": ".text._ZN3re2L14AddFoldedRangeEPNS_16CharClassBuilderEiii",
+          "symbol": "_ZN3re2L14AddFoldedRangeEPNS_16CharClassBuilderEiii",
+          "target": "0x823d5060",
+          "target_size": 584,
+          "target_sha256": "855a53790adb8fcf061ab51c7d6d0f0d1830b6b4e314bd4c041aa5b7d29e249e"
+        },
+        "0x90": {
+          "section": ".text._ZN3re2L14AddFoldedRangeEPNS_16CharClassBuilderEiii",
+          "symbol": "_ZN3re2L14AddFoldedRangeEPNS_16CharClassBuilderEiii",
+          "target": "0x823d5060",
+          "target_size": 584,
+          "target_sha256": "855a53790adb8fcf061ab51c7d6d0f0d1830b6b4e314bd4c041aa5b7d29e249e",
+          "rel_type": "R_AARCH64_JUMP26"
+        }
+      }
+    },
+    {
+      "library": "RE2",
+      "source": "re2/parse.cc",
+      "symbol": "_ZN3re2L17StringPieceToRuneEPiPNS_11StringPieceEPNS_12RegexpStatusE",
+      "va": "0x823d5600",
+      "size": 160,
+      "source_sha256": "c0090c3db56fa41501ea0993399f29d4e898a7d7d29aef2b70f7c8dc1871372f",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/grpc++grpc_local_deps+com_github_google_re2",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ],
+      "link": true,
+      "symbols": {
+        "_ZN3re28fullruneEPKci": 2185084944,
+        "_ZN3re210chartoruneEPiPKc": 2185084512
+      },
+      "callsite_bindings": {
+        "0x28": "0x823d5628",
+        "0x38": "0x823d5638"
+      }
+    },
+    {
+      "library": "RE2",
+      "source": "re2/parse.cc",
+      "symbol": "_ZN3re2L11IsValidUTF8ERKNS_11StringPieceEPNS_12RegexpStatusE",
+      "va": "0x823d56a0",
+      "size": 168,
+      "source_sha256": "c0090c3db56fa41501ea0993399f29d4e898a7d7d29aef2b70f7c8dc1871372f",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/grpc++grpc_local_deps+com_github_google_re2",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ],
+      "link": true,
+      "symbols": {
+        "_ZN3re28fullruneEPKci": 2185084944,
+        "_ZN3re210chartoruneEPiPKc": 2185084512
+      },
+      "callsite_bindings": {
+        "0x50": "0x823d56f0",
+        "0x60": "0x823d5700"
+      }
+    },
+    {
+      "library": "RE2",
+      "source": "re2/parse.cc",
+      "symbol": "_ZN3re2L11ParseEscapeEPNS_11StringPieceEPiPNS_12RegexpStatusEi",
+      "va": "0x823d5a30",
+      "size": 952,
+      "source_sha256": "c0090c3db56fa41501ea0993399f29d4e898a7d7d29aef2b70f7c8dc1871372f",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/grpc++grpc_local_deps+com_github_google_re2",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ],
+      "link": true,
+      "symbols": {
+        "_ZN3re28fullruneEPKci": 2185084944,
+        "_ZN3re210chartoruneEPiPKc": 2185084512,
+        "isalpha": 2210814656
+      },
+      "callsite_bindings": {
+        "0x94": "0x823d5ac4",
+        "0xa4": "0x823d5ad4",
+        "0x1a0": "0x823d5bd0",
+        "0x1c0": "0x823d5bf0",
+        "0x1ec": "0x823d5c1c",
+        "0x210": "0x823d5c40",
+        "0x2ac": "0x823d5cdc",
+        "0x310": "0x823d5d40",
+        "0x360": "0x823d5d90",
+        "0x36c": "0x823d5d9c"
+      },
+      "local_call_bindings": {
+        "0x1a0": {
+          "section": ".text._ZN3re2L17StringPieceToRuneEPiPNS_11StringPieceEPNS_12RegexpStatusE",
+          "symbol": "_ZN3re2L17StringPieceToRuneEPiPNS_11StringPieceEPNS_12RegexpStatusE",
+          "target": "0x823d5600",
+          "target_size": 160,
+          "target_sha256": "8abdc8819e80d2f8b12ace1ae7ddea1af58024024ab1bed8fcfd2b83ef976b8c"
+        },
+        "0x1c0": {
+          "section": ".text._ZN3re2L17StringPieceToRuneEPiPNS_11StringPieceEPNS_12RegexpStatusE",
+          "symbol": "_ZN3re2L17StringPieceToRuneEPiPNS_11StringPieceEPNS_12RegexpStatusE",
+          "target": "0x823d5600",
+          "target_size": 160,
+          "target_sha256": "8abdc8819e80d2f8b12ace1ae7ddea1af58024024ab1bed8fcfd2b83ef976b8c"
+        },
+        "0x1ec": {
+          "section": ".text._ZN3re2L5UnHexEi",
+          "symbol": "_ZN3re2L5UnHexEi",
+          "target": "0x823d7a00",
+          "target_size": 336,
+          "target_sha256": "60c20ffa25c64847bd013a5810f81ba32c75cc3a3bdc23238126eae953fe352c"
+        },
+        "0x210": {
+          "section": ".text._ZN3re2L17StringPieceToRuneEPiPNS_11StringPieceEPNS_12RegexpStatusE",
+          "symbol": "_ZN3re2L17StringPieceToRuneEPiPNS_11StringPieceEPNS_12RegexpStatusE",
+          "target": "0x823d5600",
+          "target_size": 160,
+          "target_sha256": "8abdc8819e80d2f8b12ace1ae7ddea1af58024024ab1bed8fcfd2b83ef976b8c"
+        },
+        "0x310": {
+          "section": ".text._ZN3re2L17StringPieceToRuneEPiPNS_11StringPieceEPNS_12RegexpStatusE",
+          "symbol": "_ZN3re2L17StringPieceToRuneEPiPNS_11StringPieceEPNS_12RegexpStatusE",
+          "target": "0x823d5600",
+          "target_size": 160,
+          "target_sha256": "8abdc8819e80d2f8b12ace1ae7ddea1af58024024ab1bed8fcfd2b83ef976b8c"
+        },
+        "0x360": {
+          "section": ".text._ZN3re2L5UnHexEi",
+          "symbol": "_ZN3re2L5UnHexEi",
+          "target": "0x823d7a00",
+          "target_size": 336,
+          "target_sha256": "60c20ffa25c64847bd013a5810f81ba32c75cc3a3bdc23238126eae953fe352c"
+        },
+        "0x36c": {
+          "section": ".text._ZN3re2L5UnHexEi",
+          "symbol": "_ZN3re2L5UnHexEi",
+          "target": "0x823d7a00",
+          "target_size": 336,
+          "target_sha256": "60c20ffa25c64847bd013a5810f81ba32c75cc3a3bdc23238126eae953fe352c"
+        }
+      }
+    },
+    {
+      "library": "RE2",
+      "source": "re2/parse.cc",
+      "symbol": "_ZN3re26Regexp10ParseState12ParseCCRangeEPNS_11StringPieceEPNS_9RuneRangeERKS2_PNS_12RegexpStatusE",
+      "va": "0x823d5df0",
+      "size": 548,
+      "source_sha256": "c0090c3db56fa41501ea0993399f29d4e898a7d7d29aef2b70f7c8dc1871372f",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/grpc++grpc_local_deps+com_github_google_re2",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ],
+      "link": true,
+      "symbols": {
+        "_ZN3re28fullruneEPKci": 2185084944,
+        "_ZN3re210chartoruneEPiPKc": 2185084512
+      },
+      "callsite_bindings": {
+        "0x48": "0x823d5e38",
+        "0xcc": "0x823d5ebc",
+        "0xdc": "0x823d5ecc",
+        "0x16c": "0x823d5f5c",
+        "0x1b8": "0x823d5fa8",
+        "0x1c8": "0x823d5fb8"
+      },
+      "local_call_bindings": {
+        "0x48": {
+          "section": ".text._ZN3re2L11ParseEscapeEPNS_11StringPieceEPiPNS_12RegexpStatusEi",
+          "symbol": "_ZN3re2L11ParseEscapeEPNS_11StringPieceEPiPNS_12RegexpStatusEi",
+          "target": "0x823d5a30",
+          "target_size": 952,
+          "target_sha256": "85b0fce14479d7cf14c6992765cc0d0ff126b1a9827e4f3231904ee19b31e850"
+        },
+        "0x16c": {
+          "section": ".text._ZN3re2L11ParseEscapeEPNS_11StringPieceEPiPNS_12RegexpStatusEi",
+          "symbol": "_ZN3re2L11ParseEscapeEPNS_11StringPieceEPiPNS_12RegexpStatusEi",
+          "target": "0x823d5a30",
+          "target_size": 952,
+          "target_sha256": "85b0fce14479d7cf14c6992765cc0d0ff126b1a9827e4f3231904ee19b31e850"
+        }
+      }
+    },
+    {
+      "library": "RE2",
+      "source": "re2/parse.cc",
+      "symbol": "_ZNSt3__15dequeIN3re29WalkStateIiEENS_9allocatorIS3_EEED2B8un170005Ev",
+      "va": "0x823d7700",
+      "size": 220,
+      "source_sha256": "c0090c3db56fa41501ea0993399f29d4e898a7d7d29aef2b70f7c8dc1871372f",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/grpc++grpc_local_deps+com_github_google_re2",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ],
+      "link": true,
+      "symbols": {
+        "_ZdlPvm": 2149703328
+      },
+      "callsite_bindings": {
+        "0x30": "0x823d7730",
+        "0x88": "0x823d7788",
+        "0xcc": "0x823d77cc"
+      }
+    },
+    {
+      "library": "RE2",
+      "source": "re2/regexp.cc",
+      "symbol": "_ZN3re26Regexp4SwapEPS0_",
+      "va": "0x823d9c50",
+      "size": 44,
+      "source_sha256": "e0da583a752c70e3754d7cecf4f7f46212dd99984062d11b591b3ab04888dd16",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/grpc++grpc_local_deps+com_github_google_re2",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ]
+    },
+    {
+      "library": "RE2",
+      "source": "re2/regexp.cc",
+      "symbol": "_ZN3re26Regexp22RequiredPrefixForAccelEPNSt3__112basic_stringIcNS1_11char_traitsIcEENS1_9allocatorIcEEEEPb",
+      "va": "0x823dac00",
+      "size": 224,
+      "source_sha256": "e0da583a752c70e3754d7cecf4f7f46212dd99984062d11b591b3ab04888dd16",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/grpc++grpc_local_deps+com_github_google_re2",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ],
+      "link": true,
+      "symbols": {
+        "_ZN3re219ConvertRunesToBytesEbPiiPNSt3__112basic_stringIcNS1_11char_traitsIcEENS1_9allocatorIcEEEE": 2185078368
+      },
+      "callsite_bindings": {
+        "0xbc": "0x823dacbc"
+      }
+    },
+    {
+      "library": "RE2",
+      "source": "util/rune.cc",
+      "symbol": "_ZN3re210chartoruneEPiPKc",
+      "va": "0x823dbe60",
+      "size": 240,
+      "source_sha256": "62e36adc7f0d0687e3cd0f7bbeb629b1abfc0ac32aa3f938a99e46d7d7db4b66",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/grpc++grpc_local_deps+com_github_google_re2",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ]
+    },
+    {
+      "library": "RE2",
+      "source": "util/rune.cc",
+      "symbol": "_ZN3re28fullruneEPKci",
+      "va": "0x823dc010",
+      "size": 76,
+      "source_sha256": "62e36adc7f0d0687e3cd0f7bbeb629b1abfc0ac32aa3f938a99e46d7d7db4b66",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/grpc++grpc_local_deps+com_github_google_re2",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ]
+    },
+    {
+      "library": "RE2",
+      "source": "re2/simplify.cc",
+      "symbol": "_ZN3re214CoalesceWalker11CanCoalesceEPNS_6RegexpES2_",
+      "va": "0x823dcd80",
+      "size": 336,
+      "source_sha256": "923b104ed7a637129422906b11ee875333e58a5b8ccfc152c0d8fbf602a0b7a3",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/grpc++grpc_local_deps+com_github_google_re2",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ],
+      "link": true,
+      "symbols": {
+        "_ZN3re26Regexp5EqualEPS0_S1_": 2185075840
+      },
+      "callsite_bindings": {
+        "0x88": "0x823dce08",
+        "0xc8": "0x823dce48"
+      }
+    },
+    {
+      "library": "RE2",
+      "source": "re2/simplify.cc",
+      "symbol": "_ZN3re214SimplifyWalker8PreVisitEPNS_6RegexpES2_Pb",
+      "va": "0x823dd460",
+      "size": 32,
+      "source_sha256": "923b104ed7a637129422906b11ee875333e58a5b8ccfc152c0d8fbf602a0b7a3",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/grpc++grpc_local_deps+com_github_google_re2",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ],
+      "link": true,
+      "symbols": {
+        "_ZN3re26Regexp6IncrefEv": 2185071360
+      },
+      "callsite_bindings": {
+        "0x14": "0x823dd474"
+      }
+    },
+    {
+      "library": "RE2",
+      "source": "re2/compile.cc",
+      "symbol": "_ZNSt3__15dequeIN3re29WalkStateINS1_4FragEEENS_9allocatorIS4_EEED2B8un170005Ev",
+      "va": "0x823de1a0",
+      "size": 220,
+      "source_sha256": "ef23c0a0598d6af899f99ce4c44defcc608f0f377c82507d87c5568540696294",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/grpc++grpc_local_deps+com_github_google_re2",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ],
+      "link": true,
+      "symbols": {
+        "_ZdlPvm": 2149703328
+      },
+      "callsite_bindings": {
+        "0x30": "0x823de1d0",
+        "0x88": "0x823de228",
+        "0xcc": "0x823de26c"
+      }
+    },
+    {
+      "library": "RE2",
+      "source": "re2/tostring.cc",
+      "symbol": "_ZN3re2L13AppendLiteralEPNSt3__112basic_stringIcNS0_11char_traitsIcEENS0_9allocatorIcEEEEib",
+      "va": "0x823df8f0",
+      "size": 220,
+      "source_sha256": "1f13cfc531fa43502885e223a9c7197486f04fa856c3a3db280012f3ea95ecde",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/grpc++grpc_local_deps+com_github_google_re2",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ],
+      "link": true,
+      "symbols": {
+        "memchr": 2210800592,
+        "_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEmc": 2182541888
+      },
+      "callsite_bindings": {
+        "0x34": "0x823df924",
+        "0x48": "0x823df938",
+        "0x64": "0x823df954",
+        "0x84": "0x823df974",
+        "0x94": "0x823df984",
+        "0xa4": "0x823df994",
+        "0xc0": "0x823df9b0",
+        "0xd8": "0x823df9c8"
+      },
+      "local_call_bindings": {
+        "0xd8": {
+          "section": ".text._ZN3re2L12AppendCCCharEPNSt3__112basic_stringIcNS0_11char_traitsIcEENS0_9allocatorIcEEEEi",
+          "symbol": "_ZN3re2L12AppendCCCharEPNSt3__112basic_stringIcNS0_11char_traitsIcEENS0_9allocatorIcEEEEi",
+          "target": "0x823dfa20",
+          "target_size": 428,
+          "target_sha256": "ebb5dc1d1b9a926b3d9f1d7e7e5dad50590d22052fe476b59215dee0c170fb7c",
+          "rel_type": "R_AARCH64_JUMP26"
+        }
+      },
+      "string_bindings": {
+        ".rodata.str1.1": {
+          "0x1d9": {
+            "address": "0x83e2cd36",
+            "sha256": "95ae32256430d4312412b37f753881600f10336c9e0b8be61bf554a3c8d4e7ba"
+          }
+        }
+      }
+    },
+    {
+      "library": "RE2",
+      "source": "re2/stringpiece.cc",
+      "symbol": "_ZNK3re211StringPiece4findEcm",
+      "va": "0x823dfda0",
+      "size": 88,
+      "source_sha256": "30b2495a8fb3b22ee940fd9503215b41e840fe9a5c2ed7d78c1cf837301820f9",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/grpc++grpc_local_deps+com_github_google_re2",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ],
+      "link": true,
+      "symbols": {
+        "memchr": 2210800592
+      },
+      "callsite_bindings": {
+        "0x2c": "0x823dfdcc"
+      }
+    },
+    {
+      "library": "RE2",
+      "source": "re2/compile.cc",
+      "symbol": "_ZN3re28CompilerD0Ev",
+      "va": "0x823e0100",
+      "size": 36,
+      "source_sha256": "ef23c0a0598d6af899f99ce4c44defcc608f0f377c82507d87c5568540696294",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/grpc++grpc_local_deps+com_github_google_re2",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ],
+      "link": true,
+      "symbols": {
+        "_ZN3re28CompilerD2Ev": 2185101344,
+        "_ZdlPvm": 2149703328
+      },
+      "callsite_bindings": {
+        "0xc": "0x823e010c",
+        "0x20": "0x823e0120"
+      }
+    },
+    {
+      "library": "RE2",
+      "source": "re2/compile.cc",
+      "symbol": "_ZNSt3__15dequeIN3re29WalkStateINS1_4FragEEENS_9allocatorIS4_EEED2B8un170005Ev",
+      "va": "0x823e4000",
+      "size": 220,
+      "source_sha256": "ef23c0a0598d6af899f99ce4c44defcc608f0f377c82507d87c5568540696294",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/grpc++grpc_local_deps+com_github_google_re2",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ],
+      "link": true,
+      "symbols": {
+        "_ZdlPvm": 2149703328
+      },
+      "callsite_bindings": {
+        "0x30": "0x823e4030",
+        "0x88": "0x823e4088",
+        "0xcc": "0x823e40cc"
+      }
+    },
+    {
+      "library": "RE2",
+      "source": "re2/prog.cc",
+      "symbol": "_ZN3re24Prog4Inst13InitByteRangeEiiij",
+      "va": "0x823e5300",
+      "size": 40,
+      "source_sha256": "fe30626e205b0a2e53b8d3aa88bf0794f4d48e8fc0d6b2a37d833a5ffa86a34d",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/grpc++grpc_local_deps+com_github_google_re2",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ]
+    },
+    {
+      "library": "RE2",
+      "source": "re2/prog.cc",
+      "symbol": "_ZN3re24Prog12ComputeHintsEPNSt3__16vectorINS0_4InstENS1_9allocatorIS3_EEEEii",
+      "va": "0x823e81a0",
+      "size": 400,
+      "source_sha256": "fe30626e205b0a2e53b8d3aa88bf0794f4d48e8fc0d6b2a37d833a5ffa86a34d",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/grpc++grpc_local_deps+com_github_google_re2",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ],
+      "link": true,
+      "callsite_bindings": {
+        "0xec": "0x823e828c",
+        "0x138": "0x823e82d8"
+      },
+      "local_call_bindings": {
+        "0xec": {
+          "section": ".text._ZZN3re24Prog12ComputeHintsEPNSt3__16vectorINS0_4InstENS1_9allocatorIS3_EEEEiiENK3$_0clEii",
+          "symbol": "_ZZN3re24Prog12ComputeHintsEPNSt3__16vectorINS0_4InstENS1_9allocatorIS3_EEEEiiENK3$_0clEii",
+          "target": "0x823e83e0",
+          "target_size": 656,
+          "target_sha256": "ef8bb58b9c234f76bc375d771829ab2ac8bf886034355b7201fb416fce4414a1"
+        },
+        "0x138": {
+          "section": ".text._ZZN3re24Prog12ComputeHintsEPNSt3__16vectorINS0_4InstENS1_9allocatorIS3_EEEEiiENK3$_0clEii",
+          "symbol": "_ZZN3re24Prog12ComputeHintsEPNSt3__16vectorINS0_4InstENS1_9allocatorIS3_EEEEiiENK3$_0clEii",
+          "target": "0x823e83e0",
+          "target_size": 656,
+          "target_sha256": "ef8bb58b9c234f76bc375d771829ab2ac8bf886034355b7201fb416fce4414a1"
+        }
+      }
+    },
+    {
+      "library": "RE2",
+      "source": "re2/prog.cc",
+      "symbol": "_ZN3re24Prog24PrefixAccel_FrontAndBackEPKvm",
+      "va": "0x823e8680",
+      "size": 148,
+      "source_sha256": "fe30626e205b0a2e53b8d3aa88bf0794f4d48e8fc0d6b2a37d833a5ffa86a34d",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/grpc++grpc_local_deps+com_github_google_re2",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ],
+      "link": true,
+      "symbols": {
+        "memchr": 2210800592
+      },
+      "callsite_bindings": {
+        "0x50": "0x823e86d0",
+        "0x7c": "0x823e86fc"
+      }
+    }
+  ]
+}

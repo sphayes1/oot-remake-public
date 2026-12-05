@@ -1,0 +1,143 @@
+#pragma once
+
+#include "pp/ppParamVisitor.h"
+
+namespace game::enemy {
+
+class SkulltulaParam {
+public:
+    pp::VisitResult vfn_18(pp::ParamVisitor& visitor);
+
+private:
+    pp::VisitResult visitBase(pp::ParamVisitor& visitor);
+
+    unsigned char mReserved00[0x38];
+    float mAddFrictionForce;
+    float mAttack1stSpeed;
+    float mAttack1stTime;
+    float mAttack2ndSpeed;
+    float mAttack2ndTime;
+    float mAttackRange;
+    float mAttackRangeWithJumpAttack;
+    float mAttackRotApprachRate;
+    float mBattleWaitAppRate;
+    float mBattleWaitTurnInitSpeed;
+    float mBattleWaitTurnMinAng;
+    float mBattleWaitTurnSpeed;
+    float mBodyWaitTime;
+    float mConstraintEndLength;
+    float mConstraintEndSpeed;
+    float mDamageUpSpeed;
+    float mDieKnockBackJumpHight;
+    float mDieKnockBackReduceRate;
+    float mDieKnockBackSpeed;
+    float mDownSpeed;
+    float mFaceWaitTime;
+    float mGuardAngle;
+    float mGuardBusyDistance;
+    float mGuardBusySpeed;
+    float mGuardCounter1stSpeed;
+    float mGuardCounter1stTime;
+    float mGuardCounter2ndSpeed;
+    float mGuardCounter2ndTime;
+    float mGuardCounterRotApprachRate;
+    float mGuardReactionInitForce;
+    float mJumpAttackDelay;
+    float mLongRangeAttackHoldTime;
+    float mLongRangeAttackRange;
+    float mLongRangeAttakSpeed;
+    float mNearBodyWaitTime;
+    float mNearFaceWaitTime;
+    float mNPCSkullFallRotateAngularSpeed;
+    float mNPCSkullFallRotateBaseLerpRate;
+    float mReleat1stSpeed;
+    float mReleat1stTime;
+    float mReleat2ndSpeed;
+    float mReleat2ndTime;
+    float mReleatRotApprachRate;
+    float mSpinAttackEmitInterval;
+    float mStunFallApproachRate;
+    float mStunFallSpeed;
+    float mTurnRotLerpRate;
+    float mTurnRotSpeed;
+    float mTurnThresholdAngle;
+    pp::Angle mUpRotateSpeed;
+    float mUpSpeed;
+    float mWaitNearLength;
+    float mWaitOffsetY;
+    float mWaitRotLerpRate;
+    pp::Angle mWaitRotSpeed;
+    float mWaitTurnLength;
+    bool mAttackIsFrontEnd;
+    bool mGuardCounterIsFrontEnd;
+    bool mIsNearAttackDisable;
+    bool mIsPerceptionAutoScaleDisable;
+    bool mIsTokenComplete;
+    bool mNPCSkullIsFallRotateEnable;
+    bool mReleatIsFrontEnd;
+    unsigned char mAttackRangeOverride;
+    unsigned char mLongRangeAttackRangeOverride;
+    unsigned char mLongRangeAttakSpeedOverride;
+    unsigned char mLongRangeAttackHoldTimeOverride;
+    unsigned char mAttackRangeWithJumpAttackOverride;
+    unsigned char mJumpAttackDelayOverride;
+    unsigned char mDownSpeedOverride;
+    unsigned char mDamageUpSpeedOverride;
+    unsigned char mFaceWaitTimeOverride;
+    unsigned char mBodyWaitTimeOverride;
+    unsigned char mWaitNearLengthOverride;
+    unsigned char mNearFaceWaitTimeOverride;
+    unsigned char mNearBodyWaitTimeOverride;
+    unsigned char mUpSpeedOverride;
+    unsigned char mWaitOffsetYOverride;
+    unsigned char mUpRotateSpeedOverride;
+    unsigned char mGuardReactionInitForceOverride;
+    unsigned char mStunFallSpeedOverride;
+    unsigned char mStunFallApproachRateOverride;
+    unsigned char mGuardBusyDistanceOverride;
+    unsigned char mGuardBusySpeedOverride;
+    unsigned char mAddFrictionForceOverride;
+    unsigned char mWaitRotSpeedOverride;
+    unsigned char mWaitRotLerpRateOverride;
+    unsigned char mTurnThresholdAngleOverride;
+    unsigned char mTurnRotSpeedOverride;
+    unsigned char mTurnRotLerpRateOverride;
+    unsigned char mConstraintEndLengthOverride;
+    unsigned char mConstraintEndSpeedOverride;
+    unsigned char mIsNearAttackDisableOverride;
+    unsigned char mIsPerceptionAutoScaleDisableOverride;
+    unsigned char mWaitTurnLengthOverride;
+    unsigned char mIsTokenCompleteOverride;
+    unsigned char mSpinAttackEmitIntervalOverride;
+    unsigned char mDieKnockBackJumpHightOverride;
+    unsigned char mDieKnockBackSpeedOverride;
+    unsigned char mDieKnockBackReduceRateOverride;
+    unsigned char mGuardCounter1stSpeedOverride;
+    unsigned char mGuardCounter1stTimeOverride;
+    unsigned char mGuardCounter2ndSpeedOverride;
+    unsigned char mGuardCounter2ndTimeOverride;
+    unsigned char mGuardCounterRotApprachRateOverride;
+    unsigned char mGuardCounterIsFrontEndOverride;
+    unsigned char mAttack1stSpeedOverride;
+    unsigned char mAttack1stTimeOverride;
+    unsigned char mAttack2ndSpeedOverride;
+    unsigned char mAttack2ndTimeOverride;
+    unsigned char mAttackRotApprachRateOverride;
+    unsigned char mAttackIsFrontEndOverride;
+    unsigned char mReleat1stSpeedOverride;
+    unsigned char mReleat1stTimeOverride;
+    unsigned char mReleat2ndSpeedOverride;
+    unsigned char mReleat2ndTimeOverride;
+    unsigned char mReleatRotApprachRateOverride;
+    unsigned char mReleatIsFrontEndOverride;
+    unsigned char mBattleWaitTurnMinAngOverride;
+    unsigned char mBattleWaitTurnSpeedOverride;
+    unsigned char mBattleWaitTurnInitSpeedOverride;
+    unsigned char mBattleWaitAppRateOverride;
+    unsigned char mNPCSkullIsFallRotateEnableOverride;
+    unsigned char mNPCSkullFallRotateAngularSpeedOverride;
+    unsigned char mNPCSkullFallRotateBaseLerpRateOverride;
+    unsigned char mGuardAngleOverride;
+};
+
+}  // namespace game::enemy

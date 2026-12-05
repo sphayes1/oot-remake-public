@@ -1,0 +1,18 @@
+tools/decomp_check.py -text
+tools/decomp_check_batch.py -text
+tools/partition_main.py -text
+tools/nso.py -text
+native/target/gameplay_death_event_packet_826ceb50.c -text
+src/gameplay/death_subobject_string.cpp -text
+src/actor/default_property_registration_signed_shift.c -text
+src/resource/resource_text_prefix_exact.c -text
+tests/original_match_flags_826678d0.c -text
+research/contributor-veneer-index.json -text
+research/phase0-llvm-joint-constructor-string-20261130.ld -text
+research/phase0-llvm-joint-inspect-spans-20261130.json -text
+tools/test_decomp_check_local_calls.py -text
+research/contributor-four-cases-active-local-calls.json -text
+research/contributor-freetype-hash-calibration.json -text
+research/contributor-zlib-stored-calibration.json -text
+tools/contributor-abs64-examples.json text eol=lf
+tools/contributor-sdk-version-leaf.json text eol=lf

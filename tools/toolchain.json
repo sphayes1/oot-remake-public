@@ -1,0 +1,968 @@
+{
+  "scope": "Public upstream calibration lock only; source-family attribution and whole-project compiler are unproven. Supplied zlib archive is 1.2.13, not the requested 1.3.1.",
+  "compiler": "../oot-remake-foundation/build/phase0-llvm-releases/22.1.8/bin/clang.exe",
+  "compiler_version": "clang version 22.1.8",
+  "compiler_sha256": "986af49c2d1eefeac324f724ff54597753d1053927fa5d58a37a457f578e1cf8",
+  "base_flags": [
+    "--target=aarch64-none-elf",
+    "-ffunction-sections",
+    "-fdata-sections",
+    "-ffreestanding",
+    "-fno-stack-protector",
+    "-O3",
+    "-mcpu=cortex-a78c",
+    "-mtune=cortex-x1",
+    "-mbranch-protection=pac-ret+b-key"
+  ],
+  "sweep_summary": {
+    "winner": {
+      "compiler": "21.1.8",
+      "profile": 5,
+      "flags": [
+        "-O3",
+        "-mcpu=cortex-a78c",
+        "-mtune=cortex-x1",
+        "-mbranch-protection=pac-ret+b-key"
+      ],
+      "exact_count": 11,
+      "total_functions": 15,
+      "exact_bytes": 1052,
+      "total_diff_words": 148,
+      "attempted_functions": 17,
+      "errors": 2,
+      "per_library": {
+        "FreeType": {
+          "exact_count": 10,
+          "total_functions": 12,
+          "exact_bytes": 908,
+          "total_diff_words": 9
+        },
+        "OpenSSL 1.1.1w": {
+          "exact_count": 0,
+          "total_functions": 2,
+          "exact_bytes": 0,
+          "total_diff_words": 139
+        },
+        "zlib 1.2.13": {
+          "exact_count": 1,
+          "total_functions": 1,
+          "exact_bytes": 144,
+          "total_diff_words": 0
+        }
+      }
+    },
+    "scoreboard": [
+      {
+        "compiler": "20.1.8",
+        "profile": 1,
+        "flags": [
+          "-O2",
+          "-mcpu=cortex-a78"
+        ],
+        "exact_count": 5,
+        "total_functions": 15,
+        "exact_bytes": 312,
+        "total_diff_words": 332,
+        "attempted_functions": 17,
+        "errors": 2,
+        "per_library": {
+          "FreeType": {
+            "exact_count": 5,
+            "total_functions": 12,
+            "exact_bytes": 312,
+            "total_diff_words": 132
+          },
+          "OpenSSL 1.1.1w": {
+            "exact_count": 0,
+            "total_functions": 2,
+            "exact_bytes": 0,
+            "total_diff_words": 191
+          },
+          "zlib 1.2.13": {
+            "exact_count": 0,
+            "total_functions": 1,
+            "exact_bytes": 0,
+            "total_diff_words": 9
+          }
+        }
+      },
+      {
+        "compiler": "20.1.8",
+        "profile": 2,
+        "flags": [
+          "-O2",
+          "-mcpu=cortex-a78c",
+          "-mbranch-protection=pac-ret+b-key"
+        ],
+        "exact_count": 5,
+        "total_functions": 15,
+        "exact_bytes": 312,
+        "total_diff_words": 317,
+        "attempted_functions": 17,
+        "errors": 2,
+        "per_library": {
+          "FreeType": {
+            "exact_count": 5,
+            "total_functions": 12,
+            "exact_bytes": 312,
+            "total_diff_words": 117
+          },
+          "OpenSSL 1.1.1w": {
+            "exact_count": 0,
+            "total_functions": 2,
+            "exact_bytes": 0,
+            "total_diff_words": 191
+          },
+          "zlib 1.2.13": {
+            "exact_count": 0,
+            "total_functions": 1,
+            "exact_bytes": 0,
+            "total_diff_words": 9
+          }
+        }
+      },
+      {
+        "compiler": "20.1.8",
+        "profile": 3,
+        "flags": [
+          "-O2",
+          "-mcpu=cortex-a78c",
+          "-mtune=cortex-x1",
+          "-mbranch-protection=pac-ret+b-key"
+        ],
+        "exact_count": 8,
+        "total_functions": 15,
+        "exact_bytes": 644,
+        "total_diff_words": 253,
+        "attempted_functions": 17,
+        "errors": 2,
+        "per_library": {
+          "FreeType": {
+            "exact_count": 7,
+            "total_functions": 12,
+            "exact_bytes": 500,
+            "total_diff_words": 114
+          },
+          "OpenSSL 1.1.1w": {
+            "exact_count": 0,
+            "total_functions": 2,
+            "exact_bytes": 0,
+            "total_diff_words": 139
+          },
+          "zlib 1.2.13": {
+            "exact_count": 1,
+            "total_functions": 1,
+            "exact_bytes": 144,
+            "total_diff_words": 0
+          }
+        }
+      },
+      {
+        "compiler": "20.1.8",
+        "profile": 4,
+        "flags": [
+          "-O3",
+          "-mcpu=cortex-a78c",
+          "-mbranch-protection=pac-ret+b-key"
+        ],
+        "exact_count": 6,
+        "total_functions": 15,
+        "exact_bytes": 380,
+        "total_diff_words": 273,
+        "attempted_functions": 17,
+        "errors": 2,
+        "per_library": {
+          "FreeType": {
+            "exact_count": 6,
+            "total_functions": 12,
+            "exact_bytes": 380,
+            "total_diff_words": 73
+          },
+          "OpenSSL 1.1.1w": {
+            "exact_count": 0,
+            "total_functions": 2,
+            "exact_bytes": 0,
+            "total_diff_words": 191
+          },
+          "zlib 1.2.13": {
+            "exact_count": 0,
+            "total_functions": 1,
+            "exact_bytes": 0,
+            "total_diff_words": 9
+          }
+        }
+      },
+      {
+        "compiler": "20.1.8",
+        "profile": 5,
+        "flags": [
+          "-O3",
+          "-mcpu=cortex-a78c",
+          "-mtune=cortex-x1",
+          "-mbranch-protection=pac-ret+b-key"
+        ],
+        "exact_count": 9,
+        "total_functions": 15,
+        "exact_bytes": 712,
+        "total_diff_words": 209,
+        "attempted_functions": 17,
+        "errors": 2,
+        "per_library": {
+          "FreeType": {
+            "exact_count": 8,
+            "total_functions": 12,
+            "exact_bytes": 568,
+            "total_diff_words": 70
+          },
+          "OpenSSL 1.1.1w": {
+            "exact_count": 0,
+            "total_functions": 2,
+            "exact_bytes": 0,
+            "total_diff_words": 139
+          },
+          "zlib 1.2.13": {
+            "exact_count": 1,
+            "total_functions": 1,
+            "exact_bytes": 144,
+            "total_diff_words": 0
+          }
+        }
+      },
+      {
+        "compiler": "20.1.8",
+        "profile": 6,
+        "flags": [
+          "-O3",
+          "-mcpu=cortex-a78",
+          "-mtune=cortex-x1"
+        ],
+        "exact_count": 9,
+        "total_functions": 15,
+        "exact_bytes": 712,
+        "total_diff_words": 256,
+        "attempted_functions": 17,
+        "errors": 2,
+        "per_library": {
+          "FreeType": {
+            "exact_count": 8,
+            "total_functions": 12,
+            "exact_bytes": 568,
+            "total_diff_words": 117
+          },
+          "OpenSSL 1.1.1w": {
+            "exact_count": 0,
+            "total_functions": 2,
+            "exact_bytes": 0,
+            "total_diff_words": 139
+          },
+          "zlib 1.2.13": {
+            "exact_count": 1,
+            "total_functions": 1,
+            "exact_bytes": 144,
+            "total_diff_words": 0
+          }
+        }
+      },
+      {
+        "compiler": "21.1.8",
+        "profile": 1,
+        "flags": [
+          "-O2",
+          "-mcpu=cortex-a78"
+        ],
+        "exact_count": 7,
+        "total_functions": 15,
+        "exact_bytes": 652,
+        "total_diff_words": 273,
+        "attempted_functions": 17,
+        "errors": 2,
+        "per_library": {
+          "FreeType": {
+            "exact_count": 7,
+            "total_functions": 12,
+            "exact_bytes": 652,
+            "total_diff_words": 73
+          },
+          "OpenSSL 1.1.1w": {
+            "exact_count": 0,
+            "total_functions": 2,
+            "exact_bytes": 0,
+            "total_diff_words": 191
+          },
+          "zlib 1.2.13": {
+            "exact_count": 0,
+            "total_functions": 1,
+            "exact_bytes": 0,
+            "total_diff_words": 9
+          }
+        }
+      },
+      {
+        "compiler": "21.1.8",
+        "profile": 2,
+        "flags": [
+          "-O2",
+          "-mcpu=cortex-a78c",
+          "-mbranch-protection=pac-ret+b-key"
+        ],
+        "exact_count": 7,
+        "total_functions": 15,
+        "exact_bytes": 652,
+        "total_diff_words": 256,
+        "attempted_functions": 17,
+        "errors": 2,
+        "per_library": {
+          "FreeType": {
+            "exact_count": 7,
+            "total_functions": 12,
+            "exact_bytes": 652,
+            "total_diff_words": 56
+          },
+          "OpenSSL 1.1.1w": {
+            "exact_count": 0,
+            "total_functions": 2,
+            "exact_bytes": 0,
+            "total_diff_words": 191
+          },
+          "zlib 1.2.13": {
+            "exact_count": 0,
+            "total_functions": 1,
+            "exact_bytes": 0,
+            "total_diff_words": 9
+          }
+        }
+      },
+      {
+        "compiler": "21.1.8",
+        "profile": 3,
+        "flags": [
+          "-O2",
+          "-mcpu=cortex-a78c",
+          "-mtune=cortex-x1",
+          "-mbranch-protection=pac-ret+b-key"
+        ],
+        "exact_count": 10,
+        "total_functions": 15,
+        "exact_bytes": 984,
+        "total_diff_words": 192,
+        "attempted_functions": 17,
+        "errors": 2,
+        "per_library": {
+          "FreeType": {
+            "exact_count": 9,
+            "total_functions": 12,
+            "exact_bytes": 840,
+            "total_diff_words": 53
+          },
+          "OpenSSL 1.1.1w": {
+            "exact_count": 0,
+            "total_functions": 2,
+            "exact_bytes": 0,
+            "total_diff_words": 139
+          },
+          "zlib 1.2.13": {
+            "exact_count": 1,
+            "total_functions": 1,
+            "exact_bytes": 144,
+            "total_diff_words": 0
+          }
+        }
+      },
+      {
+        "compiler": "21.1.8",
+        "profile": 4,
+        "flags": [
+          "-O3",
+          "-mcpu=cortex-a78c",
+          "-mbranch-protection=pac-ret+b-key"
+        ],
+        "exact_count": 8,
+        "total_functions": 15,
+        "exact_bytes": 720,
+        "total_diff_words": 212,
+        "attempted_functions": 17,
+        "errors": 2,
+        "per_library": {
+          "FreeType": {
+            "exact_count": 8,
+            "total_functions": 12,
+            "exact_bytes": 720,
+            "total_diff_words": 12
+          },
+          "OpenSSL 1.1.1w": {
+            "exact_count": 0,
+            "total_functions": 2,
+            "exact_bytes": 0,
+            "total_diff_words": 191
+          },
+          "zlib 1.2.13": {
+            "exact_count": 0,
+            "total_functions": 1,
+            "exact_bytes": 0,
+            "total_diff_words": 9
+          }
+        }
+      },
+      {
+        "compiler": "21.1.8",
+        "profile": 5,
+        "flags": [
+          "-O3",
+          "-mcpu=cortex-a78c",
+          "-mtune=cortex-x1",
+          "-mbranch-protection=pac-ret+b-key"
+        ],
+        "exact_count": 11,
+        "total_functions": 15,
+        "exact_bytes": 1052,
+        "total_diff_words": 148,
+        "attempted_functions": 17,
+        "errors": 2,
+        "per_library": {
+          "FreeType": {
+            "exact_count": 10,
+            "total_functions": 12,
+            "exact_bytes": 908,
+            "total_diff_words": 9
+          },
+          "OpenSSL 1.1.1w": {
+            "exact_count": 0,
+            "total_functions": 2,
+            "exact_bytes": 0,
+            "total_diff_words": 139
+          },
+          "zlib 1.2.13": {
+            "exact_count": 1,
+            "total_functions": 1,
+            "exact_bytes": 144,
+            "total_diff_words": 0
+          }
+        }
+      },
+      {
+        "compiler": "21.1.8",
+        "profile": 6,
+        "flags": [
+          "-O3",
+          "-mcpu=cortex-a78",
+          "-mtune=cortex-x1"
+        ],
+        "exact_count": 11,
+        "total_functions": 15,
+        "exact_bytes": 1052,
+        "total_diff_words": 197,
+        "attempted_functions": 17,
+        "errors": 2,
+        "per_library": {
+          "FreeType": {
+            "exact_count": 10,
+            "total_functions": 12,
+            "exact_bytes": 908,
+            "total_diff_words": 58
+          },
+          "OpenSSL 1.1.1w": {
+            "exact_count": 0,
+            "total_functions": 2,
+            "exact_bytes": 0,
+            "total_diff_words": 139
+          },
+          "zlib 1.2.13": {
+            "exact_count": 1,
+            "total_functions": 1,
+            "exact_bytes": 144,
+            "total_diff_words": 0
+          }
+        }
+      },
+      {
+        "compiler": "22.1.8",
+        "profile": 1,
+        "flags": [
+          "-O2",
+          "-mcpu=cortex-a78"
+        ],
+        "exact_count": 6,
+        "total_functions": 15,
+        "exact_bytes": 564,
+        "total_diff_words": 277,
+        "attempted_functions": 17,
+        "errors": 2,
+        "per_library": {
+          "FreeType": {
+            "exact_count": 6,
+            "total_functions": 12,
+            "exact_bytes": 564,
+            "total_diff_words": 77
+          },
+          "OpenSSL 1.1.1w": {
+            "exact_count": 0,
+            "total_functions": 2,
+            "exact_bytes": 0,
+            "total_diff_words": 191
+          },
+          "zlib 1.2.13": {
+            "exact_count": 0,
+            "total_functions": 1,
+            "exact_bytes": 0,
+            "total_diff_words": 9
+          }
+        }
+      },
+      {
+        "compiler": "22.1.8",
+        "profile": 2,
+        "flags": [
+          "-O2",
+          "-mcpu=cortex-a78c",
+          "-mbranch-protection=pac-ret+b-key"
+        ],
+        "exact_count": 6,
+        "total_functions": 15,
+        "exact_bytes": 564,
+        "total_diff_words": 260,
+        "attempted_functions": 17,
+        "errors": 2,
+        "per_library": {
+          "FreeType": {
+            "exact_count": 6,
+            "total_functions": 12,
+            "exact_bytes": 564,
+            "total_diff_words": 60
+          },
+          "OpenSSL 1.1.1w": {
+            "exact_count": 0,
+            "total_functions": 2,
+            "exact_bytes": 0,
+            "total_diff_words": 191
+          },
+          "zlib 1.2.13": {
+            "exact_count": 0,
+            "total_functions": 1,
+            "exact_bytes": 0,
+            "total_diff_words": 9
+          }
+        }
+      },
+      {
+        "compiler": "22.1.8",
+        "profile": 3,
+        "flags": [
+          "-O2",
+          "-mcpu=cortex-a78c",
+          "-mtune=cortex-x1",
+          "-mbranch-protection=pac-ret+b-key"
+        ],
+        "exact_count": 8,
+        "total_functions": 15,
+        "exact_bytes": 752,
+        "total_diff_words": 256,
+        "attempted_functions": 17,
+        "errors": 2,
+        "per_library": {
+          "FreeType": {
+            "exact_count": 8,
+            "total_functions": 12,
+            "exact_bytes": 752,
+            "total_diff_words": 48
+          },
+          "OpenSSL 1.1.1w": {
+            "exact_count": 0,
+            "total_functions": 2,
+            "exact_bytes": 0,
+            "total_diff_words": 200
+          },
+          "zlib 1.2.13": {
+            "exact_count": 0,
+            "total_functions": 1,
+            "exact_bytes": 0,
+            "total_diff_words": 8
+          }
+        }
+      },
+      {
+        "compiler": "22.1.8",
+        "profile": 4,
+        "flags": [
+          "-O3",
+          "-mcpu=cortex-a78c",
+          "-mbranch-protection=pac-ret+b-key"
+        ],
+        "exact_count": 6,
+        "total_functions": 15,
+        "exact_bytes": 564,
+        "total_diff_words": 218,
+        "attempted_functions": 17,
+        "errors": 2,
+        "per_library": {
+          "FreeType": {
+            "exact_count": 6,
+            "total_functions": 12,
+            "exact_bytes": 564,
+            "total_diff_words": 18
+          },
+          "OpenSSL 1.1.1w": {
+            "exact_count": 0,
+            "total_functions": 2,
+            "exact_bytes": 0,
+            "total_diff_words": 191
+          },
+          "zlib 1.2.13": {
+            "exact_count": 0,
+            "total_functions": 1,
+            "exact_bytes": 0,
+            "total_diff_words": 9
+          }
+        }
+      },
+      {
+        "compiler": "22.1.8",
+        "profile": 5,
+        "flags": [
+          "-O3",
+          "-mcpu=cortex-a78c",
+          "-mtune=cortex-x1",
+          "-mbranch-protection=pac-ret+b-key"
+        ],
+        "exact_count": 10,
+        "total_functions": 15,
+        "exact_bytes": 992,
+        "total_diff_words": 214,
+        "attempted_functions": 17,
+        "errors": 2,
+        "per_library": {
+          "FreeType": {
+            "exact_count": 10,
+            "total_functions": 12,
+            "exact_bytes": 992,
+            "total_diff_words": 6
+          },
+          "OpenSSL 1.1.1w": {
+            "exact_count": 0,
+            "total_functions": 2,
+            "exact_bytes": 0,
+            "total_diff_words": 200
+          },
+          "zlib 1.2.13": {
+            "exact_count": 0,
+            "total_functions": 1,
+            "exact_bytes": 0,
+            "total_diff_words": 8
+          }
+        }
+      },
+      {
+        "compiler": "22.1.8",
+        "profile": 6,
+        "flags": [
+          "-O3",
+          "-mcpu=cortex-a78",
+          "-mtune=cortex-x1"
+        ],
+        "exact_count": 8,
+        "total_functions": 15,
+        "exact_bytes": 752,
+        "total_diff_words": 274,
+        "attempted_functions": 17,
+        "errors": 2,
+        "per_library": {
+          "FreeType": {
+            "exact_count": 8,
+            "total_functions": 12,
+            "exact_bytes": 752,
+            "total_diff_words": 66
+          },
+          "OpenSSL 1.1.1w": {
+            "exact_count": 0,
+            "total_functions": 2,
+            "exact_bytes": 0,
+            "total_diff_words": 200
+          },
+          "zlib 1.2.13": {
+            "exact_count": 0,
+            "total_functions": 1,
+            "exact_bytes": 0,
+            "total_diff_words": 8
+          }
+        }
+      },
+      {
+        "compiler": "23.1.5",
+        "profile": 1,
+        "flags": [
+          "-O2",
+          "-mcpu=cortex-a78"
+        ],
+        "exact_count": 8,
+        "total_functions": 15,
+        "exact_bytes": 752,
+        "total_diff_words": 284,
+        "attempted_functions": 17,
+        "errors": 2,
+        "per_library": {
+          "FreeType": {
+            "exact_count": 8,
+            "total_functions": 12,
+            "exact_bytes": 752,
+            "total_diff_words": 74
+          },
+          "OpenSSL 1.1.1w": {
+            "exact_count": 0,
+            "total_functions": 2,
+            "exact_bytes": 0,
+            "total_diff_words": 200
+          },
+          "zlib 1.2.13": {
+            "exact_count": 0,
+            "total_functions": 1,
+            "exact_bytes": 0,
+            "total_diff_words": 10
+          }
+        }
+      },
+      {
+        "compiler": "23.1.5",
+        "profile": 2,
+        "flags": [
+          "-O2",
+          "-mcpu=cortex-a78c",
+          "-mbranch-protection=pac-ret+b-key"
+        ],
+        "exact_count": 8,
+        "total_functions": 15,
+        "exact_bytes": 752,
+        "total_diff_words": 258,
+        "attempted_functions": 17,
+        "errors": 2,
+        "per_library": {
+          "FreeType": {
+            "exact_count": 8,
+            "total_functions": 12,
+            "exact_bytes": 752,
+            "total_diff_words": 48
+          },
+          "OpenSSL 1.1.1w": {
+            "exact_count": 0,
+            "total_functions": 2,
+            "exact_bytes": 0,
+            "total_diff_words": 200
+          },
+          "zlib 1.2.13": {
+            "exact_count": 0,
+            "total_functions": 1,
+            "exact_bytes": 0,
+            "total_diff_words": 10
+          }
+        }
+      },
+      {
+        "compiler": "23.1.5",
+        "profile": 3,
+        "flags": [
+          "-O2",
+          "-mcpu=cortex-a78c",
+          "-mtune=cortex-x1",
+          "-mbranch-protection=pac-ret+b-key"
+        ],
+        "exact_count": 8,
+        "total_functions": 15,
+        "exact_bytes": 752,
+        "total_diff_words": 256,
+        "attempted_functions": 17,
+        "errors": 2,
+        "per_library": {
+          "FreeType": {
+            "exact_count": 8,
+            "total_functions": 12,
+            "exact_bytes": 752,
+            "total_diff_words": 48
+          },
+          "OpenSSL 1.1.1w": {
+            "exact_count": 0,
+            "total_functions": 2,
+            "exact_bytes": 0,
+            "total_diff_words": 200
+          },
+          "zlib 1.2.13": {
+            "exact_count": 0,
+            "total_functions": 1,
+            "exact_bytes": 0,
+            "total_diff_words": 8
+          }
+        }
+      },
+      {
+        "compiler": "23.1.5",
+        "profile": 4,
+        "flags": [
+          "-O3",
+          "-mcpu=cortex-a78c",
+          "-mbranch-protection=pac-ret+b-key"
+        ],
+        "exact_count": 10,
+        "total_functions": 15,
+        "exact_bytes": 992,
+        "total_diff_words": 216,
+        "attempted_functions": 17,
+        "errors": 2,
+        "per_library": {
+          "FreeType": {
+            "exact_count": 10,
+            "total_functions": 12,
+            "exact_bytes": 992,
+            "total_diff_words": 6
+          },
+          "OpenSSL 1.1.1w": {
+            "exact_count": 0,
+            "total_functions": 2,
+            "exact_bytes": 0,
+            "total_diff_words": 200
+          },
+          "zlib 1.2.13": {
+            "exact_count": 0,
+            "total_functions": 1,
+            "exact_bytes": 0,
+            "total_diff_words": 10
+          }
+        }
+      },
+      {
+        "compiler": "23.1.5",
+        "profile": 5,
+        "flags": [
+          "-O3",
+          "-mcpu=cortex-a78c",
+          "-mtune=cortex-x1",
+          "-mbranch-protection=pac-ret+b-key"
+        ],
+        "exact_count": 10,
+        "total_functions": 15,
+        "exact_bytes": 992,
+        "total_diff_words": 214,
+        "attempted_functions": 17,
+        "errors": 2,
+        "per_library": {
+          "FreeType": {
+            "exact_count": 10,
+            "total_functions": 12,
+            "exact_bytes": 992,
+            "total_diff_words": 6
+          },
+          "OpenSSL 1.1.1w": {
+            "exact_count": 0,
+            "total_functions": 2,
+            "exact_bytes": 0,
+            "total_diff_words": 200
+          },
+          "zlib 1.2.13": {
+            "exact_count": 0,
+            "total_functions": 1,
+            "exact_bytes": 0,
+            "total_diff_words": 8
+          }
+        }
+      },
+      {
+        "compiler": "23.1.5",
+        "profile": 6,
+        "flags": [
+          "-O3",
+          "-mcpu=cortex-a78",
+          "-mtune=cortex-x1"
+        ],
+        "exact_count": 8,
+        "total_functions": 15,
+        "exact_bytes": 752,
+        "total_diff_words": 274,
+        "attempted_functions": 17,
+        "errors": 2,
+        "per_library": {
+          "FreeType": {
+            "exact_count": 8,
+            "total_functions": 12,
+            "exact_bytes": 752,
+            "total_diff_words": 66
+          },
+          "OpenSSL 1.1.1w": {
+            "exact_count": 0,
+            "total_functions": 2,
+            "exact_bytes": 0,
+            "total_diff_words": 200
+          },
+          "zlib 1.2.13": {
+            "exact_count": 0,
+            "total_functions": 1,
+            "exact_bytes": 0,
+            "total_diff_words": 8
+          }
+        }
+      }
+    ],
+    "mtune_comparisons": [
+      {
+        "compiler": "20.1.8",
+        "default_profile": 2,
+        "tuned_profile": 3,
+        "exact_count_delta": 3,
+        "diff_words_delta": -64
+      },
+      {
+        "compiler": "20.1.8",
+        "default_profile": 4,
+        "tuned_profile": 5,
+        "exact_count_delta": 3,
+        "diff_words_delta": -64
+      },
+      {
+        "compiler": "21.1.8",
+        "default_profile": 2,
+        "tuned_profile": 3,
+        "exact_count_delta": 3,
+        "diff_words_delta": -64
+      },
+      {
+        "compiler": "21.1.8",
+        "default_profile": 4,
+        "tuned_profile": 5,
+        "exact_count_delta": 3,
+        "diff_words_delta": -64
+      },
+      {
+        "compiler": "22.1.8",
+        "default_profile": 2,
+        "tuned_profile": 3,
+        "exact_count_delta": 2,
+        "diff_words_delta": -4
+      },
+      {
+        "compiler": "22.1.8",
+        "default_profile": 4,
+        "tuned_profile": 5,
+        "exact_count_delta": 4,
+        "diff_words_delta": -4
+      },
+      {
+        "compiler": "23.1.5",
+        "default_profile": 2,
+        "tuned_profile": 3,
+        "exact_count_delta": 0,
+        "diff_words_delta": -2
+      },
+      {
+        "compiler": "23.1.5",
+        "default_profile": 4,
+        "tuned_profile": 5,
+        "exact_count_delta": 0,
+        "diff_words_delta": -2
+      }
+    ],
+    "limitations": [
+      "Retail identities are source-family hypotheses; selected anchors are not representative.",
+      "The archive zlib-04f42ce is zlib 1.2.13, not 1.3.1.",
+      "Checker module performs full linked section comparison; unsupported relocations and missing sections are errors, not matches.",
+      "The supplied HarfBuzz 7.3.0 directory contains only hb-buffer.cc and hb-buffer.hh, not the requested self-contained UCD source and headers.",
+      "Winner CLI verification reruns every exact result in the winning profile. Other cells use the checker linked_code and compare functions directly.",
+      "Total diff words are positional and include size differences, not edit distance. This calibration is not proof of the retail compiler or a whole-project match."
+    ]
+  },
+  "sweep_receipt": "../oot-remake-foundation/research/phase0-llvm-mtune-cortex-x1-sweep-20261201.json"
+}

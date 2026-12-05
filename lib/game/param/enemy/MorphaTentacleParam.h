@@ -1,0 +1,143 @@
+#pragma once
+
+#include "pp/ppParamVisitor.h"
+
+namespace game::enemy {
+
+class MorphaTentacleParam {
+public:
+    pp::VisitResult vfn_18(pp::ParamVisitor& visitor);
+
+private:
+    pp::VisitResult visitBase(pp::ParamVisitor& visitor);
+
+    unsigned char mReserved00[0x38];
+    float mAttackWaitTime;
+    float mAttackWaitTimeSlapSub;
+    float mCellPreparationEndWaitTime;
+    float mClampShrinkRatio;
+    float mClampShrinkRatioInnner;
+    float mEasySpinFarLength;
+    float mEasySpinFarSpeed;
+    float mEasySpinMoveSpeed;
+    float mEasySpinMoveSpeedApprochRate;
+    float mEasySpinNearLength;
+    float mEasySpinNearSpeed;
+    float mExtendCheckRange;
+    float mFirstMoveApproachSpeed;
+    float mFirstMoveSpeed;
+    float mFirstMoveTime;
+    float mFirstWaitTime;
+    int mGachaReleaseCount;
+    float mHalfPhaseAttackWaitTimeSlapSub;
+    float mRideChaseSpeed;
+    float mRotateRate;
+    float mShrinkEndWaitTime;
+    float mShrinkRatio;
+    float mSipnChanTime;
+    float mSpinFarLength;
+    float mSpinFarSpeed;
+    float mSpinGiveUpRange;
+    float mSpinGiveUpRangeHalf;
+    float mSpinGiveUpWaitTime;
+    float mSpinGiveUpWaitTimeHalf;
+    float mSpinMoveSpeed;
+    float mSpinMoveSpeedApprochRate;
+    float mSpinMoveTime;
+    float mSpinMoveTimeHalf;
+    float mSpinNearLength;
+    float mSpinNearSpeed;
+    float mSpinRotChaseStep;
+    float mSpinRotInitSpeed;
+    float mSpinRotSpeed;
+    float mSpinRotStopStep;
+    float mSpinShrinkRatioExtend;
+    float mSpinShrinkRatioExtendTime;
+    float mSpinShrinkRatioMax;
+    float mSpinShrinkRatioMin;
+    float mSpinShrinkTime;
+    float mSpinShrinkWaitTime;
+    float mSpinStopSpeed;
+    float mSpinStopTime;
+    float mSpinSubAttackAfterWaitTime;
+    float mSpinUpDownMoveWaitTime;
+    float mSpinWaitTime;
+    float mSubShrinkRate;
+    float mSubSpinWaitTime;
+    float mSwarmCoreRideWaitTime;
+    float mSwarmPreWaitAttackLength;
+    float mSwarmPreWaitTime;
+    float mSwarmPreWaitTimeInBox;
+    float mSwarmPreWaitTimeRandom;
+    float mSwarmRotAngleMax;
+    float mSwarmUpDownMoveWaitTime;
+    float mTakeBackApproach;
+    float mTakeBackSpeed;
+    float mTakeBackTime;
+    float mWaitMinTime;
+    unsigned char mAttackWaitTimeOverride;
+    unsigned char mAttackWaitTimeSlapSubOverride;
+    unsigned char mHalfPhaseAttackWaitTimeSlapSubOverride;
+    unsigned char mWaitMinTimeOverride;
+    unsigned char mRotateRateOverride;
+    unsigned char mExtendCheckRangeOverride;
+    unsigned char mCellPreparationEndWaitTimeOverride;
+    unsigned char mShrinkRatioOverride;
+    unsigned char mClampShrinkRatioOverride;
+    unsigned char mClampShrinkRatioInnnerOverride;
+    unsigned char mGachaReleaseCountOverride;
+    unsigned char mShrinkEndWaitTimeOverride;
+    unsigned char mRideChaseSpeedOverride;
+    unsigned char mSpinWaitTimeOverride;
+    unsigned char mSpinMoveTimeOverride;
+    unsigned char mSpinMoveTimeHalfOverride;
+    unsigned char mSpinMoveSpeedOverride;
+    unsigned char mSpinMoveSpeedApprochRateOverride;
+    unsigned char mSpinNearLengthOverride;
+    unsigned char mSpinNearSpeedOverride;
+    unsigned char mSpinFarLengthOverride;
+    unsigned char mSpinFarSpeedOverride;
+    unsigned char mEasySpinMoveSpeedOverride;
+    unsigned char mEasySpinMoveSpeedApprochRateOverride;
+    unsigned char mEasySpinNearLengthOverride;
+    unsigned char mEasySpinNearSpeedOverride;
+    unsigned char mEasySpinFarLengthOverride;
+    unsigned char mEasySpinFarSpeedOverride;
+    unsigned char mSpinStopTimeOverride;
+    unsigned char mSpinStopSpeedOverride;
+    unsigned char mSpinRotInitSpeedOverride;
+    unsigned char mSpinRotSpeedOverride;
+    unsigned char mSpinRotChaseStepOverride;
+    unsigned char mSpinRotStopStepOverride;
+    unsigned char mSpinShrinkWaitTimeOverride;
+    unsigned char mSpinShrinkTimeOverride;
+    unsigned char mSpinShrinkRatioMinOverride;
+    unsigned char mSpinShrinkRatioMaxOverride;
+    unsigned char mSipnChanTimeOverride;
+    unsigned char mSpinShrinkRatioExtendOverride;
+    unsigned char mSpinShrinkRatioExtendTimeOverride;
+    unsigned char mSubShrinkRateOverride;
+    unsigned char mSwarmPreWaitTimeOverride;
+    unsigned char mSwarmPreWaitTimeInBoxOverride;
+    unsigned char mSwarmPreWaitTimeRandomOverride;
+    unsigned char mSwarmPreWaitAttackLengthOverride;
+    unsigned char mSwarmRotAngleMaxOverride;
+    unsigned char mSpinSubAttackAfterWaitTimeOverride;
+    unsigned char mTakeBackTimeOverride;
+    unsigned char mTakeBackSpeedOverride;
+    unsigned char mTakeBackApproachOverride;
+    unsigned char mFirstMoveTimeOverride;
+    unsigned char mFirstMoveSpeedOverride;
+    unsigned char mFirstMoveApproachSpeedOverride;
+    unsigned char mFirstWaitTimeOverride;
+    unsigned char mSpinGiveUpRangeOverride;
+    unsigned char mSpinGiveUpRangeHalfOverride;
+    unsigned char mSpinGiveUpWaitTimeOverride;
+    unsigned char mSpinGiveUpWaitTimeHalfOverride;
+    unsigned char mSubSpinWaitTimeOverride;
+    unsigned char mSwarmCoreRideWaitTimeOverride;
+    unsigned char mSpinUpDownMoveWaitTimeOverride;
+    unsigned char mSwarmUpDownMoveWaitTimeOverride;
+};
+
+}  // namespace game::enemy

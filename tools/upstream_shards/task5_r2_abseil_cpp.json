@@ -1,0 +1,85 @@
+{
+  "format": "upstream-shard-v1",
+  "lane": "task5-zero-quota",
+  "library": "abseil-cpp",
+  "archives": {},
+  "external_include_trees": {},
+  "freestanding_headers_sha256": {},
+  "matches": [
+    {
+      "library": "abseil-cpp",
+      "source": "absl/random/seed_gen_exception.cc",
+      "symbol": "_ZNSt3__1lsB8un170005INS_11char_traitsIcEEEERNS_13basic_ostreamIcT_EES6_PKc",
+      "va": "0x82121a60",
+      "size": 56,
+      "source_sha256": "98c5247e1b9ff42a9066beef0c3a2b984b23a792cbf77b4e8884f9fe7b1bfdc6",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/grpc++grpc_local_deps+com_google_absl",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ],
+      "link": true,
+      "symbols": {
+        "strlen": 2210799328,
+        "_ZNSt3__124__put_character_sequenceB8un170005IcNS_11char_traitsIcEEEERNS_13basic_ostreamIT_T0_EES7_PKS4_m": 2182224544
+      },
+      "callsite_bindings": {
+        "0x18": "0x82121a78",
+        "0x34": "0x82121a94"
+      }
+    },
+    {
+      "library": "abseil-cpp",
+      "source": "absl/time/internal/cctz/src/time_zone_info.cc",
+      "symbol": "_ZN4absl14lts_2020_02_2513time_internal4cctz12TimeZoneInfoD0Ev",
+      "va": "0x821a33e0",
+      "size": 36,
+      "source_sha256": "f3398ce71f29936fdc5da5af1a57b780c32db07819f9963213f2a9de495f8179",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/grpc++grpc_local_deps+com_google_absl",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ],
+      "link": true,
+      "symbols": {
+        "_ZN4absl14lts_2020_02_2513time_internal4cctz12TimeZoneInfoD2Ev": 2182754336,
+        "_ZdlPvm": 2149703328
+      },
+      "callsite_bindings": {
+        "0xc": "0x821a33ec",
+        "0x20": "0x821a3400"
+      }
+    },
+    {
+      "library": "abseil-cpp",
+      "source": "absl/base/internal/throw_delegate.cc",
+      "symbol": "_ZNSt3__117bad_function_callD0Ev",
+      "va": "0x821c1640",
+      "size": 36,
+      "source_sha256": "baba64ff7db8b1ef99dc213d026a299d721bc87f294090c098092d94e74210b4",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/grpc++grpc_local_deps+com_google_absl",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ],
+      "link": true,
+      "symbols": {
+        "_ZNSt9exceptionD2Ev": 2182922960,
+        "_ZdlPvm": 2149703328
+      },
+      "callsite_bindings": {
+        "0xc": "0x821c164c",
+        "0x20": "0x821c1660"
+      }
+    }
+  ]
+}

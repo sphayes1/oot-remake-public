@@ -1,0 +1,389 @@
+{
+  "format": "upstream-shard-v1",
+  "lane": "task5-zero-quota",
+  "library": "upb",
+  "archives": {},
+  "external_include_trees": {},
+  "freestanding_headers_sha256": {},
+  "matches": [
+    {
+      "library": "upb",
+      "source": "upb/upb.c",
+      "symbol": "upb_global_allocfunc",
+      "va": "0x82381480",
+      "size": 40,
+      "source_sha256": "36f724eb08f10fecdac1687f9788639077ea3291a9686e6f640f07a230c21be4",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/grpc++grpc_local_deps+upb",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted"
+      ],
+      "link": true,
+      "symbols": {
+        "realloc": 2169400656,
+        "free": 2154861952
+      },
+      "callsite_bindings": {
+        "0xc": "0x8238148c",
+        "0x18": "0x82381498"
+      }
+    },
+    {
+      "library": "upb",
+      "source": "upb/upb.c",
+      "symbol": "_upb_arena_slowmalloc",
+      "va": "0x823814b0",
+      "size": 192,
+      "source_sha256": "36f724eb08f10fecdac1687f9788639077ea3291a9686e6f640f07a230c21be4",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/grpc++grpc_local_deps+upb",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted"
+      ]
+    },
+    {
+      "library": "upb",
+      "source": "upb/upb.c",
+      "symbol": "upb_arena_doalloc",
+      "va": "0x82381600",
+      "size": 112,
+      "source_sha256": "36f724eb08f10fecdac1687f9788639077ea3291a9686e6f640f07a230c21be4",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/grpc++grpc_local_deps+upb",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted"
+      ],
+      "link": true,
+      "symbols": {
+        "memcpy": 2210800496,
+        "_upb_arena_slowmalloc": 2184713392
+      },
+      "callsite_bindings": {
+        "0x38": "0x82381638",
+        "0x58": "0x82381658"
+      }
+    },
+    {
+      "library": "upb",
+      "source": "upb/msg.c",
+      "symbol": "_upb_msg_new",
+      "va": "0x82381780",
+      "size": 156,
+      "source_sha256": "ae3ec41090d13727a6784c746887fe6a0f90db17bd6d1bd4692323337458443e",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/grpc++grpc_local_deps+upb",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted"
+      ],
+      "link": true,
+      "symbols": {
+        "memset": 2210800480,
+        "_upb_arena_slowmalloc": 2184713392
+      },
+      "callsite_bindings": {
+        "0x60": "0x823817e0",
+        "0x7c": "0x823817fc"
+      }
+    },
+    {
+      "library": "upb",
+      "source": "upb/msg.c",
+      "symbol": "_upb_msg_addunknown",
+      "va": "0x82381820",
+      "size": 152,
+      "source_sha256": "ae3ec41090d13727a6784c746887fe6a0f90db17bd6d1bd4692323337458443e",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/grpc++grpc_local_deps+upb",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted"
+      ],
+      "link": true,
+      "symbols": {
+        "memcpy": 2210800496
+      },
+      "callsite_bindings": {
+        "0x74": "0x82381894"
+      }
+    },
+    {
+      "library": "upb",
+      "source": "upb/msg.c",
+      "symbol": "_upb_array_new",
+      "va": "0x823818d0",
+      "size": 96,
+      "source_sha256": "ae3ec41090d13727a6784c746887fe6a0f90db17bd6d1bd4692323337458443e",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/grpc++grpc_local_deps+upb",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted"
+      ],
+      "link": true,
+      "symbols": {
+        "_upb_arena_slowmalloc": 2184713392
+      },
+      "callsite_bindings": {
+        "0x50": "0x82381920"
+      },
+      "data_bindings": {
+        ".rodata._upb_fieldtype_to_sizelg2": {
+          "address": "0x83ef31b8",
+          "sha256": "1621a5daafcd705d2d4b510bc45c59a557b3e7cf1092a6c436263c3a7dd3e428"
+        }
+      }
+    },
+    {
+      "library": "upb",
+      "source": "upb/msg.c",
+      "symbol": "_upb_map_new",
+      "va": "0x82381bb0",
+      "size": 124,
+      "source_sha256": "ae3ec41090d13727a6784c746887fe6a0f90db17bd6d1bd4692323337458443e",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/grpc++grpc_local_deps+upb",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted"
+      ],
+      "link": true,
+      "symbols": {
+        "upb_strtable_init2": 2184715312,
+        "_upb_arena_slowmalloc": 2184713392
+      },
+      "callsite_bindings": {
+        "0x44": "0x82381bf4",
+        "0x6c": "0x82381c1c"
+      }
+    },
+    {
+      "library": "upb",
+      "source": "upb/table.c",
+      "symbol": "upb_strtable_init2",
+      "va": "0x82381c30",
+      "size": 96,
+      "source_sha256": "4ab09f4f3e2852fe80ca4ce8a44f5341f283d3e8fd9d53a086a346dc3f773e22",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/grpc++grpc_local_deps+upb",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted"
+      ],
+      "link": true,
+      "constant_bindings": {
+        ".rodata.cst16": {
+          "0x0": {
+            "address": "0x83e408a0",
+            "sha256": "96fb5e4a2704b410bbf097c41e40ff8118ef0bc819ccf4344f31f694d12d536a"
+          }
+        }
+      }
+    },
+    {
+      "library": "upb",
+      "source": "upb/table.c",
+      "symbol": "upb_strtable_begin",
+      "va": "0x82382000",
+      "size": 88,
+      "source_sha256": "4ab09f4f3e2852fe80ca4ce8a44f5341f283d3e8fd9d53a086a346dc3f773e22",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/grpc++grpc_local_deps+upb",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted"
+      ]
+    },
+    {
+      "library": "upb",
+      "source": "upb/table.c",
+      "symbol": "upb_strtable_done",
+      "va": "0x82382060",
+      "size": 72,
+      "source_sha256": "4ab09f4f3e2852fe80ca4ce8a44f5341f283d3e8fd9d53a086a346dc3f773e22",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/grpc++grpc_local_deps+upb",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted"
+      ]
+    },
+    {
+      "library": "upb",
+      "source": "upb/table.c",
+      "symbol": "upb_strtable_next",
+      "va": "0x823822c0",
+      "size": 92,
+      "source_sha256": "4ab09f4f3e2852fe80ca4ce8a44f5341f283d3e8fd9d53a086a346dc3f773e22",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/grpc++grpc_local_deps+upb",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted"
+      ]
+    },
+    {
+      "library": "upb",
+      "source": "upb/table.c",
+      "symbol": "upb_strtable_remove3",
+      "va": "0x823825e0",
+      "size": 380,
+      "source_sha256": "4ab09f4f3e2852fe80ca4ce8a44f5341f283d3e8fd9d53a086a346dc3f773e22",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/grpc++grpc_local_deps+upb",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted"
+      ],
+      "link": true,
+      "symbols": {
+        "upb_murmur_hash2": 2184717088,
+        "memcmp": 2210799360
+      },
+      "callsite_bindings": {
+        "0x38": "0x82382618",
+        "0x78": "0x82382658",
+        "0xd0": "0x823826b0"
+      }
+    },
+    {
+      "library": "upb",
+      "source": "upb/encode.c",
+      "symbol": "upb_encode_growbuffer",
+      "va": "0x82384cc0",
+      "size": 176,
+      "source_sha256": "906cfcfcc7acdc120e585f145b7521fd1b4e209cc004f46834a320ae4242b7ca",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/grpc++grpc_local_deps+upb",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted"
+      ],
+      "link": true,
+      "symbols": {
+        "memmove": 2210800624
+      },
+      "callsite_bindings": {
+        "0x78": "0x82384d38"
+      }
+    },
+    {
+      "library": "upb",
+      "source": "upb/decode.c",
+      "symbol": "upb_decode",
+      "va": "0x82385230",
+      "size": 176,
+      "source_sha256": "02b601b650c45c50cd7f8c7d5c28120af617ec0234ce4424416fd8d33942945f",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/grpc++grpc_local_deps+upb",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted"
+      ],
+      "link": true,
+      "symbols": {
+        "setjmp": 2210808128
+      },
+      "callsite_bindings": {
+        "0x40": "0x82385270",
+        "0x74": "0x823852a4"
+      },
+      "local_call_bindings": {
+        "0x74": {
+          "section": ".text.decode_msg",
+          "symbol": "decode_msg",
+          "target": "0x823852e0",
+          "target_size": 2468,
+          "target_sha256": "7214c8b6680ee20801016ff4d8f6ce69d3d81cbe2ee60cb8dc89916d5f335616"
+        }
+      },
+      "data_bindings": {
+        ".rodata.cst8": {
+          "address": "0x83ca37a0",
+          "sha256": "a06f129fc52abf6085679d7cd71dc41ec7580c7f5f73efef6d02dde22bb00994"
+        }
+      }
+    },
+    {
+      "library": "upb",
+      "source": "upb/decode.c",
+      "symbol": "decode_longvarint64",
+      "va": "0x82385cc0",
+      "size": 92,
+      "source_sha256": "02b601b650c45c50cd7f8c7d5c28120af617ec0234ce4424416fd8d33942945f",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/grpc++grpc_local_deps+upb",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted"
+      ],
+      "link": true,
+      "callsite_bindings": {
+        "0x58": "0x82385d18"
+      },
+      "local_call_bindings": {
+        "0x58": {
+          "section": ".text.decode_err",
+          "symbol": "decode_err",
+          "target": "0x82385c90",
+          "target_size": 20,
+          "target_sha256": "55cabdb9a541d6d70787b6dff71c40b6d0cd936136b9dd8fd101216abca20a80"
+        }
+      }
+    },
+    {
+      "library": "upb",
+      "source": "upb/decode.c",
+      "symbol": "decode_togroup",
+      "va": "0x82385d20",
+      "size": 104,
+      "source_sha256": "02b601b650c45c50cd7f8c7d5c28120af617ec0234ce4424416fd8d33942945f",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/grpc++grpc_local_deps+upb",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted"
+      ],
+      "link": true,
+      "callsite_bindings": {
+        "0x38": "0x82385d58",
+        "0x64": "0x82385d84"
+      },
+      "local_call_bindings": {
+        "0x38": {
+          "section": ".text.decode_msg",
+          "symbol": "decode_msg",
+          "target": "0x823852e0",
+          "target_size": 2468,
+          "target_sha256": "7214c8b6680ee20801016ff4d8f6ce69d3d81cbe2ee60cb8dc89916d5f335616"
+        },
+        "0x64": {
+          "section": ".text.decode_err",
+          "symbol": "decode_err",
+          "target": "0x82385c90",
+          "target_size": 20,
+          "target_sha256": "55cabdb9a541d6d70787b6dff71c40b6d0cd936136b9dd8fd101216abca20a80"
+        }
+      }
+    }
+  ]
+}

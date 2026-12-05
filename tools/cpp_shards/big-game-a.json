@@ -1,0 +1,596 @@
+{
+  "format": "cpp-matches-v1",
+  "cpp_matches": [
+    {
+      "va": "0x8380f950",
+      "size": 2244,
+      "source": "src/Game/BigAlgo/weighted_track_bank.cpp",
+      "section": ".text._ZN4game17WeightedTrackBank17setWeightsEnabledEb",
+      "extra_flags": [
+        "-Os",
+        "-fno-strict-aliasing"
+      ],
+      "link": false,
+      "stage": "Complete relocation-free C++ function section, compiled with Clang 22.1.8.",
+      "limits": "Exact v1.1.1 span. Type and field names describe observed behavior."
+    },
+    {
+      "va": "0x837e5ab0",
+      "size": 2208,
+      "source": "src/Game/BigAlgo/field_binder.cpp",
+      "section": ".text._ZN4game11FieldBinder6attachERNS_16FieldBindingListERKNS_19FieldBindingContextE",
+      "extra_flags": [
+        "-Os",
+        "-fno-strict-aliasing",
+        "-mllvm",
+        "-enable-ext-tsp-block-placement",
+        "-mllvm",
+        "-ext-tsp-apply-without-profile",
+        "-mllvm",
+        "-tail-dup-placement=false"
+      ],
+      "link": false,
+      "stage": "Complete relocation-free C++ function section, compiled with Clang 22.1.8.",
+      "limits": "Exact v1.1.1 span. Type and field names describe observed behavior."
+    },
+    {
+      "va": "0x807cd670",
+      "size": 1500,
+      "source": "src/Game/BigAlgo/capture_buffer.cpp",
+      "section": ".text._ZN4game13CaptureBuffer7captureERKNS_15CaptureSettingsERKNS_12CaptureInputE",
+      "extra_flags": [
+        "-Os",
+        "-fno-strict-aliasing",
+        "-mllvm",
+        "-enable-ext-tsp-block-placement",
+        "-mllvm",
+        "-misched-prera-direction=topdown",
+        "-mllvm",
+        "-two-entry-phi-node-folding-threshold=0",
+        "-mllvm",
+        "-opt-disable=instcombine,reassociate",
+        "-mllvm",
+        "-disable-peephole"
+      ],
+      "link": false,
+      "stage": "Complete relocation-free C++ function section, compiled with Clang 22.1.8.",
+      "limits": "Exact v1.1.1 span. Type and field names describe observed behavior."
+    },
+    {
+      "va": "0x82e61f80",
+      "size": 1444,
+      "source": "src/Game/BigAlgo/countdown_bank.cpp",
+      "section": ".text._ZN4game13CountdownBank6updateEfbb",
+      "compiler_override": "21.1.8",
+      "extra_flags": [
+        "-O2"
+      ],
+      "link": false,
+      "stage": "Complete relocation-free C++ function section, compiled with Clang 21.1.8.",
+      "limits": "Exact v1.1.1 span. The bank and pause groups have descriptive names."
+    },
+    {
+      "va": "0x837dff60",
+      "size": 208,
+      "source": "src/Game/BigAlgo/command_double_buffer.cpp",
+      "section": ".text._ZN4game2as19CommandDoubleBuffer28replacePendingGroupCommandIdEitt",
+      "compiler_override": "22.1.8-switch2",
+      "extra_flags": [
+        "-std=c++20",
+        "-Os",
+        "-fno-strict-aliasing"
+      ],
+      "link": false,
+      "stage": "Complete relocation-free C++ function section.",
+      "limits": "Exact v1.1.1 span. Type and field names describe observed behavior."
+    },
+    {
+      "va": "0x837e0030",
+      "size": 184,
+      "source": "src/Game/BigAlgo/command_double_buffer.cpp",
+      "section": ".text._ZN4game2as19CommandDoubleBuffer27replacePendingPlayCommandIdEtt",
+      "compiler_override": "22.1.8-switch2",
+      "extra_flags": [
+        "-std=c++20",
+        "-Os",
+        "-fno-strict-aliasing"
+      ],
+      "link": false,
+      "stage": "Complete relocation-free C++ function section.",
+      "limits": "Exact v1.1.1 span. Type and field names describe observed behavior."
+    },
+    {
+      "va": "0x837de490",
+      "size": 164,
+      "source": "src/Game/BigAlgo/animation_name_lookup.cpp",
+      "section": ".text._ZNK4game2as18ResAnimGroupHolder23hasPrimaryTriggerByNameEPKN4sead10SafeStringE",
+      "compiler_override": "22.1.8-switch2",
+      "extra_flags": [
+        "-std=c++20",
+        "-Os"
+      ],
+      "link": false,
+      "stage": "Complete relocation-free C++ function section.",
+      "limits": "Exact v1.1.1 span. Type and field names describe observed behavior."
+    },
+    {
+      "va": "0x837de540",
+      "size": 180,
+      "source": "src/Game/BigAlgo/animation_name_lookup.cpp",
+      "section": ".text._ZNK4game2as18ResAnimGroupHolder25hasSecondaryTriggerByNameEPKN4sead10SafeStringE",
+      "compiler_override": "22.1.8-switch2",
+      "extra_flags": [
+        "-std=c++20",
+        "-Os"
+      ],
+      "link": false,
+      "stage": "Complete relocation-free C++ function section.",
+      "limits": "Exact v1.1.1 span. Type and field names describe observed behavior."
+    },
+    {
+      "va": "0x837e03f0",
+      "size": 224,
+      "source": "src/Game/BigAlgo/animation_name_lookup.cpp",
+      "section": ".text._ZNK4game2as15EnumTagRegistry19findEnumValueByNameEPKcS3_",
+      "compiler_override": "22.1.8-switch2",
+      "extra_flags": [
+        "-std=c++20",
+        "-Os"
+      ],
+      "link": false,
+      "stage": "Complete relocation-free C++ function section.",
+      "limits": "Exact v1.1.1 span. Type and field names describe observed behavior."
+    },
+    {
+      "va": "0x800ddc60",
+      "size": 220,
+      "source": "src/Game/BigAlgo/reference_link_query.cpp",
+      "section": ".text._ZNK34QueryActorGetReferenceLinkSrcActor6vfn_40EPKN4game22ActorReferenceLinkNodeEPKNS0_18ReferenceLinkTableE",
+      "compiler_override": "22.1.8-switch2",
+      "extra_flags": [
+        "-std=c++20",
+        "-O3"
+      ],
+      "link": false,
+      "stage": "Complete relocation-free C++ function section.",
+      "limits": "Exact v1.1.1 span. Type and field names describe observed behavior."
+    },
+    {
+      "va": "0x837dc6b0",
+      "size": 160,
+      "source": "src/Game/BigAlgo/frame_ctrl.cpp",
+      "section": ".text._ZNK4game2as9FrameCtrl26calcCurrentNormalizedPhaseEb",
+      "compiler_override": "22.1.8-switch2",
+      "extra_flags": [
+        "-std=c++20",
+        "-Os"
+      ],
+      "link": false,
+      "stage": "Complete relocation-free C++ function section.",
+      "limits": "Exact v1.1.1 span. Type and field names describe observed behavior."
+    },
+    {
+      "va": "0x837dc750",
+      "size": 144,
+      "source": "src/Game/BigAlgo/frame_ctrl.cpp",
+      "section": ".text._ZNK4game2as9FrameCtrl19calcNormalizedPhaseEfbf",
+      "compiler_override": "22.1.8-switch2",
+      "extra_flags": [
+        "-std=c++20",
+        "-Os"
+      ],
+      "link": false,
+      "stage": "Complete relocation-free C++ function section.",
+      "limits": "Exact v1.1.1 span. Type and field names describe observed behavior."
+    },
+    {
+      "va": "0x828c88e0",
+      "size": 140,
+      "source": "src/Game/BigAlgo/schedule_model_morph.cpp",
+      "section": ".text._ZN50OneShotAIScheduleControlPostPauseDisableModelMorph6vfn_39Ev",
+      "compiler_override": "22.1.8-switch2",
+      "extra_flags": [
+        "-std=c++20",
+        "-Os",
+        "-fno-strict-aliasing"
+      ],
+      "link": false,
+      "stage": "Complete relocation-free C++ function section.",
+      "limits": "Exact v1.1.1 span. Type and field names describe observed behavior."
+    },
+    {
+      "va": "0x82647bb0",
+      "size": 156,
+      "source": "src/Game/BigAlgo/animation_driven_move.cpp",
+      "section": ".text._ZN51ExecuteAnimeDrivenMoveAddLinearVelocityCalcVelocity6vfn_29Ev",
+      "compiler_override": "22.1.8-switch2",
+      "extra_flags": [
+        "-std=c++20",
+        "-Os",
+        "-fno-strict-aliasing",
+        "-mllvm",
+        "-opt-disable=instcombine,reassociate"
+      ],
+      "link": false,
+      "stage": "Complete relocation-free C++ function section.",
+      "limits": "Exact v1.1.1 span. Type and field names describe observed behavior."
+    },
+    {
+      "va": "0x82647e90",
+      "size": 192,
+      "source": "src/Game/BigAlgo/animation_driven_move.cpp",
+      "section": ".text._ZN57ExecuteAnimeDrivenMoveLimitMoveToValidNavMeshCalcVelocity6vfn_29Ev",
+      "compiler_override": "22.1.8-switch2",
+      "extra_flags": [
+        "-std=c++20",
+        "-Os",
+        "-fno-strict-aliasing",
+        "-mllvm",
+        "-opt-disable=instcombine,reassociate"
+      ],
+      "link": false,
+      "stage": "Complete relocation-free C++ function section.",
+      "limits": "Exact v1.1.1 span. Type and field names describe observed behavior."
+    },
+    {
+      "va": "0x82683670",
+      "size": 168,
+      "source": "src/Game/BigAlgo/nav_mesh_avoidance.cpp",
+      "section": ".text._ZN38ExecuteChangeDisableCollisionAvoidance6vfn_29Ev",
+      "compiler_override": "22.1.8-switch2",
+      "extra_flags": [
+        "-std=c++20",
+        "-Os",
+        "-fno-strict-aliasing",
+        "-mllvm",
+        "-opt-disable=instcombine,reassociate"
+      ],
+      "link": false,
+      "stage": "Complete relocation-free C++ function section.",
+      "limits": "Exact v1.1.1 span. Type and field names describe observed behavior."
+    },
+    {
+      "va": "0x826f1170",
+      "size": 204,
+      "source": "src/Game/BigAlgo/flock_guay_manager.cpp",
+      "section": ".text._ZN25ExecuteFlockGuayManagerAI6vfn_29Ev",
+      "compiler_override": "22.1.8-switch2",
+      "extra_flags": [
+        "-std=c++20",
+        "-Os",
+        "-mgeneral-regs-only",
+        "-fno-strict-aliasing",
+        "-mtune=cortex-x2",
+        "-mllvm",
+        "-enable-misched=false"
+      ],
+      "link": false,
+      "stage": "Complete relocation-free C++ function section.",
+      "limits": "Exact v1.1.1 span. Type and field names describe observed behavior."
+    }
+  ],
+  "linked_modules": [
+    {
+      "name": "game_weighted_track_bank",
+      "tus": [
+        [
+          "src/Game/BigAlgo/weighted_track_bank.cpp",
+          [
+            "-Os",
+            "-fno-strict-aliasing"
+          ]
+        ]
+      ],
+      "contiguous_va": "0x8380f950",
+      "contiguous_size": 2244,
+      "sections": [
+        [
+          "0x8380f950",
+          2244,
+          ".text._ZN4game17WeightedTrackBank17setWeightsEnabledEb"
+        ]
+      ],
+      "symbols": {}
+    },
+    {
+      "name": "game_field_binder",
+      "tus": [
+        [
+          "src/Game/BigAlgo/field_binder.cpp",
+          [
+            "-Os",
+            "-fno-strict-aliasing",
+            "-mllvm",
+            "-enable-ext-tsp-block-placement",
+            "-mllvm",
+            "-ext-tsp-apply-without-profile",
+            "-mllvm",
+            "-tail-dup-placement=false"
+          ]
+        ]
+      ],
+      "contiguous_va": "0x837e5ab0",
+      "contiguous_size": 2208,
+      "sections": [
+        [
+          "0x837e5ab0",
+          2208,
+          ".text._ZN4game11FieldBinder6attachERNS_16FieldBindingListERKNS_19FieldBindingContextE"
+        ]
+      ],
+      "symbols": {}
+    },
+    {
+      "name": "game_capture_buffer",
+      "tus": [
+        [
+          "src/Game/BigAlgo/capture_buffer.cpp",
+          [
+            "-Os",
+            "-fno-strict-aliasing",
+            "-mllvm",
+            "-enable-ext-tsp-block-placement",
+            "-mllvm",
+            "-misched-prera-direction=topdown",
+            "-mllvm",
+            "-two-entry-phi-node-folding-threshold=0",
+            "-mllvm",
+            "-opt-disable=instcombine,reassociate",
+            "-mllvm",
+            "-disable-peephole"
+          ]
+        ]
+      ],
+      "contiguous_va": "0x807cd670",
+      "contiguous_size": 1500,
+      "sections": [
+        [
+          "0x807cd670",
+          1500,
+          ".text._ZN4game13CaptureBuffer7captureERKNS_15CaptureSettingsERKNS_12CaptureInputE"
+        ]
+      ],
+      "symbols": {}
+    },
+    {
+      "name": "game_countdown_bank",
+      "compiler_override": "21.1.8",
+      "tus": [
+        [
+          "src/Game/BigAlgo/countdown_bank.cpp",
+          [
+            "-O2"
+          ]
+        ]
+      ],
+      "contiguous_va": "0x82e61f80",
+      "contiguous_size": 1444,
+      "sections": [
+        [
+          "0x82e61f80",
+          1444,
+          ".text._ZN4game13CountdownBank6updateEfbb"
+        ]
+      ],
+      "symbols": {}
+    },
+    {
+      "name": "game_as_command_double_buffer",
+      "compiler_override": "22.1.8-switch2",
+      "tus": [
+        [
+          "src/Game/BigAlgo/command_double_buffer.cpp",
+          [
+            "-std=c++20",
+            "-Os",
+            "-fno-strict-aliasing"
+          ]
+        ]
+      ],
+      "sections": [
+        [
+          "0x837dff60",
+          208,
+          ".text._ZN4game2as19CommandDoubleBuffer28replacePendingGroupCommandIdEitt"
+        ],
+        [
+          "0x837e0030",
+          184,
+          ".text._ZN4game2as19CommandDoubleBuffer27replacePendingPlayCommandIdEtt"
+        ]
+      ],
+      "symbols": {},
+      "contiguous_va": "0x837dff60",
+      "contiguous_size": 392
+    },
+    {
+      "name": "game_as_animation_name_lookup",
+      "compiler_override": "22.1.8-switch2",
+      "tus": [
+        [
+          "src/Game/BigAlgo/animation_name_lookup.cpp",
+          [
+            "-std=c++20",
+            "-Os"
+          ]
+        ]
+      ],
+      "sections": [
+        [
+          "0x837de490",
+          164,
+          ".text._ZNK4game2as18ResAnimGroupHolder23hasPrimaryTriggerByNameEPKN4sead10SafeStringE"
+        ],
+        [
+          "0x837de540",
+          180,
+          ".text._ZNK4game2as18ResAnimGroupHolder25hasSecondaryTriggerByNameEPKN4sead10SafeStringE"
+        ],
+        [
+          "0x837e03f0",
+          224,
+          ".text._ZNK4game2as15EnumTagRegistry19findEnumValueByNameEPKcS3_"
+        ]
+      ],
+      "symbols": {}
+    },
+    {
+      "name": "game_ai_reference_link_query",
+      "compiler_override": "22.1.8-switch2",
+      "tus": [
+        [
+          "src/Game/BigAlgo/reference_link_query.cpp",
+          [
+            "-std=c++20",
+            "-O3"
+          ]
+        ]
+      ],
+      "sections": [
+        [
+          "0x800ddc60",
+          220,
+          ".text._ZNK34QueryActorGetReferenceLinkSrcActor6vfn_40EPKN4game22ActorReferenceLinkNodeEPKNS0_18ReferenceLinkTableE"
+        ]
+      ],
+      "symbols": {},
+      "contiguous_va": "0x800ddc60",
+      "contiguous_size": 220
+    },
+    {
+      "name": "game_as_frame_ctrl",
+      "compiler_override": "22.1.8-switch2",
+      "tus": [
+        [
+          "src/Game/BigAlgo/frame_ctrl.cpp",
+          [
+            "-std=c++20",
+            "-Os"
+          ]
+        ]
+      ],
+      "sections": [
+        [
+          "0x837dc6b0",
+          160,
+          ".text._ZNK4game2as9FrameCtrl26calcCurrentNormalizedPhaseEb"
+        ],
+        [
+          "0x837dc750",
+          144,
+          ".text._ZNK4game2as9FrameCtrl19calcNormalizedPhaseEfbf"
+        ]
+      ],
+      "symbols": {},
+      "contiguous_va": "0x837dc6b0",
+      "contiguous_size": 304
+    },
+    {
+      "name": "game_ai_schedule_model_morph",
+      "compiler_override": "22.1.8-switch2",
+      "tus": [
+        [
+          "src/Game/BigAlgo/schedule_model_morph.cpp",
+          [
+            "-std=c++20",
+            "-Os",
+            "-fno-strict-aliasing"
+          ]
+        ]
+      ],
+      "sections": [
+        [
+          "0x828c88e0",
+          140,
+          ".text._ZN50OneShotAIScheduleControlPostPauseDisableModelMorph6vfn_39Ev"
+        ]
+      ],
+      "symbols": {},
+      "contiguous_va": "0x828c88e0",
+      "contiguous_size": 140
+    },
+    {
+      "name": "game_ai_animation_driven_move",
+      "compiler_override": "22.1.8-switch2",
+      "tus": [
+        [
+          "src/Game/BigAlgo/animation_driven_move.cpp",
+          [
+            "-std=c++20",
+            "-Os",
+            "-fno-strict-aliasing",
+            "-mllvm",
+            "-opt-disable=instcombine,reassociate"
+          ]
+        ]
+      ],
+      "sections": [
+        [
+          "0x82647bb0",
+          156,
+          ".text._ZN51ExecuteAnimeDrivenMoveAddLinearVelocityCalcVelocity6vfn_29Ev"
+        ],
+        [
+          "0x82647e90",
+          192,
+          ".text._ZN57ExecuteAnimeDrivenMoveLimitMoveToValidNavMeshCalcVelocity6vfn_29Ev"
+        ]
+      ],
+      "symbols": {}
+    },
+    {
+      "name": "game_ai_nav_mesh_avoidance",
+      "compiler_override": "22.1.8-switch2",
+      "tus": [
+        [
+          "src/Game/BigAlgo/nav_mesh_avoidance.cpp",
+          [
+            "-std=c++20",
+            "-Os",
+            "-fno-strict-aliasing",
+            "-mllvm",
+            "-opt-disable=instcombine,reassociate"
+          ]
+        ]
+      ],
+      "sections": [
+        [
+          "0x82683670",
+          168,
+          ".text._ZN38ExecuteChangeDisableCollisionAvoidance6vfn_29Ev"
+        ]
+      ],
+      "symbols": {},
+      "contiguous_va": "0x82683670",
+      "contiguous_size": 168
+    },
+    {
+      "name": "game_ai_flock_guay_manager",
+      "compiler_override": "22.1.8-switch2",
+      "tus": [
+        [
+          "src/Game/BigAlgo/flock_guay_manager.cpp",
+          [
+            "-std=c++20",
+            "-Os",
+            "-mgeneral-regs-only",
+            "-fno-strict-aliasing",
+            "-mtune=cortex-x2",
+            "-mllvm",
+            "-enable-misched=false"
+          ]
+        ]
+      ],
+      "sections": [
+        [
+          "0x826f1170",
+          204,
+          ".text._ZN25ExecuteFlockGuayManagerAI6vfn_29Ev"
+        ]
+      ],
+      "symbols": {},
+      "contiguous_va": "0x826f1170",
+      "contiguous_size": 204
+    }
+  ]
+}

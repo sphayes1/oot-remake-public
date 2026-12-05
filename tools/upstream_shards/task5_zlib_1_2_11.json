@@ -1,0 +1,154 @@
+{
+  "format": "upstream-shard-v1",
+  "lane": "task5-zero-quota",
+  "library": "zlib-1.2.11",
+  "archives": {},
+  "external_include_trees": {},
+  "freestanding_headers_sha256": {},
+  "matches": [
+    {
+      "library": "zlib-1.2.11",
+      "source": "deflate.c",
+      "symbol": "deflateResetKeep",
+      "va": "0x822be500",
+      "size": 280,
+      "source_sha256": "11fd6b0328b65c4ad4b5c204d892a97a9083628a7e77dc47836c8e0c799f8da0",
+      "compiler_override": "22.1.8-switch2",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-DSTDC",
+        "-DHAVE_STDARG_H",
+        "-DHAVE_HIDDEN",
+        "-DNO_GZCOMPRESS"
+      ],
+      "link": true,
+      "symbols": {
+        "crc32": 2183905088,
+        "adler32": 2183908464,
+        "_tr_init": 2183927392
+      },
+      "callsite_bindings": {
+        "0xd8": "0x822be5d8",
+        "0xe0": "0x822be5e0",
+        "0xf0": "0x822be5f0"
+      }
+    },
+    {
+      "library": "zlib-1.2.11",
+      "source": "deflate.c",
+      "symbol": "deflate_stored",
+      "va": "0x822bf4c0",
+      "size": 1656,
+      "source_sha256": "11fd6b0328b65c4ad4b5c204d892a97a9083628a7e77dc47836c8e0c799f8da0",
+      "compiler_override": "22.1.8-switch2",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-DSTDC",
+        "-DHAVE_STDARG_H",
+        "-DHAVE_HIDDEN",
+        "-DNO_GZCOMPRESS"
+      ],
+      "link": true,
+      "symbols": {
+        "crc32": 2183905088,
+        "_tr_stored_block": 2183927808,
+        "_tr_flush_bits": 2183928176,
+        "memcpy": 2210800496,
+        "adler32": 2183908464
+      },
+      "callsite_bindings": {
+        "0x58": "0x822bf518",
+        "0x12c": "0x822bf5ec",
+        "0x188": "0x822bf648",
+        "0x1ac": "0x822bf66c",
+        "0x218": "0x822bf6d8",
+        "0x284": "0x822bf744",
+        "0x2ac": "0x822bf76c",
+        "0x32c": "0x822bf7ec",
+        "0x360": "0x822bf820",
+        "0x38c": "0x822bf84c",
+        "0x444": "0x822bf904",
+        "0x498": "0x822bf958",
+        "0x4c0": "0x822bf980",
+        "0x4d4": "0x822bf994",
+        "0x5c8": "0x822bfa88",
+        "0x5e4": "0x822bfaa4",
+        "0x608": "0x822bfac8"
+      }
+    },
+    {
+      "library": "zlib-1.2.11",
+      "source": "deflate.c",
+      "symbol": "deflate_huff",
+      "va": "0x822bfb40",
+      "size": 804,
+      "source_sha256": "11fd6b0328b65c4ad4b5c204d892a97a9083628a7e77dc47836c8e0c799f8da0",
+      "compiler_override": "22.1.8-switch2",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-DSTDC",
+        "-DHAVE_STDARG_H",
+        "-DHAVE_HIDDEN",
+        "-DNO_GZCOMPRESS"
+      ],
+      "link": true,
+      "symbols": {
+        "_tr_flush_block": 2183928704,
+        "_tr_flush_bits": 2183928176,
+        "memcpy": 2210800496
+      },
+      "callsite_bindings": {
+        "0x3c": "0x822bfb7c",
+        "0xd4": "0x822bfc14",
+        "0xec": "0x822bfc2c",
+        "0x110": "0x822bfc50",
+        "0x1ac": "0x822bfcec",
+        "0x1c4": "0x822bfd04",
+        "0x1e8": "0x822bfd28",
+        "0x268": "0x822bfda8",
+        "0x280": "0x822bfdc0",
+        "0x2a4": "0x822bfde4"
+      },
+      "local_call_bindings": {
+        "0x3c": {
+          "section": ".text.fill_window",
+          "symbol": "fill_window",
+          "target": "0x822be080",
+          "target_size": 1148,
+          "target_sha256": "2ba4c24a56ce0e829e99dacf612c013a7df49d853a266c9ced05e1f6dfa700b8"
+        }
+      }
+    },
+    {
+      "library": "zlib-1.2.11",
+      "source": "trees.c",
+      "symbol": "_tr_stored_block",
+      "va": "0x822c1800",
+      "size": 368,
+      "source_sha256": "f2a5f949ea70dde7c23a54c793aeed630a03df4bb72417cd3aa008000c44699b",
+      "compiler_override": "22.1.8-switch2",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-DSTDC",
+        "-DHAVE_STDARG_H",
+        "-DHAVE_HIDDEN",
+        "-DNO_GZCOMPRESS"
+      ],
+      "link": true,
+      "symbols": {
+        "memcpy": 2210800496
+      },
+      "callsite_bindings": {
+        "0x154": "0x822c1954"
+      }
+    }
+  ]
+}

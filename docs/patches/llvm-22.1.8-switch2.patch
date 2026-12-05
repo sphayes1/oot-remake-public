@@ -1,0 +1,60 @@
+diff --git a/llvm/lib/CodeGen/TargetInstrInfo.cpp b/llvm/lib/CodeGen/TargetInstrInfo.cpp
+index 75d31ff92..b351b8a61 100644
+--- a/llvm/lib/CodeGen/TargetInstrInfo.cpp
++++ b/llvm/lib/CodeGen/TargetInstrInfo.cpp
+@@ -1654,6 +1654,12 @@ bool TargetInstrInfo::isReMaterializableImpl(
+     // same virtual register, though.
+     if (MO.isDef() && Reg != DefReg)
+       return false;
++
++    // Don't allow any virtual-register uses. Rematting an instruction with
++    // virtual register uses would length the live ranges of the uses, which
++    // is not necessarily a good idea, certainly not "trivial".
++    if (MO.isUse())
++      return false;
+   }
+ 
+   // Everything checked out.
+diff --git a/llvm/lib/Target/AArch64/AArch64SchedNeoverseN1.td b/llvm/lib/Target/AArch64/AArch64SchedNeoverseN1.td
+index 80e5bff5a..98105ccc6 100644
+--- a/llvm/lib/Target/AArch64/AArch64SchedNeoverseN1.td
++++ b/llvm/lib/Target/AArch64/AArch64SchedNeoverseN1.td
+@@ -15,9 +15,7 @@
+ //===----------------------------------------------------------------------===//
+ 
+ def NeoverseN1Model : SchedMachineModel {
+-  let IssueWidth            =   3; // This value comes from the decode bandwidth
+-                                   // and empirical measurements showed that this
+-                                   // value is better.
++  let IssueWidth            =   8; // Maximum micro-ops dispatch rate.
+   let MicroOpBufferSize     = 128; // NOTE: Copied from Cortex-A76.
+   let LoadLatency           =   4; // Optimistic load latency.
+   let MispredictPenalty     =  11; // Cycles cost of branch mispredicted.
+diff --git a/llvm/lib/Target/AArch64/AArch64SchedNeoverseN3.td b/llvm/lib/Target/AArch64/AArch64SchedNeoverseN3.td
+index b38ca140f..dc0ada708 100644
+--- a/llvm/lib/Target/AArch64/AArch64SchedNeoverseN3.td
++++ b/llvm/lib/Target/AArch64/AArch64SchedNeoverseN3.td
+@@ -11,7 +11,7 @@
+ //===----------------------------------------------------------------------===//
+ 
+ def NeoverseN3Model : SchedMachineModel {
+-    let IssueWidth            =   5; // Micro-ops dispatched at a time.
++    let IssueWidth            =  10; // Micro-ops dispatched at a time.
+     let MicroOpBufferSize     = 160; // Entries in micro-op re-order buffer. NOTE: Copied from N2.
+     let LoadLatency           =   4; // Optimistic load latency.
+     let MispredictPenalty     =  10; // Extra cycles for mispredicted branch. NOTE: Copied from N2.
+diff --git a/llvm/lib/Target/AArch64/AArch64SchedNeoverseV1.td b/llvm/lib/Target/AArch64/AArch64SchedNeoverseV1.td
+index a279e28cf..41be5c7db 100644
+--- a/llvm/lib/Target/AArch64/AArch64SchedNeoverseV1.td
++++ b/llvm/lib/Target/AArch64/AArch64SchedNeoverseV1.td
+@@ -19,9 +19,7 @@
+ //===----------------------------------------------------------------------===//
+ 
+ def NeoverseV1Model : SchedMachineModel {
+-  let IssueWidth            =   8; // This value comes from the decode bandwidth
+-                                   // and empirical measurements showed that this
+-                                   // value is better.
++  let IssueWidth            =  15; // Maximum micro-ops dispatch rate.
+   let MicroOpBufferSize     = 256; // Micro-op re-order buffer.
+   let LoadLatency           =   4; // Optimistic load latency.
+   let MispredictPenalty     =  11; // Cycles cost of branch mispredicted.

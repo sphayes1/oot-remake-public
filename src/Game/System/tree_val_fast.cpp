@@ -1,0 +1,73 @@
+#include "game/gameTreeValNode.h"
+
+namespace game {
+
+template const void* TreeValFastNode<0x40, 0x4d, func_811f3a80>::find();
+template const void* TreeValFastNode<0x68, 0x9d, func_80796d50>::find();
+template const void* TreeValFastNode<0x78, 0x9e, func_80796d50>::find();
+template const void* TreeValFastNode<0x38, 0x82, func_8083a750>::find();
+template const void* TreeValFastNode<0x3c, 0x81, func_8083a750>::find();
+template const void* TreeValFastNode<0x60, 0x76, func_8083a750>::find();
+template const void* TreeValFastNode<0x343, 0x3c4, func_80839a90>::find();
+template const void* TreeValFastNode<0x33c, 0x3c2, func_80839a90>::find();
+template const void* TreeValFastNode<0x6c, 0xc0, func_808c9ef0>::find();
+template const void* TreeValFastNode<0x5c, 0xba, func_808c9ef0>::find();
+template const void* TreeValFastNode<0x68, 0xbc, func_808c9ef0>::find();
+template const void* TreeValFastNode<0xa2, 0xbe, func_808c9ef0>::find();
+template const void* TreeValFastNode<0x54, 0xa6, func_808c9ef0>::find();
+template const void* TreeValFastNode<0xa1, 0xbb, func_808c9ef0>::find();
+template const void* TreeValFastNode<0x60, 0xb9, func_808c9ef0>::find();
+template const void* TreeValFastNode<0x70, 0xbf, func_808c9ef0>::find();
+template const void* TreeValFastNode<0x64, 0xbd, func_808c9ef0>::find();
+template const void* TreeValFastNode<0x60, 0xb3, func_808e2920>::find();
+template const void* TreeValFastNode<0x154, 0x197, func_808e8070>::find();
+template const void* TreeValFastNode<0x153, 0x195, func_808e8070>::find();
+template const void* TreeValFastNode<0xf8, 0x193, func_808e8070>::find();
+template const void* TreeValFastNode<0xfc, 0x194, func_808e8070>::find();
+template const void* TreeValFastNode<0x151, 0x196, func_808e8070>::find();
+template const void* TreeValFastNode<0x15b, 0x198, func_808e8070>::find();
+template const void* TreeValFastNode<0xd4, 0x19a, func_808e8070>::find();
+template const void* TreeValFastNode<0xe0, 0x19b, func_808e8070>::find();
+template const void* TreeValFastNode<0x140, 0x199, func_808e8070>::find();
+template const void* TreeValFastNode<0xbc, 0x19c, func_808e8070>::find();
+template const void* TreeValFastNode<0xc0, 0x19d, func_808e8070>::find();
+template const void* TreeValFastNode<0x9c, 0x11c, func_80a03de0>::find();
+template const void* TreeValFastNode<0x90, 0x11a, func_80a03de0>::find();
+template const void* TreeValFastNode<0x8c, 0x118, func_80a03de0>::find();
+template const void* TreeValFastNode<0xa4, 0x119, func_80a03de0>::find();
+template const void* TreeValFastNode<0xa0, 0x11b, func_80a03de0>::find();
+template const void* TreeValFastNode<0x98, 0x11d, func_80a03de0>::find();
+template const void* TreeValFastNode<0xf5, 0x11e, func_80a03de0>::find();
+template const void* TreeValFastNode<0xf4, 0x11f, func_80a03de0>::find();
+template const void* TreeValFastNode<0x94, 0x120, func_80a03de0>::find();
+template const void* TreeValFastNode<0x60, 0x6d, func_80a78610>::find();
+template const void* TreeValFastNode<0x48, 0x6f, func_80bee970>::find();
+template const void* TreeValFastNode<0x52, 0x5a, func_80c859e0>::find();
+template const void* TreeValFastNode<0x44, 0x59, func_80c859e0>::find();
+template const void* TreeValFastNode<0x4c, 0x52, func_80d24b50>::find();
+template const void* TreeValFastNode<0x44, 0x51, func_80d24b50>::find();
+template const void* TreeValFastNode<0x38, 0x3c, func_80daf190>::find();
+template const void* TreeValFastNode<0x64, 0x97, func_80df9700>::find();
+template const void* TreeValFastNode<0x70, 0xa1, func_80df9700>::find();
+template const void* TreeValFastNode<0x95, 0x99, func_80df9700>::find();
+template const void* TreeValFastNode<0x44, 0x4b, func_80e76a40>::find();
+template const void* TreeValFastNode<0x38, 0x4d, func_80edad20>::find();
+template const void* TreeValFastNode<0x44, 0x4e, func_80edad20>::find();
+template const void* TreeValFastNode<0x84, 0x9e, func_80f0a400>::find();
+template const void* TreeValFastNode<0x93, 0xa4, func_80f0a400>::find();
+template const void* TreeValFastNode<0x6c, 0x7b, func_80f1f030>::find();
+template const void* TreeValFastNode<0x68, 0xc1, func_80f63d40>::find();
+template const void* TreeValFastNode<0x94, 0xb8, func_80f63d40>::find();
+template const void* TreeValFastNode<0x6c, 0x71, func_80fb0a00>::find();
+template const void* TreeValFastNode<0x40, 0x73, func_80fb0a00>::find();
+template const void* TreeValFastNode<0x68, 0xa5, func_80fe37a0>::find();
+template const void* TreeValFastNode<0xa4, 0xc0, func_81039060>::find();
+template const void* TreeValFastNode<0x40, 0x4c, func_810c6af0>::find();
+template const void* TreeValFastNode<0x44, 0x4e, func_810c6af0>::find();
+template const void* TreeValFastNode<0x3c, 0x4f, func_810c6af0>::find();
+template const void* TreeValFastNode<0x68, 0x6e, func_8112c010>::find();
+template const void* TreeValFastNode<0x60, 0x88, func_8119fad0>::find();
+template const void* TreeValFastNode<0x74, 0x7a, func_8119ff10>::find();
+template const void* TreeValFastNode<0x38, 0x68, func_811a0020>::find();
+
+}  // namespace game

@@ -1,0 +1,681 @@
+{
+  "format": "upstream-shard-v1",
+  "lane": "task5-zero-quota",
+  "library": "FreeType",
+  "archives": {
+    "zlib-1.2.11": {
+      "path": "../oot-remake-foundation/build/public-sources/zlib-1.2.11.tar.gz",
+      "sha256": "6d4d6640ca3121620995ee255945161821218752b551a1a180f4215f7d124d45"
+    },
+    "OpenSSL-1.1.1w-quic1": {
+      "path": "../oot-remake-foundation/build/public-sources/quictls-openssl-1.1.1w-quic1.tar.gz",
+      "sha256": "75a3026da40c7a11d4d046272500c36927c6e132aea2cb614da77bec12ca31b7"
+    },
+    "RE2": {
+      "path": "../oot-remake-foundation/build/public-sources/re2-aecba111.tar.gz",
+      "sha256": "9f385e146410a8150b6f4cb1a57eab7ec806ced48d427554b1e754877ff26c3e"
+    },
+    "Protobuf-3.12.4": {
+      "path": "../oot-remake-foundation/build/public-sources/protobuf-3.12.4.tar.gz",
+      "sha256": "512e5a674bf31f8b7928a64d8adf73ee67b8fe88339ad29adaa3b84dbaa570d8"
+    },
+    "gRPC-1.31.0": {
+      "path": "../oot-remake-foundation/build/public-sources/grpc-1.31.0.tar.gz",
+      "sha256": "1236514199d3deb111a6dd7f6092f67617cd2b147f7eda7adbafccea95de7381"
+    },
+    "abseil-cpp": {
+      "path": "../oot-remake-foundation/build/public-sources/abseil-cpp-df3ea785.tar.gz",
+      "sha256": "f368a8476f4e2e0eccf8a7318b98dafbe30b2600f4e3cf52636e5eb145aba06a"
+    },
+    "upb": {
+      "path": "../oot-remake-foundation/build/public-sources/upb-92e63da7.tar.gz",
+      "sha256": "79f7de61203c4ee5e4fcb2f17c5f3338119d6eb94aca8bce05332d2c1cfee108"
+    },
+    "nghttp2-1.55.1": {
+      "path": "../oot-remake-foundation/build/public-sources/nghttp2-1.55.1.tar.gz",
+      "sha256": "b89dece5bc3382b82c22db8dc8d1e062258cb7af8e4ad55278fa7149645a588d"
+    }
+  },
+  "external_include_trees": {
+    "quictls_config": {
+      "path": "../oot-remake-foundation/build/public-configs/quictls-1.1.1w-config",
+      "sha256": "2d4b668df7504cfda9a186128e8fcda11d2e02b6d05e7523ce1b1c456aa8cc8a"
+    },
+    "curl_config": {
+      "path": "../oot-remake-foundation/build/public-configs/curl-7.64.1-config",
+      "sha256": "7e1bfac29d71b3243d220343c67c86e088e0472bca0f402ea37960829d95ecbc"
+    },
+    "grpc_config": {
+      "path": "../oot-remake-foundation/build/public-configs/grpc-1.31.0-config",
+      "sha256": "3024dbc8007163172b4fb11d3ce4efb63b94c35e30c930bbd4c5289bf3f094e6"
+    },
+    "nghttp2_1_55_1_config": {
+      "path": "../oot-remake-foundation/build/public-configs/nghttp2-1.55.1-config",
+      "sha256": "55971b927827d4cf7e3047c07fd82dfdd86aedfbfb58efbf9247c1013aa89ce2"
+    }
+  },
+  "freestanding_headers_sha256": {},
+  "matches": [
+    {
+      "library": "FreeType",
+      "source": "src/base/ftbase.c",
+      "symbol": "FT_New_Memory_Face",
+      "va": "0x81615c60",
+      "size": 76,
+      "source_sha256": "bf704d7c3495383a64047dd4f92b5448f502824590fe994115de35f6ee9b9f17",
+      "compiler_override": "22.1.8-switch2",
+      "extra_flags": [
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fno-strict-aliasing",
+        "-fhosted",
+        "-DFT_CONFIG_OPTION_SVG",
+        "-DFT_CONFIG_OPTION_USE_ZLIB",
+        "-UFT_CONFIG_OPTION_SYSTEM_ZLIB"
+      ],
+      "link": true,
+      "callsite_bindings": {
+        "0x34": "0x81615c94"
+      },
+      "local_call_bindings": {
+        "0x34": {
+          "section": ".text.ft_open_face_internal",
+          "symbol": "ft_open_face_internal",
+          "target": "0x81615340",
+          "target_size": 2336,
+          "target_sha256": "e094fd123473a3c7a10ba6fe63aa647dbb806425f9d1bc2fc796cec883d47f14"
+        }
+      }
+    },
+    {
+      "library": "FreeType",
+      "source": "src/base/ftbase.c",
+      "symbol": "raccess_guess_darwin_hfsplus",
+      "va": "0x8161d870",
+      "size": 256,
+      "source_sha256": "bf704d7c3495383a64047dd4f92b5448f502824590fe994115de35f6ee9b9f17",
+      "compiler_override": "22.1.8-switch2",
+      "extra_flags": [
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fno-strict-aliasing",
+        "-fhosted",
+        "-DFT_CONFIG_OPTION_SVG",
+        "-DFT_CONFIG_OPTION_USE_ZLIB",
+        "-UFT_CONFIG_OPTION_SYSTEM_ZLIB"
+      ],
+      "link": true,
+      "symbols": {
+        "strlen": 2210799328,
+        "memcpy": 2210800496
+      },
+      "callsite_bindings": {
+        "0x2c": "0x8161d89c",
+        "0xc4": "0x8161d934"
+      }
+    },
+    {
+      "library": "FreeType",
+      "source": "src/autofit/autofit.c",
+      "symbol": "af_cjk_hints_compute_blue_edges",
+      "va": "0x81624500",
+      "size": 376,
+      "source_sha256": "76ff8270e931ebce143e9b2bfda5249d6b09602ba16fd8859e3d1dd2ebb6b707",
+      "compiler_override": "22.1.8-switch2",
+      "extra_flags": [
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fno-strict-aliasing",
+        "-fhosted",
+        "-DFT_CONFIG_OPTION_SVG",
+        "-DFT_CONFIG_OPTION_USE_ZLIB",
+        "-UFT_CONFIG_OPTION_SYSTEM_ZLIB"
+      ],
+      "link": true,
+      "symbols": {
+        "FT_MulFix": 2170627328
+      },
+      "callsite_bindings": {
+        "0x70": "0x81624570",
+        "0x134": "0x81624634"
+      }
+    },
+    {
+      "library": "FreeType",
+      "source": "src/truetype/truetype.c",
+      "symbol": "ft_var_load_hvvar",
+      "va": "0x81633ba0",
+      "size": 436,
+      "source_sha256": "f840a01d07945ea00b8db031f9e6e8f3a8ae79f4e5c9bab8ba91821a5705db91",
+      "compiler_override": "22.1.8-switch2",
+      "extra_flags": [
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fno-strict-aliasing",
+        "-fhosted",
+        "-DFT_CONFIG_OPTION_SVG",
+        "-DFT_CONFIG_OPTION_USE_ZLIB",
+        "-UFT_CONFIG_OPTION_SYSTEM_ZLIB"
+      ],
+      "link": true,
+      "symbols": {
+        "FT_Stream_Pos": 2170661440,
+        "FT_Stream_ReadUShort": 2170657728,
+        "FT_Stream_Skip": 2170657584,
+        "FT_Stream_ReadULong": 2170659344,
+        "ft_mem_alloc": 2170629840
+      },
+      "callsite_bindings": {
+        "0x7c": "0x81633c1c",
+        "0x8c": "0x81633c2c",
+        "0xa4": "0x81633c44",
+        "0xc4": "0x81633c64",
+        "0xdc": "0x81633c7c",
+        "0xfc": "0x81633c9c",
+        "0x14c": "0x81633cec",
+        "0x174": "0x81633d14"
+      },
+      "local_call_bindings": {
+        "0x14c": {
+          "section": ".text.tt_var_load_item_variation_store",
+          "symbol": "tt_var_load_item_variation_store",
+          "target": "0x81630960",
+          "target_size": 1120,
+          "target_sha256": "1ac7bfd5d612aaf190f90aeefedb0283d895bb8dd23c504f28b47a35d0fcb992"
+        },
+        "0x174": {
+          "section": ".text.tt_var_load_delta_set_index_mapping",
+          "symbol": "tt_var_load_delta_set_index_mapping",
+          "target": "0x816306d0",
+          "target_size": 652,
+          "target_sha256": "38168802743152c6ae67d3a8cba1c964a4516e485c1eb62da88079847fd05806"
+        }
+      }
+    },
+    {
+      "library": "FreeType",
+      "source": "src/type1/type1.c",
+      "symbol": "parse_encoding",
+      "va": "0x8163e0a0",
+      "size": 1040,
+      "source_sha256": "d58b35d6c11251dd9beb284536ec2be2a4a350189c0a8136f06a1ae039542650",
+      "compiler_override": "22.1.8-switch2",
+      "extra_flags": [
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fno-strict-aliasing",
+        "-fhosted",
+        "-DFT_CONFIG_OPTION_SVG",
+        "-DFT_CONFIG_OPTION_USE_ZLIB",
+        "-UFT_CONFIG_OPTION_SYSTEM_ZLIB"
+      ],
+      "link": true,
+      "symbols": {
+        "strncmp": 2210800896,
+        "ft_mem_free": 2170630048,
+        "ft_mem_qrealloc": 2170646368
+      },
+      "callsite_bindings": {
+        "0xa4": "0x8163e144",
+        "0xc8": "0x8163e168",
+        "0xec": "0x8163e18c",
+        "0x140": "0x8163e1e0",
+        "0x150": "0x8163e1f0",
+        "0x18c": "0x8163e22c",
+        "0x1b4": "0x8163e254"
+      },
+      "data_bindings": {
+        ".rodata.parse_encoding": {
+          "address": "0x83e9efe6",
+          "sha256": "667139ea3ff1c4d5bf216ec8aff065c5b33a152330ff4648907aaf32c18ef8c5"
+        }
+      },
+      "string_bindings": {
+        ".rodata.str1.1": {
+          "0x2e9": {
+            "address": "0x83da3803",
+            "sha256": "e975d6f850b72cbf4f981a14c71a46eec1b66d17653ef2f1672b3e09bf56a1a3"
+          },
+          "0x2fa": {
+            "address": "0x83e0b8c0",
+            "sha256": "1d97ae046ffb41a709bda9a7122c80a7c0ee779c70c418dbfe1ebf0686d8d57c"
+          },
+          "0x309": {
+            "address": "0x83d563e4",
+            "sha256": "0a9667b0d31339d201487822c0d0ae3c455248724f197fae667c7beb58476dbd"
+          },
+          "0xc3": {
+            "address": "0x83cb0fcd",
+            "sha256": "cb906c5cc2d435873967201822fb4e5b57739a708785e2f26a3a2332b39cf998"
+          }
+        }
+      }
+    },
+    {
+      "library": "FreeType",
+      "source": "src/type1/type1.c",
+      "symbol": "parse_weight_vector",
+      "va": "0x8163f6a0",
+      "size": 420,
+      "source_sha256": "d58b35d6c11251dd9beb284536ec2be2a4a350189c0a8136f06a1ae039542650",
+      "compiler_override": "22.1.8-switch2",
+      "extra_flags": [
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fno-strict-aliasing",
+        "-fhosted",
+        "-DFT_CONFIG_OPTION_SVG",
+        "-DFT_CONFIG_OPTION_USE_ZLIB",
+        "-UFT_CONFIG_OPTION_SYSTEM_ZLIB"
+      ],
+      "link": true,
+      "symbols": {
+        "ft_mem_qrealloc": 2170646368
+      },
+      "callsite_bindings": {
+        "0x110": "0x8163f7b0",
+        "0x148": "0x8163f7e8"
+      },
+      "local_call_bindings": {
+        "0x110": {
+          "section": ".text.t1_allocate_blend",
+          "symbol": "t1_allocate_blend",
+          "target": "0x8163f890",
+          "target_size": 548,
+          "target_sha256": "165927eeb5c9f852308f694bcbceee49558e562702474f5d3c9c56aa3acfd4af"
+        }
+      }
+    },
+    {
+      "library": "FreeType",
+      "source": "src/gzip/ftgzip.c",
+      "symbol": "ft_gzip_file_fill_output",
+      "va": "0x81655780",
+      "size": 308,
+      "source_sha256": "72a298a2f3182b80170c7c20dd10453dbe6b43fa2b72895f2a0043294f27737f",
+      "compiler_override": "22.1.8-switch2",
+      "extra_flags": [
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fno-strict-aliasing",
+        "-fhosted",
+        "-DFT_CONFIG_OPTION_SVG",
+        "-DFT_CONFIG_OPTION_USE_ZLIB",
+        "-UFT_CONFIG_OPTION_SYSTEM_ZLIB"
+      ],
+      "link": true,
+      "symbols": {
+        "memcpy": 2210800496
+      },
+      "callsite_bindings": {
+        "0x98": "0x81655818",
+        "0xb8": "0x81655838"
+      },
+      "local_call_bindings": {
+        "0xb8": {
+          "section": ".text.inflate",
+          "symbol": "inflate",
+          "target": "0x81653900",
+          "target_size": 7788,
+          "target_sha256": "70fc709bd1ce14901b747a046201f02830e5b627c788df47672cd1806642c527"
+        }
+      }
+    },
+    {
+      "library": "FreeType",
+      "source": "src/psaux/psaux.c",
+      "symbol": "ps_parser_load_field",
+      "va": "0x8165d6e0",
+      "size": 2112,
+      "source_sha256": "174d3c5c32e0a5d60d87bcdc7349b5bae11bae42e8b51dd7c131feb7b56393a5",
+      "compiler_override": "22.1.8-switch2",
+      "extra_flags": [
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fno-strict-aliasing",
+        "-fhosted",
+        "-DFT_CONFIG_OPTION_SVG",
+        "-DFT_CONFIG_OPTION_USE_ZLIB",
+        "-UFT_CONFIG_OPTION_SYSTEM_ZLIB"
+      ],
+      "link": true,
+      "symbols": {
+        "ft_mem_qrealloc": 2170646368,
+        "FT_RoundFix": 2170626080,
+        "ft_mem_free": 2170630048,
+        "ft_mem_qalloc": 2170643040,
+        "memcpy": 2210800496
+      },
+      "callsite_bindings": {
+        "0x38": "0x8165d718",
+        "0x80": "0x8165d760",
+        "0x1e8": "0x8165d8c8",
+        "0x240": "0x8165d920",
+        "0x264": "0x8165d944",
+        "0x384": "0x8165da64",
+        "0x430": "0x8165db10",
+        "0x4e8": "0x8165dbc8",
+        "0x5c8": "0x8165dca8",
+        "0x5d8": "0x8165dcb8",
+        "0x5e4": "0x8165dcc4",
+        "0x5f0": "0x8165dcd0",
+        "0x614": "0x8165dcf4",
+        "0x648": "0x8165dd28",
+        "0x658": "0x8165dd38",
+        "0x664": "0x8165dd44",
+        "0x670": "0x8165dd50",
+        "0x67c": "0x8165dd5c",
+        "0x6e0": "0x8165ddc0",
+        "0x7a0": "0x8165de80",
+        "0x7b4": "0x8165de94",
+        "0x7d4": "0x8165deb4",
+        "0x818": "0x8165def8"
+      },
+      "local_call_bindings": {
+        "0x38": {
+          "section": ".text.ps_parser_to_token",
+          "symbol": "ps_parser_to_token",
+          "target": "0x8165d140",
+          "target_size": 1076,
+          "target_sha256": "c63b0c5a2251a38d7662dc162f345e36b8a011dea5eaf4aa8a92cc7f614c4ecb"
+        },
+        "0x80": {
+          "section": ".text.ps_parser_to_token",
+          "symbol": "ps_parser_to_token",
+          "target": "0x8165d140",
+          "target_size": 1076,
+          "target_sha256": "c63b0c5a2251a38d7662dc162f345e36b8a011dea5eaf4aa8a92cc7f614c4ecb"
+        },
+        "0x1e8": {
+          "section": ".text.PS_Conv_ToInt",
+          "symbol": "PS_Conv_ToInt",
+          "target": "0x81661990",
+          "target_size": 660,
+          "target_sha256": "a5143c9cccb97ddfdf0caf6d85e1a4ec44ba25008174d5412a8ababdd2ad2ad5"
+        },
+        "0x264": {
+          "section": ".text.ps_tofixedarray",
+          "symbol": "ps_tofixedarray",
+          "target": "0x81662820",
+          "target_size": 1120,
+          "target_sha256": "f31da29bceae7a00c82f3580dfe922c244f22436100eb95c6a157d71a899ed71"
+        },
+        "0x384": {
+          "section": ".text.ps_tofixedarray",
+          "symbol": "ps_tofixedarray",
+          "target": "0x81662820",
+          "target_size": 1120,
+          "target_sha256": "f31da29bceae7a00c82f3580dfe922c244f22436100eb95c6a157d71a899ed71"
+        },
+        "0x430": {
+          "section": ".text.ps_tofixedarray",
+          "symbol": "ps_tofixedarray",
+          "target": "0x81662820",
+          "target_size": 1120,
+          "target_sha256": "f31da29bceae7a00c82f3580dfe922c244f22436100eb95c6a157d71a899ed71"
+        },
+        "0x4e8": {
+          "section": ".text.ps_tofixedarray",
+          "symbol": "ps_tofixedarray",
+          "target": "0x81662820",
+          "target_size": 1120,
+          "target_sha256": "f31da29bceae7a00c82f3580dfe922c244f22436100eb95c6a157d71a899ed71"
+        },
+        "0x648": {
+          "section": ".text.ps_tofixedarray",
+          "symbol": "ps_tofixedarray",
+          "target": "0x81662820",
+          "target_size": 1120,
+          "target_sha256": "f31da29bceae7a00c82f3580dfe922c244f22436100eb95c6a157d71a899ed71"
+        },
+        "0x6e0": {
+          "section": ".text.PS_Conv_ToFixed",
+          "symbol": "PS_Conv_ToFixed",
+          "target": "0x816615c0",
+          "target_size": 972,
+          "target_sha256": "0cb0629d489f2e49bf022695219ec9d4e5baefa5e8c93960d39c3f7106ffb8f1"
+        }
+      }
+    },
+    {
+      "library": "FreeType",
+      "source": "src/psaux/psaux.c",
+      "symbol": "t1_decoder_parse_metrics",
+      "va": "0x8165e9a0",
+      "size": 1020,
+      "source_sha256": "174d3c5c32e0a5d60d87bcdc7349b5bae11bae42e8b51dd7c131feb7b56393a5",
+      "compiler_override": "22.1.8-switch2",
+      "extra_flags": [
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fno-strict-aliasing",
+        "-fhosted",
+        "-DFT_CONFIG_OPTION_SVG",
+        "-DFT_CONFIG_OPTION_USE_ZLIB",
+        "-UFT_CONFIG_OPTION_SYSTEM_ZLIB"
+      ],
+      "link": true,
+      "symbols": {
+        "FT_DivFix": 2170627360,
+        "ft_hash_num_lookup": 2170634592
+      },
+      "callsite_bindings": {
+        "0x19c": "0x8165eb3c",
+        "0x1d4": "0x8165eb74"
+      },
+      "data_bindings": {
+        ".rodata.t1_args_count": {
+          "address": "0x83ea10a0",
+          "sha256": "77360307816616d362e1c299a934efa1d04da2a386f13d481e77046f2b49d7dd"
+        }
+      }
+    },
+    {
+      "library": "FreeType",
+      "source": "src/psaux/psaux.c",
+      "symbol": "cf2_doBlend",
+      "va": "0x81667500",
+      "size": 620,
+      "source_sha256": "174d3c5c32e0a5d60d87bcdc7349b5bae11bae42e8b51dd7c131feb7b56393a5",
+      "compiler_override": "22.1.8-switch2",
+      "extra_flags": [
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fno-strict-aliasing",
+        "-fhosted",
+        "-DFT_CONFIG_OPTION_SVG",
+        "-DFT_CONFIG_OPTION_USE_ZLIB",
+        "-UFT_CONFIG_OPTION_SYSTEM_ZLIB"
+      ],
+      "link": true,
+      "symbols": {
+        "FT_MulFix": 2170627328
+      },
+      "callsite_bindings": {
+        "0x14c": "0x8166764c"
+      }
+    },
+    {
+      "library": "FreeType",
+      "source": "src/sfnt/sfnt.c",
+      "symbol": "tt_face_load_name",
+      "va": "0x81675ee0",
+      "size": 876,
+      "source_sha256": "1bf8fd74bf5896bbb7c1036241ffa2c3b8fa4f43a15405e67881f41df89c420b",
+      "compiler_override": "22.1.8-switch2",
+      "extra_flags": [
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fno-strict-aliasing",
+        "-fhosted",
+        "-DFT_CONFIG_OPTION_SVG",
+        "-DFT_CONFIG_OPTION_USE_ZLIB",
+        "-UFT_CONFIG_OPTION_SYSTEM_ZLIB"
+      ],
+      "link": true,
+      "symbols": {
+        "FT_Stream_Pos": 2170661440,
+        "FT_Stream_ReadFields": 2170663776,
+        "ft_mem_free": 2170630048,
+        "FT_Stream_Seek": 2170657280,
+        "FT_Stream_ReadUShort": 2170657728,
+        "ft_mem_qrealloc": 2170646368,
+        "FT_Stream_EnterFrame": 2170662160,
+        "FT_Stream_ExitFrame": 2170662624
+      },
+      "callsite_bindings": {
+        "0x58": "0x81675f38",
+        "0x70": "0x81675f50",
+        "0x88": "0x81675f68",
+        "0x94": "0x81675f74",
+        "0x108": "0x81675fe8",
+        "0x11c": "0x81675ffc",
+        "0x148": "0x81676028",
+        "0x164": "0x81676044",
+        "0x1c4": "0x816760a4",
+        "0x204": "0x816760e4",
+        "0x210": "0x816760f0",
+        "0x234": "0x81676114",
+        "0x258": "0x81676138",
+        "0x2a8": "0x81676188",
+        "0x344": "0x81676224",
+        "0x354": "0x81676234"
+      },
+      "data_bindings": {
+        ".rodata.tt_face_load_name.name_table_fields": {
+          "address": "0x83eb06b4",
+          "sha256": "bb169278e5cac6d3c7b524ce41adc6ac22461402730ab16a8a06edf75243360f"
+        },
+        ".rodata.tt_face_load_name.langTag_record_fields": {
+          "address": "0x83eb06e4",
+          "sha256": "2f7609118272cd0a2560390cb95c5528da4b1091412626e8817ae1950d6ca930"
+        },
+        ".rodata.tt_face_load_name.name_record_fields": {
+          "address": "0x83eb06c8",
+          "sha256": "7d398b9e72b66c9c7f944888695943435020f9f3ef6829ea8f83cb8d23421b6e"
+        }
+      }
+    },
+    {
+      "library": "FreeType",
+      "source": "src/sfnt/sfnt.c",
+      "symbol": "tt_face_load_font_dir",
+      "va": "0x81676ea0",
+      "size": 940,
+      "source_sha256": "1bf8fd74bf5896bbb7c1036241ffa2c3b8fa4f43a15405e67881f41df89c420b",
+      "compiler_override": "22.1.8-switch2",
+      "extra_flags": [
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fno-strict-aliasing",
+        "-fhosted",
+        "-DFT_CONFIG_OPTION_SVG",
+        "-DFT_CONFIG_OPTION_USE_ZLIB",
+        "-UFT_CONFIG_OPTION_SYSTEM_ZLIB"
+      ],
+      "link": true,
+      "symbols": {
+        "FT_Stream_Pos": 2170661440,
+        "FT_Stream_ReadULong": 2170659344,
+        "FT_Stream_ReadFields": 2170663776,
+        "ft_mem_qrealloc": 2170646368,
+        "FT_Stream_Seek": 2170657280,
+        "FT_Stream_EnterFrame": 2170662160,
+        "FT_Stream_GetULong": 2170662864,
+        "FT_Stream_ExitFrame": 2170662624
+      },
+      "callsite_bindings": {
+        "0x34": "0x81676ed4",
+        "0x44": "0x81676ee4",
+        "0x68": "0x81676f08",
+        "0xd0": "0x81676f70",
+        "0xec": "0x81676f8c",
+        "0x104": "0x81676fa4",
+        "0x140": "0x81676fe0",
+        "0x1ac": "0x8167704c",
+        "0x250": "0x816770f0",
+        "0x264": "0x81677104",
+        "0x278": "0x81677118",
+        "0x2b8": "0x81677158",
+        "0x2c4": "0x81677164",
+        "0x2d0": "0x81677170",
+        "0x2dc": "0x8167717c",
+        "0x378": "0x81677218",
+        "0x3a0": "0x81677240"
+      },
+      "data_bindings": {
+        ".rodata.tt_face_load_font_dir.offset_table_fields": {
+          "address": "0x83eb0734",
+          "sha256": "1a4e504853679f77c0b7a71e429ebc6413c0921b584eb3ab399573539adf8f01"
+        },
+        ".rodata.check_table_dir.table_dir_entry_fields": {
+          "address": "0x83eb074c",
+          "sha256": "f40072716134a199e9ff1a3d17162d93f876d309d0ce17f7d3804d84a44e2fa5"
+        }
+      }
+    },
+    {
+      "library": "FreeType",
+      "source": "src/sfnt/sfnt.c",
+      "symbol": "tt_face_get_metrics",
+      "va": "0x81679d90",
+      "size": 528,
+      "source_sha256": "1bf8fd74bf5896bbb7c1036241ffa2c3b8fa4f43a15405e67881f41df89c420b",
+      "compiler_override": "22.1.8-switch2",
+      "extra_flags": [
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fno-strict-aliasing",
+        "-fhosted",
+        "-DFT_CONFIG_OPTION_SVG",
+        "-DFT_CONFIG_OPTION_USE_ZLIB",
+        "-UFT_CONFIG_OPTION_SYSTEM_ZLIB"
+      ],
+      "link": true,
+      "symbols": {
+        "FT_Stream_Seek": 2170657280,
+        "FT_Stream_ReadUShort": 2170657728
+      },
+      "callsite_bindings": {
+        "0xa0": "0x81679e30",
+        "0xb4": "0x81679e44",
+        "0xcc": "0x81679e5c",
+        "0x100": "0x81679e90",
+        "0x114": "0x81679ea4",
+        "0x1e8": "0x81679f78",
+        "0x204": "0x81679f94"
+      }
+    },
+    {
+      "library": "FreeType",
+      "source": "src/sfnt/sfnt.c",
+      "symbol": "tt_face_load_svg",
+      "va": "0x8167a4a0",
+      "size": 352,
+      "source_sha256": "1bf8fd74bf5896bbb7c1036241ffa2c3b8fa4f43a15405e67881f41df89c420b",
+      "compiler_override": "22.1.8-switch2",
+      "extra_flags": [
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fno-strict-aliasing",
+        "-fhosted",
+        "-DFT_CONFIG_OPTION_SVG",
+        "-DFT_CONFIG_OPTION_USE_ZLIB",
+        "-UFT_CONFIG_OPTION_SYSTEM_ZLIB"
+      ],
+      "link": true,
+      "symbols": {
+        "FT_Stream_ReleaseFrame": 2170662544,
+        "ft_mem_free": 2170630048,
+        "FT_Stream_ExtractFrame": 2170661760,
+        "ft_mem_alloc": 2170629840
+      },
+      "callsite_bindings": {
+        "0x70": "0x8167a510",
+        "0x7c": "0x8167a51c",
+        "0xa4": "0x8167a544",
+        "0xbc": "0x8167a55c"
+      }
+    }
+  ]
+}

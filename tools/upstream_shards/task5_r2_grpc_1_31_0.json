@@ -1,0 +1,1154 @@
+{
+  "format": "upstream-shard-v1",
+  "lane": "task5-zero-quota",
+  "library": "gRPC-1.31.0",
+  "archives": {},
+  "external_include_trees": {},
+  "freestanding_headers_sha256": {},
+  "matches": [
+    {
+      "library": "gRPC-1.31.0",
+      "source": "src/core/ext/filters/client_channel/lb_policy/grpclb/grpclb_channel_secure.cc",
+      "symbol": "_ZN9grpc_core14SliceHashTableINSt3__110unique_ptrIcNS_17DefaultDeleteCharEEEED0Ev",
+      "va": "0x82124080",
+      "size": 36,
+      "source_sha256": "00630ad96809416db347934d2dd158657163cca1207c20a539cfde50a26f40fe",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/grpc+",
+      "extra_flags": [
+        "-Os",
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ],
+      "link": true,
+      "symbols": {
+        "_ZN9grpc_core14SliceHashTableINSt3__110unique_ptrIcNS_17DefaultDeleteCharEEEED2Ev": 2182234016,
+        "_ZdlPvm": 2149703328
+      },
+      "callsite_bindings": {
+        "0xc": "0x8212408c",
+        "0x20": "0x821240a0"
+      }
+    },
+    {
+      "library": "gRPC-1.31.0",
+      "source": "src/core/ext/filters/client_channel/lb_policy/grpclb/grpclb_channel_secure.cc",
+      "symbol": "_ZN9grpc_core14SliceHashTableINSt3__110unique_ptrIcNS_17DefaultDeleteCharEEEED0Ev",
+      "va": "0x82124d50",
+      "size": 36,
+      "source_sha256": "00630ad96809416db347934d2dd158657163cca1207c20a539cfde50a26f40fe",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/grpc+",
+      "extra_flags": [
+        "-Os",
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ],
+      "link": true,
+      "symbols": {
+        "_ZN9grpc_core14SliceHashTableINSt3__110unique_ptrIcNS_17DefaultDeleteCharEEEED2Ev": 2182237328,
+        "_ZdlPvm": 2149703328
+      },
+      "callsite_bindings": {
+        "0xc": "0x82124d5c",
+        "0x20": "0x82124d70"
+      }
+    },
+    {
+      "library": "gRPC-1.31.0",
+      "source": "src/core/lib/security/transport/security_handshaker.cc",
+      "symbol": "_ZN9grpc_core12_GLOBAL__N_118SecurityHandshakerD0Ev",
+      "va": "0x8212c1b0",
+      "size": 36,
+      "source_sha256": "e08fa8445b5617d2a59b0e3a537ce4fdca0b5b5445381d0e0ebedfc1545de334",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/grpc+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ],
+      "link": true,
+      "symbols": {
+        "_ZdlPvm": 2149703328
+      },
+      "callsite_bindings": {
+        "0xc": "0x8212c1bc",
+        "0x20": "0x8212c1d0"
+      },
+      "local_call_bindings": {
+        "0xc": {
+          "section": ".text._ZN9grpc_core12_GLOBAL__N_118SecurityHandshakerD2Ev",
+          "symbol": "_ZN9grpc_core12_GLOBAL__N_118SecurityHandshakerD2Ev",
+          "target": "0x8212c0b0",
+          "target_size": 244,
+          "target_sha256": "7070afceeb5d81deea0817d7d954811207897f554382ce3112cd306848ce1a56"
+        }
+      }
+    },
+    {
+      "library": "gRPC-1.31.0",
+      "source": "src/core/lib/security/credentials/tls/grpc_tls_credentials_options.cc",
+      "symbol": "_ZN28grpc_tls_credentials_optionsD0Ev",
+      "va": "0x82138e00",
+      "size": 36,
+      "source_sha256": "9af47ef10f837b180349c0faac766729d7f7a946b0168508bd1a127fc67e4ad7",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/grpc+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ],
+      "link": true,
+      "symbols": {
+        "_ZN28grpc_tls_credentials_optionsD2Ev": 2182319296,
+        "_ZdlPvm": 2149703328
+      },
+      "callsite_bindings": {
+        "0xc": "0x82138e0c",
+        "0x20": "0x82138e20"
+      }
+    },
+    {
+      "library": "gRPC-1.31.0",
+      "source": "src/core/ext/filters/client_channel/lb_policy/grpclb/grpclb_channel_secure.cc",
+      "symbol": "_ZN9grpc_core14SliceHashTableINSt3__110unique_ptrIcNS_17DefaultDeleteCharEEEED0Ev",
+      "va": "0x8213acd0",
+      "size": 36,
+      "source_sha256": "00630ad96809416db347934d2dd158657163cca1207c20a539cfde50a26f40fe",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/grpc+",
+      "extra_flags": [
+        "-Os",
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ],
+      "link": true,
+      "symbols": {
+        "_ZN9grpc_core14SliceHashTableINSt3__110unique_ptrIcNS_17DefaultDeleteCharEEEED2Ev": 2182327232,
+        "_ZdlPvm": 2149703328
+      },
+      "callsite_bindings": {
+        "0xc": "0x8213acdc",
+        "0x20": "0x8213acf0"
+      }
+    },
+    {
+      "library": "gRPC-1.31.0",
+      "source": "src/core/lib/security/credentials/tls/grpc_tls_credentials_options.cc",
+      "symbol": "_ZN28grpc_tls_credentials_optionsD0Ev",
+      "va": "0x8214a970",
+      "size": 36,
+      "source_sha256": "9af47ef10f837b180349c0faac766729d7f7a946b0168508bd1a127fc67e4ad7",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/grpc+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ],
+      "link": true,
+      "symbols": {
+        "_ZN28grpc_tls_credentials_optionsD2Ev": 2182391840,
+        "_ZdlPvm": 2149703328
+      },
+      "callsite_bindings": {
+        "0xc": "0x8214a97c",
+        "0x20": "0x8214a990"
+      }
+    },
+    {
+      "library": "gRPC-1.31.0",
+      "source": "src/core/lib/channel/channelz.cc",
+      "symbol": "_ZN9grpc_core8channelz11ChannelNodeD0Ev",
+      "va": "0x8214e970",
+      "size": 36,
+      "source_sha256": "eef80ce8cadc171958583771d0274868bd0624132b24ef95f8c81e0bad8dff8b",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/grpc+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ],
+      "link": true,
+      "symbols": {
+        "_ZN9grpc_core8channelz11ChannelNodeD2Ev": 2182408272,
+        "_ZdlPvm": 2149703328
+      },
+      "callsite_bindings": {
+        "0xc": "0x8214e97c",
+        "0x20": "0x8214e990"
+      }
+    },
+    {
+      "library": "gRPC-1.31.0",
+      "source": "src/core/ext/filters/client_channel/lb_policy/grpclb/grpclb_channel_secure.cc",
+      "symbol": "_ZN9grpc_core14SliceHashTableINSt3__110unique_ptrIcNS_17DefaultDeleteCharEEEED0Ev",
+      "va": "0x82190480",
+      "size": 36,
+      "source_sha256": "00630ad96809416db347934d2dd158657163cca1207c20a539cfde50a26f40fe",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/grpc+",
+      "extra_flags": [
+        "-Os",
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ],
+      "link": true,
+      "symbols": {
+        "_ZN9grpc_core14SliceHashTableINSt3__110unique_ptrIcNS_17DefaultDeleteCharEEEED2Ev": 2182677376,
+        "_ZdlPvm": 2149703328
+      },
+      "callsite_bindings": {
+        "0xc": "0x8219048c",
+        "0x20": "0x821904a0"
+      }
+    },
+    {
+      "library": "gRPC-1.31.0",
+      "source": "src/cpp/server/health/default_health_check_service.cc",
+      "symbol": "_ZN4grpc25DefaultHealthCheckService22HealthCheckServiceImplD0Ev",
+      "va": "0x8219db00",
+      "size": 36,
+      "source_sha256": "f2e7b4d8a1badc4380364d8f463f6f9f60c9d87f63b9f44aeaca97ff6175bce6",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/grpc+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ],
+      "link": true,
+      "symbols": {
+        "_ZN4grpc25DefaultHealthCheckService22HealthCheckServiceImplD2Ev": 2182732064,
+        "_ZdlPvm": 2149703328
+      },
+      "callsite_bindings": {
+        "0xc": "0x8219db0c",
+        "0x20": "0x8219db20"
+      }
+    },
+    {
+      "library": "gRPC-1.31.0",
+      "source": "src/core/ext/filters/client_channel/lb_policy/grpclb/grpclb_channel_secure.cc",
+      "symbol": "_ZN9grpc_core14SliceHashTableINSt3__110unique_ptrIcNS_17DefaultDeleteCharEEEED0Ev",
+      "va": "0x8219f6b0",
+      "size": 36,
+      "source_sha256": "00630ad96809416db347934d2dd158657163cca1207c20a539cfde50a26f40fe",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/grpc+",
+      "extra_flags": [
+        "-Os",
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ],
+      "link": true,
+      "symbols": {
+        "_ZN9grpc_core14SliceHashTableINSt3__110unique_ptrIcNS_17DefaultDeleteCharEEEED2Ev": 2182739376,
+        "_ZdlPvm": 2149703328
+      },
+      "callsite_bindings": {
+        "0xc": "0x8219f6bc",
+        "0x20": "0x8219f6d0"
+      }
+    },
+    {
+      "library": "gRPC-1.31.0",
+      "source": "src/core/lib/iomgr/executor/threadpool.cc",
+      "symbol": "_ZN9grpc_core10ThreadPoolD0Ev",
+      "va": "0x821a0860",
+      "size": 36,
+      "source_sha256": "8ae9de7382808ac7e78feb9e740f4397f5911882692b9d5de423e66b824435fc",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/grpc+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ],
+      "link": true,
+      "symbols": {
+        "_ZN9grpc_core10ThreadPoolD2Ev": 2182743808,
+        "_ZdlPvm": 2149703328
+      },
+      "callsite_bindings": {
+        "0xc": "0x821a086c",
+        "0x20": "0x821a0880"
+      }
+    },
+    {
+      "library": "gRPC-1.31.0",
+      "source": "src/core/lib/iomgr/executor/threadpool.cc",
+      "symbol": "_ZN9grpc_core10ThreadPoolD0Ev",
+      "va": "0x821a1c90",
+      "size": 36,
+      "source_sha256": "8ae9de7382808ac7e78feb9e740f4397f5911882692b9d5de423e66b824435fc",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/grpc+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ],
+      "link": true,
+      "symbols": {
+        "_ZN9grpc_core10ThreadPoolD2Ev": 2182748864,
+        "_ZdlPvm": 2149703328
+      },
+      "callsite_bindings": {
+        "0xc": "0x821a1c9c",
+        "0x20": "0x821a1cb0"
+      }
+    },
+    {
+      "library": "gRPC-1.31.0",
+      "source": "src/cpp/server/health/default_health_check_service.cc",
+      "symbol": "_ZN4grpc25DefaultHealthCheckService22HealthCheckServiceImplD0Ev",
+      "va": "0x821ac1b0",
+      "size": 36,
+      "source_sha256": "f2e7b4d8a1badc4380364d8f463f6f9f60c9d87f63b9f44aeaca97ff6175bce6",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/grpc+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ],
+      "link": true,
+      "symbols": {
+        "_ZN4grpc25DefaultHealthCheckService22HealthCheckServiceImplD2Ev": 2182791296,
+        "_ZdlPvm": 2149703328
+      },
+      "callsite_bindings": {
+        "0xc": "0x821ac1bc",
+        "0x20": "0x821ac1d0"
+      }
+    },
+    {
+      "library": "gRPC-1.31.0",
+      "source": "src/core/ext/filters/client_channel/lb_policy/grpclb/grpclb_channel_secure.cc",
+      "symbol": "_ZN9grpc_core14SliceHashTableINSt3__110unique_ptrIcNS_17DefaultDeleteCharEEEED0Ev",
+      "va": "0x821ad520",
+      "size": 36,
+      "source_sha256": "00630ad96809416db347934d2dd158657163cca1207c20a539cfde50a26f40fe",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/grpc+",
+      "extra_flags": [
+        "-Os",
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ],
+      "link": true,
+      "symbols": {
+        "_ZN9grpc_core14SliceHashTableINSt3__110unique_ptrIcNS_17DefaultDeleteCharEEEED2Ev": 2182796320,
+        "_ZdlPvm": 2149703328
+      },
+      "callsite_bindings": {
+        "0xc": "0x821ad52c",
+        "0x20": "0x821ad540"
+      }
+    },
+    {
+      "library": "gRPC-1.31.0",
+      "source": "src/core/lib/iomgr/executor/threadpool.cc",
+      "symbol": "_ZN9grpc_core10ThreadPoolD0Ev",
+      "va": "0x821ade60",
+      "size": 36,
+      "source_sha256": "8ae9de7382808ac7e78feb9e740f4397f5911882692b9d5de423e66b824435fc",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/grpc+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ],
+      "link": true,
+      "symbols": {
+        "_ZN9grpc_core10ThreadPoolD2Ev": 2182798736,
+        "_ZdlPvm": 2149703328
+      },
+      "callsite_bindings": {
+        "0xc": "0x821ade6c",
+        "0x20": "0x821ade80"
+      }
+    },
+    {
+      "library": "gRPC-1.31.0",
+      "source": "src/core/ext/filters/client_channel/lb_policy/grpclb/grpclb_channel_secure.cc",
+      "symbol": "_ZN9grpc_core14SliceHashTableINSt3__110unique_ptrIcNS_17DefaultDeleteCharEEEED0Ev",
+      "va": "0x821aec60",
+      "size": 36,
+      "source_sha256": "00630ad96809416db347934d2dd158657163cca1207c20a539cfde50a26f40fe",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/grpc+",
+      "extra_flags": [
+        "-Os",
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ],
+      "link": true,
+      "symbols": {
+        "_ZN9grpc_core14SliceHashTableINSt3__110unique_ptrIcNS_17DefaultDeleteCharEEEED2Ev": 2182802272,
+        "_ZdlPvm": 2149703328
+      },
+      "callsite_bindings": {
+        "0xc": "0x821aec6c",
+        "0x20": "0x821aec80"
+      }
+    },
+    {
+      "library": "gRPC-1.31.0",
+      "source": "src/core/lib/slice/slice.cc",
+      "symbol": "grpc_slice_from_copied_string",
+      "va": "0x82207820",
+      "size": 52,
+      "source_sha256": "dffadd4e088b79953dcda7eceeda9fe1b62be914856cc6248e4b97b131d6fe08",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/grpc+",
+      "extra_flags": [
+        "-Os",
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ],
+      "link": true,
+      "symbols": {
+        "strlen": 2210799328,
+        "_ZN9grpc_core20UnmanagedMemorySliceC2EPKcm": 2183165632
+      },
+      "callsite_bindings": {
+        "0x14": "0x82207834",
+        "0x30": "0x82207850"
+      }
+    },
+    {
+      "library": "gRPC-1.31.0",
+      "source": "src/cpp/server/load_reporter/load_data_store.cc",
+      "symbol": "_ZNSt3__16__treeIPN4grpc13load_reporter16PerBalancerStoreENS_4lessIS4_EENS_9allocatorIS4_EEE18_DetachedTreeCacheD2B8un170005Ev",
+      "va": "0x82229300",
+      "size": 80,
+      "source_sha256": "ff3f35cf2a87d9ca8250bf5af0f52d0124cbd14ceac8def5523fdfa21c062f70",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/grpc+",
+      "extra_flags": [
+        "-Os",
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ],
+      "link": true,
+      "symbols": {
+        "_ZNSt3__16__treeIPN4grpc13load_reporter16PerBalancerStoreENS_4lessIS4_EENS_9allocatorIS4_EEE7destroyEPNS_11__tree_nodeIS4_PvEE": 2183304032
+      },
+      "callsite_bindings": {
+        "0x14": "0x82229314",
+        "0x44": "0x82229344"
+      }
+    },
+    {
+      "library": "gRPC-1.31.0",
+      "source": "src/core/ext/filters/client_channel/lb_policy/grpclb/grpclb_channel_secure.cc",
+      "symbol": "_ZN9grpc_core14SliceHashTableINSt3__110unique_ptrIcNS_17DefaultDeleteCharEEEED0Ev",
+      "va": "0x82233e10",
+      "size": 36,
+      "source_sha256": "00630ad96809416db347934d2dd158657163cca1207c20a539cfde50a26f40fe",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/grpc+",
+      "extra_flags": [
+        "-Os",
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ],
+      "link": true,
+      "symbols": {
+        "_ZN9grpc_core14SliceHashTableINSt3__110unique_ptrIcNS_17DefaultDeleteCharEEEED2Ev": 2183347712,
+        "_ZdlPvm": 2149703328
+      },
+      "callsite_bindings": {
+        "0xc": "0x82233e1c",
+        "0x20": "0x82233e30"
+      }
+    },
+    {
+      "library": "gRPC-1.31.0",
+      "source": "src/core/lib/security/security_connector/ssl_utils.cc",
+      "symbol": "_Z26grpc_ssl_host_matches_namePK8tsi_peerNSt3__117basic_string_viewIcNS2_11char_traitsIcEEEE",
+      "va": "0x82238ac0",
+      "size": 156,
+      "source_sha256": "9b9624b2ee33aaabb2048ee1e21805900a40f74115f0e5f0b000cc988746c0d6",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/grpc+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++17"
+      ],
+      "link": true,
+      "symbols": {
+        "_ZN9grpc_core13SplitHostPortENSt3__117basic_string_viewIcNS0_11char_traitsIcEEEEPS4_S5_": 2183224480,
+        "memchr": 2210800592,
+        "_Z25tsi_ssl_peer_matches_namePK8tsi_peerNSt3__117basic_string_viewIcNS2_11char_traitsIcEEEE": 2183378944
+      },
+      "callsite_bindings": {
+        "0x30": "0x82238af0",
+        "0x4c": "0x82238b0c",
+        "0x74": "0x82238b34"
+      }
+    },
+    {
+      "library": "gRPC-1.31.0",
+      "source": "src/core/lib/security/security_connector/ssl_utils.cc",
+      "symbol": "_Z24grpc_ssl_check_call_hostNSt3__117basic_string_viewIcNS_11char_traitsIcEEEES3_S3_P17grpc_auth_contextPP10grpc_error",
+      "va": "0x82238b60",
+      "size": 320,
+      "source_sha256": "9b9624b2ee33aaabb2048ee1e21805900a40f74115f0e5f0b000cc988746c0d6",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/grpc+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++17"
+      ],
+      "link": true,
+      "symbols": {
+        "_Z39grpc_shallow_peer_from_ssl_auth_contextPK17grpc_auth_context": 2183367840,
+        "_ZN9grpc_core13SplitHostPortENSt3__117basic_string_viewIcNS0_11char_traitsIcEEEEPS4_S5_": 2183224480,
+        "memchr": 2210800592,
+        "_Z25tsi_ssl_peer_matches_namePK8tsi_peerNSt3__117basic_string_viewIcNS2_11char_traitsIcEEEE": 2183378944,
+        "memcmp": 2210799360,
+        "grpc_slice_from_static_string": 2183165184,
+        "_Z17grpc_error_createPKciRK10grpc_slicePP10grpc_errorm": 2183157632,
+        "gpr_free": 2183109568
+      },
+      "callsite_bindings": {
+        "0x38": "0x82238b98",
+        "0x58": "0x82238bb8",
+        "0x74": "0x82238bd4",
+        "0x9c": "0x82238bfc",
+        "0xcc": "0x82238c2c",
+        "0xf0": "0x82238c50",
+        "0x10c": "0x82238c6c",
+        "0x11c": "0x82238c7c"
+      },
+      "string_bindings": {
+        ".rodata.str1.1": {
+          "0x169": {
+            "address": "0x83db3d8f",
+            "sha256": "73ec51b677efe909696e255b968e983ff45d62051f77c5a7eab53cc951c45e03"
+          },
+          "0x6f": {
+            "address": "0x83d823a5",
+            "sha256": "3f63dfaa569c9da7484f835e3fc5bea2b78dbe1d79caeccdc6c6f97d64eb9a0b"
+          }
+        }
+      }
+    },
+    {
+      "library": "gRPC-1.31.0",
+      "source": "src/core/tsi/ssl_transport_security.cc",
+      "symbol": "_Z25tsi_ssl_peer_matches_namePK8tsi_peerNSt3__117basic_string_viewIcNS2_11char_traitsIcEEEE",
+      "va": "0x8223b800",
+      "size": 560,
+      "source_sha256": "10e34261cc10712377a48d0d6e24aad4b8d7ef5494307379ec83ab3752b2b0b7",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/grpc+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++17"
+      ],
+      "link": true,
+      "symbols": {
+        "strcmp": 2210799344,
+        "memcmp": 2210799360
+      },
+      "callsite_bindings": {
+        "0x118": "0x8223b918",
+        "0x14c": "0x8223b94c",
+        "0x164": "0x8223b964",
+        "0x1bc": "0x8223b9bc",
+        "0x1dc": "0x8223b9dc",
+        "0x1fc": "0x8223b9fc"
+      },
+      "local_call_bindings": {
+        "0x164": {
+          "section": ".text._ZL21does_entry_match_nameNSt3__117basic_string_viewIcNS_11char_traitsIcEEEES3_",
+          "symbol": "_ZL21does_entry_match_nameNSt3__117basic_string_viewIcNS_11char_traitsIcEEEES3_",
+          "target": "0x8223ba30",
+          "target_size": 372,
+          "target_sha256": "7a212e925601c20bfae8677599541477da29ca5ab51d9c0f72dd40868885fab7"
+        },
+        "0x1fc": {
+          "section": ".text._ZL21does_entry_match_nameNSt3__117basic_string_viewIcNS_11char_traitsIcEEEES3_",
+          "symbol": "_ZL21does_entry_match_nameNSt3__117basic_string_viewIcNS_11char_traitsIcEEEES3_",
+          "target": "0x8223ba30",
+          "target_size": 372,
+          "target_sha256": "7a212e925601c20bfae8677599541477da29ca5ab51d9c0f72dd40868885fab7"
+        }
+      },
+      "string_bindings": {
+        ".rodata.str1.1": {
+          "0x22b": {
+            "address": "0x83d5a963",
+            "sha256": "cd3716dda374eb1498f9a4f723cb7ae3894d20e679f7a623b0206ce9c50fe60e"
+          },
+          "0x249": {
+            "address": "0x83d67ea3",
+            "sha256": "cca1b2330a8da9bd84688ba31e422b4f12ad3e5248b5dbb7f76ae361f715e799"
+          }
+        }
+      }
+    },
+    {
+      "library": "gRPC-1.31.0",
+      "source": "src/core/ext/transport/chttp2/transport/hpack_encoder.cc",
+      "symbol": "_ZL15add_header_dataP12framer_state10grpc_slice",
+      "va": "0x82365560",
+      "size": 416,
+      "source_sha256": "ea19c54fad2636544069deed5a90317f61c59795df2ebba2fd47a73c279f51d9",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/grpc+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14",
+        "-fno-slp-vectorize"
+      ],
+      "link": true,
+      "symbols": {
+        "grpc_slice_split_head": 2183167728,
+        "grpc_slice_buffer_add": 2183198944,
+        "grpc_slice_buffer_add_indexed": 2183198768
+      },
+      "callsite_bindings": {
+        "0x6c": "0x823655cc",
+        "0x78": "0x823655d8",
+        "0xc4": "0x82365624",
+        "0x16c": "0x823656cc"
+      }
+    },
+    {
+      "library": "gRPC-1.31.0",
+      "source": "src/core/ext/filters/client_channel/lb_policy/grpclb/grpclb_channel_secure.cc",
+      "symbol": "_ZN9grpc_core14SliceHashTableINSt3__110unique_ptrIcNS_17DefaultDeleteCharEEEED0Ev",
+      "va": "0x82378130",
+      "size": 36,
+      "source_sha256": "00630ad96809416db347934d2dd158657163cca1207c20a539cfde50a26f40fe",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/grpc+",
+      "extra_flags": [
+        "-Os",
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ],
+      "link": true,
+      "symbols": {
+        "_ZN9grpc_core14SliceHashTableINSt3__110unique_ptrIcNS_17DefaultDeleteCharEEEED2Ev": 2184675520,
+        "_ZdlPvm": 2149703328
+      },
+      "callsite_bindings": {
+        "0xc": "0x8237813c",
+        "0x20": "0x82378150"
+      }
+    },
+    {
+      "library": "gRPC-1.31.0",
+      "source": "src/core/ext/filters/client_channel/lb_policy/grpclb/grpclb_channel_secure.cc",
+      "symbol": "_ZN9grpc_core14SliceHashTableINSt3__110unique_ptrIcNS_17DefaultDeleteCharEEEED0Ev",
+      "va": "0x823a6050",
+      "size": 36,
+      "source_sha256": "00630ad96809416db347934d2dd158657163cca1207c20a539cfde50a26f40fe",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/grpc+",
+      "extra_flags": [
+        "-Os",
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ],
+      "link": true,
+      "symbols": {
+        "_ZN9grpc_core14SliceHashTableINSt3__110unique_ptrIcNS_17DefaultDeleteCharEEEED2Ev": 2184863616,
+        "_ZdlPvm": 2149703328
+      },
+      "callsite_bindings": {
+        "0xc": "0x823a605c",
+        "0x20": "0x823a6070"
+      }
+    },
+    {
+      "library": "gRPC-1.31.0",
+      "source": "src/core/lib/security/security_connector/ssl/ssl_security_connector.cc",
+      "symbol": "_ZN12_GLOBAL__N_135grpc_ssl_channel_security_connector15check_call_hostENSt3__117basic_string_viewIcNS1_11char_traitsIcEEEEP17grpc_auth_contextP12grpc_closurePP10grpc_error",
+      "va": "0x823f8a60",
+      "size": 156,
+      "source_sha256": "a61c00bd016de61cd234914ad906454d7d8551d68ee8b144dc1b3d8589e62a77",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/grpc+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++17"
+      ],
+      "link": true,
+      "symbols": {
+        "strlen": 2210799328,
+        "_Z24grpc_ssl_check_call_hostNSt3__117basic_string_viewIcNS_11char_traitsIcEEEES3_S3_P17grpc_auth_contextPP10grpc_error": 2183367520
+      },
+      "callsite_bindings": {
+        "0x40": "0x823f8aa0",
+        "0x60": "0x823f8ac0",
+        "0x98": "0x823f8af8"
+      }
+    },
+    {
+      "library": "gRPC-1.31.0",
+      "source": "src/core/lib/security/security_connector/alts/alts_security_connector.cc",
+      "symbol": "_ZN12_GLOBAL__N_136grpc_alts_channel_security_connector15check_call_hostENSt3__117basic_string_viewIcNS1_11char_traitsIcEEEEP17grpc_auth_contextP12grpc_closurePP10grpc_error",
+      "va": "0x823f9b70",
+      "size": 148,
+      "source_sha256": "e57f073e3257849ae2567bf5ee27ce7f62ddf48851b332956e9e80c7e7448601",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/grpc+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++17"
+      ],
+      "link": true,
+      "symbols": {
+        "strlen": 2210799328,
+        "memcmp": 2210799360,
+        "grpc_slice_from_static_string": 2183165184,
+        "_Z17grpc_error_createPKciRK10grpc_slicePP10grpc_errorm": 2183157632
+      },
+      "callsite_bindings": {
+        "0x2c": "0x823f9b9c",
+        "0x44": "0x823f9bb4",
+        "0x58": "0x823f9bc8",
+        "0x74": "0x823f9be4"
+      },
+      "string_bindings": {
+        ".rodata.str1.1": {
+          "0x348": {
+            "address": "0x83d8fa76",
+            "sha256": "c588ef347b868cddfcb1af7ae72c4ed873eb9c6e51623870d6d54f75c1af1ea0"
+          },
+          "0x0": {
+            "address": "0x83e1ed2c",
+            "sha256": "74e4a657a427c39784f44f14845a61158d70b6b5d12af7368708c974a82b8a56"
+          }
+        }
+      }
+    },
+    {
+      "library": "gRPC-1.31.0",
+      "source": "src/core/ext/filters/max_age/max_age_filter.cc",
+      "symbol": "_ZL31start_max_idle_timer_after_initPvP10grpc_error",
+      "va": "0x824332c0",
+      "size": 56,
+      "source_sha256": "ab8456e62477579d74ac0cf9dfac7ed1d816290c2617f93f6424d90b5fb53b9a",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/grpc+",
+      "extra_flags": [
+        "-Os",
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ],
+      "link": true,
+      "symbols": {
+        "_Z19grpc_stream_destroyP20grpc_stream_refcount": 2183147808
+      },
+      "callsite_bindings": {
+        "0xc": "0x824332cc",
+        "0x34": "0x824332f4"
+      },
+      "local_call_bindings": {
+        "0xc": {
+          "section": ".text._ZL19decrease_call_countPN12_GLOBAL__N_112channel_dataE",
+          "symbol": "_ZL19decrease_call_countPN12_GLOBAL__N_112channel_dataE",
+          "target": "0x82432ea0",
+          "target_size": 212,
+          "target_sha256": "e9370dbe9b8e83bce151065a7d3682dee4eb06ec4f8ee2a12003836992569662"
+        }
+      }
+    },
+    {
+      "library": "gRPC-1.31.0",
+      "source": "src/core/ext/filters/client_channel/lb_policy/grpclb/grpclb_channel_secure.cc",
+      "symbol": "_ZN9grpc_core14SliceHashTableINSt3__110unique_ptrIcNS_17DefaultDeleteCharEEEED0Ev",
+      "va": "0x8243d150",
+      "size": 36,
+      "source_sha256": "00630ad96809416db347934d2dd158657163cca1207c20a539cfde50a26f40fe",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/grpc+",
+      "extra_flags": [
+        "-Os",
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ],
+      "link": true,
+      "symbols": {
+        "_ZN9grpc_core14SliceHashTableINSt3__110unique_ptrIcNS_17DefaultDeleteCharEEEED2Ev": 2185482432,
+        "_ZdlPvm": 2149703328
+      },
+      "callsite_bindings": {
+        "0xc": "0x8243d15c",
+        "0x20": "0x8243d170"
+      }
+    },
+    {
+      "library": "gRPC-1.31.0",
+      "source": "src/cpp/server/load_reporter/load_data_store.cc",
+      "symbol": "_ZNSt3__16__treeIPN4grpc13load_reporter16PerBalancerStoreENS_4lessIS4_EENS_9allocatorIS4_EEE18_DetachedTreeCacheD2B8un170005Ev",
+      "va": "0x82446380",
+      "size": 80,
+      "source_sha256": "ff3f35cf2a87d9ca8250bf5af0f52d0124cbd14ceac8def5523fdfa21c062f70",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/grpc+",
+      "extra_flags": [
+        "-Os",
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ],
+      "link": true,
+      "symbols": {
+        "_ZNSt3__16__treeIPN4grpc13load_reporter16PerBalancerStoreENS_4lessIS4_EENS_9allocatorIS4_EEE7destroyEPNS_11__tree_nodeIS4_PvEE": 2166393280
+      },
+      "callsite_bindings": {
+        "0x14": "0x82446394",
+        "0x44": "0x824463c4"
+      }
+    },
+    {
+      "library": "gRPC-1.31.0",
+      "source": "src/core/ext/filters/client_channel/lb_policy/grpclb/grpclb_channel_secure.cc",
+      "symbol": "_ZN9grpc_core14SliceHashTableINSt3__110unique_ptrIcNS_17DefaultDeleteCharEEEED0Ev",
+      "va": "0x82470420",
+      "size": 36,
+      "source_sha256": "00630ad96809416db347934d2dd158657163cca1207c20a539cfde50a26f40fe",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/grpc+",
+      "extra_flags": [
+        "-Os",
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ],
+      "link": true,
+      "symbols": {
+        "_ZN9grpc_core14SliceHashTableINSt3__110unique_ptrIcNS_17DefaultDeleteCharEEEED2Ev": 2185691936,
+        "_ZdlPvm": 2149703328
+      },
+      "callsite_bindings": {
+        "0xc": "0x8247042c",
+        "0x20": "0x82470440"
+      }
+    },
+    {
+      "library": "gRPC-1.31.0",
+      "source": "src/core/ext/filters/client_channel/lb_policy/grpclb/grpclb_channel_secure.cc",
+      "symbol": "_ZN9grpc_core14SliceHashTableINSt3__110unique_ptrIcNS_17DefaultDeleteCharEEEED0Ev",
+      "va": "0x82515040",
+      "size": 36,
+      "source_sha256": "00630ad96809416db347934d2dd158657163cca1207c20a539cfde50a26f40fe",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/grpc+",
+      "extra_flags": [
+        "-Os",
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ],
+      "link": true,
+      "symbols": {
+        "_ZN9grpc_core14SliceHashTableINSt3__110unique_ptrIcNS_17DefaultDeleteCharEEEED2Ev": 2186366672,
+        "_ZdlPvm": 2149703328
+      },
+      "callsite_bindings": {
+        "0xc": "0x8251504c",
+        "0x20": "0x82515060"
+      }
+    },
+    {
+      "library": "gRPC-1.31.0",
+      "source": "src/core/ext/filters/client_channel/lb_policy/grpclb/grpclb_channel_secure.cc",
+      "symbol": "_ZN9grpc_core14SliceHashTableINSt3__110unique_ptrIcNS_17DefaultDeleteCharEEEED0Ev",
+      "va": "0x8251b780",
+      "size": 36,
+      "source_sha256": "00630ad96809416db347934d2dd158657163cca1207c20a539cfde50a26f40fe",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/grpc+",
+      "extra_flags": [
+        "-Os",
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ],
+      "link": true,
+      "symbols": {
+        "_ZN9grpc_core14SliceHashTableINSt3__110unique_ptrIcNS_17DefaultDeleteCharEEEED2Ev": 2186393104,
+        "_ZdlPvm": 2149703328
+      },
+      "callsite_bindings": {
+        "0xc": "0x8251b78c",
+        "0x20": "0x8251b7a0"
+      }
+    },
+    {
+      "library": "gRPC-1.31.0",
+      "source": "src/core/ext/filters/client_channel/lb_policy/grpclb/grpclb_channel_secure.cc",
+      "symbol": "_ZN9grpc_core14SliceHashTableINSt3__110unique_ptrIcNS_17DefaultDeleteCharEEEED0Ev",
+      "va": "0x8251de90",
+      "size": 36,
+      "source_sha256": "00630ad96809416db347934d2dd158657163cca1207c20a539cfde50a26f40fe",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/grpc+",
+      "extra_flags": [
+        "-Os",
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ],
+      "link": true,
+      "symbols": {
+        "_ZN9grpc_core14SliceHashTableINSt3__110unique_ptrIcNS_17DefaultDeleteCharEEEED2Ev": 2186403104,
+        "_ZdlPvm": 2149703328
+      },
+      "callsite_bindings": {
+        "0xc": "0x8251de9c",
+        "0x20": "0x8251deb0"
+      }
+    },
+    {
+      "library": "gRPC-1.31.0",
+      "source": "src/core/ext/filters/client_channel/lb_policy/grpclb/grpclb_channel_secure.cc",
+      "symbol": "_ZN9grpc_core14SliceHashTableINSt3__110unique_ptrIcNS_17DefaultDeleteCharEEEED0Ev",
+      "va": "0x825be610",
+      "size": 36,
+      "source_sha256": "00630ad96809416db347934d2dd158657163cca1207c20a539cfde50a26f40fe",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/grpc+",
+      "extra_flags": [
+        "-Os",
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ],
+      "link": true,
+      "symbols": {
+        "_ZN9grpc_core14SliceHashTableINSt3__110unique_ptrIcNS_17DefaultDeleteCharEEEED2Ev": 2187060496,
+        "_ZdlPvm": 2149703328
+      },
+      "callsite_bindings": {
+        "0xc": "0x825be61c",
+        "0x20": "0x825be630"
+      }
+    },
+    {
+      "library": "gRPC-1.31.0",
+      "source": "src/core/ext/filters/client_channel/lb_policy/grpclb/grpclb_channel_secure.cc",
+      "symbol": "_ZN9grpc_core14SliceHashTableINSt3__110unique_ptrIcNS_17DefaultDeleteCharEEEED0Ev",
+      "va": "0x825c1940",
+      "size": 36,
+      "source_sha256": "00630ad96809416db347934d2dd158657163cca1207c20a539cfde50a26f40fe",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/grpc+",
+      "extra_flags": [
+        "-Os",
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ],
+      "link": true,
+      "symbols": {
+        "_ZN9grpc_core14SliceHashTableINSt3__110unique_ptrIcNS_17DefaultDeleteCharEEEED2Ev": 2187073520,
+        "_ZdlPvm": 2149703328
+      },
+      "callsite_bindings": {
+        "0xc": "0x825c194c",
+        "0x20": "0x825c1960"
+      }
+    },
+    {
+      "library": "gRPC-1.31.0",
+      "source": "src/core/ext/filters/client_channel/lb_policy/grpclb/grpclb_channel_secure.cc",
+      "symbol": "_ZN9grpc_core14SliceHashTableINSt3__110unique_ptrIcNS_17DefaultDeleteCharEEEED0Ev",
+      "va": "0x825ca3e0",
+      "size": 36,
+      "source_sha256": "00630ad96809416db347934d2dd158657163cca1207c20a539cfde50a26f40fe",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/grpc+",
+      "extra_flags": [
+        "-Os",
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ],
+      "link": true,
+      "symbols": {
+        "_ZN9grpc_core14SliceHashTableINSt3__110unique_ptrIcNS_17DefaultDeleteCharEEEED2Ev": 2187109120,
+        "_ZdlPvm": 2149703328
+      },
+      "callsite_bindings": {
+        "0xc": "0x825ca3ec",
+        "0x20": "0x825ca400"
+      }
+    },
+    {
+      "library": "gRPC-1.31.0",
+      "source": "src/core/ext/filters/client_channel/lb_policy/grpclb/grpclb_channel_secure.cc",
+      "symbol": "_ZN9grpc_core14SliceHashTableINSt3__110unique_ptrIcNS_17DefaultDeleteCharEEEED0Ev",
+      "va": "0x825ccf00",
+      "size": 36,
+      "source_sha256": "00630ad96809416db347934d2dd158657163cca1207c20a539cfde50a26f40fe",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/grpc+",
+      "extra_flags": [
+        "-Os",
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ],
+      "link": true,
+      "symbols": {
+        "_ZN9grpc_core14SliceHashTableINSt3__110unique_ptrIcNS_17DefaultDeleteCharEEEED2Ev": 2187120160,
+        "_ZdlPvm": 2149703328
+      },
+      "callsite_bindings": {
+        "0xc": "0x825ccf0c",
+        "0x20": "0x825ccf20"
+      }
+    },
+    {
+      "library": "gRPC-1.31.0",
+      "source": "src/core/ext/filters/client_channel/lb_policy/grpclb/grpclb_channel_secure.cc",
+      "symbol": "_ZN9grpc_core14SliceHashTableINSt3__110unique_ptrIcNS_17DefaultDeleteCharEEEED0Ev",
+      "va": "0x825cf780",
+      "size": 36,
+      "source_sha256": "00630ad96809416db347934d2dd158657163cca1207c20a539cfde50a26f40fe",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/grpc+",
+      "extra_flags": [
+        "-Os",
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ],
+      "link": true,
+      "symbols": {
+        "_ZN9grpc_core14SliceHashTableINSt3__110unique_ptrIcNS_17DefaultDeleteCharEEEED2Ev": 2187130528,
+        "_ZdlPvm": 2149703328
+      },
+      "callsite_bindings": {
+        "0xc": "0x825cf78c",
+        "0x20": "0x825cf7a0"
+      }
+    },
+    {
+      "library": "gRPC-1.31.0",
+      "source": "src/core/ext/filters/client_channel/lb_policy/grpclb/grpclb_channel_secure.cc",
+      "symbol": "_ZN9grpc_core14SliceHashTableINSt3__110unique_ptrIcNS_17DefaultDeleteCharEEEED0Ev",
+      "va": "0x825d32e0",
+      "size": 36,
+      "source_sha256": "00630ad96809416db347934d2dd158657163cca1207c20a539cfde50a26f40fe",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/grpc+",
+      "extra_flags": [
+        "-Os",
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ],
+      "link": true,
+      "symbols": {
+        "_ZN9grpc_core14SliceHashTableINSt3__110unique_ptrIcNS_17DefaultDeleteCharEEEED2Ev": 2187145728,
+        "_ZdlPvm": 2149703328
+      },
+      "callsite_bindings": {
+        "0xc": "0x825d32ec",
+        "0x20": "0x825d3300"
+      }
+    },
+    {
+      "library": "gRPC-1.31.0",
+      "source": "src/core/ext/filters/client_channel/lb_policy/grpclb/grpclb_channel_secure.cc",
+      "symbol": "_ZN9grpc_core14SliceHashTableINSt3__110unique_ptrIcNS_17DefaultDeleteCharEEEED0Ev",
+      "va": "0x825d98c0",
+      "size": 36,
+      "source_sha256": "00630ad96809416db347934d2dd158657163cca1207c20a539cfde50a26f40fe",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/grpc+",
+      "extra_flags": [
+        "-Os",
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ],
+      "link": true,
+      "symbols": {
+        "_ZN9grpc_core14SliceHashTableINSt3__110unique_ptrIcNS_17DefaultDeleteCharEEEED2Ev": 2187171664,
+        "_ZdlPvm": 2149703328
+      },
+      "callsite_bindings": {
+        "0xc": "0x825d98cc",
+        "0x20": "0x825d98e0"
+      }
+    }
+  ]
+}

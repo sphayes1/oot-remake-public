@@ -1,0 +1,68 @@
+{
+  "format": "upstream-shard-v1",
+  "lane": "task5-zero-quota",
+  "library": "HarfBuzz-7.3.0",
+  "archives": {},
+  "external_include_trees": {},
+  "freestanding_headers_sha256": {},
+  "matches": [
+    {
+      "library": "HarfBuzz-7.3.0",
+      "source": "src/harfbuzz.cc",
+      "symbol": "_ZNK2OT18glyf_accelerator_t29get_advance_with_var_unscaledEP9hb_font_tjb",
+      "va": "0x8159ddf0",
+      "size": 452,
+      "source_sha256": "3adccea80270767236356e8c7cdf6fe1c601801ea983904416cc0608e07abff1",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "D:/home/Project/Owl/App/Lib/NintendoWare/ui/Externals/harfbuzz/harfbuzz-7.3.0",
+      "extra_flags": [
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-fvisibility-inlines-hidden",
+        "-DHB_NO_MT",
+        "-UNDEBUG",
+        "-fno-slp-vectorize"
+      ],
+      "link": true,
+      "symbols": {
+        "_ZNK2OT18glyf_accelerator_t10get_pointsINS0_19points_aggregator_tEEEbP9hb_font_tjT_": 2170216512
+      },
+      "callsite_bindings": {
+        "0x90": "0x8159de80"
+      },
+      "data_bindings": {
+        ".rodata._hb_NullPool": {
+          "address": "0x83e87a08",
+          "sha256": "20aa497d9bd4c19e851e3df6e386700faada213db38acf7679f6365832830b3d"
+        }
+      }
+    },
+    {
+      "library": "HarfBuzz-7.3.0",
+      "source": "src/harfbuzz.cc",
+      "symbol": "_ZN17cff2_path_param_t7move_toERKN3CFF7point_tE",
+      "va": "0x81601070",
+      "size": 252,
+      "source_sha256": "3adccea80270767236356e8c7cdf6fe1c601801ea983904416cc0608e07abff1",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "D:/home/Project/Owl/App/Lib/NintendoWare/ui/Externals/harfbuzz/harfbuzz-7.3.0",
+      "extra_flags": [
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-fvisibility-inlines-hidden",
+        "-DHB_NO_MT",
+        "-UNDEBUG",
+        "-fno-slp-vectorize"
+      ],
+      "link": true,
+      "symbols": {
+        "_ZN15hb_draw_funcs_t7move_toEPvR15hb_draw_state_tff": 2170003104
+      },
+      "callsite_bindings": {
+        "0xf8": "0x81601168"
+      }
+    }
+  ]
+}

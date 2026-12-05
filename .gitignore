@@ -1,0 +1,19 @@
+# Build outputs
+/build/
+*.o
+*.obj
+*.a
+*.elf
+*.nso
+*.nro
+
+# Python caches
+__pycache__/
+*.py[cod]
+/.pydeps/
+
+# Proprietary dumps & local fixtures (never commit)
+/inputs/
+/fixtures/
+/romfs/
+/exefs/

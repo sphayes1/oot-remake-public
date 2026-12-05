@@ -1,0 +1,391 @@
+#include "game/param/component/FishParam.h"
+#include "pp/ppCurveRegistration.h"
+
+namespace engine::component { class ComponentParamBase; }
+
+namespace pp {
+template <> struct ParamParent<game::component::FishParam> { using Type = engine::component::ComponentParamBase; };
+extern template class TypedParam<float>;
+extern template class TypedParam<game::component::FishParamFishTypeValue>;
+extern template class TypedParam<int>;
+extern template class TypedParam<pp::Curve>;
+extern template class TypedParam<sead::Vector3f>;
+extern template class ParamClassInfo<engine::component::ComponentParamBase>;
+}  // namespace pp
+
+namespace game::component {
+
+namespace FishParamKeys {
+__attribute__((visibility("hidden"))) inline constexpr char FishType[] = "FishType";
+__attribute__((visibility("hidden"))) inline constexpr char FishSizeCMMin[] = "FishSizeCMMin";
+__attribute__((visibility("hidden"))) inline constexpr char FishSizeCMMax[] = "FishSizeCMMax";
+__attribute__((visibility("hidden"))) inline constexpr char ActorScaleMin[] = "ActorScaleMin";
+__attribute__((visibility("hidden"))) inline constexpr char ActorScaleMax[] = "ActorScaleMax";
+__attribute__((visibility("hidden"))) inline constexpr char ActorScaleCurve[] = "ActorScaleCurve";
+__attribute__((visibility("hidden"))) inline constexpr char GrowthCurve[] = "GrowthCurve";
+__attribute__((visibility("hidden"))) inline constexpr char InSightThresholdSpeedMps[] = "InSightThresholdSpeedMps";
+__attribute__((visibility("hidden"))) inline constexpr char EscapeThresholdSpeedAdultMps[] = "EscapeThresholdSpeedAdultMps";
+__attribute__((visibility("hidden"))) inline constexpr char EscapeThresholdSpeedChildMps[] = "EscapeThresholdSpeedChildMps";
+__attribute__((visibility("hidden"))) inline constexpr char ForceEscapeRange[] = "ForceEscapeRange";
+__attribute__((visibility("hidden"))) inline constexpr char BattleTerrorEmitRadius[] = "BattleTerrorEmitRadius";
+__attribute__((visibility("hidden"))) inline constexpr char GearChaseSpeedRateAccPowSlow[] = "GearChaseSpeedRateAccPowSlow";
+__attribute__((visibility("hidden"))) inline constexpr char GearChaseSpeedRateAccPowNormal[] = "GearChaseSpeedRateAccPowNormal";
+__attribute__((visibility("hidden"))) inline constexpr char GearChaseSpeedRateAccPowFast[] = "GearChaseSpeedRateAccPowFast";
+__attribute__((visibility("hidden"))) inline constexpr char AccelerationGearSlow[] = "AccelerationGearSlow";
+__attribute__((visibility("hidden"))) inline constexpr char AccelerationGearNormal[] = "AccelerationGearNormal";
+__attribute__((visibility("hidden"))) inline constexpr char AccelerationGearFast[] = "AccelerationGearFast";
+__attribute__((visibility("hidden"))) inline constexpr char AccelerationGearVeryFast[] = "AccelerationGearVeryFast";
+__attribute__((visibility("hidden"))) inline constexpr char StopLinearDamping[] = "StopLinearDamping";
+__attribute__((visibility("hidden"))) inline constexpr char StopLinearDampingSide[] = "StopLinearDampingSide";
+__attribute__((visibility("hidden"))) inline constexpr char OutOfStaminaLinearDamping[] = "OutOfStaminaLinearDamping";
+__attribute__((visibility("hidden"))) inline constexpr char OutOfStaminaLinearDampingSide[] = "OutOfStaminaLinearDampingSide";
+__attribute__((visibility("hidden"))) inline constexpr char HookedMovementLinearDamping[] = "HookedMovementLinearDamping";
+__attribute__((visibility("hidden"))) inline constexpr char HookedMovementLinearDampingSide[] = "HookedMovementLinearDampingSide";
+__attribute__((visibility("hidden"))) inline constexpr char ActorScaleMinSpeedMultRate[] = "ActorScaleMinSpeedMultRate";
+__attribute__((visibility("hidden"))) inline constexpr char SinkSpeedApplyMps[] = "SinkSpeedApplyMps";
+__attribute__((visibility("hidden"))) inline constexpr char SinkSpeedApplyInWaterRateMin[] = "SinkSpeedApplyInWaterRateMin";
+__attribute__((visibility("hidden"))) inline constexpr char SinkSpeedApplyInWaterRateMax[] = "SinkSpeedApplyInWaterRateMax";
+__attribute__((visibility("hidden"))) inline constexpr char DownFloatBuoyancyInWaterRateMin[] = "DownFloatBuoyancyInWaterRateMin";
+__attribute__((visibility("hidden"))) inline constexpr char DownFloatBuoyancyInWaterRateMax[] = "DownFloatBuoyancyInWaterRateMax";
+__attribute__((visibility("hidden"))) inline constexpr char OutOfWaterInWaterRate[] = "OutOfWaterInWaterRate";
+__attribute__((visibility("hidden"))) inline constexpr char InWaterInWaterRate[] = "InWaterInWaterRate";
+__attribute__((visibility("hidden"))) inline constexpr char HookedMovementTime[] = "HookedMovementTime";
+__attribute__((visibility("hidden"))) inline constexpr char HookedMovementTotalTime[] = "HookedMovementTotalTime";
+__attribute__((visibility("hidden"))) inline constexpr char HookedMovementSpeedCurveMps[] = "HookedMovementSpeedCurveMps";
+__attribute__((visibility("hidden"))) inline constexpr char HookedMovementSpeedMax[] = "HookedMovementSpeedMax";
+__attribute__((visibility("hidden"))) inline constexpr char HookedMovementAngularSpeedMax[] = "HookedMovementAngularSpeedMax";
+__attribute__((visibility("hidden"))) inline constexpr char BattleDistanceMaxFromCenter[] = "BattleDistanceMaxFromCenter";
+__attribute__((visibility("hidden"))) inline constexpr char BattleDistanceMinFromCenter[] = "BattleDistanceMinFromCenter";
+__attribute__((visibility("hidden"))) inline constexpr char LakeRadiusFromCenter[] = "LakeRadiusFromCenter";
+__attribute__((visibility("hidden"))) inline constexpr char FirstDesiredBattleDistance[] = "FirstDesiredBattleDistance";
+__attribute__((visibility("hidden"))) inline constexpr char FirstDesiredBattleDistanceBig[] = "FirstDesiredBattleDistanceBig";
+__attribute__((visibility("hidden"))) inline constexpr char DesiredBattleCount[] = "DesiredBattleCount";
+__attribute__((visibility("hidden"))) inline constexpr char DesiredBattleCountBig[] = "DesiredBattleCountBig";
+__attribute__((visibility("hidden"))) inline constexpr char BattleMoveLRSpeedMultRateSmall[] = "BattleMoveLRSpeedMultRateSmall";
+__attribute__((visibility("hidden"))) inline constexpr char BattleMoveLRSpdRndOfsRateSmall[] = "BattleMoveLRSpdRndOfsRateSmall";
+__attribute__((visibility("hidden"))) inline constexpr char BattleMoveLRSpeedMultRateBig[] = "BattleMoveLRSpeedMultRateBig";
+__attribute__((visibility("hidden"))) inline constexpr char BattleMoveLRSpdRndOfsRateBig[] = "BattleMoveLRSpdRndOfsRateBig";
+__attribute__((visibility("hidden"))) inline constexpr char NormalMoveDirChangeTimeMin[] = "NormalMoveDirChangeTimeMin";
+__attribute__((visibility("hidden"))) inline constexpr char NormalMoveDirChangeTimeMax[] = "NormalMoveDirChangeTimeMax";
+__attribute__((visibility("hidden"))) inline constexpr char BattleMoveDirChangeTimeMin[] = "BattleMoveDirChangeTimeMin";
+__attribute__((visibility("hidden"))) inline constexpr char BattleMoveDirChangeTimeMax[] = "BattleMoveDirChangeTimeMax";
+__attribute__((visibility("hidden"))) inline constexpr char BattleMoveDirChangeTimeMinBig[] = "BattleMoveDirChangeTimeMinBig";
+__attribute__((visibility("hidden"))) inline constexpr char BattleMoveDirChangeTimeMaxBig[] = "BattleMoveDirChangeTimeMaxBig";
+__attribute__((visibility("hidden"))) inline constexpr char NormalMoveDirChgAngleMin[] = "NormalMoveDirChgAngleMin";
+__attribute__((visibility("hidden"))) inline constexpr char NormalMoveDirChgAngleMax[] = "NormalMoveDirChgAngleMax";
+__attribute__((visibility("hidden"))) inline constexpr char BattleMoveDirChgAngleMin[] = "BattleMoveDirChgAngleMin";
+__attribute__((visibility("hidden"))) inline constexpr char BattleMoveDirChgAngleMax[] = "BattleMoveDirChgAngleMax";
+__attribute__((visibility("hidden"))) inline constexpr char BattleLRMoveAngleLimit[] = "BattleLRMoveAngleLimit";
+__attribute__((visibility("hidden"))) inline constexpr char BattleLRMoveAngleLimitRndOfs[] = "BattleLRMoveAngleLimitRndOfs";
+__attribute__((visibility("hidden"))) inline constexpr char BattleLRMoveAngleLimitBig[] = "BattleLRMoveAngleLimitBig";
+__attribute__((visibility("hidden"))) inline constexpr char BattleLRMoveAngleLimitRndOfsBig[] = "BattleLRMoveAngleLimitRndOfsBig";
+__attribute__((visibility("hidden"))) inline constexpr char PullingSpeedInWaterMps[] = "PullingSpeedInWaterMps";
+__attribute__((visibility("hidden"))) inline constexpr char PullingSpeedInWaterBigMps[] = "PullingSpeedInWaterBigMps";
+__attribute__((visibility("hidden"))) inline constexpr char PullingSpeedAccInWaterMps[] = "PullingSpeedAccInWaterMps";
+__attribute__((visibility("hidden"))) inline constexpr char PullingSpeedAccInWaterBigMps[] = "PullingSpeedAccInWaterBigMps";
+__attribute__((visibility("hidden"))) inline constexpr char PullingSpeedOnGroundMps[] = "PullingSpeedOnGroundMps";
+__attribute__((visibility("hidden"))) inline constexpr char PullingSpeedOnGroundBigMps[] = "PullingSpeedOnGroundBigMps";
+__attribute__((visibility("hidden"))) inline constexpr char PullingSpeedAccOnGroundMps[] = "PullingSpeedAccOnGroundMps";
+__attribute__((visibility("hidden"))) inline constexpr char PullingSpeedAccOnGroundBigMps[] = "PullingSpeedAccOnGroundBigMps";
+__attribute__((visibility("hidden"))) inline constexpr char JumpMaxSpeedXZInBattleMps[] = "JumpMaxSpeedXZInBattleMps";
+__attribute__((visibility("hidden"))) inline constexpr char JumpMaxSpeedXZInBattleBigMps[] = "JumpMaxSpeedXZInBattleBigMps";
+__attribute__((visibility("hidden"))) inline constexpr char JumpMinSpeedXZInBattleMps[] = "JumpMinSpeedXZInBattleMps";
+__attribute__((visibility("hidden"))) inline constexpr char JumpMinSpeedXZInBattleBigMps[] = "JumpMinSpeedXZInBattleBigMps";
+__attribute__((visibility("hidden"))) inline constexpr char MatchDirFailMarginTime[] = "MatchDirFailMarginTime";
+__attribute__((visibility("hidden"))) inline constexpr char MatchDirFailMarginTimeBig[] = "MatchDirFailMarginTimeBig";
+__attribute__((visibility("hidden"))) inline constexpr char MatchDirMarginTimeJumpOut[] = "MatchDirMarginTimeJumpOut";
+__attribute__((visibility("hidden"))) inline constexpr char PullSpdRatioAfterHookedMove[] = "PullSpdRatioAfterHookedMove";
+__attribute__((visibility("hidden"))) inline constexpr char PullSpdRatioAfterHookedMoveBig[] = "PullSpdRatioAfterHookedMoveBig";
+__attribute__((visibility("hidden"))) inline constexpr char PullSpdRatioMissing[] = "PullSpdRatioMissing";
+__attribute__((visibility("hidden"))) inline constexpr char PullSpdRatioMissingBig[] = "PullSpdRatioMissingBig";
+__attribute__((visibility("hidden"))) inline constexpr char PullSpdRatioOfsRevise[] = "PullSpdRatioOfsRevise";
+__attribute__((visibility("hidden"))) inline constexpr char PullSpdRatioOfsReviseBig[] = "PullSpdRatioOfsReviseBig";
+__attribute__((visibility("hidden"))) inline constexpr char JumpOutPercentageSmall[] = "JumpOutPercentageSmall";
+__attribute__((visibility("hidden"))) inline constexpr char JumpOutPercentageBig[] = "JumpOutPercentageBig";
+__attribute__((visibility("hidden"))) inline constexpr char JumpOutSpeedMinMps[] = "JumpOutSpeedMinMps";
+__attribute__((visibility("hidden"))) inline constexpr char JumpOutSpeedMaxMps[] = "JumpOutSpeedMaxMps";
+__attribute__((visibility("hidden"))) inline constexpr char JumpOutAfterTurnIntervalSmall[] = "JumpOutAfterTurnIntervalSmall";
+__attribute__((visibility("hidden"))) inline constexpr char JumpOutAfterTurnIntervalBig[] = "JumpOutAfterTurnIntervalBig";
+__attribute__((visibility("hidden"))) inline constexpr char StruggleIntervalSmall[] = "StruggleIntervalSmall";
+__attribute__((visibility("hidden"))) inline constexpr char StruggleIntervalRndMarginSmall[] = "StruggleIntervalRndMarginSmall";
+__attribute__((visibility("hidden"))) inline constexpr char StruggleIntervalBig[] = "StruggleIntervalBig";
+__attribute__((visibility("hidden"))) inline constexpr char StruggleIntervalRndMarginBig[] = "StruggleIntervalRndMarginBig";
+__attribute__((visibility("hidden"))) inline constexpr char StruggleTime[] = "StruggleTime";
+__attribute__((visibility("hidden"))) inline constexpr char StruggleTimeRndMargin[] = "StruggleTimeRndMargin";
+__attribute__((visibility("hidden"))) inline constexpr char StruggleMoveVerticalRateMax[] = "StruggleMoveVerticalRateMax";
+__attribute__((visibility("hidden"))) inline constexpr char StruggleMoveVerticalRateMaxBig[] = "StruggleMoveVerticalRateMaxBig";
+__attribute__((visibility("hidden"))) inline constexpr char StruggleMoveVShakeSinDpf[] = "StruggleMoveVShakeSinDpf";
+__attribute__((visibility("hidden"))) inline constexpr char StruggleMoveVPowerShakeSinDpf[] = "StruggleMoveVPowerShakeSinDpf";
+__attribute__((visibility("hidden"))) inline constexpr char StruggleMoveHShakeSinDpf[] = "StruggleMoveHShakeSinDpf";
+__attribute__((visibility("hidden"))) inline constexpr char StruggleMoveHPowerShakeSinDpf[] = "StruggleMoveHPowerShakeSinDpf";
+__attribute__((visibility("hidden"))) inline constexpr char TutorialOutOfStaminaTime[] = "TutorialOutOfStaminaTime";
+__attribute__((visibility("hidden"))) inline constexpr char JumpMaxSpeedYMps[] = "JumpMaxSpeedYMps";
+__attribute__((visibility("hidden"))) inline constexpr char JumpMinSpeedYMps[] = "JumpMinSpeedYMps";
+__attribute__((visibility("hidden"))) inline constexpr char JumpMaxSpeedXZMps[] = "JumpMaxSpeedXZMps";
+__attribute__((visibility("hidden"))) inline constexpr char JumpMinSpeedXZMps[] = "JumpMinSpeedXZMps";
+__attribute__((visibility("hidden"))) inline constexpr char BuoyancyDensityRidigBody[] = "BuoyancyDensityRidigBody";
+__attribute__((visibility("hidden"))) inline constexpr char WaterResistanceScaleRidigBody[] = "WaterResistanceScaleRidigBody";
+__attribute__((visibility("hidden"))) inline constexpr char MaxFloatBuoyancyAccelGravityCct[] = "MaxFloatBuoyancyAccelGravityCct";
+__attribute__((visibility("hidden"))) inline constexpr char InertiaScaleRigidBody[] = "InertiaScaleRigidBody";
+__attribute__((visibility("hidden"))) inline constexpr char BorderSizeSightChange[] = "BorderSizeSightChange";
+}
+
+namespace FishParamDefaults {
+extern __attribute__((visibility("hidden"))) const game::component::FishParamFishTypeValue FishType;
+extern __attribute__((visibility("hidden"))) const int FishSizeCMMin;
+extern __attribute__((visibility("hidden"))) const int FishSizeCMMax;
+extern __attribute__((visibility("hidden"))) const float ActorScaleMin;
+extern __attribute__((visibility("hidden"))) const float ActorScaleMax;
+extern __attribute__((visibility("hidden"))) const float ActorScaleCurvePoints[2];
+__attribute__((visibility("hidden"), always_inline)) inline const pp::Curve& getActorScaleCurve() {
+    static const pp::Curve curve{0ul, 1.0f, 2, ActorScaleCurvePoints};
+    return curve;
+}
+extern __attribute__((visibility("hidden"))) const float GrowthCurvePoints[10];
+__attribute__((visibility("hidden"), always_inline)) inline const pp::Curve& getGrowthCurve() {
+    static const pp::Curve curve{8ul, 1.0f, 10, GrowthCurvePoints};
+    return curve;
+}
+extern __attribute__((visibility("hidden"))) const float InSightThresholdSpeedMps;
+extern __attribute__((visibility("hidden"))) const float EscapeThresholdSpeedAdultMps;
+extern __attribute__((visibility("hidden"))) const float EscapeThresholdSpeedChildMps;
+extern __attribute__((visibility("hidden"))) const float ForceEscapeRange;
+extern __attribute__((visibility("hidden"))) const float BattleTerrorEmitRadius;
+extern __attribute__((visibility("hidden"))) const float GearChaseSpeedRateAccPowSlow;
+extern __attribute__((visibility("hidden"))) const float GearChaseSpeedRateAccPowNormal;
+extern __attribute__((visibility("hidden"))) const float GearChaseSpeedRateAccPowFast;
+extern __attribute__((visibility("hidden"))) const float AccelerationGearSlow;
+extern __attribute__((visibility("hidden"))) const float AccelerationGearNormal;
+extern __attribute__((visibility("hidden"))) const float AccelerationGearFast;
+extern __attribute__((visibility("hidden"))) const float AccelerationGearVeryFast;
+extern __attribute__((visibility("hidden"))) const float StopLinearDamping;
+extern __attribute__((visibility("hidden"))) const float StopLinearDampingSide;
+extern __attribute__((visibility("hidden"))) const float OutOfStaminaLinearDamping;
+extern __attribute__((visibility("hidden"))) const float OutOfStaminaLinearDampingSide;
+extern __attribute__((visibility("hidden"))) const float HookedMovementLinearDamping;
+extern __attribute__((visibility("hidden"))) const float HookedMovementLinearDampingSide;
+extern __attribute__((visibility("hidden"))) const float ActorScaleMinSpeedMultRate;
+extern __attribute__((visibility("hidden"))) const float SinkSpeedApplyMps;
+extern __attribute__((visibility("hidden"))) const float SinkSpeedApplyInWaterRateMin;
+extern __attribute__((visibility("hidden"))) const float SinkSpeedApplyInWaterRateMax;
+extern __attribute__((visibility("hidden"))) const float DownFloatBuoyancyInWaterRateMin;
+extern __attribute__((visibility("hidden"))) const float DownFloatBuoyancyInWaterRateMax;
+extern __attribute__((visibility("hidden"))) const float OutOfWaterInWaterRate;
+extern __attribute__((visibility("hidden"))) const float InWaterInWaterRate;
+extern __attribute__((visibility("hidden"))) const float HookedMovementTime;
+extern __attribute__((visibility("hidden"))) const float HookedMovementTotalTime;
+extern __attribute__((visibility("hidden"))) const float HookedMovementSpeedCurveMpsPoints[9];
+__attribute__((visibility("hidden"), always_inline)) inline const pp::Curve& getHookedMovementSpeedCurveMps() {
+    static const pp::Curve curve{10ul, 1.0f, 9, HookedMovementSpeedCurveMpsPoints};
+    return curve;
+}
+extern __attribute__((visibility("hidden"))) const float HookedMovementSpeedMax;
+extern __attribute__((visibility("hidden"))) const float HookedMovementAngularSpeedMax;
+extern __attribute__((visibility("hidden"))) const float BattleDistanceMaxFromCenter;
+extern __attribute__((visibility("hidden"))) const float BattleDistanceMinFromCenter;
+extern __attribute__((visibility("hidden"))) const float LakeRadiusFromCenter;
+extern __attribute__((visibility("hidden"))) const float FirstDesiredBattleDistance;
+extern __attribute__((visibility("hidden"))) const float FirstDesiredBattleDistanceBig;
+extern __attribute__((visibility("hidden"))) const int DesiredBattleCount;
+extern __attribute__((visibility("hidden"))) const int DesiredBattleCountBig;
+extern __attribute__((visibility("hidden"))) const float BattleMoveLRSpeedMultRateSmall;
+extern __attribute__((visibility("hidden"))) const float BattleMoveLRSpdRndOfsRateSmall;
+extern __attribute__((visibility("hidden"))) const float BattleMoveLRSpeedMultRateBig;
+extern __attribute__((visibility("hidden"))) const float BattleMoveLRSpdRndOfsRateBig;
+extern __attribute__((visibility("hidden"))) const float NormalMoveDirChangeTimeMin;
+extern __attribute__((visibility("hidden"))) const float NormalMoveDirChangeTimeMax;
+extern __attribute__((visibility("hidden"))) const float BattleMoveDirChangeTimeMin;
+extern __attribute__((visibility("hidden"))) const float BattleMoveDirChangeTimeMax;
+extern __attribute__((visibility("hidden"))) const float BattleMoveDirChangeTimeMinBig;
+extern __attribute__((visibility("hidden"))) const float BattleMoveDirChangeTimeMaxBig;
+extern __attribute__((visibility("hidden"))) const float NormalMoveDirChgAngleMin;
+extern __attribute__((visibility("hidden"))) const float NormalMoveDirChgAngleMax;
+extern __attribute__((visibility("hidden"))) const float BattleMoveDirChgAngleMin;
+extern __attribute__((visibility("hidden"))) const float BattleMoveDirChgAngleMax;
+extern __attribute__((visibility("hidden"))) const float BattleLRMoveAngleLimit;
+extern __attribute__((visibility("hidden"))) const float BattleLRMoveAngleLimitRndOfs;
+extern __attribute__((visibility("hidden"))) const float BattleLRMoveAngleLimitBig;
+extern __attribute__((visibility("hidden"))) const float BattleLRMoveAngleLimitRndOfsBig;
+extern __attribute__((visibility("hidden"))) const float PullingSpeedInWaterMps;
+extern __attribute__((visibility("hidden"))) const float PullingSpeedInWaterBigMps;
+extern __attribute__((visibility("hidden"))) const float PullingSpeedAccInWaterMps;
+extern __attribute__((visibility("hidden"))) const float PullingSpeedAccInWaterBigMps;
+extern __attribute__((visibility("hidden"))) const float PullingSpeedOnGroundMps;
+extern __attribute__((visibility("hidden"))) const float PullingSpeedOnGroundBigMps;
+extern __attribute__((visibility("hidden"))) const float PullingSpeedAccOnGroundMps;
+extern __attribute__((visibility("hidden"))) const float PullingSpeedAccOnGroundBigMps;
+extern __attribute__((visibility("hidden"))) const float JumpMaxSpeedXZInBattleMps;
+extern __attribute__((visibility("hidden"))) const float JumpMaxSpeedXZInBattleBigMps;
+extern __attribute__((visibility("hidden"))) const float JumpMinSpeedXZInBattleMps;
+extern __attribute__((visibility("hidden"))) const float JumpMinSpeedXZInBattleBigMps;
+extern __attribute__((visibility("hidden"))) const float MatchDirFailMarginTime;
+extern __attribute__((visibility("hidden"))) const float MatchDirFailMarginTimeBig;
+extern __attribute__((visibility("hidden"))) const float MatchDirMarginTimeJumpOut;
+extern __attribute__((visibility("hidden"))) const float PullSpdRatioAfterHookedMove;
+extern __attribute__((visibility("hidden"))) const float PullSpdRatioAfterHookedMoveBig;
+extern __attribute__((visibility("hidden"))) const float PullSpdRatioMissing;
+extern __attribute__((visibility("hidden"))) const float PullSpdRatioMissingBig;
+extern __attribute__((visibility("hidden"))) const float PullSpdRatioOfsRevise;
+extern __attribute__((visibility("hidden"))) const float PullSpdRatioOfsReviseBig;
+extern __attribute__((visibility("hidden"))) const float JumpOutPercentageSmall;
+extern __attribute__((visibility("hidden"))) const float JumpOutPercentageBig;
+extern __attribute__((visibility("hidden"))) const float JumpOutSpeedMinMps;
+extern __attribute__((visibility("hidden"))) const float JumpOutSpeedMaxMps;
+extern __attribute__((visibility("hidden"))) const float JumpOutAfterTurnIntervalSmall;
+extern __attribute__((visibility("hidden"))) const float JumpOutAfterTurnIntervalBig;
+extern __attribute__((visibility("hidden"))) const float StruggleIntervalSmall;
+extern __attribute__((visibility("hidden"))) const float StruggleIntervalRndMarginSmall;
+extern __attribute__((visibility("hidden"))) const float StruggleIntervalBig;
+extern __attribute__((visibility("hidden"))) const float StruggleIntervalRndMarginBig;
+extern __attribute__((visibility("hidden"))) const float StruggleTime;
+extern __attribute__((visibility("hidden"))) const float StruggleTimeRndMargin;
+extern __attribute__((visibility("hidden"))) const float StruggleMoveVerticalRateMax;
+extern __attribute__((visibility("hidden"))) const float StruggleMoveVerticalRateMaxBig;
+extern __attribute__((visibility("hidden"))) const float StruggleMoveVShakeSinDpf;
+extern __attribute__((visibility("hidden"))) const float StruggleMoveVPowerShakeSinDpf;
+extern __attribute__((visibility("hidden"))) const float StruggleMoveHShakeSinDpf;
+extern __attribute__((visibility("hidden"))) const float StruggleMoveHPowerShakeSinDpf;
+extern __attribute__((visibility("hidden"))) const float TutorialOutOfStaminaTime;
+extern __attribute__((visibility("hidden"))) const float JumpMaxSpeedYMps;
+extern __attribute__((visibility("hidden"))) const float JumpMinSpeedYMps;
+extern __attribute__((visibility("hidden"))) const float JumpMaxSpeedXZMps;
+extern __attribute__((visibility("hidden"))) const float JumpMinSpeedXZMps;
+extern __attribute__((visibility("hidden"))) const float BuoyancyDensityRidigBody;
+extern __attribute__((visibility("hidden"))) const float WaterResistanceScaleRidigBody;
+extern __attribute__((visibility("hidden"))) const float MaxFloatBuoyancyAccelGravityCct;
+extern __attribute__((visibility("hidden"))) const sead::Vector3f InertiaScaleRigidBody;
+extern __attribute__((visibility("hidden"))) const int BorderSizeSightChange;
+}
+
+pp::VisitResult FishParam::vfn_18(pp::ParamVisitor& visitor) {
+    if (visitBase(visitor) == pp::VisitResult::Stop) [[likely]]
+        return pp::VisitResult::Stop;
+
+#define REGISTER_FIELD(Key, Index) \
+    if (PP_PARAM_EXPECT_STOP((pp::registerParameter<(Index == 0)>(visitor, this, FishParamKeys::Key, m##Key, \
+            &FishParam::m##Key##Override, Index, FishParamDefaults::Key)))) \
+        return pp::VisitResult::Stop
+
+    REGISTER_FIELD(FishType, 0);
+    REGISTER_FIELD(FishSizeCMMin, 1);
+    REGISTER_FIELD(FishSizeCMMax, 2);
+    REGISTER_FIELD(ActorScaleMin, 3);
+    REGISTER_FIELD(ActorScaleMax, 4);
+    const auto& defaultActorScaleCurve = FishParamDefaults::getActorScaleCurve();
+    if (__builtin_expect_with_probability(pp::registerParameter(visitor, this, FishParamKeys::ActorScaleCurve, mActorScaleCurve, &FishParam::mActorScaleCurveOverride, 5, defaultActorScaleCurve), true, 0.425))
+        return pp::VisitResult::Stop;
+    const auto& defaultGrowthCurve = FishParamDefaults::getGrowthCurve();
+    if (__builtin_expect_with_probability(pp::registerParameter(visitor, this, FishParamKeys::GrowthCurve, mGrowthCurve, &FishParam::mGrowthCurveOverride, 6, defaultGrowthCurve), true, 0.425))
+        return pp::VisitResult::Stop;
+    REGISTER_FIELD(InSightThresholdSpeedMps, 8);
+    REGISTER_FIELD(EscapeThresholdSpeedAdultMps, 9);
+    REGISTER_FIELD(EscapeThresholdSpeedChildMps, 10);
+    REGISTER_FIELD(ForceEscapeRange, 11);
+    REGISTER_FIELD(BattleTerrorEmitRadius, 12);
+    REGISTER_FIELD(GearChaseSpeedRateAccPowSlow, 13);
+    REGISTER_FIELD(GearChaseSpeedRateAccPowNormal, 14);
+    REGISTER_FIELD(GearChaseSpeedRateAccPowFast, 15);
+    REGISTER_FIELD(AccelerationGearSlow, 16);
+    REGISTER_FIELD(AccelerationGearNormal, 17);
+    REGISTER_FIELD(AccelerationGearFast, 18);
+    REGISTER_FIELD(AccelerationGearVeryFast, 19);
+    REGISTER_FIELD(StopLinearDamping, 20);
+    REGISTER_FIELD(StopLinearDampingSide, 21);
+    REGISTER_FIELD(OutOfStaminaLinearDamping, 22);
+    REGISTER_FIELD(OutOfStaminaLinearDampingSide, 23);
+    REGISTER_FIELD(HookedMovementLinearDamping, 24);
+    REGISTER_FIELD(HookedMovementLinearDampingSide, 25);
+    REGISTER_FIELD(ActorScaleMinSpeedMultRate, 26);
+    REGISTER_FIELD(SinkSpeedApplyMps, 27);
+    REGISTER_FIELD(SinkSpeedApplyInWaterRateMin, 28);
+    REGISTER_FIELD(SinkSpeedApplyInWaterRateMax, 29);
+    REGISTER_FIELD(DownFloatBuoyancyInWaterRateMin, 30);
+    REGISTER_FIELD(DownFloatBuoyancyInWaterRateMax, 31);
+    REGISTER_FIELD(OutOfWaterInWaterRate, 32);
+    REGISTER_FIELD(InWaterInWaterRate, 33);
+    REGISTER_FIELD(HookedMovementTime, 34);
+    REGISTER_FIELD(HookedMovementTotalTime, 35);
+    const auto& defaultHookedMovementSpeedCurveMps = FishParamDefaults::getHookedMovementSpeedCurveMps();
+    if (__builtin_expect_with_probability(pp::registerParameter(visitor, this, FishParamKeys::HookedMovementSpeedCurveMps, mHookedMovementSpeedCurveMps, &FishParam::mHookedMovementSpeedCurveMpsOverride, 36, defaultHookedMovementSpeedCurveMps), true, 0.425))
+        return pp::VisitResult::Stop;
+    REGISTER_FIELD(HookedMovementSpeedMax, 37);
+    REGISTER_FIELD(HookedMovementAngularSpeedMax, 38);
+    REGISTER_FIELD(BattleDistanceMaxFromCenter, 39);
+    REGISTER_FIELD(BattleDistanceMinFromCenter, 40);
+    REGISTER_FIELD(LakeRadiusFromCenter, 41);
+    REGISTER_FIELD(FirstDesiredBattleDistance, 42);
+    REGISTER_FIELD(FirstDesiredBattleDistanceBig, 43);
+    REGISTER_FIELD(DesiredBattleCount, 44);
+    REGISTER_FIELD(DesiredBattleCountBig, 45);
+    REGISTER_FIELD(BattleMoveLRSpeedMultRateSmall, 46);
+    REGISTER_FIELD(BattleMoveLRSpdRndOfsRateSmall, 47);
+    REGISTER_FIELD(BattleMoveLRSpeedMultRateBig, 48);
+    REGISTER_FIELD(BattleMoveLRSpdRndOfsRateBig, 49);
+    REGISTER_FIELD(NormalMoveDirChangeTimeMin, 50);
+    REGISTER_FIELD(NormalMoveDirChangeTimeMax, 51);
+    REGISTER_FIELD(BattleMoveDirChangeTimeMin, 52);
+    REGISTER_FIELD(BattleMoveDirChangeTimeMax, 53);
+    REGISTER_FIELD(BattleMoveDirChangeTimeMinBig, 54);
+    REGISTER_FIELD(BattleMoveDirChangeTimeMaxBig, 55);
+    REGISTER_FIELD(NormalMoveDirChgAngleMin, 56);
+    REGISTER_FIELD(NormalMoveDirChgAngleMax, 57);
+    REGISTER_FIELD(BattleMoveDirChgAngleMin, 58);
+    REGISTER_FIELD(BattleMoveDirChgAngleMax, 59);
+    REGISTER_FIELD(BattleLRMoveAngleLimit, 60);
+    REGISTER_FIELD(BattleLRMoveAngleLimitRndOfs, 61);
+    REGISTER_FIELD(BattleLRMoveAngleLimitBig, 62);
+    REGISTER_FIELD(BattleLRMoveAngleLimitRndOfsBig, 63);
+    REGISTER_FIELD(PullingSpeedInWaterMps, 64);
+    REGISTER_FIELD(PullingSpeedInWaterBigMps, 65);
+    REGISTER_FIELD(PullingSpeedAccInWaterMps, 66);
+    REGISTER_FIELD(PullingSpeedAccInWaterBigMps, 67);
+    REGISTER_FIELD(PullingSpeedOnGroundMps, 68);
+    REGISTER_FIELD(PullingSpeedOnGroundBigMps, 69);
+    REGISTER_FIELD(PullingSpeedAccOnGroundMps, 70);
+    REGISTER_FIELD(PullingSpeedAccOnGroundBigMps, 71);
+    REGISTER_FIELD(JumpMaxSpeedXZInBattleMps, 72);
+    REGISTER_FIELD(JumpMaxSpeedXZInBattleBigMps, 73);
+    REGISTER_FIELD(JumpMinSpeedXZInBattleMps, 74);
+    REGISTER_FIELD(JumpMinSpeedXZInBattleBigMps, 75);
+    REGISTER_FIELD(MatchDirFailMarginTime, 76);
+    REGISTER_FIELD(MatchDirFailMarginTimeBig, 77);
+    REGISTER_FIELD(MatchDirMarginTimeJumpOut, 78);
+    REGISTER_FIELD(PullSpdRatioAfterHookedMove, 79);
+    REGISTER_FIELD(PullSpdRatioAfterHookedMoveBig, 80);
+    REGISTER_FIELD(PullSpdRatioMissing, 81);
+    REGISTER_FIELD(PullSpdRatioMissingBig, 82);
+    REGISTER_FIELD(PullSpdRatioOfsRevise, 83);
+    REGISTER_FIELD(PullSpdRatioOfsReviseBig, 84);
+    REGISTER_FIELD(JumpOutPercentageSmall, 85);
+    REGISTER_FIELD(JumpOutPercentageBig, 86);
+    REGISTER_FIELD(JumpOutSpeedMinMps, 87);
+    REGISTER_FIELD(JumpOutSpeedMaxMps, 88);
+    REGISTER_FIELD(JumpOutAfterTurnIntervalSmall, 89);
+    REGISTER_FIELD(JumpOutAfterTurnIntervalBig, 90);
+    REGISTER_FIELD(StruggleIntervalSmall, 91);
+    REGISTER_FIELD(StruggleIntervalRndMarginSmall, 92);
+    REGISTER_FIELD(StruggleIntervalBig, 93);
+    REGISTER_FIELD(StruggleIntervalRndMarginBig, 94);
+    REGISTER_FIELD(StruggleTime, 95);
+    REGISTER_FIELD(StruggleTimeRndMargin, 96);
+    REGISTER_FIELD(StruggleMoveVerticalRateMax, 97);
+    REGISTER_FIELD(StruggleMoveVerticalRateMaxBig, 98);
+    REGISTER_FIELD(StruggleMoveVShakeSinDpf, 99);
+    REGISTER_FIELD(StruggleMoveVPowerShakeSinDpf, 100);
+    REGISTER_FIELD(StruggleMoveHShakeSinDpf, 101);
+    REGISTER_FIELD(StruggleMoveHPowerShakeSinDpf, 102);
+    REGISTER_FIELD(TutorialOutOfStaminaTime, 103);
+    REGISTER_FIELD(JumpMaxSpeedYMps, 104);
+    REGISTER_FIELD(JumpMinSpeedYMps, 105);
+    REGISTER_FIELD(JumpMaxSpeedXZMps, 106);
+    REGISTER_FIELD(JumpMinSpeedXZMps, 107);
+    REGISTER_FIELD(BuoyancyDensityRidigBody, 108);
+    REGISTER_FIELD(WaterResistanceScaleRidigBody, 109);
+    REGISTER_FIELD(MaxFloatBuoyancyAccelGravityCct, 110);
+    REGISTER_FIELD(InertiaScaleRigidBody, 111);
+#undef REGISTER_FIELD
+
+    return pp::registerParameter(visitor, this, FishParamKeys::BorderSizeSightChange, mBorderSizeSightChange, &FishParam::mBorderSizeSightChangeOverride, 112, FishParamDefaults::BorderSizeSightChange) ? pp::VisitResult::Stop : pp::VisitResult::Continue;
+}
+
+}  // namespace game::component

@@ -1,0 +1,3223 @@
+{
+  "format": "cpp-matches-v1",
+  "cpp_matches": [
+    {
+      "va": "0x82a87130",
+      "size": 68,
+      "source": "src/Game/Gameplay/gameMorphaRideQuery.cpp",
+      "section": ".text._ZN4game2ai19QueryMorphaIsRideOn6createEPN4sead4HeapE",
+      "extra_flags": [
+        "-Os",
+        "-funwind-tables"
+      ],
+      "link": true,
+      "symbols": {
+        "allocateMorphaQuery": "0x8005ebe0",
+        "morphaRideQueryVtable": "0x84ad83b0"
+      },
+      "stage": "matched_cpp",
+      "limits": "Heap factory for QueryMorphaIsRideOn; initializes the two output bindings and node state."
+    },
+    {
+      "va": "0x82a87180",
+      "size": 792,
+      "source": "src/Game/Gameplay/gameMorphaRideQuery.cpp",
+      "section": ".text._ZN4game2ai19QueryMorphaIsRideOn8evaluateEv",
+      "extra_flags": [
+        "-Os",
+        "-funwind-tables",
+        "-mtune=cortex-x2"
+      ],
+      "link": true,
+      "symbols": {
+        "queryMorphaActor": "0x80853d60",
+        "queryMorphaComponents": "0x80d8d110",
+        "findMorphaComponent": "0x826a1d60",
+        "getMorphaContactSet": "0x82758f50",
+        "dungeonBossMorphaCustom": "0x83d69cc2",
+        "_ZN4game2ai17MorphaQueryOutput3setEb": "0x80854960"
+      },
+      "stage": "matched_cpp",
+      "limits": "QueryMorphaIsRideOn scans the 16 active-state records and writes the IsRide and IsNoRide outputs.",
+      "compiler_override": "21.1.8"
+    },
+    {
+      "va": "0x82a874a0",
+      "size": 92,
+      "source": "src/Game/Gameplay/gameMorphaRideQuery.cpp",
+      "section": ".text._ZN4game2ai19QueryMorphaIsRideOn11bindOutputsEv",
+      "extra_flags": [
+        "-Os",
+        "-funwind-tables"
+      ],
+      "link": true,
+      "symbols": {
+        "morphaIsRideKey": "0x83d85537",
+        "morphaIsNoRideKey": "0x83d10fb9",
+        "bindMorphaOutput": "0x803f5b40"
+      },
+      "stage": "matched_cpp",
+      "limits": "Binds the two outputs using the retail IsRide and IsNoRide string keys."
+    },
+    {
+      "va": "0x82a87580",
+      "size": 48,
+      "source": "src/Game/Gameplay/gameMorphaRideQuery.cpp",
+      "section": ".text._ZN4game2ai19QueryMorphaIsRideOn7destroyEv",
+      "extra_flags": [
+        "-Os",
+        "-funwind-tables",
+        "-mtune=cortex-x2"
+      ],
+      "link": true,
+      "symbols": {
+        "destroyMorphaQueryBase": "0x80c33cd0",
+        "_ZdlPvm": "0x8021dea0"
+      },
+      "stage": "matched_cpp",
+      "limits": "Releases the query base and frees the 0x30-byte object.",
+      "compiler_override": "21.1.8"
+    },
+    {
+      "va": "0x829ea740",
+      "size": 92,
+      "source": "src/Game/Gameplay/gameBongoBongoDelayMovePos.cpp",
+      "section": ".text._ZN4game2ai27QueryBongoBongoDelayMovePos6createEPN4sead4HeapE",
+      "extra_flags": [
+        "-Os",
+        "-funwind-tables"
+      ],
+      "link": true,
+      "symbols": {
+        "allocateDelayQuery": "0x8005ebe0",
+        "delayMovePosVtable": "0x84a926e8",
+        "memset": "0x83c62360"
+      },
+      "stage": "matched_cpp",
+      "limits": "Creates the 0xf8-byte query and initializes its history and bindings."
+    },
+    {
+      "va": "0x829ea7a0",
+      "size": 584,
+      "source": "src/Game/Gameplay/gameBongoBongoDelayMovePos.cpp",
+      "section": ".text._ZN4game2ai27QueryBongoBongoDelayMovePos8evaluateEv",
+      "extra_flags": [
+        "-O3",
+        "-funwind-tables",
+        "-mtune=cortex-x2"
+      ],
+      "link": true,
+      "symbols": {
+        "_ZN4game2ai21DelayedPositionOutput3setERKN4sead8Vector3fE": "0x80854a00"
+      },
+      "stage": "matched_cpp",
+      "limits": "Fills or shifts the 16-position history and selects NextPos from the integer part of DelayTime, falling back to the newest sample for an out-of-range delay.",
+      "compiler_override": "21.1.8"
+    },
+    {
+      "va": "0x829ea9f0",
+      "size": 132,
+      "source": "src/Game/Gameplay/gameBongoBongoDelayMovePos.cpp",
+      "section": ".text._ZN4game2ai27QueryBongoBongoDelayMovePos14bindParametersEv",
+      "extra_flags": [
+        "-Os",
+        "-funwind-tables"
+      ],
+      "link": true,
+      "symbols": {
+        "_ZN4game2ai27QueryBongoBongoDelayMovePos9bindInputERKN4sead10SafeStringERNS0_8ParamPtrIfEEbb": "0x806b6540",
+        "_ZN4game2ai27QueryBongoBongoDelayMovePos9bindInputERKN4sead10SafeStringERNS0_8ParamPtrINS2_8Vector3fEEEbb": "0x804b31a0",
+        "_ZN4game2ai27QueryBongoBongoDelayMovePos10bindOutputERKN4sead10SafeStringERNS0_8ParamPtrINS2_8Vector3fEEEb": "0x805bc980",
+        "delayTimeKey": "0x83e05609",
+        "targetPosKey": "0x83e043e9",
+        "nextPosKey": "0x83d04921"
+      },
+      "stage": "matched_cpp",
+      "limits": "Binds DelayTime and TargetPos as inputs and NextPos as the output."
+    },
+    {
+      "va": "0x829eaa90",
+      "size": 100,
+      "source": "src/Game/Gameplay/gameBongoBongoDelayMovePos.cpp",
+      "section": ".text._ZNK4game2ai27QueryBongoBongoDelayMovePos18getClassDescriptorEv",
+      "extra_flags": [
+        "-Os",
+        "-funwind-tables"
+      ],
+      "link": true,
+      "symbols": {
+        "delayMovePosClass": "0x84e25828",
+        "delayMovePosClassGuard": "0x84e25830",
+        "delayMovePosClassVtable": "0x84ca1248",
+        "__cxa_guard_acquire": "0x83c61ca0",
+        "__cxa_guard_release": "0x83c61cb0"
+      },
+      "stage": "matched_cpp",
+      "limits": "Returns the lazily initialized class descriptor."
+    },
+    {
+      "va": "0x829eab00",
+      "size": 48,
+      "source": "src/Game/Gameplay/gameBongoBongoDelayMovePos.cpp",
+      "section": ".text._ZN4game2ai27QueryBongoBongoDelayMovePos7destroyEv",
+      "extra_flags": [
+        "-O3",
+        "-funwind-tables",
+        "-mtune=cortex-x2"
+      ],
+      "link": true,
+      "symbols": {
+        "destroyDelayQueryBase": "0x80c33cd0",
+        "_ZdlPvm": "0x8021dea0"
+      },
+      "stage": "matched_cpp",
+      "limits": "Releases the query base and frees the 0xf8-byte object.",
+      "compiler_override": "21.1.8"
+    },
+    {
+      "va": "0x83749650",
+      "size": 140,
+      "source": "src/Game/World/gameWorldRollingGrid.cpp",
+      "section": ".text._ZNK4game16WorldRollingGridINS_12WorldTagCellEE7getCellEiii",
+      "extra_flags": [
+        "-O2",
+        "-funwind-tables"
+      ],
+      "link": false,
+      "compiler_override": "21.1.8",
+      "stage": "matched_cpp",
+      "limits": "Resolves a rolling tag-cell address with mask or signed remainder wrapping and the cell-zero fallback."
+    },
+    {
+      "va": "0x8374bc00",
+      "size": 116,
+      "source": "src/Game/World/gameWorldRollingGrid.cpp",
+      "section": ".text._ZN4game16WorldRollingGridINS_12WorldTagCellEE14getCoordinatesERKNS_9GridVec3fEf",
+      "extra_flags": [
+        "-O2",
+        "-funwind-tables"
+      ],
+      "link": false,
+      "compiler_override": "21.1.8",
+      "stage": "matched_cpp",
+      "limits": "Computes all three signed grid coordinates for the tag grid from the position and cell size."
+    },
+    {
+      "va": "0x8374bc80",
+      "size": 116,
+      "source": "src/Game/World/gameWorldRollingGrid.cpp",
+      "section": ".text._ZN4game16WorldRollingGridIhE14getCoordinatesERKNS_9GridVec3fEf",
+      "extra_flags": [
+        "-O2",
+        "-funwind-tables"
+      ],
+      "link": false,
+      "compiler_override": "21.1.8",
+      "stage": "matched_cpp",
+      "limits": "Computes all three signed grid coordinates for the byte grid from the position and cell size."
+    },
+    {
+      "va": "0x8374bd00",
+      "size": 140,
+      "source": "src/Game/World/gameWorldRollingGrid.cpp",
+      "section": ".text._ZNK4game16WorldRollingGridIhE7getCellEiii",
+      "extra_flags": [
+        "-O2",
+        "-funwind-tables"
+      ],
+      "link": false,
+      "compiler_override": "21.1.8",
+      "stage": "matched_cpp",
+      "limits": "Resolves a rolling byte-cell address with mask or signed remainder wrapping and the cell-zero fallback."
+    },
+    {
+      "va": "0x80f39400",
+      "size": 704,
+      "source": "src/Game/World/gameVirtualActorStorage.cpp",
+      "section": ".text._ZN4game19VirtualActorStorage10initializeEPKvPN4sead4HeapE",
+      "extra_flags": [
+        "-O3",
+        "-funwind-tables",
+        "-mllvm",
+        "-aarch64-enable-ldst-opt=false"
+      ],
+      "link": true,
+      "symbols": {
+        "sead_heap_try_alloc_8005ea70": "0x8005ea70",
+        "_ZN4game17VirtualActorIndex8allocateEPN4sead4HeapE": "0x80f396c0",
+        "_ZN4sead23allocFixedNodePoolNodesILm8ELj32EEEvPNS_18FixedNodePoolAllocIXT_EXT0_EEEPv": "0x80f39760",
+        "findVirtualActorRegistryKey": "0x80ee7f80",
+        "virtualActorRegistryKey": "0x84d61c80"
+      },
+      "stage": "matched_cpp",
+      "limits": "Initializes 64 virtual actor slots, the two record indices and the fixed node pool, then records the registry key index."
+    },
+    {
+      "va": "0x83749c90",
+      "size": 116,
+      "source": "src/Game/World/gameWorldGridEntries.cpp",
+      "section": ".text._ZN4game16WorldGridEntries7releaseEv",
+      "extra_flags": [
+        "-Os",
+        "-funwind-tables"
+      ],
+      "link": true,
+      "symbols": {
+        "releaseWorldGridEntry": "0x8370ac20",
+        "releaseWorldGridEntryArray": "0x8021f7c0",
+        "resetWorldGridEntries": "0x80978460"
+      },
+      "stage": "matched_cpp",
+      "limits": "Releases each 0xa8-byte world-grid entry, frees its backing array and resets the owner."
+    },
+    {
+      "va": "0x82976f50",
+      "size": 64,
+      "source": "src/Game/Gameplay/gameVolvagiaBlackboard.cpp",
+      "section": ".text._ZN4game2ai40OneShotVolvagiaSetCustomTypeToBlackboard6createEPN4sead4HeapE",
+      "extra_flags": [
+        "-Os",
+        "-funwind-tables"
+      ],
+      "link": true,
+      "symbols": {
+        "allocateVolvagiaNode": "0x8005ebe0",
+        "volvagiaAnchorVtable": "0x84a62258"
+      },
+      "stage": "matched_cpp",
+      "limits": "Allocates the Volvagia blackboard AI node and initializes its state and method table."
+    },
+    {
+      "va": "0x829771a0",
+      "size": 100,
+      "source": "src/Game/Gameplay/gameVolvagiaBlackboard.cpp",
+      "section": ".text._ZNK4game2ai40OneShotVolvagiaSetCustomTypeToBlackboard18getClassDescriptorEv",
+      "extra_flags": [
+        "-Os",
+        "-funwind-tables"
+      ],
+      "link": true,
+      "symbols": {
+        "volvagiaBlackboardClassGuard": "0x84e1e620",
+        "volvagiaBlackboardClass": "0x84e1e618",
+        "volvagiaBlackboardClassVtable": "0x84ca0b68",
+        "__cxa_guard_acquire": "0x83c61ca0",
+        "__cxa_guard_release": "0x83c61cb0"
+      },
+      "stage": "matched_cpp",
+      "limits": "Initializes and returns the guarded class descriptor for the Volvagia blackboard node."
+    },
+    {
+      "va": "0x82977210",
+      "size": 48,
+      "source": "src/Game/Gameplay/gameVolvagiaBlackboard.cpp",
+      "section": ".text._ZN4game2ai40OneShotVolvagiaSetCustomTypeToBlackboard7destroyEv",
+      "extra_flags": [
+        "-Os",
+        "-funwind-tables"
+      ],
+      "link": true,
+      "symbols": {
+        "destroyVolvagiaNodeBase": "0x80c33cd0",
+        "_ZdlPvm": "0x8021dea0"
+      },
+      "stage": "matched_cpp",
+      "limits": "Destroys the node base and frees the 32-byte Volvagia blackboard allocation."
+    },
+    {
+      "va": "0x82b48c60",
+      "size": 148,
+      "source": "src/Game/Gameplay/gameDiggingHoleLottery.cpp",
+      "section": ".text._ZN4game2ai40SelectorMiniGameDiggingHoleLotteryResult10hasDugSoilEv",
+      "extra_flags": [
+        "-Os",
+        "-funwind-tables"
+      ],
+      "link": true,
+      "symbols": {
+        "getDiggingActor": "0x80e95710",
+        "getDiggingComponents": "0x80d8d110",
+        "findDugSoils": "0x82853380",
+        "dugSoilsKey": "0x83daa094"
+      },
+      "stage": "matched_cpp",
+      "limits": "Tests the base process ID against the LearnedDiggedSoils binary search tree."
+    },
+    {
+      "va": "0x82b49320",
+      "size": 100,
+      "source": "src/Game/Gameplay/gameDiggingHoleLottery.cpp",
+      "section": ".text._ZNK4game2ai40SelectorMiniGameDiggingHoleLotteryResult18getClassDescriptorEv",
+      "extra_flags": [
+        "-Os",
+        "-funwind-tables"
+      ],
+      "link": true,
+      "symbols": {
+        "diggingLotteryClass": "0x84e3b028",
+        "diggingLotteryGuard": "0x84e3b030",
+        "diggingLotteryClassVtable": "0x84ca1d20",
+        "__cxa_guard_acquire": "0x83c61ca0",
+        "__cxa_guard_release": "0x83c61cb0"
+      },
+      "stage": "matched_cpp",
+      "limits": "Initializes and returns the guarded descriptor for the graveyard digging lottery selector."
+    },
+    {
+      "va": "0x82b493a0",
+      "size": 48,
+      "source": "src/Game/Gameplay/gameDiggingHoleLottery.cpp",
+      "section": ".text._ZN4game2ai40SelectorMiniGameDiggingHoleLotteryResult7destroyEv",
+      "extra_flags": [
+        "-Os",
+        "-funwind-tables"
+      ],
+      "link": true,
+      "symbols": {
+        "destroyDiggingLotteryBase": "0x80c33cd0",
+        "_ZdlPvm": "0x8021dea0"
+      },
+      "stage": "matched_cpp",
+      "limits": "Destroys the selector base and releases its 0x90-byte allocation."
+    },
+    {
+      "va": "0x815509a0",
+      "size": 20,
+      "source": "src/Game/Gameplay/gameEffectPropertyDispatch.cpp",
+      "section": ".text._ZNK4game22EffectPropertyDispatch5applyEjjRKNS_17EffectParamSampleE",
+      "extra_flags": [
+        "-O2",
+        "-funwind-tables"
+      ],
+      "link": true,
+      "symbols": {
+        "_ZNK4game22EffectPropertyDispatch13applyPropertyENS_17EffectPropertyKeyEjRKNS_17EffectParamSampleE": "0x815509c0",
+        "_ZNK4game22EffectPropertyDispatch10applyValueENS_17EffectPropertyKeyEjRKNS_17EffectParamSampleE": "0x81551640"
+      },
+      "callsite_bindings": {
+        "0xc": "0x815509ac",
+        "0x10": "0x815509b0"
+      },
+      "stage": "matched_cpp",
+      "limits": "Routes a packed effect key by bit zero, forwarding its index and sample to the selected path."
+    },
+    {
+      "va": "0x80dee0d0",
+      "size": 104,
+      "source": "src/Game/World/gameFoliageSceneSetup.cpp",
+      "section": ".text._ZN4game7foliage15SceneParametersC2Ev",
+      "symbols": {
+        "foliageParameterMethods": "0x84b447c0"
+      },
+      "extra_flags": [
+        "-O2",
+        "-funwind-tables",
+        "-fno-slp-vectorize"
+      ],
+      "link": true,
+      "stage": "matched_cpp",
+      "limits": "Sets the initial foliage category, context, flags and numeric parameters for the scene constructor.",
+      "compiler_override": "21.1.8"
+    },
+    {
+      "va": "0x80dee140",
+      "size": 124,
+      "source": "src/Game/World/gameFoliageSceneSetup.cpp",
+      "section": ".text._ZN4game7foliage18SceneModelCallbackC2EPNS0_5SceneE",
+      "symbols": {
+        "foliageCallbackMethods": "0x84b44a90",
+        "foliageModelCallbackName": "0x83d44929",
+        "initializeFoliageCallbackBase": "0x80eccac0",
+        "memcpy": "0x83c62370"
+      },
+      "extra_flags": [
+        "-O2",
+        "-funwind-tables",
+        "-fno-slp-vectorize"
+      ],
+      "link": true,
+      "stage": "matched_cpp",
+      "limits": "Constructs the model callback, stores its owning foliage scene and copies the callback name within the buffer capacity.",
+      "compiler_override": "21.1.8"
+    },
+    {
+      "va": "0x82649120",
+      "size": 748,
+      "source": "src/Game/Gameplay/gameEnemyEffectActions.cpp",
+      "section": ".text._ZN4game2ai30ExecuteAnubisMagicFieldManager11stopEffectsEv",
+      "symbols": {
+        "isEnemyEffectChannelActive": "0x80f41340",
+        "stopEnemyEffect": "0x80625690"
+      },
+      "extra_flags": [
+        "-O2",
+        "-funwind-tables"
+      ],
+      "link": true,
+      "stage": "matched_cpp",
+      "limits": "Checks both channels of each of the 16 Anubis magic-field handles and stops the handle when either channel is active."
+    },
+    {
+      "va": "0x827436e0",
+      "size": 544,
+      "source": "src/Game/Gameplay/gameEnemyEffectActions.cpp",
+      "section": ".text._ZN4game2ai34ExecuteKotakeKoumeBeamEmitParticle11stopEffectsEv",
+      "symbols": {
+        "stopEnemyEffect": "0x80625690"
+      },
+      "extra_flags": [
+        "-O2",
+        "-funwind-tables"
+      ],
+      "link": true,
+      "stage": "matched_cpp",
+      "limits": "Clears the active flag on all 32 Kotake and Koume beam particles and stops their effects."
+    },
+    {
+      "va": "0x82743900",
+      "size": 136,
+      "source": "src/Game/Gameplay/gameEnemyEffectActions.cpp",
+      "section": ".text._ZN4game2ai34ExecuteKotakeKoumeBeamEmitParticle14bindParametersEv",
+      "symbols": {
+        "xLinkKeyNameKey": "0x83e3a2d5",
+        "beamLengthKey": "0x83dea67b",
+        "emitterDistanceKey": "0x83d69c29",
+        "_ZN4game2ai19ActionParameterNode15bindStringInputERKN4sead10SafeStringERNS0_15StringParameterEbb": "0x803f6c80",
+        "_ZN4game2ai19ActionParameterNode14bindFloatInputERKN4sead10SafeStringERNS0_8ParamPtrIfEEbb": "0x806b6540"
+      },
+      "extra_flags": [
+        "-O2",
+        "-funwind-tables"
+      ],
+      "link": true,
+      "stage": "matched_cpp",
+      "limits": "Binds the XLinkKeyName, BeamLength and EmitterDistance inputs for the Kotake and Koume beam emitter."
+    },
+    {
+      "va": "0x82765800",
+      "size": 428,
+      "source": "src/Game/Gameplay/gameEnemyEffectActions.cpp",
+      "section": ".text._ZN4game2ai33ExecuteMorphaSubTencaleVertexEmit11stopEffectsEv",
+      "symbols": {
+        "isEnemyEffectActive": "0x8003a0d0",
+        "stopEnemyEffect": "0x80625690"
+      },
+      "extra_flags": [
+        "-O2",
+        "-funwind-tables"
+      ],
+      "link": true,
+      "stage": "matched_cpp",
+      "limits": "Stops each active one of the 16 tentacle vertex effects when Morpha exits the emission action."
+    },
+    {
+      "va": "0x82848ae0",
+      "size": 748,
+      "source": "src/Game/Gameplay/gameEnemyEffectActions.cpp",
+      "section": ".text._ZN4game2ai33ExecuteReDeadDieContactEffectEmit11stopEffectsEv",
+      "symbols": {
+        "isEnemyEffectChannelActive": "0x80f41340",
+        "stopEnemyEffect": "0x80625690"
+      },
+      "extra_flags": [
+        "-O2",
+        "-funwind-tables"
+      ],
+      "link": true,
+      "stage": "matched_cpp",
+      "limits": "Checks both channels of each of the 16 ReDead contact-effect handles and stops the handle when either channel is active."
+    },
+    {
+      "va": "0x832aa880",
+      "size": 2412,
+      "source": "src/Game/Gameplay/gameMinigameMgr.cpp",
+      "section": ".text._ZNK4game11MinigameMgr17getActiveMinigameERjS1_",
+      "extra_flags": [
+        "-Os",
+        "-funwind-tables"
+      ],
+      "link": true,
+      "symbols": {
+        "minigameRegistryImport": "0x84c9f9f0"
+      },
+      "stage": "matched_cpp",
+      "limits": "TimerMgr calls this method to obtain the first active minigame key and its associated value. For each of fourteen ordered keys it searches three groups and tests the selected state of the first matching entry."
+    },
+    {
+      "va": "0x82666150",
+      "size": 100,
+      "source": "src/Game/Gameplay/Weapons/ExecuteBombFlowerChainExplosionManager.cpp",
+      "section": ".text._ZN4game2ai38ExecuteBombFlowerChainExplosionManager14bindParametersEv",
+      "symbols": {
+        "weaponDefermentFrameKey": "0x83dcffb2",
+        "_ZN4game2ai19ActionParameterNode12bindIntInputERKN4sead10SafeStringERNS0_8ParamPtrIiEEbb": "0x803f7c70",
+        "weaponSuccessSameTimeExplodeNumKey": "0x83d83c09"
+      },
+      "limits": "ExecuteBombFlowerChainExplosionManager::vfn_28; bindParameters.",
+      "extra_flags": [
+        "-Os",
+        "-funwind-tables"
+      ],
+      "compiler_override": "22.1.8-switch2",
+      "link": true,
+      "stage": "matched_cpp"
+    },
+    {
+      "va": "0x80c331c0",
+      "size": 48,
+      "source": "src/Game/Gameplay/Weapons/ExecutePlayerBoomerangCatch.cpp",
+      "section": ".text._ZN4game2ai27ExecutePlayerBoomerangCatch7destroyEv",
+      "symbols": {
+        "destroyWeaponNodeBase": "0x80c33cd0",
+        "_ZdlPvm": "0x8021dea0"
+      },
+      "limits": "ExecutePlayerBoomerangCatch::vfn_3; destroy.",
+      "extra_flags": [
+        "-Os",
+        "-funwind-tables"
+      ],
+      "compiler_override": "22.1.8-switch2",
+      "link": true,
+      "stage": "matched_cpp"
+    },
+    {
+      "va": "0x80da9b20",
+      "size": 208,
+      "source": "src/Game/Gameplay/Weapons/ExecuteSetBoomerangLinearVelocityLockOn.cpp",
+      "section": ".text._ZN4game2ai39ExecuteSetBoomerangLinearVelocityLockOn14bindParametersEv",
+      "symbols": {
+        "weaponSpeedKey": "0x83ce512b",
+        "_ZN4game2ai19ActionParameterNode14bindFloatInputERKN4sead10SafeStringERNS0_8ParamPtrIfEEbb": "0x806b6540",
+        "weaponShootRadKey": "0x83cdf554",
+        "weaponRotateRateKey": "0x83d03cbb",
+        "weaponLockOnTargetActorLinkKey": "0x83cc62f0",
+        "_ZN4game2ai19ObjectParameterNode15bindObjectInputERKN4sead10SafeStringERNS0_8ParamPtrIPvEEbPPKcb": "0x805bafc0",
+        "weaponIsThroughGroundKey": "0x83dde34d",
+        "_ZN4game2ai18TypedParameterNode14bindBoolOutputERKN4sead10SafeStringERNS0_8ParamPtrIbEEb": "0x803f5b40"
+      },
+      "limits": "ExecuteSetBoomerangLinearVelocityLockOn::vfn_28; bindParameters.",
+      "extra_flags": [
+        "-Os",
+        "-funwind-tables"
+      ],
+      "compiler_override": "22.1.8-switch2",
+      "link": true,
+      "stage": "matched_cpp"
+    },
+    {
+      "va": "0x80dce660",
+      "size": 100,
+      "source": "src/Game/Gameplay/Weapons/ExecutePlayerBow.cpp",
+      "section": ".text._ZN4game2ai16ExecutePlayerBow14bindParametersEv",
+      "symbols": {
+        "weaponShootStaminaKey": "0x83e3a524",
+        "_ZN4game2ai19ActionParameterNode14bindFloatInputERKN4sead10SafeStringERNS0_8ParamPtrIfEEbb": "0x806b6540",
+        "weaponShootStaminaLowGravityKey": "0x83d4fb22"
+      },
+      "limits": "ExecutePlayerBow::vfn_28; bindParameters.",
+      "extra_flags": [
+        "-Os",
+        "-funwind-tables"
+      ],
+      "compiler_override": "22.1.8-switch2",
+      "link": true,
+      "stage": "matched_cpp"
+    },
+    {
+      "va": "0x80c347e0",
+      "size": 48,
+      "source": "src/Game/Gameplay/Weapons/ExecutePlayerBow.cpp",
+      "section": ".text._ZN4game2ai16ExecutePlayerBow7destroyEv",
+      "symbols": {
+        "destroyWeaponNodeBase": "0x80c33cd0",
+        "_ZdlPvm": "0x8021dea0"
+      },
+      "limits": "ExecutePlayerBow::vfn_3; destroy.",
+      "extra_flags": [
+        "-Os",
+        "-funwind-tables"
+      ],
+      "compiler_override": "22.1.8-switch2",
+      "link": true,
+      "stage": "matched_cpp"
+    },
+    {
+      "va": "0x80d81e50",
+      "size": 220,
+      "source": "src/Game/Gameplay/Weapons/SelectorPlayerSubSchedulerBow.cpp",
+      "section": ".text._ZN4game2ai29SelectorPlayerSubSchedulerBow12bindChildrenEv",
+      "symbols": {
+        "weaponBowKey": "0x83caa597",
+        "_ZN4game2ai19PlayerSchedulerNode14findChildIndexERKN4sead10SafeStringEb": "0x8054e980",
+        "weaponNoneKey": "0x83dbcb8a",
+        "weaponDrawnKey": "0x83ddfac7",
+        "weaponSheathedKey": "0x83dec49a",
+        "weaponLiftKey": "0x83d5e564",
+        "weaponHoldItemKey": "0x83d84359"
+      },
+      "limits": "SelectorPlayerSubSchedulerBow::vfn_28; bindChildren.",
+      "extra_flags": [
+        "-Os",
+        "-funwind-tables"
+      ],
+      "compiler_override": "22.1.8-switch2",
+      "link": true,
+      "stage": "matched_cpp"
+    },
+    {
+      "va": "0x80e0ea20",
+      "size": 48,
+      "source": "src/Game/Gameplay/Weapons/SelectorPlayerSubSchedulerBow.cpp",
+      "section": ".text._ZN4game2ai29SelectorPlayerSubSchedulerBow7destroyEv",
+      "symbols": {
+        "destroyWeaponNodeBase": "0x80c33cd0",
+        "_ZdlPvm": "0x8021dea0"
+      },
+      "limits": "SelectorPlayerSubSchedulerBow::vfn_3; destroy.",
+      "extra_flags": [
+        "-Os",
+        "-funwind-tables"
+      ],
+      "compiler_override": "22.1.8-switch2",
+      "link": true,
+      "stage": "matched_cpp"
+    },
+    {
+      "va": "0x82719790",
+      "size": 160,
+      "source": "src/Game/Gameplay/Weapons/ExecuteHammerDropControl.cpp",
+      "section": ".text._ZN4game2ai24ExecuteHammerDropControl14bindParametersEv",
+      "symbols": {
+        "weaponIsHitDelayFrameKey": "0x83cc5d7a",
+        "_ZN4game2ai19ActionParameterNode14bindFloatInputERKN4sead10SafeStringERNS0_8ParamPtrIfEEbb": "0x806b6540",
+        "weaponIsHitEffectiveAttackKey": "0x83cb8442",
+        "_ZN4game2ai18TypedParameterNode14bindBoolOutputERKN4sead10SafeStringERNS0_8ParamPtrIbEEb": "0x803f5b40",
+        "weaponIsHitEffectiveAttackAfterDelayFrameKey": "0x83d83fe2",
+        "weaponCurrentStateKey": "0x83d90615",
+        "_ZN4game2ai18TypedParameterNode13bindIntOutputERKN4sead10SafeStringERNS0_8ParamPtrIiEEb": "0x805bde80"
+      },
+      "limits": "ExecuteHammerDropControl::vfn_28; bindParameters.",
+      "extra_flags": [
+        "-Os",
+        "-funwind-tables"
+      ],
+      "compiler_override": "22.1.8-switch2",
+      "link": true,
+      "stage": "matched_cpp"
+    },
+    {
+      "va": "0x827198c0",
+      "size": 48,
+      "source": "src/Game/Gameplay/Weapons/ExecuteHammerDropControl.cpp",
+      "section": ".text._ZN4game2ai24ExecuteHammerDropControl7destroyEv",
+      "symbols": {
+        "destroyWeaponNodeBase": "0x80c33cd0",
+        "_ZdlPvm": "0x8021dea0"
+      },
+      "limits": "ExecuteHammerDropControl::vfn_3; destroy.",
+      "extra_flags": [
+        "-Os",
+        "-funwind-tables"
+      ],
+      "compiler_override": "22.1.8-switch2",
+      "link": true,
+      "stage": "matched_cpp"
+    },
+    {
+      "va": "0x80d7d540",
+      "size": 252,
+      "source": "src/Game/Gameplay/Weapons/SelectorPlayerSubSchedulerHookshot.cpp",
+      "section": ".text._ZN4game2ai34SelectorPlayerSubSchedulerHookshot12bindChildrenEv",
+      "symbols": {
+        "weaponHookshotKey": "0x83d76ddd",
+        "_ZN4game2ai19PlayerSchedulerNode14findChildIndexERKN4sead10SafeStringEb": "0x8054e980",
+        "weaponNoneKey": "0x83dbcb8a",
+        "weaponDrawnKey": "0x83ddfac7",
+        "weaponSheathedKey": "0x83dec49a",
+        "weaponBowKey": "0x83caa597",
+        "weaponLiftKey": "0x83d5e564",
+        "weaponHoldItemKey": "0x83d84359"
+      },
+      "limits": "SelectorPlayerSubSchedulerHookshot::vfn_28; bindChildren.",
+      "extra_flags": [
+        "-Os",
+        "-funwind-tables"
+      ],
+      "compiler_override": "22.1.8-switch2",
+      "link": true,
+      "stage": "matched_cpp"
+    },
+    {
+      "va": "0x80e0eae0",
+      "size": 48,
+      "source": "src/Game/Gameplay/Weapons/SelectorPlayerSubSchedulerHookshot.cpp",
+      "section": ".text._ZN4game2ai34SelectorPlayerSubSchedulerHookshot7destroyEv",
+      "symbols": {
+        "destroyWeaponNodeBase": "0x80c33cd0",
+        "_ZdlPvm": "0x8021dea0"
+      },
+      "limits": "SelectorPlayerSubSchedulerHookshot::vfn_3; destroy.",
+      "extra_flags": [
+        "-Os",
+        "-funwind-tables"
+      ],
+      "compiler_override": "22.1.8-switch2",
+      "link": true,
+      "stage": "matched_cpp"
+    },
+    {
+      "va": "0x80e046c0",
+      "size": 48,
+      "source": "src/Game/Gameplay/Weapons/ExecutePlayerReactionGuard.cpp",
+      "section": ".text._ZN4game2ai26ExecutePlayerReactionGuard7destroyEv",
+      "symbols": {
+        "destroyWeaponNodeBase": "0x80c33cd0",
+        "_ZdlPvm": "0x8021dea0"
+      },
+      "limits": "ExecutePlayerReactionGuard::vfn_3; destroy.",
+      "extra_flags": [
+        "-Os",
+        "-funwind-tables"
+      ],
+      "compiler_override": "22.1.8-switch2",
+      "link": true,
+      "stage": "matched_cpp"
+    },
+    {
+      "va": "0x80e04080",
+      "size": 48,
+      "source": "src/Game/Gameplay/Weapons/ExecutePlayerJumpAttack.cpp",
+      "section": ".text._ZN4game2ai23ExecutePlayerJumpAttack7destroyEv",
+      "symbols": {
+        "destroyWeaponNodeBase": "0x80c33cd0",
+        "_ZdlPvm": "0x8021dea0"
+      },
+      "limits": "ExecutePlayerJumpAttack::vfn_3; destroy.",
+      "extra_flags": [
+        "-Os",
+        "-funwind-tables"
+      ],
+      "compiler_override": "22.1.8-switch2",
+      "link": true,
+      "stage": "matched_cpp"
+    },
+    {
+      "va": "0x80e03ab0",
+      "size": 48,
+      "source": "src/Game/Gameplay/Weapons/ExecutePlayerChargeAttack.cpp",
+      "section": ".text._ZN4game2ai25ExecutePlayerChargeAttack7destroyEv",
+      "symbols": {
+        "destroyWeaponNodeBase": "0x80c33cd0",
+        "_ZdlPvm": "0x8021dea0"
+      },
+      "limits": "ExecutePlayerChargeAttack::vfn_3; destroy.",
+      "extra_flags": [
+        "-Os",
+        "-funwind-tables"
+      ],
+      "compiler_override": "22.1.8-switch2",
+      "link": true,
+      "stage": "matched_cpp"
+    },
+    {
+      "va": "0x828183b0",
+      "size": 60,
+      "source": "src/Game/Gameplay/Weapons/ExecutePlayerReactionGuard.cpp",
+      "section": ".text._ZN4game2ai26ExecutePlayerReactionGuard18hasGuardActionFlagEi",
+      "symbols": {
+        "getCombatState": "0x827b3a10",
+        "getCombatActionFlags": "0x82e9c190"
+      },
+      "limits": "Combat action method hasGuardActionFlag (ExecutePlayerReactionGuard::vfn_40).",
+      "extra_flags": [
+        "-Os",
+        "-funwind-tables"
+      ],
+      "compiler_override": "22.1.8-switch2",
+      "link": true,
+      "stage": "matched_cpp"
+    },
+    {
+      "va": "0x82817d00",
+      "size": 56,
+      "source": "src/Game/Gameplay/Weapons/ExecutePlayerReactionGuard.cpp",
+      "section": ".text._ZN4game2ai26ExecutePlayerReactionGuard10startGuardEv",
+      "symbols": {
+        "getMutableCombatState": "0x80993030",
+        "beginGuardReaction": "0x82817d40"
+      },
+      "limits": "Combat action method startGuard (ExecutePlayerReactionGuard::vfn_29).",
+      "extra_flags": [
+        "-Os",
+        "-funwind-tables"
+      ],
+      "compiler_override": "22.1.8-switch2",
+      "link": true,
+      "stage": "matched_cpp"
+    },
+    {
+      "va": "0x827e7360",
+      "size": 80,
+      "source": "src/Game/Gameplay/Weapons/ExecutePlayerChargeAttack.cpp",
+      "section": ".text._ZN4game2ai25ExecutePlayerChargeAttack12finishChargeEv",
+      "symbols": {
+        "getMutableCombatState": "0x80993030",
+        "endChargeAction": "0x827e73b0",
+        "finishCombatReaction": "0x807c0920"
+      },
+      "limits": "Combat action method finishCharge (ExecutePlayerChargeAttack::vfn_31).",
+      "extra_flags": [
+        "-Os",
+        "-funwind-tables"
+      ],
+      "compiler_override": "22.1.8-switch2",
+      "link": true,
+      "stage": "matched_cpp"
+    },
+    {
+      "va": "0x827e7530",
+      "size": 28,
+      "source": "src/Game/Gameplay/Weapons/ExecutePlayerChargeAttack.cpp",
+      "section": ".text._ZN4game2ai25ExecutePlayerChargeAttack15chargeValue177cEv",
+      "symbols": {
+        "getCombatState": "0x827b3a10",
+        "readChargeValue177c": "0x82e9f210"
+      },
+      "limits": "Combat action method chargeValue177c (ExecutePlayerChargeAttack::vfn_45).",
+      "extra_flags": [
+        "-Os",
+        "-funwind-tables"
+      ],
+      "compiler_override": "22.1.8-switch2",
+      "link": true,
+      "stage": "matched_cpp"
+    },
+    {
+      "va": "0x827e7550",
+      "size": 28,
+      "source": "src/Game/Gameplay/Weapons/ExecutePlayerChargeAttack.cpp",
+      "section": ".text._ZN4game2ai25ExecutePlayerChargeAttack15chargeValue1780Ev",
+      "symbols": {
+        "getCombatState": "0x827b3a10",
+        "readChargeValue1780": "0x82e9c120"
+      },
+      "limits": "Combat action method chargeValue1780 (ExecutePlayerChargeAttack::vfn_46).",
+      "extra_flags": [
+        "-Os",
+        "-funwind-tables"
+      ],
+      "compiler_override": "22.1.8-switch2",
+      "link": true,
+      "stage": "matched_cpp"
+    },
+    {
+      "va": "0x827e7570",
+      "size": 28,
+      "source": "src/Game/Gameplay/Weapons/ExecutePlayerChargeAttack.cpp",
+      "section": ".text._ZN4game2ai25ExecutePlayerChargeAttack15chargeValue1778Ev",
+      "symbols": {
+        "getCombatState": "0x827b3a10",
+        "readChargeValue1778": "0x82e9f200"
+      },
+      "limits": "Combat action method chargeValue1778 (ExecutePlayerChargeAttack::vfn_47).",
+      "extra_flags": [
+        "-Os",
+        "-funwind-tables"
+      ],
+      "compiler_override": "22.1.8-switch2",
+      "link": true,
+      "stage": "matched_cpp"
+    },
+    {
+      "va": "0x82804430",
+      "size": 40,
+      "source": "src/Game/Gameplay/Weapons/ExecutePlayerJumpAttack.cpp",
+      "section": ".text._ZN4game2ai23ExecutePlayerJumpAttack12hasJumpInputEj",
+      "symbols": {},
+      "limits": "Combat action method hasJumpInput (ExecutePlayerJumpAttack::vfn_48).",
+      "extra_flags": [
+        "-Os",
+        "-funwind-tables"
+      ],
+      "compiler_override": "22.1.8-switch2",
+      "link": true,
+      "stage": "matched_cpp"
+    },
+    {
+      "va": "0x82804460",
+      "size": 36,
+      "source": "src/Game/Gameplay/Weapons/ExecutePlayerJumpAttack.cpp",
+      "section": ".text._ZN4game2ai23ExecutePlayerJumpAttack17isActionModeThreeEv",
+      "symbols": {},
+      "limits": "Combat action method isActionModeThree (ExecutePlayerJumpAttack::vfn_49).",
+      "extra_flags": [
+        "-Os",
+        "-funwind-tables"
+      ],
+      "compiler_override": "22.1.8-switch2",
+      "link": true,
+      "stage": "matched_cpp"
+    },
+    {
+      "va": "0x8095d470",
+      "size": 36,
+      "source": "src/Game/Gameplay/Weapons/ExecutePlayerJumpAttack.cpp",
+      "section": ".text._ZN4game2ai23ExecutePlayerJumpAttack17isWeaponModeSevenEv",
+      "symbols": {},
+      "limits": "Combat action method isWeaponModeSeven (ExecutePlayerJumpAttack::vfn_50).",
+      "extra_flags": [
+        "-Os",
+        "-funwind-tables"
+      ],
+      "compiler_override": "22.1.8-switch2",
+      "link": true,
+      "stage": "matched_cpp"
+    },
+    {
+      "va": "0x8095c1b0",
+      "size": 28,
+      "source": "src/Game/Gameplay/Weapons/ExecutePlayerJumpAttack.cpp",
+      "section": ".text._ZN4game2ai23ExecutePlayerJumpAttack15jumpAttackValueEv",
+      "symbols": {},
+      "limits": "Combat action method jumpAttackValue (ExecutePlayerJumpAttack::vfn_53).",
+      "extra_flags": [
+        "-Os",
+        "-funwind-tables"
+      ],
+      "compiler_override": "22.1.8-switch2",
+      "link": true,
+      "stage": "matched_cpp"
+    },
+    {
+      "va": "0x827b7fd0",
+      "size": 64,
+      "source": "src/Game/Gameplay/Weapons/ExecutePlayerBoomerangCatch.cpp",
+      "section": ".text._ZN4game2ai27ExecutePlayerBoomerangCatch11updateCatchEv",
+      "symbols": {
+        "updateCatchMotion": "0x827b8010",
+        "updateCatchPose": "0x827b8110",
+        "updateCatchState": "0x827b82c0"
+      },
+      "limits": "Weapon action method updateCatch (ExecutePlayerBoomerangCatch::vfn_30).",
+      "extra_flags": [
+        "-Os",
+        "-funwind-tables"
+      ],
+      "compiler_override": "22.1.8-switch2",
+      "link": true,
+      "stage": "matched_cpp"
+    },
+    {
+      "va": "0x8094ea90",
+      "size": 88,
+      "source": "src/Game/Gameplay/Weapons/ExecutePlayerJumpAttack.cpp",
+      "section": ".text._ZN4game2ai23ExecutePlayerJumpAttack22hasSecondaryActionFlagEi",
+      "symbols": {},
+      "limits": "Weapon action method hasSecondaryActionFlag (ExecutePlayerJumpAttack::vfn_46).",
+      "extra_flags": [
+        "-Os",
+        "-funwind-tables"
+      ],
+      "compiler_override": "22.1.8-switch2",
+      "link": true,
+      "stage": "matched_cpp"
+    },
+    {
+      "va": "0x8095d4a0",
+      "size": 88,
+      "source": "src/Game/Gameplay/Weapons/ExecutePlayerJumpAttack.cpp",
+      "section": ".text._ZN4game2ai23ExecutePlayerJumpAttack20hasPrimaryActionFlagEi",
+      "symbols": {},
+      "limits": "Weapon action method hasPrimaryActionFlag (ExecutePlayerJumpAttack::vfn_47).",
+      "extra_flags": [
+        "-Os",
+        "-funwind-tables"
+      ],
+      "compiler_override": "22.1.8-switch2",
+      "link": true,
+      "stage": "matched_cpp"
+    },
+    {
+      "va": "0x82804410",
+      "size": 32,
+      "source": "src/Game/Gameplay/Weapons/ExecutePlayerJumpAttack.cpp",
+      "section": ".text._ZN4game2ai23ExecutePlayerJumpAttack16isJumpModeActiveEv",
+      "symbols": {
+        "isCombatModeActive": "0x82e9efb0"
+      },
+      "limits": "Weapon action method isJumpModeActive (ExecutePlayerJumpAttack::vfn_44).",
+      "extra_flags": [
+        "-Os",
+        "-funwind-tables"
+      ],
+      "compiler_override": "22.1.8-switch2",
+      "link": true,
+      "stage": "matched_cpp"
+    },
+    {
+      "va": "0x827b8e00",
+      "size": 172,
+      "source": "src/Game/Gameplay/Weapons/ExecutePlayerBow.cpp",
+      "section": ".text._ZN4game2ai16ExecutePlayerBow17evaluateDrawStateEv",
+      "symbols": {
+        "isBowEquipmentAvailable": "0x80813ea0",
+        "canUseBow": "0x8303f970",
+        "isBowModeActive": "0x804c8a60"
+      },
+      "limits": "Weapon action method evaluateDrawState (ExecutePlayerBow::vfn_16).",
+      "extra_flags": [
+        "-Os",
+        "-funwind-tables"
+      ],
+      "compiler_override": "22.1.8-switch2",
+      "link": true,
+      "stage": "matched_cpp"
+    },
+    {
+      "va": "0x826661d0",
+      "size": 100,
+      "source": "src/Game/Gameplay/Weapons/ExecuteBombFlowerChainExplosionManager.cpp",
+      "section": ".text._ZNK4game2ai38ExecuteBombFlowerChainExplosionManager15classDescriptorEv",
+      "symbols": {
+        "gExecuteBombFlowerChainExplosionManagerClassGuard": "0x84df3cc8",
+        "gExecuteBombFlowerChainExplosionManagerClass": "0x84df3cc0",
+        "gExecuteBombFlowerChainExplosionManagerClassMethods": "0x84c9dc08",
+        "__cxa_guard_acquire": "0x83c61ca0",
+        "__cxa_guard_release": "0x83c61cb0"
+      },
+      "limits": "Returns the lazily initialized AI class descriptor.",
+      "extra_flags": [
+        "-Os",
+        "-funwind-tables"
+      ],
+      "compiler_override": "22.1.8-switch2",
+      "link": true,
+      "stage": "matched_cpp"
+    },
+    {
+      "va": "0x827b8770",
+      "size": 100,
+      "source": "src/Game/Gameplay/Weapons/ExecutePlayerBoomerangCatch.cpp",
+      "section": ".text._ZNK4game2ai27ExecutePlayerBoomerangCatch15classDescriptorEv",
+      "symbols": {
+        "gExecutePlayerBoomerangCatchClassGuard": "0x84dff248",
+        "gExecutePlayerBoomerangCatchClass": "0x84dff240",
+        "gExecutePlayerBoomerangCatchClassMethods": "0x84c9eb40",
+        "__cxa_guard_acquire": "0x83c61ca0",
+        "__cxa_guard_release": "0x83c61cb0"
+      },
+      "limits": "Returns the lazily initialized AI class descriptor.",
+      "extra_flags": [
+        "-Os",
+        "-funwind-tables"
+      ],
+      "compiler_override": "22.1.8-switch2",
+      "link": true,
+      "stage": "matched_cpp"
+    },
+    {
+      "va": "0x82869740",
+      "size": 100,
+      "source": "src/Game/Gameplay/Weapons/ExecuteSetBoomerangLinearVelocityLockOn.cpp",
+      "section": ".text._ZNK4game2ai39ExecuteSetBoomerangLinearVelocityLockOn15classDescriptorEv",
+      "symbols": {
+        "gExecuteSetBoomerangLinearVelocityLockOnClassGuard": "0x84e059c8",
+        "gExecuteSetBoomerangLinearVelocityLockOnClass": "0x84e059c0",
+        "gExecuteSetBoomerangLinearVelocityLockOnClassMethods": "0x84c9dc08",
+        "__cxa_guard_acquire": "0x83c61ca0",
+        "__cxa_guard_release": "0x83c61cb0"
+      },
+      "limits": "Returns the lazily initialized AI class descriptor.",
+      "extra_flags": [
+        "-Os",
+        "-funwind-tables"
+      ],
+      "compiler_override": "22.1.8-switch2",
+      "link": true,
+      "stage": "matched_cpp"
+    },
+    {
+      "va": "0x827bad80",
+      "size": 100,
+      "source": "src/Game/Gameplay/Weapons/ExecutePlayerBow.cpp",
+      "section": ".text._ZNK4game2ai16ExecutePlayerBow15classDescriptorEv",
+      "symbols": {
+        "gExecutePlayerBowClassGuard": "0x84dff368",
+        "gExecutePlayerBowClass": "0x84dff360",
+        "gExecutePlayerBowClassMethods": "0x84c9eb40",
+        "__cxa_guard_acquire": "0x83c61ca0",
+        "__cxa_guard_release": "0x83c61cb0"
+      },
+      "limits": "Returns the lazily initialized AI class descriptor.",
+      "extra_flags": [
+        "-Os",
+        "-funwind-tables"
+      ],
+      "compiler_override": "22.1.8-switch2",
+      "link": true,
+      "stage": "matched_cpp"
+    },
+    {
+      "va": "0x82b61cb0",
+      "size": 96,
+      "source": "src/Game/Gameplay/Weapons/SelectorPlayerSubSchedulerBow.cpp",
+      "section": ".text._ZNK4game2ai29SelectorPlayerSubSchedulerBow15classDescriptorEv",
+      "symbols": {
+        "gSelectorPlayerSubSchedulerBowClassGuard": "0x84e3eb90",
+        "gSelectorPlayerSubSchedulerBowClass": "0x84e3eb88",
+        "gSelectorPlayerSubSchedulerBowClassMethods": "0x84b2be60",
+        "__cxa_guard_acquire": "0x83c61ca0",
+        "__cxa_guard_release": "0x83c61cb0"
+      },
+      "limits": "Returns the lazily initialized AI class descriptor.",
+      "extra_flags": [
+        "-Os",
+        "-funwind-tables"
+      ],
+      "compiler_override": "22.1.8-switch2",
+      "link": true,
+      "stage": "matched_cpp"
+    },
+    {
+      "va": "0x82719840",
+      "size": 100,
+      "source": "src/Game/Gameplay/Weapons/ExecuteHammerDropControl.cpp",
+      "section": ".text._ZNK4game2ai24ExecuteHammerDropControl15classDescriptorEv",
+      "symbols": {
+        "gExecuteHammerDropControlClassGuard": "0x84dfac10",
+        "gExecuteHammerDropControlClass": "0x84dfac08",
+        "gExecuteHammerDropControlClassMethods": "0x84c9dc08",
+        "__cxa_guard_acquire": "0x83c61ca0",
+        "__cxa_guard_release": "0x83c61cb0"
+      },
+      "limits": "Returns the lazily initialized AI class descriptor.",
+      "extra_flags": [
+        "-Os",
+        "-funwind-tables"
+      ],
+      "compiler_override": "22.1.8-switch2",
+      "link": true,
+      "stage": "matched_cpp"
+    },
+    {
+      "va": "0x82b62ef0",
+      "size": 100,
+      "source": "src/Game/Gameplay/Weapons/SelectorPlayerSubSchedulerHookshot.cpp",
+      "section": ".text._ZNK4game2ai34SelectorPlayerSubSchedulerHookshot15classDescriptorEv",
+      "symbols": {
+        "gSelectorPlayerSubSchedulerHookshotClassGuard": "0x84e3ee00",
+        "gSelectorPlayerSubSchedulerHookshotClass": "0x84e3edf8",
+        "gSelectorPlayerSubSchedulerHookshotClassMethods": "0x84ca1f80",
+        "__cxa_guard_acquire": "0x83c61ca0",
+        "__cxa_guard_release": "0x83c61cb0"
+      },
+      "limits": "Returns the lazily initialized AI class descriptor.",
+      "extra_flags": [
+        "-Os",
+        "-funwind-tables"
+      ],
+      "compiler_override": "22.1.8-switch2",
+      "link": true,
+      "stage": "matched_cpp"
+    },
+    {
+      "va": "0x828044f0",
+      "size": 24,
+      "source": "src/Game/Gameplay/Weapons/ExecutePlayerJumpAttack.cpp",
+      "section": ".text._ZN4game2ai23ExecutePlayerJumpAttack16jumpPhysicsValueEv",
+      "symbols": {
+        "readJumpPhysicsValue": "0x82e98330"
+      },
+      "limits": "Weapon action method jumpPhysicsValue (ExecutePlayerJumpAttack::vfn_55).",
+      "extra_flags": [
+        "-Os",
+        "-funwind-tables"
+      ],
+      "compiler_override": "22.1.8-switch2",
+      "link": true,
+      "stage": "matched_cpp"
+    },
+    {
+      "va": "0x827e7420",
+      "size": 28,
+      "source": "src/Game/Gameplay/Weapons/ExecutePlayerChargeAttack.cpp",
+      "section": ".text._ZN4game2ai25ExecutePlayerChargeAttack22hasNegativeChargeInputEv",
+      "symbols": {
+        "getCombatState": "0x827b3a10",
+        "isChargeInputNegative": "0x82e981d0"
+      },
+      "limits": "Weapon action method hasNegativeChargeInput (ExecutePlayerChargeAttack::vfn_39).",
+      "extra_flags": [
+        "-Os",
+        "-funwind-tables"
+      ],
+      "compiler_override": "22.1.8-switch2",
+      "link": true,
+      "stage": "matched_cpp"
+    },
+    {
+      "va": "0x827e7470",
+      "size": 28,
+      "source": "src/Game/Gameplay/Weapons/ExecutePlayerChargeAttack.cpp",
+      "section": ".text._ZN4game2ai25ExecutePlayerChargeAttack17checkChargeActionEv",
+      "symbols": {
+        "getCombatState": "0x827b3a10",
+        "checkCombatAction": "0x809550b0"
+      },
+      "limits": "Weapon action method checkChargeAction (ExecutePlayerChargeAttack::vfn_41).",
+      "extra_flags": [
+        "-Os",
+        "-funwind-tables"
+      ],
+      "compiler_override": "22.1.8-switch2",
+      "link": true,
+      "stage": "matched_cpp"
+    },
+    {
+      "va": "0x827e74d0",
+      "size": 28,
+      "source": "src/Game/Gameplay/Weapons/ExecutePlayerChargeAttack.cpp",
+      "section": ".text._ZN4game2ai25ExecutePlayerChargeAttack18currentActionFlagsEv",
+      "symbols": {
+        "getCombatState": "0x827b3a10",
+        "getCombatActionFlags": "0x82e9c190"
+      },
+      "limits": "Weapon action method currentActionFlags (ExecutePlayerChargeAttack::vfn_43).",
+      "extra_flags": [
+        "-Os",
+        "-funwind-tables"
+      ],
+      "compiler_override": "22.1.8-switch2",
+      "link": true,
+      "stage": "matched_cpp"
+    },
+    {
+      "va": "0x827e7620",
+      "size": 44,
+      "source": "src/Game/Gameplay/Weapons/ExecutePlayerChargeAttack.cpp",
+      "section": ".text._ZN4game2ai25ExecutePlayerChargeAttack16applyChargeSpeedEf",
+      "symbols": {
+        "getMutableCombatState": "0x80993030",
+        "applyCombatSpeed": "0x809539f0"
+      },
+      "limits": "Weapon action method applyChargeSpeed (ExecutePlayerChargeAttack::vfn_51).",
+      "extra_flags": [
+        "-Os",
+        "-funwind-tables"
+      ],
+      "compiler_override": "22.1.8-switch2",
+      "link": true,
+      "stage": "matched_cpp"
+    },
+    {
+      "va": "0x827e7650",
+      "size": 52,
+      "source": "src/Game/Gameplay/Weapons/ExecutePlayerChargeAttack.cpp",
+      "section": ".text._ZN4game2ai25ExecutePlayerChargeAttack19applyChargeVelocityERKN4sead8Vector3fEb",
+      "symbols": {
+        "getMutableCombatState": "0x80993030",
+        "applyCombatVelocity": "0x8094fde0"
+      },
+      "limits": "Weapon action method applyChargeVelocity (ExecutePlayerChargeAttack::vfn_52).",
+      "extra_flags": [
+        "-Os",
+        "-funwind-tables"
+      ],
+      "compiler_override": "22.1.8-switch2",
+      "link": true,
+      "stage": "matched_cpp"
+    },
+    {
+      "va": "0x828183f0",
+      "size": 28,
+      "source": "src/Game/Gameplay/Weapons/ExecutePlayerReactionGuard.cpp",
+      "section": ".text._ZN4game2ai26ExecutePlayerReactionGuard16checkGuardActionEv",
+      "symbols": {
+        "getCombatState": "0x827b3a10",
+        "checkCombatAction": "0x809550b0"
+      },
+      "limits": "Weapon action method checkGuardAction (ExecutePlayerReactionGuard::vfn_41).",
+      "extra_flags": [
+        "-Os",
+        "-funwind-tables"
+      ],
+      "compiler_override": "22.1.8-switch2",
+      "link": true,
+      "stage": "matched_cpp"
+    },
+    {
+      "va": "0x827e7440",
+      "size": 44,
+      "source": "src/Game/Gameplay/Weapons/ExecutePlayerChargeAttack.cpp",
+      "section": ".text._ZN4game2ai25ExecutePlayerChargeAttack17matchesActionNameERKN4sead10SafeStringE",
+      "symbols": {
+        "getCombatState": "0x827b3a10",
+        "matchesCombatActionName": "0x81141500"
+      },
+      "limits": "Weapon action method matchesActionName (ExecutePlayerChargeAttack::vfn_40).",
+      "extra_flags": [
+        "-Os",
+        "-funwind-tables"
+      ],
+      "compiler_override": "22.1.8-switch2",
+      "link": true,
+      "stage": "matched_cpp"
+    },
+    {
+      "va": "0x827e7590",
+      "size": 44,
+      "source": "src/Game/Gameplay/Weapons/ExecutePlayerChargeAttack.cpp",
+      "section": ".text._ZN4game2ai25ExecutePlayerChargeAttack18setChargeValue177cEm",
+      "symbols": {
+        "getMutableCombatState": "0x80993030",
+        "writeChargeValue177c": "0x80ef5b50"
+      },
+      "limits": "Weapon action method setChargeValue177c (ExecutePlayerChargeAttack::vfn_48).",
+      "extra_flags": [
+        "-Os",
+        "-funwind-tables"
+      ],
+      "compiler_override": "22.1.8-switch2",
+      "link": true,
+      "stage": "matched_cpp"
+    },
+    {
+      "va": "0x827e75c0",
+      "size": 44,
+      "source": "src/Game/Gameplay/Weapons/ExecutePlayerChargeAttack.cpp",
+      "section": ".text._ZN4game2ai25ExecutePlayerChargeAttack18setChargeValue1780Em",
+      "symbols": {
+        "getMutableCombatState": "0x80993030",
+        "writeChargeValue1780": "0x82e9f220"
+      },
+      "limits": "Weapon action method setChargeValue1780 (ExecutePlayerChargeAttack::vfn_49).",
+      "extra_flags": [
+        "-Os",
+        "-funwind-tables"
+      ],
+      "compiler_override": "22.1.8-switch2",
+      "link": true,
+      "stage": "matched_cpp"
+    },
+    {
+      "va": "0x827e75f0",
+      "size": 44,
+      "source": "src/Game/Gameplay/Weapons/ExecutePlayerChargeAttack.cpp",
+      "section": ".text._ZN4game2ai25ExecutePlayerChargeAttack18setChargeValue1778Em",
+      "symbols": {
+        "getMutableCombatState": "0x80993030",
+        "writeChargeValue1778": "0x82e9f1f0"
+      },
+      "limits": "Weapon action method setChargeValue1778 (ExecutePlayerChargeAttack::vfn_50).",
+      "extra_flags": [
+        "-Os",
+        "-funwind-tables"
+      ],
+      "compiler_override": "22.1.8-switch2",
+      "link": true,
+      "stage": "matched_cpp"
+    },
+    {
+      "va": "0x827e7490",
+      "size": 52,
+      "source": "src/Game/Gameplay/Weapons/ExecutePlayerChargeAttack.cpp",
+      "section": ".text._ZN4game2ai25ExecutePlayerChargeAttack16getChargeVectorsEPN4sead8Vector3fES4_",
+      "symbols": {
+        "getMutableCombatState": "0x80993030",
+        "readChargeVectors": "0x80993520"
+      },
+      "limits": "Weapon action method getChargeVectors (ExecutePlayerChargeAttack::vfn_42).",
+      "extra_flags": [
+        "-Os",
+        "-funwind-tables"
+      ],
+      "compiler_override": "22.1.8-switch2",
+      "link": true,
+      "stage": "matched_cpp"
+    },
+    {
+      "va": "0x827e7690",
+      "size": 60,
+      "source": "src/Game/Gameplay/Weapons/ExecutePlayerChargeAttack.cpp",
+      "section": ".text._ZN4game2ai25ExecutePlayerChargeAttack19requestChargeActionEmRKN4sead10SafeStringE",
+      "symbols": {
+        "getMutableCombatState": "0x80993030",
+        "requestCombatAction": "0x80953270"
+      },
+      "limits": "Weapon action method requestChargeAction (ExecutePlayerChargeAttack::vfn_53).",
+      "extra_flags": [
+        "-Os",
+        "-funwind-tables"
+      ],
+      "compiler_override": "22.1.8-switch2",
+      "link": true,
+      "stage": "matched_cpp"
+    },
+    {
+      "va": "0x82818380",
+      "size": 44,
+      "source": "src/Game/Gameplay/Weapons/ExecutePlayerReactionGuard.cpp",
+      "section": ".text._ZN4game2ai26ExecutePlayerReactionGuard17matchesActionNameERKN4sead10SafeStringE",
+      "symbols": {
+        "getCombatState": "0x827b3a10",
+        "matchesCombatActionName": "0x81141500"
+      },
+      "limits": "Weapon action method matchesActionName (ExecutePlayerReactionGuard::vfn_39).",
+      "extra_flags": [
+        "-Os",
+        "-funwind-tables"
+      ],
+      "compiler_override": "22.1.8-switch2",
+      "link": true,
+      "stage": "matched_cpp"
+    },
+    {
+      "va": "0x828044d0",
+      "size": 24,
+      "source": "src/Game/Gameplay/Weapons/ExecutePlayerJumpAttack.cpp",
+      "section": ".text._ZN4game2ai23ExecutePlayerJumpAttack16getJumpDirectionERN4sead8Vector3fE",
+      "symbols": {
+        "getCombatDirection": "0x82e98500"
+      },
+      "limits": "Weapon action method getJumpDirection (ExecutePlayerJumpAttack::vfn_54).",
+      "extra_flags": [
+        "-Os",
+        "-funwind-tables"
+      ],
+      "compiler_override": "22.1.8-switch2",
+      "link": true,
+      "stage": "matched_cpp"
+    },
+    {
+      "va": "0x82666040",
+      "size": 76,
+      "source": "src/Game/Gameplay/Weapons/ExecuteBombFlowerChainExplosionManager.cpp",
+      "section": ".text._ZN4game2ai38ExecuteBombFlowerChainExplosionManager11finishChainEv",
+      "symbols": {
+        "detachBombChain": "0x82666450"
+      },
+      "limits": "Detaches the bomb-flower chain and clears its count and owner slot.",
+      "extra_flags": [
+        "-O2",
+        "-funwind-tables"
+      ],
+      "compiler_override": "22.1.8-switch2",
+      "link": true,
+      "stage": "matched_cpp"
+    },
+    {
+      "va": "0x82818100",
+      "size": 84,
+      "source": "src/Game/Gameplay/Weapons/ExecutePlayerReactionGuard.cpp",
+      "section": ".text._ZN4game2ai26ExecutePlayerReactionGuard11finishGuardEv",
+      "symbols": {
+        "getGuardActor": "0x80994b10",
+        "clearGuardMotion": "0x809551f0",
+        "getGuardAnimation": "0x80994b80",
+        "getGuardAnimationState": "0x80964e50"
+      },
+      "limits": "Finishes the guard reaction and applies the stored action ID through the animation interface.",
+      "extra_flags": [
+        "-Os",
+        "-funwind-tables"
+      ],
+      "compiler_override": "22.1.8-switch2",
+      "link": true,
+      "stage": "matched_cpp"
+    },
+    {
+      "source": "src/Game/Gameplay/Weapons/ExecuteSetBoomerangLinearVelocityLockOn.cpp",
+      "va": "0x82867ca0",
+      "size": 32,
+      "section": ".text._ZN4game2ai39ExecuteSetBoomerangLinearVelocityLockOn12finishFlightEv",
+      "symbols": {
+        "markBoomerangAction": "0x82edd840",
+        "boomerangFlightActionKey": "0x83f0a1a8"
+      },
+      "compiler_override": "22.1.8-switch2",
+      "extra_flags": [
+        "-O3",
+        "-funwind-tables"
+      ],
+      "stage": "matched_cpp",
+      "link": true,
+      "limits": "Marks the keyed actor action when the lock-on velocity node finishes."
+    },
+    {
+      "source": "src/Game/Gameplay/Weapons/ExecuteBombFlowerChainExplosionManager.cpp",
+      "va": "0x82666290",
+      "size": 84,
+      "section": ".text._ZN4game2ai38ExecuteBombFlowerChainExplosionManager7destroyEv",
+      "symbols": {
+        "bombChainManagerMethods": "0x849a2a70",
+        "releaseBombChain": "0x826663b0",
+        "destroyWeaponNodeBase": "0x80c33cd0",
+        "_ZdlPvm": "0x8021dea0"
+      },
+      "compiler_override": "22.1.8-switch2",
+      "extra_flags": [
+        "-O3",
+        "-funwind-tables"
+      ],
+      "stage": "matched_cpp",
+      "link": true,
+      "limits": "Releases an attached bomb-flower chain, finalizes the AI base and frees the manager."
+    },
+    {
+      "va": "0x828184a0",
+      "size": 104,
+      "source": "src/Game/Gameplay/Weapons/ExecutePlayerReactionGuard.cpp",
+      "section": ".text._ZNK4game2ai26ExecutePlayerReactionGuard15classDescriptorEv",
+      "symbols": {
+        "gExecutePlayerReactionGuardClassGuard": "0x84df6250",
+        "gExecutePlayerReactionGuardClass": "0x84df6248",
+        "gExecutePlayerReactionGuardClassMethods": "0x849ab2d8",
+        "__cxa_guard_acquire": "0x83c61ca0",
+        "__cxa_guard_release": "0x83c61cb0"
+      },
+      "limits": "Returns the lazily initialized AI class descriptor.",
+      "compiler_override": "22.1.8-switch2",
+      "extra_flags": [
+        "-O2",
+        "-funwind-tables",
+        "-fPIC"
+      ],
+      "got_symbols": {
+        "gExecutePlayerReactionGuardClassGuard": "0x84c9ee58",
+        "gExecutePlayerReactionGuardClass": "0x84c9ee50",
+        "gExecutePlayerReactionGuardClassMethods": "0x84c9eb40"
+      },
+      "link": true,
+      "stage": "matched_cpp"
+    },
+    {
+      "va": "0x827e76f0",
+      "size": 104,
+      "source": "src/Game/Gameplay/Weapons/ExecutePlayerChargeAttack.cpp",
+      "section": ".text._ZNK4game2ai25ExecutePlayerChargeAttack15classDescriptorEv",
+      "symbols": {
+        "gExecutePlayerChargeAttackClassGuard": "0x84df5610",
+        "gExecutePlayerChargeAttackClass": "0x84df5608",
+        "gExecutePlayerChargeAttackClassMethods": "0x849ab2d8",
+        "__cxa_guard_acquire": "0x83c61ca0",
+        "__cxa_guard_release": "0x83c61cb0"
+      },
+      "limits": "Returns the lazily initialized AI class descriptor.",
+      "compiler_override": "22.1.8-switch2",
+      "extra_flags": [
+        "-O2",
+        "-funwind-tables",
+        "-fPIC"
+      ],
+      "got_symbols": {
+        "gExecutePlayerChargeAttackClassGuard": "0x84c9eba8",
+        "gExecutePlayerChargeAttackClass": "0x84c9eba0",
+        "gExecutePlayerChargeAttackClassMethods": "0x84c9eb40"
+      },
+      "link": true,
+      "stage": "matched_cpp"
+    },
+    {
+      "va": "0x82804520",
+      "size": 104,
+      "source": "src/Game/Gameplay/Weapons/ExecutePlayerJumpAttack.cpp",
+      "section": ".text._ZNK4game2ai23ExecutePlayerJumpAttack15classDescriptorEv",
+      "symbols": {
+        "gExecutePlayerJumpAttackClassGuard": "0x84df5a80",
+        "gExecutePlayerJumpAttackClass": "0x84df5a78",
+        "gExecutePlayerJumpAttackClassMethods": "0x849ab2d8",
+        "__cxa_guard_acquire": "0x83c61ca0",
+        "__cxa_guard_release": "0x83c61cb0"
+      },
+      "limits": "Returns the lazily initialized AI class descriptor.",
+      "compiler_override": "22.1.8-switch2",
+      "extra_flags": [
+        "-O2",
+        "-funwind-tables",
+        "-fPIC"
+      ],
+      "got_symbols": {
+        "gExecutePlayerJumpAttackClassGuard": "0x84c9ec78",
+        "gExecutePlayerJumpAttackClass": "0x84c9ec70",
+        "gExecutePlayerJumpAttackClassMethods": "0x84c9eb40"
+      },
+      "link": true,
+      "stage": "matched_cpp"
+    },
+    {
+      "source": "src/Game/Gameplay/Weapons/ExecutePlayerChargeAttack.cpp",
+      "va": "0x827e7060",
+      "size": 176,
+      "section": ".text._ZN4game2ai25ExecutePlayerChargeAttack16updateSpinAttackEv",
+      "symbols": {
+        "getSpinActor": "0x80994b10",
+        "getMutableCombatState": "0x80993030",
+        "getSpinEquipment": "0x80817690",
+        "updateChargeMotion": "0x827e7110",
+        "canReleaseCharge": "0x804ca590",
+        "updateChargeEffect": "0x827e71d0",
+        "updateChargeAction": "0x827e7290",
+        "zeroChargeVelocity": "0x83f04f90"
+      },
+      "compiler_override": "22.1.8-switch2",
+      "got_symbols": {
+        "zeroChargeVelocity": "0x84c9ddc0"
+      },
+      "extra_flags": [
+        "-O3",
+        "-funwind-tables",
+        "-fPIC"
+      ],
+      "link": true,
+      "stage": "matched_cpp",
+      "limits": "Updates spin motion, release state and effects. Clears charge velocity through virtual slot 52 when the node flag is set."
+    },
+    {
+      "va": "0x828041e0",
+      "size": 116,
+      "source": "src/Game/Gameplay/Weapons/ExecutePlayerJumpAttack.cpp",
+      "section": ".text._ZN4game2ai23ExecutePlayerJumpAttack17requestJumpAttackEv",
+      "symbols": {
+        "jumpAttackKey": "0x849e3740",
+        "hasJumpAction": "0x81026cc0",
+        "requestJumpAction": "0x80953270"
+      },
+      "limits": "Requests the jump attack animation.",
+      "compiler_override": "22.1.8-switch2",
+      "got_symbols": {
+        "jumpAttackKey": "0x84ca0168"
+      },
+      "extra_flags": [
+        "-O3",
+        "-funwind-tables",
+        "-fPIC"
+      ],
+      "link": true,
+      "stage": "matched_cpp"
+    },
+    {
+      "va": "0x80952500",
+      "size": 144,
+      "section": ".text._ZN4game2ai23ExecutePlayerJumpAttack14requestJumpEndEv",
+      "source": "src/Game/Gameplay/Weapons/ExecutePlayerJumpAttack.cpp",
+      "symbols": {
+        "jumpEndName": "0x83cc5b1a",
+        "jumpEndAction": "0x849ac600",
+        "requestJumpAnimation": "0x80953270"
+      },
+      "compiler_override": "22.1.8-switch2",
+      "got_symbols": {
+        "jumpEndAction": "0x84c9ec58"
+      },
+      "extra_flags": [
+        "-Os",
+        "-funwind-tables",
+        "-fPIC"
+      ],
+      "link": true,
+      "stage": "matched_cpp",
+      "limits": "Requests CutJumpEd when the current animation differs."
+    },
+    {
+      "va": "0x80e608f0",
+      "size": 76,
+      "source": "src/Game/Gameplay/Weapons/SelectorPlayerSubSchedulerBow.cpp",
+      "section": ".text._ZN4game2ai29SelectorPlayerSubSchedulerBow6createEPN4sead4HeapE",
+      "symbols": {
+        "allocateWeaponNode": "0x8005ebe0",
+        "selectorPlayerSubSchedulerBowMethods": "0x84b2bcd8"
+      },
+      "compiler_override": "22.1.8-switch2",
+      "extra_flags": [
+        "-O3",
+        "-funwind-tables"
+      ],
+      "link": true,
+      "stage": "matched_cpp",
+      "limits": "Allocates the weapon scheduler and initializes its shared AI node and child bindings."
+    },
+    {
+      "va": "0x80e60990",
+      "size": 76,
+      "source": "src/Game/Gameplay/Weapons/SelectorPlayerSubSchedulerHookshot.cpp",
+      "section": ".text._ZN4game2ai34SelectorPlayerSubSchedulerHookshot6createEPN4sead4HeapE",
+      "symbols": {
+        "allocateWeaponNode": "0x8005ebe0",
+        "selectorPlayerSubSchedulerHookshotMethods": "0x84b2c498"
+      },
+      "compiler_override": "22.1.8-switch2",
+      "extra_flags": [
+        "-O3",
+        "-funwind-tables"
+      ],
+      "link": true,
+      "stage": "matched_cpp",
+      "limits": "Allocates the weapon scheduler and initializes its shared AI node and child bindings."
+    },
+    {
+      "source": "src/Game/Gameplay/Weapons/ExecuteBombFlowerChainExplosionManager.cpp",
+      "va": "0x82666240",
+      "size": 72,
+      "section": ".text._ZN4game2ai38ExecuteBombFlowerChainExplosionManager8finalizeEv",
+      "symbols": {
+        "bombChainManagerMethods": "0x849a2a70",
+        "releaseBombChain": "0x826663b0",
+        "destroyWeaponNodeBase": "0x80c33cd0"
+      },
+      "compiler_override": "22.1.8-switch2",
+      "link": true,
+      "stage": "matched_cpp",
+      "limits": "Restores the manager method table, releases an attached bomb-flower chain and finalizes the AI node.",
+      "extra_flags": [
+        "-O3",
+        "-funwind-tables",
+        "-mllvm",
+        "-tail-dup-placement=false"
+      ]
+    },
+    {
+      "va": "0x80e5f6d0",
+      "size": 76,
+      "source": "src/Game/Gameplay/Weapons/ExecutePlayerReactionGuard.cpp",
+      "section": ".text._ZN4game2ai26ExecutePlayerReactionGuard6createEPN4sead4HeapE",
+      "symbols": {
+        "allocateWeaponNode": "0x8005ebe0",
+        "executePlayerReactionGuardMethods": "0x849e71b8"
+      },
+      "compiler_override": "22.1.8-switch2",
+      "link": true,
+      "stage": "matched_cpp",
+      "limits": "Constructs the guard node and clears its reaction direction and speed.",
+      "extra_flags": [
+        "-O3",
+        "-funwind-tables",
+        "-mllvm",
+        "-enable-dse-partial-overwrite-tracking=false"
+      ]
+    },
+    {
+      "va": "0x80e8d1e0",
+      "size": 92,
+      "source": "src/Game/Gameplay/Weapons/ExecutePlayerChargeAttack.cpp",
+      "section": ".text._ZN4game2ai25ExecutePlayerChargeAttack6createEPN4sead4HeapE",
+      "symbols": {
+        "allocateWeaponNode": "0x8005ebe0",
+        "executePlayerChargeAttackMethods": "0x849e1a58"
+      },
+      "compiler_override": "22.1.8-switch2",
+      "link": true,
+      "stage": "matched_cpp",
+      "limits": "Constructs the charge attack node and initializes both effect channels with invalid bank and slot IDs.",
+      "extra_flags": [
+        "-O3",
+        "-funwind-tables",
+        "-mllvm",
+        "-enable-dse-partial-overwrite-tracking=false"
+      ]
+    },
+    {
+      "va": "0x80a62800",
+      "size": 88,
+      "source": "src/Game/Gameplay/Weapons/ExecutePlayerJumpAttack.cpp",
+      "section": ".text._ZN4game2ai23ExecutePlayerJumpAttack16canUseJumpAttackEv",
+      "symbols": {},
+      "limits": "Accepts four actor modes for jump attack and otherwise returns the player jump-availability flag.",
+      "compiler_override": "22.1.8-switch2",
+      "extra_flags": [
+        "-O3",
+        "-funwind-tables",
+        "-mllvm",
+        "-disable-block-placement"
+      ],
+      "stage": "matched_cpp",
+      "link": true
+    }
+  ],
+  "linked_modules": [
+    {
+      "name": "game_morpha_ride_query_setup",
+      "tus": [
+        [
+          "src/Game/Gameplay/gameMorphaRideQuery.cpp",
+          [
+            "-Os",
+            "-funwind-tables"
+          ]
+        ]
+      ],
+      "sections": [
+        [
+          "0x82a87130",
+          68,
+          ".text._ZN4game2ai19QueryMorphaIsRideOn6createEPN4sead4HeapE"
+        ],
+        [
+          "0x82a874a0",
+          92,
+          ".text._ZN4game2ai19QueryMorphaIsRideOn11bindOutputsEv"
+        ]
+      ],
+      "symbols": {
+        "allocateMorphaQuery": "0x8005ebe0",
+        "morphaRideQueryVtable": "0x84ad83b0",
+        "morphaIsRideKey": "0x83d85537",
+        "morphaIsNoRideKey": "0x83d10fb9",
+        "bindMorphaOutput": "0x803f5b40"
+      }
+    },
+    {
+      "name": "game_morpha_ride_query_behavior",
+      "tus": [
+        [
+          "src/Game/Gameplay/gameMorphaRideQuery.cpp",
+          [
+            "-Os",
+            "-funwind-tables",
+            "-mtune=cortex-x2"
+          ]
+        ]
+      ],
+      "sections": [
+        [
+          "0x82a87180",
+          792,
+          ".text._ZN4game2ai19QueryMorphaIsRideOn8evaluateEv"
+        ],
+        [
+          "0x82a87580",
+          48,
+          ".text._ZN4game2ai19QueryMorphaIsRideOn7destroyEv"
+        ]
+      ],
+      "symbols": {
+        "queryMorphaActor": "0x80853d60",
+        "queryMorphaComponents": "0x80d8d110",
+        "findMorphaComponent": "0x826a1d60",
+        "getMorphaContactSet": "0x82758f50",
+        "dungeonBossMorphaCustom": "0x83d69cc2",
+        "_ZN4game2ai17MorphaQueryOutput3setEb": "0x80854960",
+        "destroyMorphaQueryBase": "0x80c33cd0",
+        "_ZdlPvm": "0x8021dea0"
+      },
+      "compiler_override": "21.1.8"
+    },
+    {
+      "name": "game_bongo_bongo_delay_move_pos_setup",
+      "tus": [
+        [
+          "src/Game/Gameplay/gameBongoBongoDelayMovePos.cpp",
+          [
+            "-Os",
+            "-funwind-tables"
+          ]
+        ]
+      ],
+      "sections": [
+        [
+          "0x829ea740",
+          92,
+          ".text._ZN4game2ai27QueryBongoBongoDelayMovePos6createEPN4sead4HeapE"
+        ],
+        [
+          "0x829ea9f0",
+          132,
+          ".text._ZN4game2ai27QueryBongoBongoDelayMovePos14bindParametersEv"
+        ],
+        [
+          "0x829eaa90",
+          100,
+          ".text._ZNK4game2ai27QueryBongoBongoDelayMovePos18getClassDescriptorEv"
+        ]
+      ],
+      "symbols": {
+        "allocateDelayQuery": "0x8005ebe0",
+        "delayMovePosVtable": "0x84a926e8",
+        "memset": "0x83c62360",
+        "_ZN4game2ai27QueryBongoBongoDelayMovePos9bindInputERKN4sead10SafeStringERNS0_8ParamPtrIfEEbb": "0x806b6540",
+        "_ZN4game2ai27QueryBongoBongoDelayMovePos9bindInputERKN4sead10SafeStringERNS0_8ParamPtrINS2_8Vector3fEEEbb": "0x804b31a0",
+        "_ZN4game2ai27QueryBongoBongoDelayMovePos10bindOutputERKN4sead10SafeStringERNS0_8ParamPtrINS2_8Vector3fEEEb": "0x805bc980",
+        "delayTimeKey": "0x83e05609",
+        "targetPosKey": "0x83e043e9",
+        "nextPosKey": "0x83d04921",
+        "delayMovePosClass": "0x84e25828",
+        "delayMovePosClassGuard": "0x84e25830",
+        "delayMovePosClassVtable": "0x84ca1248",
+        "__cxa_guard_acquire": "0x83c61ca0",
+        "__cxa_guard_release": "0x83c61cb0"
+      }
+    },
+    {
+      "name": "game_bongo_bongo_delay_move_pos_update",
+      "tus": [
+        [
+          "src/Game/Gameplay/gameBongoBongoDelayMovePos.cpp",
+          [
+            "-O3",
+            "-funwind-tables",
+            "-mtune=cortex-x2"
+          ]
+        ]
+      ],
+      "sections": [
+        [
+          "0x829ea7a0",
+          584,
+          ".text._ZN4game2ai27QueryBongoBongoDelayMovePos8evaluateEv"
+        ],
+        [
+          "0x829eab00",
+          48,
+          ".text._ZN4game2ai27QueryBongoBongoDelayMovePos7destroyEv"
+        ]
+      ],
+      "symbols": {
+        "_ZN4game2ai21DelayedPositionOutput3setERKN4sead8Vector3fE": "0x80854a00",
+        "destroyDelayQueryBase": "0x80c33cd0",
+        "_ZdlPvm": "0x8021dea0"
+      },
+      "compiler_override": "21.1.8"
+    },
+    {
+      "name": "game_world_rolling_grid",
+      "compiler_override": "21.1.8",
+      "tus": [
+        [
+          "src/Game/World/gameWorldRollingGrid.cpp",
+          [
+            "-O2",
+            "-funwind-tables"
+          ]
+        ]
+      ],
+      "sections": [
+        [
+          "0x83749650",
+          140,
+          ".text._ZNK4game16WorldRollingGridINS_12WorldTagCellEE7getCellEiii"
+        ],
+        [
+          "0x8374bc00",
+          116,
+          ".text._ZN4game16WorldRollingGridINS_12WorldTagCellEE14getCoordinatesERKNS_9GridVec3fEf"
+        ],
+        [
+          "0x8374bc80",
+          116,
+          ".text._ZN4game16WorldRollingGridIhE14getCoordinatesERKNS_9GridVec3fEf"
+        ],
+        [
+          "0x8374bd00",
+          140,
+          ".text._ZNK4game16WorldRollingGridIhE7getCellEiii"
+        ]
+      ],
+      "symbols": {}
+    },
+    {
+      "name": "game_virtual_actor_storage",
+      "tus": [
+        [
+          "src/Game/World/gameVirtualActorStorage.cpp",
+          [
+            "-O3",
+            "-funwind-tables",
+            "-mllvm",
+            "-aarch64-enable-ldst-opt=false"
+          ]
+        ]
+      ],
+      "sections": [
+        [
+          "0x80f39400",
+          704,
+          ".text._ZN4game19VirtualActorStorage10initializeEPKvPN4sead4HeapE"
+        ]
+      ],
+      "symbols": {
+        "sead_heap_try_alloc_8005ea70": "0x8005ea70",
+        "_ZN4game17VirtualActorIndex8allocateEPN4sead4HeapE": "0x80f396c0",
+        "_ZN4sead23allocFixedNodePoolNodesILm8ELj32EEEvPNS_18FixedNodePoolAllocIXT_EXT0_EEEPv": "0x80f39760",
+        "findVirtualActorRegistryKey": "0x80ee7f80",
+        "virtualActorRegistryKey": "0x84d61c80"
+      }
+    },
+    {
+      "name": "game_world_grid_entries",
+      "tus": [
+        [
+          "src/Game/World/gameWorldGridEntries.cpp",
+          [
+            "-Os",
+            "-funwind-tables"
+          ]
+        ]
+      ],
+      "sections": [
+        [
+          "0x83749c90",
+          116,
+          ".text._ZN4game16WorldGridEntries7releaseEv"
+        ]
+      ],
+      "symbols": {
+        "releaseWorldGridEntry": "0x8370ac20",
+        "releaseWorldGridEntryArray": "0x8021f7c0",
+        "resetWorldGridEntries": "0x80978460"
+      }
+    },
+    {
+      "name": "game_volvagia_blackboard",
+      "tus": [
+        [
+          "src/Game/Gameplay/gameVolvagiaBlackboard.cpp",
+          [
+            "-Os",
+            "-funwind-tables"
+          ]
+        ]
+      ],
+      "sections": [
+        [
+          "0x82976f50",
+          64,
+          ".text._ZN4game2ai40OneShotVolvagiaSetCustomTypeToBlackboard6createEPN4sead4HeapE"
+        ],
+        [
+          "0x829771a0",
+          100,
+          ".text._ZNK4game2ai40OneShotVolvagiaSetCustomTypeToBlackboard18getClassDescriptorEv"
+        ],
+        [
+          "0x82977210",
+          48,
+          ".text._ZN4game2ai40OneShotVolvagiaSetCustomTypeToBlackboard7destroyEv"
+        ]
+      ],
+      "symbols": {
+        "allocateVolvagiaNode": "0x8005ebe0",
+        "volvagiaAnchorVtable": "0x84a62258",
+        "volvagiaBlackboardClassGuard": "0x84e1e620",
+        "volvagiaBlackboardClass": "0x84e1e618",
+        "volvagiaBlackboardClassVtable": "0x84ca0b68",
+        "__cxa_guard_acquire": "0x83c61ca0",
+        "__cxa_guard_release": "0x83c61cb0",
+        "destroyVolvagiaNodeBase": "0x80c33cd0",
+        "_ZdlPvm": "0x8021dea0"
+      }
+    },
+    {
+      "name": "game_digging_hole_lottery",
+      "tus": [
+        [
+          "src/Game/Gameplay/gameDiggingHoleLottery.cpp",
+          [
+            "-Os",
+            "-funwind-tables"
+          ]
+        ]
+      ],
+      "sections": [
+        [
+          "0x82b48c60",
+          148,
+          ".text._ZN4game2ai40SelectorMiniGameDiggingHoleLotteryResult10hasDugSoilEv"
+        ],
+        [
+          "0x82b49320",
+          100,
+          ".text._ZNK4game2ai40SelectorMiniGameDiggingHoleLotteryResult18getClassDescriptorEv"
+        ],
+        [
+          "0x82b493a0",
+          48,
+          ".text._ZN4game2ai40SelectorMiniGameDiggingHoleLotteryResult7destroyEv"
+        ]
+      ],
+      "symbols": {
+        "getDiggingActor": "0x80e95710",
+        "getDiggingComponents": "0x80d8d110",
+        "findDugSoils": "0x82853380",
+        "dugSoilsKey": "0x83daa094",
+        "diggingLotteryClass": "0x84e3b028",
+        "diggingLotteryGuard": "0x84e3b030",
+        "diggingLotteryClassVtable": "0x84ca1d20",
+        "__cxa_guard_acquire": "0x83c61ca0",
+        "__cxa_guard_release": "0x83c61cb0",
+        "destroyDiggingLotteryBase": "0x80c33cd0",
+        "_ZdlPvm": "0x8021dea0"
+      }
+    },
+    {
+      "name": "game_foliage_scene_setup",
+      "tus": [
+        [
+          "src/Game/World/gameFoliageSceneSetup.cpp",
+          [
+            "-O2",
+            "-funwind-tables",
+            "-fno-slp-vectorize"
+          ]
+        ]
+      ],
+      "sections": [
+        [
+          "0x80dee0d0",
+          104,
+          ".text._ZN4game7foliage15SceneParametersC2Ev"
+        ],
+        [
+          "0x80dee140",
+          124,
+          ".text._ZN4game7foliage18SceneModelCallbackC2EPNS0_5SceneE"
+        ]
+      ],
+      "symbols": {
+        "foliageParameterMethods": "0x84b447c0",
+        "foliageCallbackMethods": "0x84b44a90",
+        "foliageModelCallbackName": "0x83d44929",
+        "initializeFoliageCallbackBase": "0x80eccac0",
+        "memcpy": "0x83c62370"
+      },
+      "compiler_override": "21.1.8"
+    },
+    {
+      "name": "game_enemy_effect_actions",
+      "tus": [
+        [
+          "src/Game/Gameplay/gameEnemyEffectActions.cpp",
+          [
+            "-O2",
+            "-funwind-tables"
+          ]
+        ]
+      ],
+      "sections": [
+        [
+          "0x82649120",
+          748,
+          ".text._ZN4game2ai30ExecuteAnubisMagicFieldManager11stopEffectsEv"
+        ],
+        [
+          "0x827436e0",
+          544,
+          ".text._ZN4game2ai34ExecuteKotakeKoumeBeamEmitParticle11stopEffectsEv"
+        ],
+        [
+          "0x82743900",
+          136,
+          ".text._ZN4game2ai34ExecuteKotakeKoumeBeamEmitParticle14bindParametersEv"
+        ],
+        [
+          "0x82765800",
+          428,
+          ".text._ZN4game2ai33ExecuteMorphaSubTencaleVertexEmit11stopEffectsEv"
+        ],
+        [
+          "0x82848ae0",
+          748,
+          ".text._ZN4game2ai33ExecuteReDeadDieContactEffectEmit11stopEffectsEv"
+        ]
+      ],
+      "symbols": {
+        "isEnemyEffectChannelActive": "0x80f41340",
+        "stopEnemyEffect": "0x80625690",
+        "xLinkKeyNameKey": "0x83e3a2d5",
+        "beamLengthKey": "0x83dea67b",
+        "emitterDistanceKey": "0x83d69c29",
+        "_ZN4game2ai19ActionParameterNode15bindStringInputERKN4sead10SafeStringERNS0_15StringParameterEbb": "0x803f6c80",
+        "_ZN4game2ai19ActionParameterNode14bindFloatInputERKN4sead10SafeStringERNS0_8ParamPtrIfEEbb": "0x806b6540",
+        "isEnemyEffectActive": "0x8003a0d0"
+      }
+    },
+    {
+      "name": "game_minigame_active_lookup",
+      "tus": [
+        [
+          "src/Game/Gameplay/gameMinigameMgr.cpp",
+          [
+            "-Os",
+            "-funwind-tables"
+          ]
+        ]
+      ],
+      "sections": [
+        [
+          "0x832aa880",
+          2412,
+          ".text._ZNK4game11MinigameMgr17getActiveMinigameERjS1_"
+        ]
+      ],
+      "symbols": {
+        "minigameRegistryImport": "0x84c9f9f0"
+      }
+    },
+    {
+      "name": "weapon_execute_bomb_flower_chain_explosion_manager_os",
+      "compiler_override": "22.1.8-switch2",
+      "tus": [
+        [
+          "src/Game/Gameplay/Weapons/ExecuteBombFlowerChainExplosionManager.cpp",
+          [
+            "-Os",
+            "-funwind-tables"
+          ]
+        ]
+      ],
+      "sections": [
+        [
+          "0x82666150",
+          100,
+          ".text._ZN4game2ai38ExecuteBombFlowerChainExplosionManager14bindParametersEv"
+        ],
+        [
+          "0x826661d0",
+          100,
+          ".text._ZNK4game2ai38ExecuteBombFlowerChainExplosionManager15classDescriptorEv"
+        ]
+      ],
+      "symbols": {
+        "weaponDefermentFrameKey": "0x83dcffb2",
+        "_ZN4game2ai19ActionParameterNode12bindIntInputERKN4sead10SafeStringERNS0_8ParamPtrIiEEbb": "0x803f7c70",
+        "weaponSuccessSameTimeExplodeNumKey": "0x83d83c09",
+        "gExecuteBombFlowerChainExplosionManagerClassGuard": "0x84df3cc8",
+        "gExecuteBombFlowerChainExplosionManagerClass": "0x84df3cc0",
+        "gExecuteBombFlowerChainExplosionManagerClassMethods": "0x84c9dc08",
+        "__cxa_guard_acquire": "0x83c61ca0",
+        "__cxa_guard_release": "0x83c61cb0"
+      }
+    },
+    {
+      "name": "weapon_execute_player_boomerang_catch_os",
+      "compiler_override": "22.1.8-switch2",
+      "tus": [
+        [
+          "src/Game/Gameplay/Weapons/ExecutePlayerBoomerangCatch.cpp",
+          [
+            "-Os",
+            "-funwind-tables"
+          ]
+        ]
+      ],
+      "sections": [
+        [
+          "0x80c331c0",
+          48,
+          ".text._ZN4game2ai27ExecutePlayerBoomerangCatch7destroyEv"
+        ],
+        [
+          "0x827b7fd0",
+          64,
+          ".text._ZN4game2ai27ExecutePlayerBoomerangCatch11updateCatchEv"
+        ],
+        [
+          "0x827b8770",
+          100,
+          ".text._ZNK4game2ai27ExecutePlayerBoomerangCatch15classDescriptorEv"
+        ]
+      ],
+      "symbols": {
+        "destroyWeaponNodeBase": "0x80c33cd0",
+        "_ZdlPvm": "0x8021dea0",
+        "updateCatchMotion": "0x827b8010",
+        "updateCatchPose": "0x827b8110",
+        "updateCatchState": "0x827b82c0",
+        "gExecutePlayerBoomerangCatchClassGuard": "0x84dff248",
+        "gExecutePlayerBoomerangCatchClass": "0x84dff240",
+        "gExecutePlayerBoomerangCatchClassMethods": "0x84c9eb40",
+        "__cxa_guard_acquire": "0x83c61ca0",
+        "__cxa_guard_release": "0x83c61cb0"
+      }
+    },
+    {
+      "name": "weapon_execute_set_boomerang_linear_velocity_lock_on_os",
+      "compiler_override": "22.1.8-switch2",
+      "tus": [
+        [
+          "src/Game/Gameplay/Weapons/ExecuteSetBoomerangLinearVelocityLockOn.cpp",
+          [
+            "-Os",
+            "-funwind-tables"
+          ]
+        ]
+      ],
+      "sections": [
+        [
+          "0x80da9b20",
+          208,
+          ".text._ZN4game2ai39ExecuteSetBoomerangLinearVelocityLockOn14bindParametersEv"
+        ],
+        [
+          "0x82869740",
+          100,
+          ".text._ZNK4game2ai39ExecuteSetBoomerangLinearVelocityLockOn15classDescriptorEv"
+        ]
+      ],
+      "symbols": {
+        "weaponSpeedKey": "0x83ce512b",
+        "_ZN4game2ai19ActionParameterNode14bindFloatInputERKN4sead10SafeStringERNS0_8ParamPtrIfEEbb": "0x806b6540",
+        "weaponShootRadKey": "0x83cdf554",
+        "weaponRotateRateKey": "0x83d03cbb",
+        "weaponLockOnTargetActorLinkKey": "0x83cc62f0",
+        "_ZN4game2ai19ObjectParameterNode15bindObjectInputERKN4sead10SafeStringERNS0_8ParamPtrIPvEEbPPKcb": "0x805bafc0",
+        "weaponIsThroughGroundKey": "0x83dde34d",
+        "_ZN4game2ai18TypedParameterNode14bindBoolOutputERKN4sead10SafeStringERNS0_8ParamPtrIbEEb": "0x803f5b40",
+        "gExecuteSetBoomerangLinearVelocityLockOnClassGuard": "0x84e059c8",
+        "gExecuteSetBoomerangLinearVelocityLockOnClass": "0x84e059c0",
+        "gExecuteSetBoomerangLinearVelocityLockOnClassMethods": "0x84c9dc08",
+        "__cxa_guard_acquire": "0x83c61ca0",
+        "__cxa_guard_release": "0x83c61cb0"
+      }
+    },
+    {
+      "name": "weapon_execute_player_bow_os",
+      "compiler_override": "22.1.8-switch2",
+      "tus": [
+        [
+          "src/Game/Gameplay/Weapons/ExecutePlayerBow.cpp",
+          [
+            "-Os",
+            "-funwind-tables"
+          ]
+        ]
+      ],
+      "sections": [
+        [
+          "0x80c347e0",
+          48,
+          ".text._ZN4game2ai16ExecutePlayerBow7destroyEv"
+        ],
+        [
+          "0x80dce660",
+          100,
+          ".text._ZN4game2ai16ExecutePlayerBow14bindParametersEv"
+        ],
+        [
+          "0x827b8e00",
+          172,
+          ".text._ZN4game2ai16ExecutePlayerBow17evaluateDrawStateEv"
+        ],
+        [
+          "0x827bad80",
+          100,
+          ".text._ZNK4game2ai16ExecutePlayerBow15classDescriptorEv"
+        ]
+      ],
+      "symbols": {
+        "weaponShootStaminaKey": "0x83e3a524",
+        "_ZN4game2ai19ActionParameterNode14bindFloatInputERKN4sead10SafeStringERNS0_8ParamPtrIfEEbb": "0x806b6540",
+        "weaponShootStaminaLowGravityKey": "0x83d4fb22",
+        "destroyWeaponNodeBase": "0x80c33cd0",
+        "_ZdlPvm": "0x8021dea0",
+        "isBowEquipmentAvailable": "0x80813ea0",
+        "canUseBow": "0x8303f970",
+        "isBowModeActive": "0x804c8a60",
+        "gExecutePlayerBowClassGuard": "0x84dff368",
+        "gExecutePlayerBowClass": "0x84dff360",
+        "gExecutePlayerBowClassMethods": "0x84c9eb40",
+        "__cxa_guard_acquire": "0x83c61ca0",
+        "__cxa_guard_release": "0x83c61cb0"
+      }
+    },
+    {
+      "name": "weapon_selector_player_sub_scheduler_bow_os",
+      "compiler_override": "22.1.8-switch2",
+      "tus": [
+        [
+          "src/Game/Gameplay/Weapons/SelectorPlayerSubSchedulerBow.cpp",
+          [
+            "-Os",
+            "-funwind-tables"
+          ]
+        ]
+      ],
+      "sections": [
+        [
+          "0x80d81e50",
+          220,
+          ".text._ZN4game2ai29SelectorPlayerSubSchedulerBow12bindChildrenEv"
+        ],
+        [
+          "0x80e0ea20",
+          48,
+          ".text._ZN4game2ai29SelectorPlayerSubSchedulerBow7destroyEv"
+        ],
+        [
+          "0x82b61cb0",
+          96,
+          ".text._ZNK4game2ai29SelectorPlayerSubSchedulerBow15classDescriptorEv"
+        ]
+      ],
+      "symbols": {
+        "weaponBowKey": "0x83caa597",
+        "_ZN4game2ai19PlayerSchedulerNode14findChildIndexERKN4sead10SafeStringEb": "0x8054e980",
+        "weaponNoneKey": "0x83dbcb8a",
+        "weaponDrawnKey": "0x83ddfac7",
+        "weaponSheathedKey": "0x83dec49a",
+        "weaponLiftKey": "0x83d5e564",
+        "weaponHoldItemKey": "0x83d84359",
+        "destroyWeaponNodeBase": "0x80c33cd0",
+        "_ZdlPvm": "0x8021dea0",
+        "gSelectorPlayerSubSchedulerBowClassGuard": "0x84e3eb90",
+        "gSelectorPlayerSubSchedulerBowClass": "0x84e3eb88",
+        "gSelectorPlayerSubSchedulerBowClassMethods": "0x84b2be60",
+        "__cxa_guard_acquire": "0x83c61ca0",
+        "__cxa_guard_release": "0x83c61cb0"
+      }
+    },
+    {
+      "name": "weapon_execute_hammer_drop_control_os",
+      "compiler_override": "22.1.8-switch2",
+      "tus": [
+        [
+          "src/Game/Gameplay/Weapons/ExecuteHammerDropControl.cpp",
+          [
+            "-Os",
+            "-funwind-tables"
+          ]
+        ]
+      ],
+      "sections": [
+        [
+          "0x82719790",
+          160,
+          ".text._ZN4game2ai24ExecuteHammerDropControl14bindParametersEv"
+        ],
+        [
+          "0x82719840",
+          100,
+          ".text._ZNK4game2ai24ExecuteHammerDropControl15classDescriptorEv"
+        ],
+        [
+          "0x827198c0",
+          48,
+          ".text._ZN4game2ai24ExecuteHammerDropControl7destroyEv"
+        ]
+      ],
+      "symbols": {
+        "weaponIsHitDelayFrameKey": "0x83cc5d7a",
+        "_ZN4game2ai19ActionParameterNode14bindFloatInputERKN4sead10SafeStringERNS0_8ParamPtrIfEEbb": "0x806b6540",
+        "weaponIsHitEffectiveAttackKey": "0x83cb8442",
+        "_ZN4game2ai18TypedParameterNode14bindBoolOutputERKN4sead10SafeStringERNS0_8ParamPtrIbEEb": "0x803f5b40",
+        "weaponIsHitEffectiveAttackAfterDelayFrameKey": "0x83d83fe2",
+        "weaponCurrentStateKey": "0x83d90615",
+        "_ZN4game2ai18TypedParameterNode13bindIntOutputERKN4sead10SafeStringERNS0_8ParamPtrIiEEb": "0x805bde80",
+        "destroyWeaponNodeBase": "0x80c33cd0",
+        "_ZdlPvm": "0x8021dea0",
+        "gExecuteHammerDropControlClassGuard": "0x84dfac10",
+        "gExecuteHammerDropControlClass": "0x84dfac08",
+        "gExecuteHammerDropControlClassMethods": "0x84c9dc08",
+        "__cxa_guard_acquire": "0x83c61ca0",
+        "__cxa_guard_release": "0x83c61cb0"
+      }
+    },
+    {
+      "name": "weapon_selector_player_sub_scheduler_hookshot_os",
+      "compiler_override": "22.1.8-switch2",
+      "tus": [
+        [
+          "src/Game/Gameplay/Weapons/SelectorPlayerSubSchedulerHookshot.cpp",
+          [
+            "-Os",
+            "-funwind-tables"
+          ]
+        ]
+      ],
+      "sections": [
+        [
+          "0x80d7d540",
+          252,
+          ".text._ZN4game2ai34SelectorPlayerSubSchedulerHookshot12bindChildrenEv"
+        ],
+        [
+          "0x80e0eae0",
+          48,
+          ".text._ZN4game2ai34SelectorPlayerSubSchedulerHookshot7destroyEv"
+        ],
+        [
+          "0x82b62ef0",
+          100,
+          ".text._ZNK4game2ai34SelectorPlayerSubSchedulerHookshot15classDescriptorEv"
+        ]
+      ],
+      "symbols": {
+        "weaponHookshotKey": "0x83d76ddd",
+        "_ZN4game2ai19PlayerSchedulerNode14findChildIndexERKN4sead10SafeStringEb": "0x8054e980",
+        "weaponNoneKey": "0x83dbcb8a",
+        "weaponDrawnKey": "0x83ddfac7",
+        "weaponSheathedKey": "0x83dec49a",
+        "weaponBowKey": "0x83caa597",
+        "weaponLiftKey": "0x83d5e564",
+        "weaponHoldItemKey": "0x83d84359",
+        "destroyWeaponNodeBase": "0x80c33cd0",
+        "_ZdlPvm": "0x8021dea0",
+        "gSelectorPlayerSubSchedulerHookshotClassGuard": "0x84e3ee00",
+        "gSelectorPlayerSubSchedulerHookshotClass": "0x84e3edf8",
+        "gSelectorPlayerSubSchedulerHookshotClassMethods": "0x84ca1f80",
+        "__cxa_guard_acquire": "0x83c61ca0",
+        "__cxa_guard_release": "0x83c61cb0"
+      }
+    },
+    {
+      "name": "weapon_execute_player_reaction_guard_os",
+      "compiler_override": "22.1.8-switch2",
+      "tus": [
+        [
+          "src/Game/Gameplay/Weapons/ExecutePlayerReactionGuard.cpp",
+          [
+            "-Os",
+            "-funwind-tables"
+          ]
+        ]
+      ],
+      "sections": [
+        [
+          "0x80e046c0",
+          48,
+          ".text._ZN4game2ai26ExecutePlayerReactionGuard7destroyEv"
+        ],
+        [
+          "0x82817d00",
+          56,
+          ".text._ZN4game2ai26ExecutePlayerReactionGuard10startGuardEv"
+        ],
+        [
+          "0x82818100",
+          84,
+          ".text._ZN4game2ai26ExecutePlayerReactionGuard11finishGuardEv"
+        ],
+        [
+          "0x82818380",
+          44,
+          ".text._ZN4game2ai26ExecutePlayerReactionGuard17matchesActionNameERKN4sead10SafeStringE"
+        ],
+        [
+          "0x828183b0",
+          60,
+          ".text._ZN4game2ai26ExecutePlayerReactionGuard18hasGuardActionFlagEi"
+        ],
+        [
+          "0x828183f0",
+          28,
+          ".text._ZN4game2ai26ExecutePlayerReactionGuard16checkGuardActionEv"
+        ]
+      ],
+      "symbols": {
+        "destroyWeaponNodeBase": "0x80c33cd0",
+        "_ZdlPvm": "0x8021dea0",
+        "getCombatState": "0x827b3a10",
+        "getCombatActionFlags": "0x82e9c190",
+        "getMutableCombatState": "0x80993030",
+        "beginGuardReaction": "0x82817d40",
+        "checkCombatAction": "0x809550b0",
+        "matchesCombatActionName": "0x81141500",
+        "getGuardActor": "0x80994b10",
+        "clearGuardMotion": "0x809551f0",
+        "getGuardAnimation": "0x80994b80",
+        "getGuardAnimationState": "0x80964e50"
+      }
+    },
+    {
+      "name": "weapon_execute_player_jump_attack_os",
+      "compiler_override": "22.1.8-switch2",
+      "tus": [
+        [
+          "src/Game/Gameplay/Weapons/ExecutePlayerJumpAttack.cpp",
+          [
+            "-Os",
+            "-funwind-tables"
+          ]
+        ]
+      ],
+      "sections": [
+        [
+          "0x8094ea90",
+          88,
+          ".text._ZN4game2ai23ExecutePlayerJumpAttack22hasSecondaryActionFlagEi"
+        ],
+        [
+          "0x8095c1b0",
+          28,
+          ".text._ZN4game2ai23ExecutePlayerJumpAttack15jumpAttackValueEv"
+        ],
+        [
+          "0x8095d470",
+          36,
+          ".text._ZN4game2ai23ExecutePlayerJumpAttack17isWeaponModeSevenEv"
+        ],
+        [
+          "0x8095d4a0",
+          88,
+          ".text._ZN4game2ai23ExecutePlayerJumpAttack20hasPrimaryActionFlagEi"
+        ],
+        [
+          "0x80e04080",
+          48,
+          ".text._ZN4game2ai23ExecutePlayerJumpAttack7destroyEv"
+        ],
+        [
+          "0x82804410",
+          32,
+          ".text._ZN4game2ai23ExecutePlayerJumpAttack16isJumpModeActiveEv"
+        ],
+        [
+          "0x82804430",
+          40,
+          ".text._ZN4game2ai23ExecutePlayerJumpAttack12hasJumpInputEj"
+        ],
+        [
+          "0x82804460",
+          36,
+          ".text._ZN4game2ai23ExecutePlayerJumpAttack17isActionModeThreeEv"
+        ],
+        [
+          "0x828044d0",
+          24,
+          ".text._ZN4game2ai23ExecutePlayerJumpAttack16getJumpDirectionERN4sead8Vector3fE"
+        ],
+        [
+          "0x828044f0",
+          24,
+          ".text._ZN4game2ai23ExecutePlayerJumpAttack16jumpPhysicsValueEv"
+        ]
+      ],
+      "symbols": {
+        "destroyWeaponNodeBase": "0x80c33cd0",
+        "_ZdlPvm": "0x8021dea0",
+        "isCombatModeActive": "0x82e9efb0",
+        "readJumpPhysicsValue": "0x82e98330",
+        "getCombatDirection": "0x82e98500"
+      }
+    },
+    {
+      "name": "weapon_execute_player_charge_attack_os",
+      "compiler_override": "22.1.8-switch2",
+      "tus": [
+        [
+          "src/Game/Gameplay/Weapons/ExecutePlayerChargeAttack.cpp",
+          [
+            "-Os",
+            "-funwind-tables"
+          ]
+        ]
+      ],
+      "sections": [
+        [
+          "0x80e03ab0",
+          48,
+          ".text._ZN4game2ai25ExecutePlayerChargeAttack7destroyEv"
+        ],
+        [
+          "0x827e7360",
+          80,
+          ".text._ZN4game2ai25ExecutePlayerChargeAttack12finishChargeEv"
+        ],
+        [
+          "0x827e7420",
+          28,
+          ".text._ZN4game2ai25ExecutePlayerChargeAttack22hasNegativeChargeInputEv"
+        ],
+        [
+          "0x827e7440",
+          44,
+          ".text._ZN4game2ai25ExecutePlayerChargeAttack17matchesActionNameERKN4sead10SafeStringE"
+        ],
+        [
+          "0x827e7470",
+          28,
+          ".text._ZN4game2ai25ExecutePlayerChargeAttack17checkChargeActionEv"
+        ],
+        [
+          "0x827e7490",
+          52,
+          ".text._ZN4game2ai25ExecutePlayerChargeAttack16getChargeVectorsEPN4sead8Vector3fES4_"
+        ],
+        [
+          "0x827e74d0",
+          28,
+          ".text._ZN4game2ai25ExecutePlayerChargeAttack18currentActionFlagsEv"
+        ],
+        [
+          "0x827e7530",
+          28,
+          ".text._ZN4game2ai25ExecutePlayerChargeAttack15chargeValue177cEv"
+        ],
+        [
+          "0x827e7550",
+          28,
+          ".text._ZN4game2ai25ExecutePlayerChargeAttack15chargeValue1780Ev"
+        ],
+        [
+          "0x827e7570",
+          28,
+          ".text._ZN4game2ai25ExecutePlayerChargeAttack15chargeValue1778Ev"
+        ],
+        [
+          "0x827e7590",
+          44,
+          ".text._ZN4game2ai25ExecutePlayerChargeAttack18setChargeValue177cEm"
+        ],
+        [
+          "0x827e75c0",
+          44,
+          ".text._ZN4game2ai25ExecutePlayerChargeAttack18setChargeValue1780Em"
+        ],
+        [
+          "0x827e75f0",
+          44,
+          ".text._ZN4game2ai25ExecutePlayerChargeAttack18setChargeValue1778Em"
+        ],
+        [
+          "0x827e7620",
+          44,
+          ".text._ZN4game2ai25ExecutePlayerChargeAttack16applyChargeSpeedEf"
+        ],
+        [
+          "0x827e7650",
+          52,
+          ".text._ZN4game2ai25ExecutePlayerChargeAttack19applyChargeVelocityERKN4sead8Vector3fEb"
+        ],
+        [
+          "0x827e7690",
+          60,
+          ".text._ZN4game2ai25ExecutePlayerChargeAttack19requestChargeActionEmRKN4sead10SafeStringE"
+        ]
+      ],
+      "symbols": {
+        "destroyWeaponNodeBase": "0x80c33cd0",
+        "_ZdlPvm": "0x8021dea0",
+        "getMutableCombatState": "0x80993030",
+        "endChargeAction": "0x827e73b0",
+        "finishCombatReaction": "0x807c0920",
+        "getCombatState": "0x827b3a10",
+        "readChargeValue177c": "0x82e9f210",
+        "readChargeValue1780": "0x82e9c120",
+        "readChargeValue1778": "0x82e9f200",
+        "isChargeInputNegative": "0x82e981d0",
+        "checkCombatAction": "0x809550b0",
+        "getCombatActionFlags": "0x82e9c190",
+        "applyCombatSpeed": "0x809539f0",
+        "applyCombatVelocity": "0x8094fde0",
+        "matchesCombatActionName": "0x81141500",
+        "writeChargeValue177c": "0x80ef5b50",
+        "writeChargeValue1780": "0x82e9f220",
+        "writeChargeValue1778": "0x82e9f1f0",
+        "readChargeVectors": "0x80993520",
+        "requestCombatAction": "0x80953270"
+      }
+    },
+    {
+      "name": "weapon_execute_bomb_flower_chain_explosion_manager_o2",
+      "compiler_override": "22.1.8-switch2",
+      "tus": [
+        [
+          "src/Game/Gameplay/Weapons/ExecuteBombFlowerChainExplosionManager.cpp",
+          [
+            "-O2",
+            "-funwind-tables"
+          ]
+        ]
+      ],
+      "sections": [
+        [
+          "0x82666040",
+          76,
+          ".text._ZN4game2ai38ExecuteBombFlowerChainExplosionManager11finishChainEv"
+        ]
+      ],
+      "symbols": {
+        "detachBombChain": "0x82666450"
+      }
+    },
+    {
+      "name": "ExecuteSetBoomerangLinearVelocityLockOn_cleanup",
+      "compiler_override": "22.1.8-switch2",
+      "tus": [
+        [
+          "src/Game/Gameplay/Weapons/ExecuteSetBoomerangLinearVelocityLockOn.cpp",
+          [
+            "-O3",
+            "-funwind-tables"
+          ]
+        ]
+      ],
+      "sections": [
+        [
+          "0x82867ca0",
+          32,
+          ".text._ZN4game2ai39ExecuteSetBoomerangLinearVelocityLockOn12finishFlightEv"
+        ]
+      ],
+      "symbols": {
+        "markBoomerangAction": "0x82edd840",
+        "boomerangFlightActionKey": "0x83f0a1a8"
+      }
+    },
+    {
+      "name": "ExecuteBombFlowerChainExplosionManager_cleanup",
+      "compiler_override": "22.1.8-switch2",
+      "tus": [
+        [
+          "src/Game/Gameplay/Weapons/ExecuteBombFlowerChainExplosionManager.cpp",
+          [
+            "-O3",
+            "-funwind-tables"
+          ]
+        ]
+      ],
+      "sections": [
+        [
+          "0x82666290",
+          84,
+          ".text._ZN4game2ai38ExecuteBombFlowerChainExplosionManager7destroyEv"
+        ]
+      ],
+      "symbols": {
+        "bombChainManagerMethods": "0x849a2a70",
+        "releaseBombChain": "0x826663b0",
+        "destroyWeaponNodeBase": "0x80c33cd0",
+        "_ZdlPvm": "0x8021dea0"
+      }
+    },
+    {
+      "name": "ExecutePlayerReactionGuard_descriptor",
+      "compiler_override": "22.1.8-switch2",
+      "tus": [
+        [
+          "src/Game/Gameplay/Weapons/ExecutePlayerReactionGuard.cpp",
+          [
+            "-O2",
+            "-funwind-tables",
+            "-fPIC"
+          ]
+        ]
+      ],
+      "sections": [
+        [
+          "0x828184a0",
+          104,
+          ".text._ZNK4game2ai26ExecutePlayerReactionGuard15classDescriptorEv"
+        ]
+      ],
+      "symbols": {
+        "gExecutePlayerReactionGuardClassGuard": "0x84df6250",
+        "gExecutePlayerReactionGuardClass": "0x84df6248",
+        "gExecutePlayerReactionGuardClassMethods": "0x849ab2d8",
+        "__cxa_guard_acquire": "0x83c61ca0",
+        "__cxa_guard_release": "0x83c61cb0"
+      },
+      "got_symbols": {
+        "gExecutePlayerReactionGuardClassGuard": "0x84c9ee58",
+        "gExecutePlayerReactionGuardClass": "0x84c9ee50",
+        "gExecutePlayerReactionGuardClassMethods": "0x84c9eb40"
+      }
+    },
+    {
+      "name": "ExecutePlayerChargeAttack_descriptor",
+      "compiler_override": "22.1.8-switch2",
+      "tus": [
+        [
+          "src/Game/Gameplay/Weapons/ExecutePlayerChargeAttack.cpp",
+          [
+            "-O2",
+            "-funwind-tables",
+            "-fPIC"
+          ]
+        ]
+      ],
+      "sections": [
+        [
+          "0x827e76f0",
+          104,
+          ".text._ZNK4game2ai25ExecutePlayerChargeAttack15classDescriptorEv"
+        ]
+      ],
+      "symbols": {
+        "gExecutePlayerChargeAttackClassGuard": "0x84df5610",
+        "gExecutePlayerChargeAttackClass": "0x84df5608",
+        "gExecutePlayerChargeAttackClassMethods": "0x849ab2d8",
+        "__cxa_guard_acquire": "0x83c61ca0",
+        "__cxa_guard_release": "0x83c61cb0"
+      },
+      "got_symbols": {
+        "gExecutePlayerChargeAttackClassGuard": "0x84c9eba8",
+        "gExecutePlayerChargeAttackClass": "0x84c9eba0",
+        "gExecutePlayerChargeAttackClassMethods": "0x84c9eb40"
+      }
+    },
+    {
+      "name": "ExecutePlayerJumpAttack_descriptor",
+      "compiler_override": "22.1.8-switch2",
+      "tus": [
+        [
+          "src/Game/Gameplay/Weapons/ExecutePlayerJumpAttack.cpp",
+          [
+            "-O2",
+            "-funwind-tables",
+            "-fPIC"
+          ]
+        ]
+      ],
+      "sections": [
+        [
+          "0x82804520",
+          104,
+          ".text._ZNK4game2ai23ExecutePlayerJumpAttack15classDescriptorEv"
+        ]
+      ],
+      "symbols": {
+        "gExecutePlayerJumpAttackClassGuard": "0x84df5a80",
+        "gExecutePlayerJumpAttackClass": "0x84df5a78",
+        "gExecutePlayerJumpAttackClassMethods": "0x849ab2d8",
+        "__cxa_guard_acquire": "0x83c61ca0",
+        "__cxa_guard_release": "0x83c61cb0"
+      },
+      "got_symbols": {
+        "gExecutePlayerJumpAttackClassGuard": "0x84c9ec78",
+        "gExecutePlayerJumpAttackClass": "0x84c9ec70",
+        "gExecutePlayerJumpAttackClassMethods": "0x84c9eb40"
+      }
+    },
+    {
+      "name": "ExecutePlayerChargeAttack_update",
+      "compiler_override": "22.1.8-switch2",
+      "tus": [
+        [
+          "src/Game/Gameplay/Weapons/ExecutePlayerChargeAttack.cpp",
+          [
+            "-O3",
+            "-funwind-tables",
+            "-fPIC"
+          ]
+        ]
+      ],
+      "sections": [
+        [
+          "0x827e7060",
+          176,
+          ".text._ZN4game2ai25ExecutePlayerChargeAttack16updateSpinAttackEv"
+        ]
+      ],
+      "symbols": {
+        "getSpinActor": "0x80994b10",
+        "getMutableCombatState": "0x80993030",
+        "getSpinEquipment": "0x80817690",
+        "updateChargeMotion": "0x827e7110",
+        "canReleaseCharge": "0x804ca590",
+        "updateChargeEffect": "0x827e71d0",
+        "updateChargeAction": "0x827e7290",
+        "zeroChargeVelocity": "0x83f04f90"
+      },
+      "got_symbols": {
+        "zeroChargeVelocity": "0x84c9ddc0"
+      }
+    },
+    {
+      "name": "ExecutePlayerJumpAttack_requestJumpAttack",
+      "compiler_override": "22.1.8-switch2",
+      "tus": [
+        [
+          "src/Game/Gameplay/Weapons/ExecutePlayerJumpAttack.cpp",
+          [
+            "-O3",
+            "-funwind-tables",
+            "-fPIC"
+          ]
+        ]
+      ],
+      "sections": [
+        [
+          "0x828041e0",
+          116,
+          ".text._ZN4game2ai23ExecutePlayerJumpAttack17requestJumpAttackEv"
+        ]
+      ],
+      "symbols": {
+        "jumpAttackKey": "0x849e3740",
+        "hasJumpAction": "0x81026cc0",
+        "requestJumpAction": "0x80953270"
+      },
+      "got_symbols": {
+        "jumpAttackKey": "0x84ca0168"
+      }
+    },
+    {
+      "name": "ExecutePlayerJumpAttack_requestJumpEnd",
+      "compiler_override": "22.1.8-switch2",
+      "tus": [
+        [
+          "src/Game/Gameplay/Weapons/ExecutePlayerJumpAttack.cpp",
+          [
+            "-Os",
+            "-funwind-tables",
+            "-fPIC"
+          ]
+        ]
+      ],
+      "sections": [
+        [
+          "0x80952500",
+          144,
+          ".text._ZN4game2ai23ExecutePlayerJumpAttack14requestJumpEndEv"
+        ]
+      ],
+      "symbols": {
+        "jumpEndName": "0x83cc5b1a",
+        "jumpEndAction": "0x849ac600",
+        "requestJumpAnimation": "0x80953270"
+      },
+      "got_symbols": {
+        "jumpEndAction": "0x84c9ec58"
+      }
+    },
+    {
+      "name": "SelectorPlayerSubSchedulerBow_factory",
+      "compiler_override": "22.1.8-switch2",
+      "tus": [
+        [
+          "src/Game/Gameplay/Weapons/SelectorPlayerSubSchedulerBow.cpp",
+          [
+            "-O3",
+            "-funwind-tables"
+          ]
+        ]
+      ],
+      "sections": [
+        [
+          "0x80e608f0",
+          76,
+          ".text._ZN4game2ai29SelectorPlayerSubSchedulerBow6createEPN4sead4HeapE"
+        ]
+      ],
+      "symbols": {
+        "allocateWeaponNode": "0x8005ebe0",
+        "selectorPlayerSubSchedulerBowMethods": "0x84b2bcd8"
+      }
+    },
+    {
+      "name": "SelectorPlayerSubSchedulerHookshot_factory",
+      "compiler_override": "22.1.8-switch2",
+      "tus": [
+        [
+          "src/Game/Gameplay/Weapons/SelectorPlayerSubSchedulerHookshot.cpp",
+          [
+            "-O3",
+            "-funwind-tables"
+          ]
+        ]
+      ],
+      "sections": [
+        [
+          "0x80e60990",
+          76,
+          ".text._ZN4game2ai34SelectorPlayerSubSchedulerHookshot6createEPN4sead4HeapE"
+        ]
+      ],
+      "symbols": {
+        "allocateWeaponNode": "0x8005ebe0",
+        "selectorPlayerSubSchedulerHookshotMethods": "0x84b2c498"
+      }
+    },
+    {
+      "name": "ExecuteBombFlowerChainExplosionManager_finalize",
+      "compiler_override": "22.1.8-switch2",
+      "tus": [
+        [
+          "src/Game/Gameplay/Weapons/ExecuteBombFlowerChainExplosionManager.cpp",
+          [
+            "-O3",
+            "-funwind-tables",
+            "-mllvm",
+            "-tail-dup-placement=false"
+          ]
+        ]
+      ],
+      "sections": [
+        [
+          "0x82666240",
+          72,
+          ".text._ZN4game2ai38ExecuteBombFlowerChainExplosionManager8finalizeEv"
+        ]
+      ],
+      "symbols": {
+        "bombChainManagerMethods": "0x849a2a70",
+        "releaseBombChain": "0x826663b0",
+        "destroyWeaponNodeBase": "0x80c33cd0"
+      }
+    },
+    {
+      "name": "ExecutePlayerReactionGuard_factory",
+      "compiler_override": "22.1.8-switch2",
+      "tus": [
+        [
+          "src/Game/Gameplay/Weapons/ExecutePlayerReactionGuard.cpp",
+          [
+            "-O3",
+            "-funwind-tables",
+            "-mllvm",
+            "-enable-dse-partial-overwrite-tracking=false"
+          ]
+        ]
+      ],
+      "sections": [
+        [
+          "0x80e5f6d0",
+          76,
+          ".text._ZN4game2ai26ExecutePlayerReactionGuard6createEPN4sead4HeapE"
+        ]
+      ],
+      "symbols": {
+        "allocateWeaponNode": "0x8005ebe0",
+        "executePlayerReactionGuardMethods": "0x849e71b8"
+      }
+    },
+    {
+      "name": "ExecutePlayerChargeAttack_factory",
+      "compiler_override": "22.1.8-switch2",
+      "tus": [
+        [
+          "src/Game/Gameplay/Weapons/ExecutePlayerChargeAttack.cpp",
+          [
+            "-O3",
+            "-funwind-tables",
+            "-mllvm",
+            "-enable-dse-partial-overwrite-tracking=false"
+          ]
+        ]
+      ],
+      "sections": [
+        [
+          "0x80e8d1e0",
+          92,
+          ".text._ZN4game2ai25ExecutePlayerChargeAttack6createEPN4sead4HeapE"
+        ]
+      ],
+      "symbols": {
+        "allocateWeaponNode": "0x8005ebe0",
+        "executePlayerChargeAttackMethods": "0x849e1a58"
+      }
+    },
+    {
+      "name": "ExecutePlayerJumpAttack_eligibility",
+      "compiler_override": "22.1.8-switch2",
+      "tus": [
+        [
+          "src/Game/Gameplay/Weapons/ExecutePlayerJumpAttack.cpp",
+          [
+            "-O3",
+            "-funwind-tables",
+            "-mllvm",
+            "-disable-block-placement"
+          ]
+        ]
+      ],
+      "sections": [
+        [
+          "0x80a62800",
+          88,
+          ".text._ZN4game2ai23ExecutePlayerJumpAttack16canUseJumpAttackEv"
+        ]
+      ],
+      "symbols": {}
+    }
+  ]
+}

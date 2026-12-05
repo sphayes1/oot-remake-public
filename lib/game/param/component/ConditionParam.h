@@ -1,0 +1,156 @@
+#pragma once
+
+#include "pp/ppParamVisitor.h"
+
+namespace game::component {
+
+enum class __attribute__((visibility("hidden"))) ConditionParamUniqueExtensionTypesValue : int;
+
+class ConditionParam {
+public:
+    pp::VisitResult vfn_18(pp::ParamVisitor& visitor);
+    pp::VisitResult vfn_19(pp::ValueVisitor& visitor);
+
+private:
+    pp::VisitResult visitBase(pp::ValueVisitor& visitor);
+    game::component::ConditionParamUniqueExtensionTypesValue& getUniqueExtensionTypes();
+    bool& getResetIfEventMember();
+    bool& getIsUseMatlEntityDamageInterval();
+    bool& getIsEnableBurn();
+    int& getBurnDurationFrame();
+    int& getBurnDamageInterval();
+    bool& getIsEnableFrozen();
+    int& getFrozenDurationFrame();
+    int& getFrozenDamageInterval();
+    bool& getIsEnableElectricShock();
+    int& getElectricShockDurationFrame();
+    bool& getIsEnableSleepParalysis();
+    int& getSleepParalysisDurationFrame();
+    int& getSleepParalysisInvincibleFrame();
+    bool& getIsEnableRestraint();
+    bool& getIsEnableScorchingEnvironment();
+    int& getScorchingEnvDamageInterval();
+    int& getScorchingEnvStartDelayFrame();
+    bool& getIsEnableLightShock();
+    int& getLightShockDurationFrame();
+    int& getLightShockDurationRandomFrame();
+    bool& getIsEnableBoomerang();
+    int& getBoomerangDurationFrame();
+    bool& getIsEnableHookshot();
+    int& getHookshotDurationFrame();
+    bool& getIsEnableHammer();
+    int& getHammerDurationFrame();
+    bool& getIsEnableLavaDamage();
+    float& getLavaDamage_DeepDepth();
+    int& getLavaInvincibleFrame();
+    bool& getIsEnablePoisonBog();
+    int& getPoisonBogInvincibleFrame();
+    bool& getIsEnableUnderWaterDamage();
+    int& getUnderWaterDamageInterval();
+    int& getUnderWaterStartDelayFrame();
+    bool& getIsEnableSongOfTheSun();
+    int& getSongOfTheSunDurationFrame();
+    int& getSongOfTheSunDurationRandomFrame();
+    bool& getIsEnableSongOfTheStorm();
+    int& getSongOfTheStormDurationFrame();
+    bool& getIsEnableLightArrow();
+    int& getLightArrowDurationFrame();
+    bool& getIsPlayer();
+    bool& getIsEntityHitCheckRBDefault();
+
+    unsigned char mReserved00[0x38];
+    sead::SafeString mBlackboardTableRef;
+    unsigned char mBlackboardTableRefOverride;
+    unsigned char mReserved41[0xaf];
+    int mBoomerangDurationFrame;
+    int mBurnDamageInterval;
+    int mBurnDurationFrame;
+    int mElectricShockDurationFrame;
+    int mFrozenDamageInterval;
+    int mFrozenDurationFrame;
+    int mHammerDurationFrame;
+    int mHookshotDurationFrame;
+    float mLavaDamage_DeepDepth;
+    int mLavaInvincibleFrame;
+    int mLightArrowDurationFrame;
+    int mLightShockDurationFrame;
+    int mLightShockDurationRandomFrame;
+    int mPoisonBogInvincibleFrame;
+    int mScorchingEnvDamageInterval;
+    int mScorchingEnvStartDelayFrame;
+    int mSleepParalysisDurationFrame;
+    int mSleepParalysisInvincibleFrame;
+    int mSongOfTheStormDurationFrame;
+    int mSongOfTheSunDurationFrame;
+    int mSongOfTheSunDurationRandomFrame;
+    int mUnderWaterDamageInterval;
+    int mUnderWaterStartDelayFrame;
+    ConditionParamUniqueExtensionTypesValue mUniqueExtensionTypes;
+    bool mIsEnableBoomerang;
+    bool mIsEnableBurn;
+    bool mIsEnableElectricShock;
+    bool mIsEnableFrozen;
+    bool mIsEnableHammer;
+    bool mIsEnableHookshot;
+    bool mIsEnableLavaDamage;
+    bool mIsEnableLightArrow;
+    bool mIsEnableLightShock;
+    bool mIsEnablePoisonBog;
+    bool mIsEnableRestraint;
+    bool mIsEnableScorchingEnvironment;
+    bool mIsEnableSleepParalysis;
+    bool mIsEnableSongOfTheStorm;
+    bool mIsEnableSongOfTheSun;
+    bool mIsEnableUnderWaterDamage;
+    bool mIsEntityHitCheckRBDefault;
+    bool mIsPlayer;
+    bool mIsUseMatlEntityDamageInterval;
+    bool mResetIfEventMember;
+    unsigned char mUniqueExtensionTypesOverride;
+    unsigned char mResetIfEventMemberOverride;
+    unsigned char mIsUseMatlEntityDamageIntervalOverride;
+    unsigned char mIsEnableBurnOverride;
+    unsigned char mBurnDurationFrameOverride;
+    unsigned char mBurnDamageIntervalOverride;
+    unsigned char mIsEnableFrozenOverride;
+    unsigned char mFrozenDurationFrameOverride;
+    unsigned char mFrozenDamageIntervalOverride;
+    unsigned char mIsEnableElectricShockOverride;
+    unsigned char mElectricShockDurationFrameOverride;
+    unsigned char mIsEnableSleepParalysisOverride;
+    unsigned char mSleepParalysisDurationFrameOverride;
+    unsigned char mSleepParalysisInvincibleFrameOverride;
+    unsigned char mIsEnableRestraintOverride;
+    unsigned char mIsEnableScorchingEnvironmentOverride;
+    unsigned char mScorchingEnvDamageIntervalOverride;
+    unsigned char mScorchingEnvStartDelayFrameOverride;
+    unsigned char mIsEnableLightShockOverride;
+    unsigned char mLightShockDurationFrameOverride;
+    unsigned char mLightShockDurationRandomFrameOverride;
+    unsigned char mIsEnableBoomerangOverride;
+    unsigned char mBoomerangDurationFrameOverride;
+    unsigned char mIsEnableHookshotOverride;
+    unsigned char mHookshotDurationFrameOverride;
+    unsigned char mIsEnableHammerOverride;
+    unsigned char mHammerDurationFrameOverride;
+    unsigned char mIsEnableLavaDamageOverride;
+    unsigned char mLavaDamage_DeepDepthOverride;
+    unsigned char mLavaInvincibleFrameOverride;
+    unsigned char mIsEnablePoisonBogOverride;
+    unsigned char mPoisonBogInvincibleFrameOverride;
+    unsigned char mIsEnableUnderWaterDamageOverride;
+    unsigned char mUnderWaterDamageIntervalOverride;
+    unsigned char mUnderWaterStartDelayFrameOverride;
+    unsigned char mIsEnableSongOfTheSunOverride;
+    unsigned char mSongOfTheSunDurationFrameOverride;
+    unsigned char mSongOfTheSunDurationRandomFrameOverride;
+    unsigned char mIsEnableSongOfTheStormOverride;
+    unsigned char mSongOfTheStormDurationFrameOverride;
+    unsigned char mIsEnableLightArrowOverride;
+    unsigned char mLightArrowDurationFrameOverride;
+    unsigned char mIsPlayerOverride;
+    unsigned char mReserved18f[0x3];
+    unsigned char mIsEntityHitCheckRBDefaultOverride;
+};
+
+}  // namespace game::component

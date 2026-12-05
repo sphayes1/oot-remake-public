@@ -1,0 +1,645 @@
+{
+  "format": "upstream-shard-v1",
+  "lane": "task5-zero-quota",
+  "library": "OpenSSL-1.1.1w-quic1",
+  "archives": {},
+  "external_include_trees": {},
+  "freestanding_headers_sha256": {},
+  "matches": [
+    {
+      "library": "OpenSSL-1.1.1w-quic1",
+      "source": "crypto/evp/evp_enc.c",
+      "symbol": "EVP_CIPHER_CTX_reset",
+      "va": "0x82261cc0",
+      "size": 136,
+      "source_sha256": "cce46922626fddde89b293e57d9618ade8162fba396dd3219cc05101a71b0d69",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/openssl+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-DZLIB",
+        "-DL_ENDIAN",
+        "-DOPENSSL_NO_ASM",
+        "-DOPENSSL_PIC",
+        "-DOPENSSL_NO_CT",
+        "-DOPENSSL_NO_ENGINE"
+      ],
+      "link": true,
+      "symbols": {
+        "OPENSSL_cleanse": 2183436192,
+        "CRYPTO_free": 2183390592
+      },
+      "callsite_bindings": {
+        "0x40": "0x82261d00",
+        "0x54": "0x82261d14"
+      },
+      "string_bindings": {
+        ".rodata.str1.1": {
+          "0x0": {
+            "address": "0x83d682a2",
+            "sha256": "c631b9a8081b1cf02567123d3c300c7525eedfee2fa7f754cd4cfb9c395715db"
+          }
+        }
+      }
+    },
+    {
+      "library": "OpenSSL-1.1.1w-quic1",
+      "source": "crypto/evp/evp_enc.c",
+      "symbol": "EVP_CIPHER_CTX_free",
+      "va": "0x82261d70",
+      "size": 144,
+      "source_sha256": "cce46922626fddde89b293e57d9618ade8162fba396dd3219cc05101a71b0d69",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/openssl+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-DZLIB",
+        "-DL_ENDIAN",
+        "-DOPENSSL_NO_ASM",
+        "-DOPENSSL_PIC",
+        "-DOPENSSL_NO_CT",
+        "-DOPENSSL_NO_ENGINE"
+      ],
+      "link": true,
+      "symbols": {
+        "OPENSSL_cleanse": 2183436192,
+        "CRYPTO_free": 2183390592
+      },
+      "callsite_bindings": {
+        "0x40": "0x82261db0",
+        "0x54": "0x82261dc4",
+        "0x8c": "0x82261dfc"
+      },
+      "string_bindings": {
+        ".rodata.str1.1": {
+          "0x0": {
+            "address": "0x83d682a2",
+            "sha256": "c631b9a8081b1cf02567123d3c300c7525eedfee2fa7f754cd4cfb9c395715db"
+          }
+        }
+      }
+    },
+    {
+      "library": "OpenSSL-1.1.1w-quic1",
+      "source": "crypto/dh/dh_lib.c",
+      "symbol": "DH_new_method",
+      "va": "0x82284c70",
+      "size": 308,
+      "source_sha256": "b0b2596db218d7d4799bb645e91e96d8deebe9c29fb91be3557ec4daf09af2c4",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/openssl+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-DZLIB",
+        "-DL_ENDIAN",
+        "-DOPENSSL_NO_ASM",
+        "-DOPENSSL_PIC",
+        "-DOPENSSL_NO_CT",
+        "-DOPENSSL_NO_ENGINE"
+      ],
+      "link": true,
+      "symbols": {
+        "CRYPTO_zalloc": 2183389888,
+        "CRYPTO_THREAD_lock_new": 2183404928,
+        "DH_get_default_method": 2183680736,
+        "CRYPTO_new_ex_data": 2183609120,
+        "ERR_put_error": 2183406448,
+        "CRYPTO_free": 2183390592,
+        "DH_free": 2183679408
+      },
+      "callsite_bindings": {
+        "0x1c": "0x82284c8c",
+        "0x34": "0x82284ca4",
+        "0x40": "0x82284cb0",
+        "0x5c": "0x82284ccc",
+        "0xa4": "0x82284d14",
+        "0xd4": "0x82284d44",
+        "0xe4": "0x82284d54",
+        "0x114": "0x82284d84",
+        "0x11c": "0x82284d8c"
+      },
+      "string_bindings": {
+        ".rodata.str1.1": {
+          "0x0": {
+            "address": "0x83ddc445",
+            "sha256": "f236eee1e900b716a11e77374dc409297777eed4a665039df55b4888ab41190c"
+          }
+        }
+      }
+    },
+    {
+      "library": "OpenSSL-1.1.1w-quic1",
+      "source": "ssl/ssl_sess.c",
+      "symbol": "SSL_CTX_add_session",
+      "va": "0x8230fd40",
+      "size": 544,
+      "source_sha256": "ebb038f4d5e038b2eefded009e7f7c1137954e83ef91109475a1e4ca3bc5bfc6",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/openssl+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-DZLIB",
+        "-DL_ENDIAN",
+        "-DOPENSSL_NO_ASM",
+        "-DOPENSSL_PIC",
+        "-DOPENSSL_NO_CT",
+        "-DOPENSSL_NO_ENGINE"
+      ],
+      "link": true,
+      "symbols": {
+        "CRYPTO_THREAD_write_lock": 2183405056,
+        "OPENSSL_LH_insert": 2183412704,
+        "OPENSSL_LH_retrieve": 2183413856,
+        "SSL_SESSION_free": 2184246736,
+        "SSL_CTX_ctrl": 2184281520,
+        "CRYPTO_THREAD_unlock": 2183405088
+      },
+      "callsite_bindings": {
+        "0x24": "0x8230fd64",
+        "0x30": "0x8230fd70",
+        "0x4c": "0x8230fd8c",
+        "0x5c": "0x8230fd9c",
+        "0xcc": "0x8230fe0c",
+        "0x16c": "0x8230feac",
+        "0x188": "0x8230fec8",
+        "0x1a0": "0x8230fee0",
+        "0x1b8": "0x8230fef8",
+        "0x1dc": "0x8230ff1c",
+        "0x1f4": "0x8230ff34",
+        "0x20c": "0x8230ff4c"
+      },
+      "local_call_bindings": {
+        "0x1b8": {
+          "section": ".text.remove_session_lock",
+          "symbol": "remove_session_lock",
+          "target": "0x82310290",
+          "target_size": 356,
+          "target_sha256": "3f2b35022ae196d29fb3dcf9657dda52d61450555cc06371e38f6e87c3e6039c"
+        }
+      }
+    },
+    {
+      "library": "OpenSSL-1.1.1w-quic1",
+      "source": "ssl/ssl_lib.c",
+      "symbol": "SSL_has_matching_session_id",
+      "va": "0x82316cd0",
+      "size": 132,
+      "source_sha256": "4bf2f6b9cac21ada63e336ceb2c5dd809b77f948105e11117c7bed0d91a4c15c",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/openssl+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-DZLIB",
+        "-DL_ENDIAN",
+        "-DOPENSSL_NO_ASM",
+        "-DOPENSSL_PIC",
+        "-DOPENSSL_NO_CT",
+        "-DOPENSSL_NO_ENGINE"
+      ],
+      "link": true,
+      "symbols": {
+        "memcpy": 2210800496,
+        "CRYPTO_THREAD_read_lock": 2183405024,
+        "OPENSSL_LH_retrieve": 2183413856,
+        "CRYPTO_THREAD_unlock": 2183405088
+      },
+      "callsite_bindings": {
+        "0x3c": "0x82316d0c",
+        "0x48": "0x82316d18",
+        "0x58": "0x82316d28",
+        "0x68": "0x82316d38"
+      }
+    },
+    {
+      "library": "OpenSSL-1.1.1w-quic1",
+      "source": "ssl/statem/statem_lib.c",
+      "symbol": "ssl_version_supported",
+      "va": "0x82328d00",
+      "size": 600,
+      "source_sha256": "85dc83f745e4480b4544eb8daf723e66f15115f6ff63bc8ea72e2e4d65f1fb4c",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/openssl+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-DZLIB",
+        "-DL_ENDIAN",
+        "-DOPENSSL_NO_ASM",
+        "-DOPENSSL_PIC",
+        "-DOPENSSL_NO_CT",
+        "-DOPENSSL_NO_ENGINE"
+      ],
+      "link": true,
+      "symbols": {
+        "EVP_PKEY_get0_EC_KEY": 2183547008,
+        "EC_KEY_get0_group": 2183690336,
+        "EC_GROUP_get_curve_name": 2183696480,
+        "tls_check_sigalg_curve": 2184360480,
+        "tlsv1_3_client_method": 2184500608,
+        "tlsv1_3_server_method": 2184500544,
+        "tlsv1_2_client_method": 2184500624,
+        "tlsv1_2_server_method": 2184500560,
+        "tlsv1_1_client_method": 2184500640,
+        "tlsv1_1_server_method": 2184500576,
+        "tlsv1_client_method": 2184500656,
+        "tlsv1_server_method": 2184500592,
+        "dtlsv1_2_client_method": 2184500752,
+        "dtlsv1_2_server_method": 2184500704,
+        "dtlsv1_client_method": 2184500720,
+        "dtlsv1_server_method": 2184500688,
+        "dtls_bad_ver_client_method": 2184500736
+      },
+      "callsite_bindings": {
+        "0xb4": "0x82328db4",
+        "0x130": "0x82328e30",
+        "0x138": "0x82328e38",
+        "0x13c": "0x82328e3c",
+        "0x148": "0x82328e48",
+        "0x1f8": "0x82328ef8"
+      },
+      "local_call_bindings": {
+        "0xb4": {
+          "section": ".text.ssl_method_error",
+          "symbol": "ssl_method_error",
+          "target": "0x82328f60",
+          "target_size": 312,
+          "target_sha256": "819bedd783ba4e02395deb6b1fed5fc95479bcb671e9c9b1df19660e8406c311"
+        },
+        "0x1f8": {
+          "section": ".text.ssl_method_error",
+          "symbol": "ssl_method_error",
+          "target": "0x82328f60",
+          "target_size": 312,
+          "target_sha256": "819bedd783ba4e02395deb6b1fed5fc95479bcb671e9c9b1df19660e8406c311"
+        }
+      },
+      "reloc_data_bindings": {
+        ".rodata.dtls_version_table": {
+          "address": "0x84971418",
+          "sha256": "4bb95280ed9ba8a207147ffdebf5f490802b8f33121c53b28bff4e3a6e5035db"
+        },
+        ".rodata.tls_version_table": {
+          "address": "0x84971388",
+          "sha256": "49b7ef42df6db732f47b9692d2758c24d1981e5214e14a338198a6cf38a59203"
+        }
+      }
+    },
+    {
+      "library": "OpenSSL-1.1.1w-quic1",
+      "source": "ssl/statem/extensions.c",
+      "symbol": "final_server_name",
+      "va": "0x82333310",
+      "size": 788,
+      "source_sha256": "75596339360a87e464a1e4c95d51807a4d210262339c0a1626e9a1cc70059845",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/openssl+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-DZLIB",
+        "-DL_ENDIAN",
+        "-DOPENSSL_NO_ASM",
+        "-DOPENSSL_PIC",
+        "-DOPENSSL_NO_CT",
+        "-DOPENSSL_NO_ENGINE"
+      ],
+      "link": true,
+      "symbols": {
+        "SSL_get_options": 2184287744,
+        "CRYPTO_free": 2183390592,
+        "CRYPTO_strdup": 2183414768,
+        "ossl_statem_fatal": 2184290192,
+        "ssl3_send_alert": 2184294560,
+        "SSL_get_session": 2184245872,
+        "ssl_generate_session_id": 2184247024
+      },
+      "callsite_bindings": {
+        "0x20": "0x82333330",
+        "0x94": "0x823333a4",
+        "0xa4": "0x823333b4",
+        "0xe0": "0x823333f0",
+        "0x108": "0x82333418",
+        "0x1a0": "0x823334b0",
+        "0x1d0": "0x823334e0",
+        "0x27c": "0x8233358c",
+        "0x29c": "0x823335ac",
+        "0x2b8": "0x823335c8"
+      },
+      "string_bindings": {
+        ".rodata.str1.1": {
+          "0x0": {
+            "address": "0x83cc4d69",
+            "sha256": "66b541a8fb0b59d2a4f196039696a28579505cb73cf2f5f2fb228504237194bf"
+          }
+        }
+      }
+    },
+    {
+      "library": "OpenSSL-1.1.1w-quic1",
+      "source": "ssl/statem/statem_srvr.c",
+      "symbol": "tls_post_process_client_hello",
+      "va": "0x82338a30",
+      "size": 3512,
+      "source_sha256": "61cfa5f859d37421be6aaf1ef8e33baa7a2e56067fe08da97dcb79d54888e79f",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/openssl+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-DZLIB",
+        "-DL_ENDIAN",
+        "-DOPENSSL_NO_ASM",
+        "-DOPENSSL_PIC",
+        "-DOPENSSL_NO_CT",
+        "-DOPENSSL_NO_ENGINE"
+      ],
+      "link": true,
+      "symbols": {
+        "ssl_choose_server_version": 2184352288,
+        "RECORD_LAYER_processed_read_pending": 2184308160,
+        "ossl_statem_fatal": 2184290192,
+        "OPENSSL_sk_free": 2183421024,
+        "CRYPTO_free": 2183390592,
+        "SSL_get_options": 2184287744,
+        "ssl_cache_cipherlist": 2184288320,
+        "bytes_to_cipher_list": 2184288960,
+        "OPENSSL_sk_num": 2183423568,
+        "OPENSSL_sk_value": 2183423600,
+        "SSL_CIPHER_get_id": 2184262320,
+        "ssl_check_version_downgrade": 2184351904,
+        "SSL_get_ciphers": 2184282528,
+        "ssl3_choose_cipher": 2184269888,
+        "tls_parse_extension": 2184390592,
+        "ssl_get_new_session": 2184247952,
+        "memcpy": 2210800496,
+        "memcmp": 2210799360,
+        "ssl_get_prev_session": 2184249184,
+        "tls_parse_all_extensions": 2184390912,
+        "ssl_fill_hello_random": 2184272464,
+        "OPENSSL_sk_dup": 2183420768,
+        "ssl_allow_compression": 2184350912,
+        "tls1_set_server_sigalgs": 2184363520,
+        "tls_choose_sigalg": 2184375712,
+        "tls_handle_alpn": 2184419312,
+        "SSL_srp_server_param_with_username": 2184438176
+      },
+      "callsite_bindings": {
+        "0xc0": "0x82338af0",
+        "0x19c": "0x82338bcc",
+        "0x1e0": "0x82338c10",
+        "0x1e8": "0x82338c18",
+        "0x1f0": "0x82338c20",
+        "0x208": "0x82338c38",
+        "0x218": "0x82338c48",
+        "0x23c": "0x82338c6c",
+        "0x290": "0x82338cc0",
+        "0x2d0": "0x82338d00",
+        "0x2f0": "0x82338d20",
+        "0x308": "0x82338d38",
+        "0x348": "0x82338d78",
+        "0x35c": "0x82338d8c",
+        "0x364": "0x82338d94",
+        "0x374": "0x82338da4",
+        "0x384": "0x82338db4",
+        "0x3d8": "0x82338e08",
+        "0x3e8": "0x82338e18",
+        "0x434": "0x82338e64",
+        "0x44c": "0x82338e7c",
+        "0x488": "0x82338eb8",
+        "0x4c0": "0x82338ef0",
+        "0x520": "0x82338f50",
+        "0x57c": "0x82338fac",
+        "0x594": "0x82338fc4",
+        "0x5ac": "0x82338fdc",
+        "0x66c": "0x8233909c",
+        "0x688": "0x823390b8",
+        "0x6a8": "0x823390d8",
+        "0x75c": "0x8233918c",
+        "0x76c": "0x8233919c",
+        "0x784": "0x823391b4",
+        "0x78c": "0x823391bc",
+        "0x798": "0x823391c8",
+        "0x7a0": "0x823391d0",
+        "0x830": "0x82339260",
+        "0x840": "0x82339270",
+        "0x85c": "0x8233928c",
+        "0x87c": "0x823392ac",
+        "0x8e8": "0x82339318",
+        "0x8fc": "0x8233932c",
+        "0x948": "0x82339378",
+        "0xa2c": "0x8233945c",
+        "0xa84": "0x823394b4",
+        "0xa90": "0x823394c0",
+        "0xa98": "0x823394c8",
+        "0xab0": "0x823394e0",
+        "0xac0": "0x823394f0",
+        "0xb5c": "0x8233958c",
+        "0xb6c": "0x8233959c",
+        "0xc08": "0x82339638",
+        "0xc9c": "0x823396cc",
+        "0xcd4": "0x82339704",
+        "0xd48": "0x82339778"
+      },
+      "local_call_bindings": {
+        "0x66c": {
+          "section": ".text.ssl_check_for_safari",
+          "symbol": "ssl_check_for_safari",
+          "target": "0x82339e60",
+          "target_size": 212,
+          "target_sha256": "fa1274c84ae46d8915a4ab8831df3ac3849f90d1eec7d764bffcb92864a00f10"
+        }
+      },
+      "string_bindings": {
+        ".rodata.str1.1": {
+          "0x10": {
+            "address": "0x83cd10ae",
+            "sha256": "35294c9fd0eb2fe2a0cf12e4caddb24ef6e4dc01a1aefc0f683116bd9c533a86"
+          }
+        }
+      }
+    },
+    {
+      "library": "OpenSSL-1.1.1w-quic1",
+      "source": "ssl/statem/statem_srvr.c",
+      "symbol": "tls_handle_alpn",
+      "va": "0x823397f0",
+      "size": 472,
+      "source_sha256": "61cfa5f859d37421be6aaf1ef8e33baa7a2e56067fe08da97dcb79d54888e79f",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/openssl+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-DZLIB",
+        "-DL_ENDIAN",
+        "-DOPENSSL_NO_ASM",
+        "-DOPENSSL_PIC",
+        "-DOPENSSL_NO_CT",
+        "-DOPENSSL_NO_ENGINE"
+      ],
+      "link": true,
+      "symbols": {
+        "CRYPTO_free": 2183390592,
+        "CRYPTO_memdup": 2183415072,
+        "memcmp": 2210799360,
+        "ossl_statem_fatal": 2184290192
+      },
+      "callsite_bindings": {
+        "0x6c": "0x8233985c",
+        "0x80": "0x82339870",
+        "0xb8": "0x823398a8",
+        "0x150": "0x82339940",
+        "0x18c": "0x8233997c"
+      },
+      "string_bindings": {
+        ".rodata.str1.1": {
+          "0x10": {
+            "address": "0x83cd10ae",
+            "sha256": "35294c9fd0eb2fe2a0cf12e4caddb24ef6e4dc01a1aefc0f683116bd9c533a86"
+          }
+        }
+      }
+    },
+    {
+      "library": "OpenSSL-1.1.1w-quic1",
+      "source": "ssl/tls_srp.c",
+      "symbol": "SSL_CTX_SRP_CTX_free",
+      "va": "0x8233ddb0",
+      "size": 180,
+      "source_sha256": "0f863a2373bdba22d2186373c1a9a5c3a0ac4ba421731e36f0980be2c20c103d",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/openssl+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-DZLIB",
+        "-DL_ENDIAN",
+        "-DOPENSSL_NO_ASM",
+        "-DOPENSSL_PIC",
+        "-DOPENSSL_NO_CT",
+        "-DOPENSSL_NO_ENGINE"
+      ],
+      "link": true,
+      "symbols": {
+        "CRYPTO_free": 2183390592,
+        "BN_free": 2183436896
+      },
+      "callsite_bindings": {
+        "0x30": "0x8233dde0",
+        "0x40": "0x8233ddf0",
+        "0x48": "0x8233ddf8",
+        "0x50": "0x8233de00",
+        "0x58": "0x8233de08",
+        "0x60": "0x8233de10",
+        "0x68": "0x8233de18",
+        "0x70": "0x8233de20",
+        "0x78": "0x8233de28",
+        "0x80": "0x8233de30"
+      },
+      "string_bindings": {
+        ".rodata.str1.1": {
+          "0x0": {
+            "address": "0x83d82f54",
+            "sha256": "abedf181e4e93dc638fc4a69577c5bba8ded9c83ec24fb2a50d8ed821c801f15"
+          }
+        }
+      }
+    },
+    {
+      "library": "OpenSSL-1.1.1w-quic1",
+      "source": "ssl/tls_srp.c",
+      "symbol": "SSL_SRP_CTX_init",
+      "va": "0x8233df30",
+      "size": 572,
+      "source_sha256": "0f863a2373bdba22d2186373c1a9a5c3a0ac4ba421731e36f0980be2c20c103d",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/openssl+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-DZLIB",
+        "-DL_ENDIAN",
+        "-DOPENSSL_NO_ASM",
+        "-DOPENSSL_PIC",
+        "-DOPENSSL_NO_CT",
+        "-DOPENSSL_NO_ENGINE"
+      ],
+      "link": true,
+      "symbols": {
+        "BN_dup": 2183437568,
+        "CRYPTO_strdup": 2183414768,
+        "ERR_put_error": 2183406448,
+        "CRYPTO_free": 2183390592,
+        "BN_free": 2183436896
+      },
+      "callsite_bindings": {
+        "0x64": "0x8233df94",
+        "0x78": "0x8233dfa8",
+        "0x8c": "0x8233dfbc",
+        "0xa0": "0x8233dfd0",
+        "0xb4": "0x8233dfe4",
+        "0xc8": "0x8233dff8",
+        "0xdc": "0x8233e00c",
+        "0xf0": "0x8233e020",
+        "0x110": "0x8233e040",
+        "0x130": "0x8233e060",
+        "0x164": "0x8233e094",
+        "0x180": "0x8233e0b0",
+        "0x190": "0x8233e0c0",
+        "0x198": "0x8233e0c8",
+        "0x1a0": "0x8233e0d0",
+        "0x1a8": "0x8233e0d8",
+        "0x1b0": "0x8233e0e0",
+        "0x1b8": "0x8233e0e8",
+        "0x1c0": "0x8233e0f0",
+        "0x1c8": "0x8233e0f8",
+        "0x1d0": "0x8233e100"
+      },
+      "string_bindings": {
+        ".rodata.str1.1": {
+          "0x0": {
+            "address": "0x83d82f54",
+            "sha256": "abedf181e4e93dc638fc4a69577c5bba8ded9c83ec24fb2a50d8ed821c801f15"
+          }
+        }
+      }
+    },
+    {
+      "library": "OpenSSL-1.1.1w-quic1",
+      "source": "ssl/d1_srtp.c",
+      "symbol": "SSL_get_srtp_profiles",
+      "va": "0x82342d60",
+      "size": 44,
+      "source_sha256": "a5a5762a5609b3c705f04730b7860c10a77e4903b6a4d58f4d0c7d94abeaf487",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/openssl+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-DZLIB",
+        "-DL_ENDIAN",
+        "-DOPENSSL_NO_ASM",
+        "-DOPENSSL_PIC",
+        "-DOPENSSL_NO_CT",
+        "-DOPENSSL_NO_ENGINE"
+      ]
+    }
+  ]
+}

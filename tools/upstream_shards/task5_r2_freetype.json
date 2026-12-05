@@ -1,0 +1,58 @@
+{
+  "format": "upstream-shard-v1",
+  "lane": "task5-zero-quota",
+  "library": "FreeType",
+  "archives": {},
+  "external_include_trees": {},
+  "freestanding_headers_sha256": {},
+  "matches": [
+    {
+      "library": "FreeType",
+      "source": "src/sfnt/sfnt.c",
+      "symbol": "tt_face_load_cpal",
+      "va": "0x81677990",
+      "size": 832,
+      "source_sha256": "1bf8fd74bf5896bbb7c1036241ffa2c3b8fa4f43a15405e67881f41df89c420b",
+      "compiler_override": "22.1.8-switch2",
+      "extra_flags": [
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fno-strict-aliasing",
+        "-fhosted",
+        "-fno-vectorize",
+        "-DFT_CONFIG_OPTION_SVG",
+        "-DFT_CONFIG_OPTION_USE_ZLIB",
+        "-UFT_CONFIG_OPTION_SYSTEM_ZLIB"
+      ],
+      "link": true,
+      "symbols": {
+        "FT_Stream_ReleaseFrame": 2170662544,
+        "ft_mem_free": 2170630048,
+        "FT_Stream_ExtractFrame": 2170661760,
+        "ft_mem_alloc": 2170629840,
+        "ft_mem_qrealloc": 2170646368,
+        "ft_mem_realloc": 2170630608
+      },
+      "callsite_bindings": {
+        "0x74": "0x81677a04",
+        "0x80": "0x81677a10",
+        "0xac": "0x81677a3c",
+        "0xc8": "0x81677a58",
+        "0x1c0": "0x81677b50",
+        "0x23c": "0x81677bcc",
+        "0x2b4": "0x81677c44",
+        "0x31c": "0x81677cac",
+        "0x334": "0x81677cc4"
+      },
+      "local_call_bindings": {
+        "0x334": {
+          "section": ".text.tt_face_palette_set",
+          "symbol": "tt_face_palette_set",
+          "target": "0x81678140",
+          "target_size": 152,
+          "target_sha256": "596b2b21596459ee8f95e2da74158e6a20003142ba00f775353cf9d0aa602d1c"
+        }
+      }
+    }
+  ]
+}

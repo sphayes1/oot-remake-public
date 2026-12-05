@@ -1,0 +1,1002 @@
+{
+  "format": "upstream-shard-v1",
+  "lane": "task5-zero-quota",
+  "library": "abseil-cpp",
+  "archives": {},
+  "external_include_trees": {},
+  "freestanding_headers_sha256": {},
+  "matches": [
+    {
+      "library": "abseil-cpp",
+      "source": "absl/strings/numbers.cc",
+      "symbol": "_ZN4absl14lts_2020_02_2516numbers_internal17safe_strto64_baseENS0_11string_viewEPli",
+      "va": "0x821fbac0",
+      "size": 636,
+      "source_sha256": "4de134cbdfc3fe24fbfd2cf3528aeea706c08d8d439121ee1c00131b87add5ce",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/grpc++grpc_local_deps+com_google_absl",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ],
+      "link": true,
+      "symbols": {
+        "_ZN4absl14lts_2020_02_2514ascii_internal13kPropertyBitsE": 2213286800
+      },
+      "data_bindings": {
+        ".rodata._ZN4absl14lts_2020_02_2512_GLOBAL__N_112LookupTablesIlE13kVminOverBaseE": {
+          "address": "0x83ec1268",
+          "sha256": "0b0323fe609194661417ea75082e8f916873d8c06954462feb2acc475776b065"
+        },
+        ".rodata._ZN4absl14lts_2020_02_2512_GLOBAL__N_111kAsciiToIntE": {
+          "address": "0x83ec103c",
+          "sha256": "7a6fb0c49d2002e99d19e3a7f56d802940879427a500631e0fdc4e30ee829d0a"
+        },
+        ".rodata._ZN4absl14lts_2020_02_2512_GLOBAL__N_112LookupTablesIlE13kVmaxOverBaseE": {
+          "address": "0x83ec1140",
+          "sha256": "5528efdf7d550759587ffbc5da6280e56bd15a20d980a0242c15280b061c26d1"
+        }
+      }
+    },
+    {
+      "library": "abseil-cpp",
+      "source": "absl/strings/internal/memutil.cc",
+      "symbol": "_ZN4absl14lts_2020_02_2516strings_internal10memcasecmpEPKcS3_m",
+      "va": "0x821fbf80",
+      "size": 56,
+      "source_sha256": "cf00e68487298d4d79e5b286f1e16a91f23235efed8320f79dd4187e168277bc",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/grpc++grpc_local_deps+com_google_absl",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ],
+      "link": true,
+      "symbols": {
+        "_ZN4absl14lts_2020_02_2514ascii_internal8kToLowerE": 2213287056
+      }
+    },
+    {
+      "library": "abseil-cpp",
+      "source": "absl/strings/match.cc",
+      "symbol": "_ZN4absl14lts_2020_02_2516EqualsIgnoreCaseENS0_11string_viewES1_",
+      "va": "0x821fbfc0",
+      "size": 56,
+      "source_sha256": "fc98f9238380b83225915661193b854bbe821e2b8603168a8dca59a578af7468",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/grpc++grpc_local_deps+com_google_absl",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ],
+      "link": true,
+      "symbols": {
+        "_ZN4absl14lts_2020_02_2516strings_internal10memcasecmpEPKcS3_m": 2183118720
+      },
+      "callsite_bindings": {
+        "0x1c": "0x821fbfdc"
+      }
+    },
+    {
+      "library": "abseil-cpp",
+      "source": "absl/strings/internal/str_format/arg.cc",
+      "symbol": "_ZN4absl14lts_2020_02_2519str_format_internal13FormatArgImpl8DispatchIcEEbNS2_4DataENS1_20FormatConversionSpecEPv",
+      "va": "0x821fcfa0",
+      "size": 56,
+      "source_sha256": "370416fc2b56ec07a273ebab9fdee04499043f9efd2bcbfe7b23a8a9aabb5b13",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/grpc++grpc_local_deps+com_google_absl",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ],
+      "link": true,
+      "symbols": {
+        "_ZN4absl14lts_2020_02_2519str_format_internal17FormatConvertImplEcNS1_20FormatConversionSpecEPNS1_14FormatSinkImplE": 2183122912
+      },
+      "callsite_bindings": {
+        "0x18": "0x821fcfb8"
+      }
+    },
+    {
+      "library": "abseil-cpp",
+      "source": "absl/strings/internal/str_format/arg.cc",
+      "symbol": "_ZN4absl14lts_2020_02_2519str_format_internal13FormatArgImpl8DispatchIcEEbNS2_4DataENS1_20FormatConversionSpecEPv",
+      "va": "0x821fd280",
+      "size": 56,
+      "source_sha256": "370416fc2b56ec07a273ebab9fdee04499043f9efd2bcbfe7b23a8a9aabb5b13",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/grpc++grpc_local_deps+com_google_absl",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ],
+      "link": true,
+      "symbols": {
+        "_ZN4absl14lts_2020_02_2519str_format_internal17FormatConvertImplEcNS1_20FormatConversionSpecEPNS1_14FormatSinkImplE": 2183123648
+      },
+      "callsite_bindings": {
+        "0x18": "0x821fd298"
+      }
+    },
+    {
+      "library": "abseil-cpp",
+      "source": "absl/strings/internal/str_format/arg.cc",
+      "symbol": "_ZN4absl14lts_2020_02_2519str_format_internal13FormatArgImpl8DispatchIiEEbNS2_4DataENS1_20FormatConversionSpecEPv",
+      "va": "0x821fd560",
+      "size": 52,
+      "source_sha256": "370416fc2b56ec07a273ebab9fdee04499043f9efd2bcbfe7b23a8a9aabb5b13",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/grpc++grpc_local_deps+com_google_absl",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ],
+      "link": true,
+      "symbols": {
+        "_ZN4absl14lts_2020_02_2519str_format_internal17FormatConvertImplEiNS1_20FormatConversionSpecEPNS1_14FormatSinkImplE": 2183124384
+      },
+      "callsite_bindings": {
+        "0x18": "0x821fd578"
+      }
+    },
+    {
+      "library": "abseil-cpp",
+      "source": "absl/strings/internal/str_format/arg.cc",
+      "symbol": "_ZN4absl14lts_2020_02_2519str_format_internal13FormatArgImpl8DispatchIjEEbNS2_4DataENS1_20FormatConversionSpecEPv",
+      "va": "0x821fd860",
+      "size": 64,
+      "source_sha256": "370416fc2b56ec07a273ebab9fdee04499043f9efd2bcbfe7b23a8a9aabb5b13",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/grpc++grpc_local_deps+com_google_absl",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ],
+      "link": true,
+      "symbols": {
+        "_ZN4absl14lts_2020_02_2519str_format_internal17FormatConvertImplEjNS1_20FormatConversionSpecEPNS1_14FormatSinkImplE": 2183125152
+      },
+      "callsite_bindings": {
+        "0x18": "0x821fd878"
+      }
+    },
+    {
+      "library": "abseil-cpp",
+      "source": "absl/strings/internal/str_format/arg.cc",
+      "symbol": "_ZN4absl14lts_2020_02_2519str_format_internal13FormatArgImpl8DispatchIlEEbNS2_4DataENS1_20FormatConversionSpecEPv",
+      "va": "0x821fdb40",
+      "size": 76,
+      "source_sha256": "370416fc2b56ec07a273ebab9fdee04499043f9efd2bcbfe7b23a8a9aabb5b13",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/grpc++grpc_local_deps+com_google_absl",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ],
+      "link": true,
+      "symbols": {
+        "_ZN4absl14lts_2020_02_2519str_format_internal17FormatConvertImplElNS1_20FormatConversionSpecEPNS1_14FormatSinkImplE": 2183125920
+      },
+      "callsite_bindings": {
+        "0x18": "0x821fdb58"
+      }
+    },
+    {
+      "library": "abseil-cpp",
+      "source": "absl/strings/internal/str_format/arg.cc",
+      "symbol": "_ZN4absl14lts_2020_02_2519str_format_internal13FormatArgImpl8DispatchImEEbNS2_4DataENS1_20FormatConversionSpecEPv",
+      "va": "0x821fde60",
+      "size": 200,
+      "source_sha256": "370416fc2b56ec07a273ebab9fdee04499043f9efd2bcbfe7b23a8a9aabb5b13",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/grpc++grpc_local_deps+com_google_absl",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ],
+      "link": true,
+      "symbols": {
+        "_ZN4absl14lts_2020_02_2519str_format_internal16ConvertFloatImplEdRKNS1_20FormatConversionSpecEPNS1_14FormatSinkImplE": 2183130688
+      },
+      "callsite_bindings": {
+        "0x3c": "0x821fde9c",
+        "0x64": "0x821fdec4",
+        "0x7c": "0x821fdedc"
+      },
+      "local_call_bindings": {
+        "0x64": {
+          "section": ".text._ZN4absl14lts_2020_02_2519str_format_internal12_GLOBAL__N_119ConvertIntImplInnerImEEbT_NS1_20FormatConversionSpecEPNS1_14FormatSinkImplE",
+          "symbol": "_ZN4absl14lts_2020_02_2519str_format_internal12_GLOBAL__N_119ConvertIntImplInnerImEEbT_NS1_20FormatConversionSpecEPNS1_14FormatSinkImplE",
+          "target": "0x821fe3a0",
+          "target_size": 676,
+          "target_sha256": "ad85383eb1417d908802d3af0ae81a9df4eba113bb116e6a33572115f1e96db5"
+        },
+        "0x7c": {
+          "section": ".text._ZN4absl14lts_2020_02_2519str_format_internal12_GLOBAL__N_115ConvertCharImplEhNS1_20FormatConversionSpecEPNS1_14FormatSinkImplE",
+          "symbol": "_ZN4absl14lts_2020_02_2519str_format_internal12_GLOBAL__N_115ConvertCharImplEhNS1_20FormatConversionSpecEPNS1_14FormatSinkImplE",
+          "target": "0x821febe0",
+          "target_size": 588,
+          "target_sha256": "20b4386e6fbea0f67afe4cd980465d0d20d784289c9a893c86461644ce9f6215"
+        }
+      }
+    },
+    {
+      "library": "abseil-cpp",
+      "source": "absl/strings/internal/str_format/arg.cc",
+      "symbol": "_ZN4absl14lts_2020_02_2519str_format_internal13FormatArgImpl8DispatchIPKcEEbNS2_4DataENS1_20FormatConversionSpecEPv",
+      "va": "0x821fdf30",
+      "size": 48,
+      "source_sha256": "370416fc2b56ec07a273ebab9fdee04499043f9efd2bcbfe7b23a8a9aabb5b13",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/grpc++grpc_local_deps+com_google_absl",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ],
+      "link": true,
+      "symbols": {
+        "_ZN4absl14lts_2020_02_2519str_format_internal17FormatConvertImplEPKcNS1_20FormatConversionSpecEPNS1_14FormatSinkImplE": 2183126880
+      },
+      "callsite_bindings": {
+        "0x18": "0x821fdf48"
+      }
+    },
+    {
+      "library": "abseil-cpp",
+      "source": "absl/strings/internal/str_format/arg.cc",
+      "symbol": "_ZN4absl14lts_2020_02_2519str_format_internal17FormatConvertImplEPKcNS1_20FormatConversionSpecEPNS1_14FormatSinkImplE",
+      "va": "0x821fdf60",
+      "size": 524,
+      "source_sha256": "370416fc2b56ec07a273ebab9fdee04499043f9efd2bcbfe7b23a8a9aabb5b13",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/grpc++grpc_local_deps+com_google_absl",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ],
+      "link": true,
+      "symbols": {
+        "memchr": 2210800592,
+        "_ZN4absl14lts_2020_02_2519str_format_internal14FormatSinkImpl15PutPaddedStringENS0_11string_viewEiib": 2183140320,
+        "memcpy": 2210800496,
+        "strlen": 2210799328
+      },
+      "callsite_bindings": {
+        "0x30": "0x821fdf90",
+        "0x5c": "0x821fdfbc",
+        "0x98": "0x821fdff8",
+        "0x138": "0x821fe098",
+        "0x158": "0x821fe0b8"
+      },
+      "local_call_bindings": {
+        "0x30": {
+          "section": ".text._ZN4absl14lts_2020_02_2519str_format_internal12_GLOBAL__N_119ConvertIntImplInnerImEEbT_NS1_20FormatConversionSpecEPNS1_14FormatSinkImplE",
+          "symbol": "_ZN4absl14lts_2020_02_2519str_format_internal12_GLOBAL__N_119ConvertIntImplInnerImEEbT_NS1_20FormatConversionSpecEPNS1_14FormatSinkImplE",
+          "target": "0x821fe3a0",
+          "target_size": 676,
+          "target_sha256": "ad85383eb1417d908802d3af0ae81a9df4eba113bb116e6a33572115f1e96db5"
+        }
+      },
+      "string_bindings": {
+        ".rodata.str1.1": {
+          "0x0": {
+            "address": "0x83de8716",
+            "sha256": "07cae0ccbc5117e5aca3b1c965444f19a1b6da70dc4845353cc18f79f374d4d8"
+          }
+        }
+      }
+    },
+    {
+      "library": "abseil-cpp",
+      "source": "absl/strings/internal/str_format/arg.cc",
+      "symbol": "_ZN4absl14lts_2020_02_2519str_format_internal13FormatArgImpl8DispatchINSt3__112basic_stringIcNS4_11char_traitsIcEENS4_9allocatorIcEEEEEEbNS2_4DataENS1_20FormatConversionSpecEPv",
+      "va": "0x821fe170",
+      "size": 280,
+      "source_sha256": "370416fc2b56ec07a273ebab9fdee04499043f9efd2bcbfe7b23a8a9aabb5b13",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/grpc++grpc_local_deps+com_google_absl",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ],
+      "link": true,
+      "symbols": {
+        "_ZN4absl14lts_2020_02_2519str_format_internal14FormatSinkImpl15PutPaddedStringENS0_11string_viewEiib": 2183140320,
+        "memcpy": 2210800496
+      },
+      "callsite_bindings": {
+        "0x68": "0x821fe1d8",
+        "0xa8": "0x821fe218"
+      }
+    },
+    {
+      "library": "abseil-cpp",
+      "source": "absl/strings/internal/str_format/arg.cc",
+      "symbol": "_ZN4absl14lts_2020_02_2519str_format_internal13FormatArgImpl8DispatchINS0_11string_viewEEEbNS2_4DataENS1_20FormatConversionSpecEPv",
+      "va": "0x821fe290",
+      "size": 260,
+      "source_sha256": "370416fc2b56ec07a273ebab9fdee04499043f9efd2bcbfe7b23a8a9aabb5b13",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/grpc++grpc_local_deps+com_google_absl",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ],
+      "link": true,
+      "symbols": {
+        "_ZN4absl14lts_2020_02_2519str_format_internal14FormatSinkImpl15PutPaddedStringENS0_11string_viewEiib": 2183140320,
+        "memcpy": 2210800496
+      },
+      "callsite_bindings": {
+        "0x54": "0x821fe2e4",
+        "0x94": "0x821fe324"
+      }
+    },
+    {
+      "library": "abseil-cpp",
+      "source": "absl/strings/internal/str_format/float_conversion.cc",
+      "symbol": "_ZN4absl14lts_2020_02_2519str_format_internal12_GLOBAL__N_117WriteBufferToSinkEcNS0_11string_viewERKNS1_20FormatConversionSpecEPNS1_14FormatSinkImplE",
+      "va": "0x821ffc80",
+      "size": 948,
+      "source_sha256": "5b6fe6301dbb19d30d8b57e5951457bc7264b60471fc6edca07557bb0708fc39",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/grpc++grpc_local_deps+com_google_absl",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ],
+      "link": true,
+      "symbols": {
+        "memset": 2210800480,
+        "memcpy": 2210800496
+      },
+      "callsite_bindings": {
+        "0x8c": "0x821ffd0c",
+        "0x110": "0x821ffd90",
+        "0x140": "0x821ffdc0",
+        "0x1d4": "0x821ffe54",
+        "0x230": "0x821ffeb0",
+        "0x260": "0x821ffee0",
+        "0x298": "0x821fff18",
+        "0x30c": "0x821fff8c",
+        "0x35c": "0x821fffdc",
+        "0x38c": "0x8220000c"
+      }
+    },
+    {
+      "library": "abseil-cpp",
+      "source": "absl/strings/internal/str_format/parser.cc",
+      "symbol": "_ZZN4absl14lts_2020_02_2519str_format_internal12_GLOBAL__N_117ConsumeConversionILb1EEEPKcS5_S5_PNS1_17UnboundConversionEPiENKUlvE_clEv",
+      "va": "0x82202390",
+      "size": 636,
+      "source_sha256": "510a5fead0f0584fa55dde92b423d0645eb3df596f2df48d6db7f01bc10658aa",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/grpc++grpc_local_deps+com_google_absl",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ]
+    },
+    {
+      "library": "abseil-cpp",
+      "source": "absl/strings/internal/str_format/parser.cc",
+      "symbol": "_ZZN4absl14lts_2020_02_2519str_format_internal12_GLOBAL__N_117ConsumeConversionILb1EEEPKcS5_S5_PNS1_17UnboundConversionEPiENKUlvE_clEv",
+      "va": "0x82202610",
+      "size": 636,
+      "source_sha256": "510a5fead0f0584fa55dde92b423d0645eb3df596f2df48d6db7f01bc10658aa",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/grpc++grpc_local_deps+com_google_absl",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ]
+    },
+    {
+      "library": "abseil-cpp",
+      "source": "absl/time/internal/cctz/src/time_zone_info.cc",
+      "symbol": "_ZN4absl14lts_2020_02_2513time_internal4cctz12TimeZoneInfoD0Ev",
+      "va": "0x823f6b60",
+      "size": 36,
+      "source_sha256": "f3398ce71f29936fdc5da5af1a57b780c32db07819f9963213f2a9de495f8179",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/grpc++grpc_local_deps+com_google_absl",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ],
+      "link": true,
+      "symbols": {
+        "_ZN4absl14lts_2020_02_2513time_internal4cctz12TimeZoneInfoD2Ev": 2185194144,
+        "_ZdlPvm": 2149703328
+      },
+      "callsite_bindings": {
+        "0xc": "0x823f6b6c",
+        "0x20": "0x823f6b80"
+      }
+    },
+    {
+      "library": "abseil-cpp",
+      "source": "absl/time/internal/cctz/src/time_zone_format.cc",
+      "symbol": "_ZN4absl14lts_2020_02_2513time_internal4cctz6detailplENS3_10civil_timeINS3_10second_tagEEEl",
+      "va": "0x824045a0",
+      "size": 96,
+      "source_sha256": "52f993f42d76fe37756eb79bcab827ab2fa5f56dca740d32745a3ace735973eb",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/grpc++grpc_local_deps+com_google_absl",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ],
+      "link": true,
+      "symbols": {
+        "_ZN4absl14lts_2020_02_2513time_internal4cctz6detail4impl5n_secEllllll": 2185250512
+      },
+      "callsite_bindings": {
+        "0x4c": "0x824045ec"
+      }
+    },
+    {
+      "library": "abseil-cpp",
+      "source": "absl/time/internal/cctz/src/time_zone_format.cc",
+      "symbol": "_ZN4absl14lts_2020_02_2513time_internal4cctz6detail10civil_timeINS3_10second_tagEEmIEl",
+      "va": "0x82404600",
+      "size": 208,
+      "source_sha256": "52f993f42d76fe37756eb79bcab827ab2fa5f56dca740d32745a3ace735973eb",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/grpc++grpc_local_deps+com_google_absl",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ],
+      "link": true,
+      "symbols": {
+        "_ZN4absl14lts_2020_02_2513time_internal4cctz6detail4impl5n_secEllllll": 2185250512
+      },
+      "callsite_bindings": {
+        "0x48": "0x82404648",
+        "0xb0": "0x824046b0"
+      }
+    },
+    {
+      "library": "abseil-cpp",
+      "source": "absl/time/internal/cctz/src/time_zone_lookup.cc",
+      "symbol": "_ZNK4absl14lts_2020_02_2513time_internal4cctz9time_zone6lookupERKNSt3__16chrono10time_pointINS5_12system_clockENS5_8durationIlNS4_5ratioILl1ELl1EEEEEEE",
+      "va": "0x82404fd0",
+      "size": 68,
+      "source_sha256": "9a2b250606adba2bee64c5e0df7f791764143edce21b2bb91e55b90b2eaed48a",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/grpc++grpc_local_deps+com_google_absl",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ],
+      "link": true,
+      "symbols": {
+        "_ZN4absl14lts_2020_02_2513time_internal4cctz9time_zone4Impl3UTCEv": 2185253232
+      },
+      "callsite_bindings": {
+        "0x1c": "0x82404fec"
+      }
+    },
+    {
+      "library": "abseil-cpp",
+      "source": "absl/time/internal/cctz/src/time_zone_fixed.cc",
+      "symbol": "_ZN4absl14lts_2020_02_2513time_internal4cctz19FixedOffsetFromNameERKNSt3__112basic_stringIcNS3_11char_traitsIcEENS3_9allocatorIcEEEEPNS3_6chrono8durationIlNS3_5ratioILl1ELl1EEEEE",
+      "va": "0x82405f00",
+      "size": 408,
+      "source_sha256": "99ddf90471940facb7fad735e3c350670a9a07f3dce9aee735755b2465d93708",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/grpc++grpc_local_deps+com_google_absl",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ],
+      "link": true,
+      "symbols": {
+        "memcmp": 2210799360,
+        "memchr": 2210800592
+      },
+      "callsite_bindings": {
+        "0x44": "0x82405f44",
+        "0xf0": "0x82405ff0",
+        "0x110": "0x82406010",
+        "0x138": "0x82406038",
+        "0x14c": "0x8240604c"
+      },
+      "local_call_bindings": {
+        "0x138": {
+          "section": ".text._ZN4absl14lts_2020_02_2513time_internal4cctz12_GLOBAL__N_18Parse02dEPKc",
+          "symbol": "_ZN4absl14lts_2020_02_2513time_internal4cctz12_GLOBAL__N_18Parse02dEPKc",
+          "target": "0x824060a0",
+          "target_size": 124,
+          "target_sha256": "66a7fa31495c8f76235b96b60988d485419a28894d7cd4c5953319e1606e1e7b"
+        },
+        "0x14c": {
+          "section": ".text._ZN4absl14lts_2020_02_2513time_internal4cctz12_GLOBAL__N_18Parse02dEPKc",
+          "symbol": "_ZN4absl14lts_2020_02_2513time_internal4cctz12_GLOBAL__N_18Parse02dEPKc",
+          "target": "0x824060a0",
+          "target_size": 124,
+          "target_sha256": "66a7fa31495c8f76235b96b60988d485419a28894d7cd4c5953319e1606e1e7b"
+        }
+      },
+      "data_bindings": {
+        ".rodata._ZN4absl14lts_2020_02_2513time_internal4cctz12_GLOBAL__N_17kDigitsE": {
+          "address": "0x83efe79e",
+          "sha256": "beb0dbd1c6fac1140dd817514f2fbdf501e246bf16c8e877e71187e9eb008189"
+        }
+      },
+      "string_bindings": {
+        ".rodata.str1.1": {
+          "0x0": {
+            "address": "0x83d9b782",
+            "sha256": "3cd6018f5b78ea78ded4905c9b527351ba2bd7911e1d42cb2810dca9279d0366"
+          }
+        }
+      }
+    },
+    {
+      "library": "abseil-cpp",
+      "source": "absl/time/internal/cctz/src/time_zone_fixed.cc",
+      "symbol": "_ZN4absl14lts_2020_02_2513time_internal4cctz12_GLOBAL__N_18Parse02dEPKc",
+      "va": "0x824060a0",
+      "size": 124,
+      "source_sha256": "99ddf90471940facb7fad735e3c350670a9a07f3dce9aee735755b2465d93708",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/grpc++grpc_local_deps+com_google_absl",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ],
+      "link": true,
+      "symbols": {
+        "memchr": 2210800592
+      },
+      "callsite_bindings": {
+        "0x20": "0x824060c0",
+        "0x40": "0x824060e0"
+      },
+      "data_bindings": {
+        ".rodata._ZN4absl14lts_2020_02_2513time_internal4cctz12_GLOBAL__N_17kDigitsE": {
+          "address": "0x83efe79e",
+          "sha256": "beb0dbd1c6fac1140dd817514f2fbdf501e246bf16c8e877e71187e9eb008189"
+        }
+      }
+    },
+    {
+      "library": "abseil-cpp",
+      "source": "absl/time/internal/cctz/src/time_zone_info.cc",
+      "symbol": "_ZNSt3__16vectorIN4absl14lts_2020_02_2513time_internal4cctz14TransitionTypeENS_9allocatorIS5_EEE6resizeEm",
+      "va": "0x82406ad0",
+      "size": 60,
+      "source_sha256": "f3398ce71f29936fdc5da5af1a57b780c32db07819f9963213f2a9de495f8179",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/grpc++grpc_local_deps+com_google_absl",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ],
+      "link": true,
+      "symbols": {
+        "_ZNSt3__16vectorIN4absl14lts_2020_02_2513time_internal4cctz14TransitionTypeENS_9allocatorIS5_EEE8__appendEm": 2185274240
+      },
+      "callsite_bindings": {
+        "0x24": "0x82406af4"
+      }
+    },
+    {
+      "library": "abseil-cpp",
+      "source": "absl/time/internal/cctz/src/time_zone_info.cc",
+      "symbol": "_ZN4absl14lts_2020_02_2513time_internal4cctz12TimeZoneInfo6Header5BuildERK6tzhead",
+      "va": "0x82407000",
+      "size": 280,
+      "source_sha256": "f3398ce71f29936fdc5da5af1a57b780c32db07819f9963213f2a9de495f8179",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/grpc++grpc_local_deps+com_google_absl",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ]
+    },
+    {
+      "library": "abseil-cpp",
+      "source": "absl/time/internal/cctz/src/time_zone_info.cc",
+      "symbol": "_ZNSt3__16vectorIN4absl14lts_2020_02_2513time_internal4cctz14TransitionTypeENS_9allocatorIS5_EEE6resizeEm",
+      "va": "0x82407f40",
+      "size": 60,
+      "source_sha256": "f3398ce71f29936fdc5da5af1a57b780c32db07819f9963213f2a9de495f8179",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/grpc++grpc_local_deps+com_google_absl",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ],
+      "link": true,
+      "symbols": {
+        "_ZNSt3__16vectorIN4absl14lts_2020_02_2513time_internal4cctz14TransitionTypeENS_9allocatorIS5_EEE8__appendEm": 2185275232
+      },
+      "callsite_bindings": {
+        "0x24": "0x82407f64"
+      }
+    },
+    {
+      "library": "abseil-cpp",
+      "source": "absl/time/internal/cctz/src/time_zone_info.cc",
+      "symbol": "_ZNK4absl14lts_2020_02_2513time_internal4cctz10Transition11ByCivilTimeclERKS3_S6_",
+      "va": "0x824088e0",
+      "size": 136,
+      "source_sha256": "f3398ce71f29936fdc5da5af1a57b780c32db07819f9963213f2a9de495f8179",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/grpc++grpc_local_deps+com_google_absl",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ]
+    },
+    {
+      "library": "abseil-cpp",
+      "source": "absl/time/internal/cctz/src/time_zone_info.cc",
+      "symbol": "_ZNK4absl14lts_2020_02_2513time_internal4cctz12TimeZoneInfo14NextTransitionERKNSt3__16chrono10time_pointINS5_12system_clockENS5_8durationIlNS4_5ratioILl1ELl1EEEEEEEPNS2_9time_zone16civil_transitionE",
+      "va": "0x82409e20",
+      "size": 424,
+      "source_sha256": "f3398ce71f29936fdc5da5af1a57b780c32db07819f9963213f2a9de495f8179",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/grpc++grpc_local_deps+com_google_absl",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ],
+      "link": true,
+      "symbols": {
+        "_ZNSt3__16chrono12system_clock11from_time_tEl": 2210814736,
+        "_ZN4absl14lts_2020_02_2513time_internal4cctz6detail4impl5n_secEllllll": 2185250512
+      },
+      "callsite_bindings": {
+        "0x44": "0x82409e64",
+        "0x16c": "0x82409f8c"
+      }
+    },
+    {
+      "library": "abseil-cpp",
+      "source": "absl/time/internal/cctz/src/time_zone_info.cc",
+      "symbol": "_ZNK4absl14lts_2020_02_2513time_internal4cctz12TimeZoneInfo14PrevTransitionERKNSt3__16chrono10time_pointINS5_12system_clockENS5_8durationIlNS4_5ratioILl1ELl1EEEEEEEPNS2_9time_zone16civil_transitionE",
+      "va": "0x82409fe0",
+      "size": 500,
+      "source_sha256": "f3398ce71f29936fdc5da5af1a57b780c32db07819f9963213f2a9de495f8179",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/grpc++grpc_local_deps+com_google_absl",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ],
+      "link": true,
+      "symbols": {
+        "_ZNSt3__16chrono12system_clock11from_time_tEl": 2210814736,
+        "_ZN4absl14lts_2020_02_2513time_internal4cctz6detail4impl5n_secEllllll": 2185250512
+      },
+      "callsite_bindings": {
+        "0x48": "0x8240a028",
+        "0x74": "0x8240a054",
+        "0x1b0": "0x8240a190"
+      }
+    },
+    {
+      "library": "abseil-cpp",
+      "source": "absl/time/internal/cctz/src/time_zone_posix.cc",
+      "symbol": "_ZN4absl14lts_2020_02_2513time_internal4cctz14ParsePosixSpecERKNSt3__112basic_stringIcNS3_11char_traitsIcEENS3_9allocatorIcEEEEPNS2_13PosixTimeZoneE",
+      "va": "0x8240b700",
+      "size": 512,
+      "source_sha256": "e3aea59e85beeea4dba4e3efe63b9d5ea5a0b9ed7e5f8d690a19318b828ebd51",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/grpc++grpc_local_deps+com_google_absl",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ],
+      "link": true,
+      "symbols": {
+        "_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6assignEPKcm": 2182254544
+      },
+      "callsite_bindings": {
+        "0xc4": "0x8240b7c4",
+        "0xdc": "0x8240b7dc",
+        "0x198": "0x8240b898",
+        "0x1c8": "0x8240b8c8",
+        "0x1d8": "0x8240b8d8",
+        "0x1e0": "0x8240b8e0"
+      },
+      "local_call_bindings": {
+        "0xdc": {
+          "section": ".text._ZN4absl14lts_2020_02_2513time_internal4cctz12_GLOBAL__N_111ParseOffsetEPKciiiPi",
+          "symbol": "_ZN4absl14lts_2020_02_2513time_internal4cctz12_GLOBAL__N_111ParseOffsetEPKciiiPi",
+          "target": "0x8240b900",
+          "target_size": 640,
+          "target_sha256": "2ac17fbe2eb3349b3df7847ad48a4f018b1dd163cd2cec510132e785550fac74"
+        },
+        "0x1c8": {
+          "section": ".text._ZN4absl14lts_2020_02_2513time_internal4cctz12_GLOBAL__N_111ParseOffsetEPKciiiPi",
+          "symbol": "_ZN4absl14lts_2020_02_2513time_internal4cctz12_GLOBAL__N_111ParseOffsetEPKciiiPi",
+          "target": "0x8240b900",
+          "target_size": 640,
+          "target_sha256": "2ac17fbe2eb3349b3df7847ad48a4f018b1dd163cd2cec510132e785550fac74"
+        },
+        "0x1d8": {
+          "section": ".text._ZN4absl14lts_2020_02_2513time_internal4cctz12_GLOBAL__N_113ParseDateTimeEPKcPNS2_15PosixTransitionE",
+          "symbol": "_ZN4absl14lts_2020_02_2513time_internal4cctz12_GLOBAL__N_113ParseDateTimeEPKcPNS2_15PosixTransitionE",
+          "target": "0x8240bb80",
+          "target_size": 884,
+          "target_sha256": "ca03ec5191a8c015becb2e9766ad2627753065dac2babacfb6947167e3984bb0"
+        },
+        "0x1e0": {
+          "section": ".text._ZN4absl14lts_2020_02_2513time_internal4cctz12_GLOBAL__N_113ParseDateTimeEPKcPNS2_15PosixTransitionE",
+          "symbol": "_ZN4absl14lts_2020_02_2513time_internal4cctz12_GLOBAL__N_113ParseDateTimeEPKcPNS2_15PosixTransitionE",
+          "target": "0x8240bb80",
+          "target_size": 884,
+          "target_sha256": "ca03ec5191a8c015becb2e9766ad2627753065dac2babacfb6947167e3984bb0"
+        }
+      }
+    },
+    {
+      "library": "abseil-cpp",
+      "source": "absl/time/internal/cctz/src/time_zone_posix.cc",
+      "symbol": "_ZN4absl14lts_2020_02_2513time_internal4cctz12_GLOBAL__N_111ParseOffsetEPKciiiPi",
+      "va": "0x8240b900",
+      "size": 640,
+      "source_sha256": "e3aea59e85beeea4dba4e3efe63b9d5ea5a0b9ed7e5f8d690a19318b828ebd51",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/grpc++grpc_local_deps+com_google_absl",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ],
+      "link": true,
+      "symbols": {
+        "memchr": 2210800592
+      },
+      "callsite_bindings": {
+        "0x64": "0x8240b964",
+        "0xd4": "0x8240b9d4",
+        "0x11c": "0x8240ba1c",
+        "0x178": "0x8240ba78",
+        "0x1bc": "0x8240babc",
+        "0x20c": "0x8240bb0c"
+      },
+      "data_bindings": {
+        ".rodata._ZN4absl14lts_2020_02_2513time_internal4cctz12_GLOBAL__N_17kDigitsE": {
+          "address": "0x83efe884",
+          "sha256": "beb0dbd1c6fac1140dd817514f2fbdf501e246bf16c8e877e71187e9eb008189"
+        }
+      }
+    },
+    {
+      "library": "abseil-cpp",
+      "source": "absl/time/internal/cctz/src/time_zone_posix.cc",
+      "symbol": "_ZN4absl14lts_2020_02_2513time_internal4cctz12_GLOBAL__N_113ParseDateTimeEPKcPNS2_15PosixTransitionE",
+      "va": "0x8240bb80",
+      "size": 884,
+      "source_sha256": "e3aea59e85beeea4dba4e3efe63b9d5ea5a0b9ed7e5f8d690a19318b828ebd51",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/grpc++grpc_local_deps+com_google_absl",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ],
+      "link": true,
+      "symbols": {
+        "memchr": 2210800592
+      },
+      "callsite_bindings": {
+        "0x54": "0x8240bbd4",
+        "0xb8": "0x8240bc38",
+        "0x100": "0x8240bc80",
+        "0x150": "0x8240bcd0",
+        "0x19c": "0x8240bd1c",
+        "0x1d4": "0x8240bd54",
+        "0x238": "0x8240bdb8",
+        "0x278": "0x8240bdf8",
+        "0x2d8": "0x8240be58",
+        "0x34c": "0x8240becc"
+      },
+      "local_call_bindings": {
+        "0x19c": {
+          "section": ".text._ZN4absl14lts_2020_02_2513time_internal4cctz12_GLOBAL__N_18ParseIntEPKciiPi",
+          "symbol": "_ZN4absl14lts_2020_02_2513time_internal4cctz12_GLOBAL__N_18ParseIntEPKciiPi",
+          "target": "0x8240bf00",
+          "target_size": 228,
+          "target_sha256": "8d2ac9102745596c2761bc93953669823b6c22b6f40bfe6a556d605a66cd67dc"
+        },
+        "0x34c": {
+          "section": ".text._ZN4absl14lts_2020_02_2513time_internal4cctz12_GLOBAL__N_111ParseOffsetEPKciiiPi",
+          "symbol": "_ZN4absl14lts_2020_02_2513time_internal4cctz12_GLOBAL__N_111ParseOffsetEPKciiiPi",
+          "target": "0x8240b900",
+          "target_size": 640,
+          "target_sha256": "2ac17fbe2eb3349b3df7847ad48a4f018b1dd163cd2cec510132e785550fac74",
+          "rel_type": "R_AARCH64_JUMP26"
+        }
+      },
+      "data_bindings": {
+        ".rodata._ZN4absl14lts_2020_02_2513time_internal4cctz12_GLOBAL__N_17kDigitsE": {
+          "address": "0x83efe884",
+          "sha256": "beb0dbd1c6fac1140dd817514f2fbdf501e246bf16c8e877e71187e9eb008189"
+        }
+      }
+    },
+    {
+      "library": "abseil-cpp",
+      "source": "absl/time/internal/cctz/src/time_zone_posix.cc",
+      "symbol": "_ZN4absl14lts_2020_02_2513time_internal4cctz12_GLOBAL__N_18ParseIntEPKciiPi",
+      "va": "0x8240bf00",
+      "size": 228,
+      "source_sha256": "e3aea59e85beeea4dba4e3efe63b9d5ea5a0b9ed7e5f8d690a19318b828ebd51",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/grpc++grpc_local_deps+com_google_absl",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ],
+      "link": true,
+      "symbols": {
+        "memchr": 2210800592
+      },
+      "callsite_bindings": {
+        "0x38": "0x8240bf38",
+        "0x98": "0x8240bf98"
+      },
+      "data_bindings": {
+        ".rodata._ZN4absl14lts_2020_02_2513time_internal4cctz12_GLOBAL__N_17kDigitsE": {
+          "address": "0x83efe884",
+          "sha256": "beb0dbd1c6fac1140dd817514f2fbdf501e246bf16c8e877e71187e9eb008189"
+        }
+      }
+    },
+    {
+      "library": "abseil-cpp",
+      "source": "absl/time/internal/cctz/src/time_zone_libc.cc",
+      "symbol": "_ZNK4absl14lts_2020_02_2513time_internal4cctz12TimeZoneLibC11DescriptionEv",
+      "va": "0x8240c910",
+      "size": 92,
+      "source_sha256": "1ae54c8b6a0b6ec8f7c7248f0e06bacc7976128b325fac9f61ef7d4c1d2a5892",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/grpc++grpc_local_deps+com_google_absl",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ],
+      "link": true,
+      "symbols": {
+        "memcpy": 2210800496
+      },
+      "callsite_bindings": {
+        "0x48": "0x8240c958"
+      },
+      "string_bindings": {
+        ".rodata.str1.1": {
+          "0xe": {
+            "address": "0x83d9b782",
+            "sha256": "3cd6018f5b78ea78ded4905c9b527351ba2bd7911e1d42cb2810dca9279d0366"
+          },
+          "0x0": {
+            "address": "0x83e1ede4",
+            "sha256": "fbc67f94da81f64418c467df29748c0098d2d91ccd7cbc43753cbd6e9eb8cea9"
+          }
+        }
+      }
+    },
+    {
+      "library": "abseil-cpp",
+      "source": "absl/time/internal/cctz/src/time_zone_info.cc",
+      "symbol": "_ZN4absl14lts_2020_02_2513time_internal4cctz12TimeZoneInfoD0Ev",
+      "va": "0x824234f0",
+      "size": 36,
+      "source_sha256": "f3398ce71f29936fdc5da5af1a57b780c32db07819f9963213f2a9de495f8179",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/grpc++grpc_local_deps+com_google_absl",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ],
+      "link": true,
+      "symbols": {
+        "_ZN4absl14lts_2020_02_2513time_internal4cctz12TimeZoneInfoD2Ev": 2185376688,
+        "_ZdlPvm": 2149703328
+      },
+      "callsite_bindings": {
+        "0xc": "0x824234fc",
+        "0x20": "0x82423510"
+      }
+    },
+    {
+      "library": "abseil-cpp",
+      "source": "absl/time/internal/cctz/src/time_zone_libc.cc",
+      "symbol": "_ZN4absl14lts_2020_02_2513time_internal4cctz12TimeZoneLibCD0Ev",
+      "va": "0x825070b0",
+      "size": 36,
+      "source_sha256": "1ae54c8b6a0b6ec8f7c7248f0e06bacc7976128b325fac9f61ef7d4c1d2a5892",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/grpc++grpc_local_deps+com_google_absl",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ],
+      "link": true,
+      "symbols": {
+        "_ZN4absl14lts_2020_02_2513time_internal4cctz10TimeZoneIfD2Ev": 2186309792,
+        "_ZdlPvm": 2149703328
+      },
+      "callsite_bindings": {
+        "0xc": "0x825070bc",
+        "0x20": "0x825070d0"
+      }
+    }
+  ]
+}
