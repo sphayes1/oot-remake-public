@@ -303,7 +303,12 @@ def _verify_got_matches(
             ld_lines.append(f"  .got {hex(low)} : {{ *(.got) }}")
         ld_lines.append("  /DISCARD/ : { *(.eh_frame*) *(.note*) *(.comment*) }")
         ld_lines.append("}")
+        defined_syms = {span["symbol"]: _parse_int(span["address"]) for span in spans}
         for sym_name, sym_va in symbols.items():
+            if sym_name in defined_syms:
+                if defined_syms[sym_name] != sym_va:
+                    raise RuntimeError(f"GOT group {g_idx}: pin mismatch for defined symbol {sym_name}")
+                continue
             ld_lines.append(f"{sym_name} = {hex(sym_va)};")
 
         ld_script = out / "got_group.ld"
