@@ -1,0 +1,255 @@
+{
+  "format": "upstream-shard-v1",
+  "lane": "task5-zero-quota",
+  "library": "curl-7.64.1",
+  "archives": {},
+  "external_include_trees": {},
+  "freestanding_headers_sha256": {},
+  "matches": [
+    {
+      "library": "curl-7.64.1",
+      "source": "lib/cookie.c",
+      "symbol": "sanitize_cookie_path",
+      "va": "0x824cc378",
+      "size": 200,
+      "source_sha256": "d6fddab4e129e06b7ee61a238dbef2acd88962769467718863d4fe0db4eca72d",
+      "compiler_override": "19.1.7",
+      "fde_less": true,
+      "span_audit": "Unwind gap 0x824c21f4..0x824fc600. Complete upstream function section 0x824cc378..0x824cc440 ends in unconditional control flow. A retail BL/B targets the start.",
+      "extra_flags": [
+        "-Os",
+        "-DHAVE_CONFIG_H",
+        "-DCURLX_NO_MEMORY_CALLBACKS=1",
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fno-strict-aliasing",
+        "-fhosted",
+        "-DOPENSSL_NO_ENGINE=1"
+      ],
+      "link": true,
+      "symbols": {
+        "strdup": 2186027544,
+        "strlen": 2210799328,
+        "memmove": 2210800624,
+        "free": 2186027520
+      },
+      "callsite_bindings": {
+        "0x10": "0x824cc388",
+        "0x20": "0x824cc398",
+        "0x40": "0x824cc3b8",
+        "0xac": "0x824cc424",
+        "0xc4": "0x824cc43c"
+      },
+      "string_bindings": {
+        ".rodata.str1.1": {
+          "0x100": {
+            "address": "0x83cf2358",
+            "sha256": "ade0274f84b828b0980112609bb51775d0a4e39bf4728f21dcdd04a627abb92a"
+          }
+        }
+      }
+    },
+    {
+      "library": "curl-7.64.1",
+      "source": "lib/conncache.c",
+      "symbol": "Curl_conncache_return_conn",
+      "va": "0x824cebac",
+      "size": 152,
+      "source_sha256": "28266eb0235ff27a61592980a480c1c2eb2cecb549bfabb549f3acc409b103e7",
+      "compiler_override": "19.1.7",
+      "fde_less": true,
+      "span_audit": "Unwind gap 0x824c21f4..0x824fc600. Complete upstream function section 0x824cebac..0x824cec44 ends in unconditional control flow. A retail BL/B targets the start.",
+      "extra_flags": [
+        "-Os",
+        "-DHAVE_CONFIG_H",
+        "-DCURLX_NO_MEMORY_CALLBACKS=1",
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fno-strict-aliasing",
+        "-fhosted",
+        "-DOPENSSL_NO_ENGINE=1"
+      ],
+      "link": true,
+      "symbols": {
+        "Curl_infof": 2186072340,
+        "Curl_disconnect": 2186081496
+      },
+      "callsite_bindings": {
+        "0x3c": "0x824cebe8",
+        "0x54": "0x824cec00",
+        "0x5c": "0x824cec08",
+        "0x74": "0x824cec20"
+      },
+      "local_call_bindings": {
+        "0x3c": {
+          "section": ".text.Curl_conncache_size",
+          "symbol": "Curl_conncache_size",
+          "target": "0x824ce678",
+          "target_size": 100,
+          "target_sha256": "be2f8fbb7c50972002c5530b56f5e0ea24a7638e3d964d7fe54e34a4844ea26c"
+        },
+        "0x5c": {
+          "section": ".text.Curl_conncache_extract_oldest",
+          "symbol": "Curl_conncache_extract_oldest",
+          "target": "0x824cec44",
+          "target_size": 308,
+          "target_sha256": "a009691f0472367dc4c9e7ab17f8410297a79a70cb83da4a4340b6d936a6c3a3"
+        }
+      },
+      "string_bindings": {
+        ".rodata.str1.1": {
+          "0x0": {
+            "address": "0x83dc2529",
+            "sha256": "914a1864ee4c30840e9981bb682e482a108875973a01ac103df197876020e5ad"
+          }
+        }
+      }
+    },
+    {
+      "library": "curl-7.64.1",
+      "source": "lib/mime.c",
+      "symbol": "Curl_mime_size",
+      "va": "0x824d44bc",
+      "size": 320,
+      "source_sha256": "349914a7ce2d8673744911a133436927f6ede9943a4e5f8dcf75eb69503f5262",
+      "compiler_override": "20.1.8",
+      "fde_less": true,
+      "span_audit": "Unwind gap 0x824c21f4..0x824fc600. Complete upstream function section 0x824d44bc..0x824d45fc ends in unconditional control flow. A retail BL/B targets the start.",
+      "extra_flags": [
+        "-Os",
+        "-DHAVE_CONFIG_H",
+        "-DCURLX_NO_MEMORY_CALLBACKS=1",
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fno-strict-aliasing",
+        "-fhosted",
+        "-DOPENSSL_NO_ENGINE=1",
+        "-mtune=cortex-x2"
+      ],
+      "link": true,
+      "symbols": {
+        "strlen": 2210799328,
+        "Curl_mime_size": 2186101948
+      },
+      "callsite_bindings": {
+        "0x34": "0x824d44f0",
+        "0x4c": "0x824d4508",
+        "0xb8": "0x824d4574",
+        "0xf4": "0x824d45b0",
+        "0x100": "0x824d45bc"
+      },
+      "local_call_bindings": {
+        "0xf4": {
+          "section": ".text.match_header",
+          "symbol": "match_header",
+          "target": "0x824d4bec",
+          "target_size": 88,
+          "target_sha256": "1edf08dad24d71677ffe1f0f62239bcda392481a0a14bd551569a391cbe99502"
+        }
+      },
+      "string_bindings": {
+        ".rodata.str1.1": {
+          "0x1f": {
+            "address": "0x83d9c27b",
+            "sha256": "f93f2bfdba76300a985d7df270ddfd431c5864ee25dd830651e15f98346bee28"
+          }
+        }
+      }
+    },
+    {
+      "library": "curl-7.64.1",
+      "source": "lib/urlapi.c",
+      "symbol": "concat_url",
+      "va": "0x824e3968",
+      "size": 868,
+      "source_sha256": "5305c89da5f85fa4581f4a26a43f9f3fea3882750e9a9436f2e96fe56d691b1d",
+      "compiler_override": "21.1.8",
+      "fde_less": true,
+      "span_audit": "Unwind gap 0x824c21f4..0x824fc600. Complete upstream function section 0x824e3968..0x824e3ccc ends in unconditional control flow. A retail BL/B targets the start.",
+      "extra_flags": [
+        "-Os",
+        "-DHAVE_CONFIG_H",
+        "-DCURLX_NO_MEMORY_CALLBACKS=1",
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fno-strict-aliasing",
+        "-fhosted",
+        "-DOPENSSL_NO_ENGINE=1",
+        "-mtune=cortex-x2"
+      ],
+      "link": true,
+      "symbols": {
+        "strdup": 2186027544,
+        "strstr": 2210807968,
+        "strchr": 2210807680,
+        "strrchr": 2210807872,
+        "strlen": 2210799328,
+        "malloc": 2186027508,
+        "memcpy": 2210800496,
+        "curl_msnprintf": 2186040724,
+        "free": 2186027520
+      },
+      "callsite_bindings": {
+        "0x24": "0x824e398c",
+        "0x38": "0x824e39a0",
+        "0x6c": "0x824e39d4",
+        "0x8c": "0x824e39f4",
+        "0xac": "0x824e3a14",
+        "0xc4": "0x824e3a2c",
+        "0x140": "0x824e3aa8",
+        "0x168": "0x824e3ad0",
+        "0x178": "0x824e3ae0",
+        "0x1ec": "0x824e3b54",
+        "0x22c": "0x824e3b94",
+        "0x23c": "0x824e3ba4",
+        "0x254": "0x824e3bbc",
+        "0x294": "0x824e3bfc",
+        "0x2dc": "0x824e3c44",
+        "0x2f4": "0x824e3c5c",
+        "0x338": "0x824e3ca0"
+      },
+      "local_call_bindings": {
+        "0x6c": {
+          "section": ".text.find_host_sep",
+          "symbol": "find_host_sep",
+          "target": "0x824e3ec8",
+          "target_size": 144,
+          "target_sha256": "30225c8636e79db4ea38cb131efb4baea24c0012bfac5b3884017af2235d619a"
+        },
+        "0x1ec": {
+          "section": ".text.urlchar_needs_escaping",
+          "symbol": "urlchar_needs_escaping",
+          "target": "0x824e3f58",
+          "target_size": 76,
+          "target_sha256": "2e38b7d69e3ce8e61cd40d03160a14d066951feef1155591ff186f8fee82680e"
+        },
+        "0x294": {
+          "section": ".text.find_host_sep",
+          "symbol": "find_host_sep",
+          "target": "0x824e3ec8",
+          "target_size": 144,
+          "target_sha256": "30225c8636e79db4ea38cb131efb4baea24c0012bfac5b3884017af2235d619a"
+        },
+        "0x2dc": {
+          "section": ".text.urlchar_needs_escaping",
+          "symbol": "urlchar_needs_escaping",
+          "target": "0x824e3f58",
+          "target_size": 76,
+          "target_sha256": "2e38b7d69e3ce8e61cd40d03160a14d066951feef1155591ff186f8fee82680e"
+        }
+      },
+      "string_bindings": {
+        ".rodata.str1.1": {
+          "0xfe": {
+            "address": "0x83e1941e",
+            "sha256": "b669628b6936b0f9aded067a20733e19271105bb7b91e77d689d0b794fd4de0b"
+          },
+          "0x4e": {
+            "address": "0x83df7179",
+            "sha256": "9761c6b6cac442131949ad34a13476d35c5c6d12590500945e2291e39d39ecfe"
+          }
+        }
+      }
+    }
+  ]
+}

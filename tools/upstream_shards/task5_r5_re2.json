@@ -1,0 +1,27 @@
+{
+  "format": "upstream-shard-v1",
+  "lane": "task5-zero-quota",
+  "library": "RE2",
+  "archives": {},
+  "external_include_trees": {},
+  "freestanding_headers_sha256": {},
+  "matches": [
+    {
+      "library": "RE2",
+      "source": "re2/parse.cc",
+      "symbol": "_ZN3re2L12ParseIntegerEPNS_11StringPieceEPi",
+      "va": "0x823d7b60",
+      "size": 160,
+      "source_sha256": "c0090c3db56fa41501ea0993399f29d4e898a7d7d29aef2b70f7c8dc1871372f",
+      "compiler_override": "20.1.8",
+      "file_prefix": "external/grpc++grpc_local_deps+com_github_google_re2",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14",
+        "-mtune=cortex-x2"
+      ]
+    }
+  ]
+}

@@ -31,6 +31,22 @@ FLAGS = ['--target=aarch64-none-elf', '-ffunction-sections', '-fdata-sections',
          '-ffreestanding', '-fno-stack-protector', '-O3', '-mcpu=cortex-a78c',
          '-mtune=cortex-x1', '-mbranch-protection=pac-ret+b-key']
 COMPILERS = {
+    '18.1.8': {
+        'clang': FOUNDATION / 'build/phase0-llvm-releases/18.1.8/bin/clang.exe',
+        'clangxx': FOUNDATION / 'build/phase0-llvm-releases/18.1.8/bin/clang++.exe',
+        'lld': FOUNDATION / 'build/phase0-llvm-releases/18.1.8/bin/ld.lld.exe',
+        'sha256': '03e9199b6f87683a3c479c2d629bca4bc33e380bc7194e4fcce56fe8163ad275',
+        'lld_sha256': 'dfc7d9a43d8f09d456c48420e64b2be5f54303085e8affdecd34ff346bb42571',
+        'resource': FOUNDATION / 'build/phase0-llvm-releases/18.1.8/lib/clang/18/include',
+    },
+    '19.1.7': {
+        'clang': FOUNDATION / 'build/phase0-llvm-releases/19.1.7/bin/clang.exe',
+        'clangxx': FOUNDATION / 'build/phase0-llvm-releases/19.1.7/bin/clang++.exe',
+        'lld': FOUNDATION / 'build/phase0-llvm-releases/19.1.7/bin/ld.lld.exe',
+        'sha256': '56ef1abd0df11a3b1b77822193e927c6345078c24511567ae10b3afd803d03a3',
+        'lld_sha256': '5db15319c74b694483a7c1f8b6a31e9d468c5d4243c700656cbc9f6d6754f9f4',
+        'resource': FOUNDATION / 'build/phase0-llvm-releases/19.1.7/lib/clang/19/include',
+    },
     '20.1.8': {
         'clang': FOUNDATION / 'build/phase0-llvm-releases/20.1.8/bin/clang.exe',
         'clangxx': FOUNDATION / 'build/phase0-llvm-releases/20.1.8/bin/clang++.exe',

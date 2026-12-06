@@ -1,0 +1,124 @@
+{
+  "format": "upstream-shard-v1",
+  "lane": "task5-zero-quota",
+  "library": "nghttp2-1.38.0",
+  "archives": {},
+  "external_include_trees": {},
+  "freestanding_headers_sha256": {},
+  "matches": [
+    {
+      "library": "nghttp2-1.38.0",
+      "source": "lib/nghttp2_frame.c",
+      "symbol": "nghttp2_frame_goaway_init",
+      "va": "0x824e6b2c",
+      "size": 40,
+      "source_sha256": "b5dcc90ffd782291ca1f90ec61d3704d25b7e1cac90416a71d8f09d041aefe54",
+      "compiler_override": "20.1.8",
+      "fde_less": true,
+      "span_audit": "Unwind gap 0x824c21f4..0x824fc600. Complete upstream function section 0x824e6b2c..0x824e6b54 ends in unconditional control flow. A retail BL/B targets the start.",
+      "extra_flags": [
+        "-Os",
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-fPIC",
+        "-mtune=cortex-x2"
+      ]
+    },
+    {
+      "library": "nghttp2-1.38.0",
+      "source": "lib/nghttp2_hd.c",
+      "symbol": "hd_context_shrink_table_size",
+      "va": "0x824e81c4",
+      "size": 236,
+      "source_sha256": "d1d179d3507ba4302553bcd13f72ae1d2efd4ab857b9c9c852ac8839570b1a46",
+      "compiler_override": "19.1.7",
+      "fde_less": true,
+      "span_audit": "Unwind gap 0x824c21f4..0x824fc600. Complete upstream function section 0x824e81c4..0x824e82b0 ends in unconditional control flow. A retail BL/B targets the start.",
+      "extra_flags": [
+        "-Os",
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fno-strict-aliasing",
+        "-fhosted",
+        "-fPIC"
+      ],
+      "link": true,
+      "symbols": {
+        "nghttp2_rcbuf_decref": 2186192344,
+        "nghttp2_mem_free": 2186182292
+      },
+      "callsite_bindings": {
+        "0xb4": "0x824e8278",
+        "0xbc": "0x824e8280",
+        "0xc8": "0x824e828c"
+      }
+    },
+    {
+      "library": "nghttp2-1.38.0",
+      "source": "lib/nghttp2_stream.c",
+      "symbol": "nghttp2_stream_change_weight",
+      "va": "0x824f1e90",
+      "size": 224,
+      "source_sha256": "ae806777240148c99d47cd58541c2da698afacb99add4df9617b8eeb313afb54",
+      "compiler_override": "19.1.7",
+      "fde_less": true,
+      "span_audit": "Unwind gap 0x824c21f4..0x824fc600. Complete upstream function section 0x824f1e90..0x824f1f70 ends in unconditional control flow. A retail BL/B targets the start.",
+      "extra_flags": [
+        "-Os",
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-fPIC",
+        "-mtune=cortex-x2"
+      ],
+      "link": true,
+      "symbols": {
+        "nghttp2_pq_remove": 2186226084,
+        "nghttp2_pq_push": 2186225552
+      },
+      "callsite_bindings": {
+        "0x50": "0x824f1ee0",
+        "0xcc": "0x824f1f5c"
+      }
+    },
+    {
+      "library": "nghttp2-1.38.0",
+      "source": "lib/nghttp2_pq.c",
+      "symbol": "bubble_up",
+      "va": "0x824f2824",
+      "size": 128,
+      "source_sha256": "41e6e8d2149fa45099dd3322c4f8fe221f3e4fbd67dde0ef763349f405007a34",
+      "compiler_override": "20.1.8",
+      "fde_less": true,
+      "span_audit": "Unwind gap 0x824c21f4..0x824fc600. Complete upstream function section 0x824f2824..0x824f28a4 ends in unconditional control flow. A retail BL/B targets the start.",
+      "extra_flags": [
+        "-Os",
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fno-strict-aliasing",
+        "-fhosted",
+        "-fPIC"
+      ]
+    },
+    {
+      "library": "nghttp2-1.38.0",
+      "source": "lib/nghttp2_http.c",
+      "symbol": "nghttp2_http_on_data_chunk",
+      "va": "0x824f32f0",
+      "size": 52,
+      "source_sha256": "5bb4787d7bed26b33f2dabcca39aa1889fad0c1a1b97e1079425eab3a17e6407",
+      "compiler_override": "19.1.7",
+      "fde_less": true,
+      "span_audit": "Unwind gap 0x824c21f4..0x824fc600. Complete upstream function section 0x824f32f0..0x824f3324 ends in unconditional control flow. A retail BL/B targets the start.",
+      "extra_flags": [
+        "-Os",
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-fPIC",
+        "-mtune=cortex-x2"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,371 @@
+{
+  "format": "upstream-shard-v1",
+  "lane": "task5-zero-quota",
+  "library": "HarfBuzz-7.3.0",
+  "archives": {},
+  "external_include_trees": {},
+  "freestanding_headers_sha256": {},
+  "matches": [
+    {
+      "library": "HarfBuzz-7.3.0",
+      "source": "src/hb-font.cc",
+      "symbol": "_ZL30hb_font_get_glyph_v_origin_nilP9hb_font_tPvjPiS2_S1_",
+      "va": "0x8157be70",
+      "size": 16,
+      "source_sha256": "385aa0e54a3ec7dff2d0a2443a4ae6027abe3058e34f83333b938b9c40b76ff3",
+      "compiler_override": "20.1.8",
+      "file_prefix": "D:/home/Project/Owl/App/Lib/NintendoWare/ui/Externals/harfbuzz/harfbuzz-7.3.0",
+      "extra_flags": [
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-fvisibility-inlines-hidden",
+        "-DHB_NO_MT",
+        "-UNDEBUG",
+        "-mtune=cortex-x2"
+      ]
+    },
+    {
+      "library": "HarfBuzz-7.3.0",
+      "source": "src/hb-font.cc",
+      "symbol": "_ZL35hb_font_get_glyph_contour_point_nilP9hb_font_tPvjjPiS2_S1_",
+      "va": "0x8157beb0",
+      "size": 16,
+      "source_sha256": "385aa0e54a3ec7dff2d0a2443a4ae6027abe3058e34f83333b938b9c40b76ff3",
+      "compiler_override": "20.1.8",
+      "file_prefix": "D:/home/Project/Owl/App/Lib/NintendoWare/ui/Externals/harfbuzz/harfbuzz-7.3.0",
+      "extra_flags": [
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-fvisibility-inlines-hidden",
+        "-DHB_NO_MT",
+        "-UNDEBUG",
+        "-mtune=cortex-x2"
+      ]
+    },
+    {
+      "library": "HarfBuzz-7.3.0",
+      "source": "src/hb-ot-shaper-arabic.cc",
+      "symbol": "_ZL18setup_masks_arabicPK18hb_ot_shape_plan_tP11hb_buffer_tP9hb_font_t",
+      "va": "0x81594580",
+      "size": 16,
+      "source_sha256": "de6cc02b404d2b637bae51056364fb9cffd9d68c861f859c094d8c08965f6571",
+      "compiler_override": "19.1.7",
+      "file_prefix": "D:/home/Project/Owl/App/Lib/NintendoWare/ui/Externals/harfbuzz/harfbuzz-7.3.0",
+      "extra_flags": [
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-fvisibility-inlines-hidden",
+        "-DHB_NO_MT",
+        "-UNDEBUG"
+      ],
+      "link": true,
+      "callsite_bindings": {
+        "0xc": "0x8159458c"
+      },
+      "local_call_bindings": {
+        "0xc": {
+          "section": ".text._Z23setup_masks_arabic_planPK19arabic_shape_plan_tP11hb_buffer_t11hb_script_t",
+          "symbol": "_Z23setup_masks_arabic_planPK19arabic_shape_plan_tP11hb_buffer_t11hb_script_t",
+          "target": "0x81592b00",
+          "target_size": 1324,
+          "target_sha256": "39d83b78c52a81c545865ec99daa131a18914036b26d8e80b2b83995199ed00a",
+          "rel_type": "R_AARCH64_JUMP26"
+        }
+      }
+    },
+    {
+      "library": "HarfBuzz-7.3.0",
+      "source": "src/hb-face-builder.cc",
+      "symbol": "_ZNK12hb_hashmap_tIPKN22hb_serialize_context_t8object_tEjLb0EE13get_with_hashERKS3_j",
+      "va": "0x815a0b00",
+      "size": 204,
+      "source_sha256": "6b413388f918d01da91b263e3a3c5584a18e02f6f7f95b8f80b14a8b5e06dbaf",
+      "compiler_override": "19.1.7",
+      "file_prefix": "D:/home/Project/Owl/App/Lib/NintendoWare/ui/Externals/harfbuzz/harfbuzz-7.3.0",
+      "extra_flags": [
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-fvisibility-inlines-hidden",
+        "-DHB_NO_MT",
+        "-UNDEBUG",
+        "-mtune=cortex-x2"
+      ],
+      "link": true,
+      "symbols": {
+        "memcmp": 2210799360,
+        "_hb_NullPool": 2213050888
+      },
+      "callsite_bindings": {
+        "0x20": "0x815a0b20",
+        "0x70": "0x815a0b70",
+        "0x8c": "0x815a0b8c"
+      },
+      "local_call_bindings": {
+        "0x20": {
+          "section": ".text._ZNK12hb_hashmap_tIPKN22hb_serialize_context_t8object_tEjLb0EE13item_for_hashERKS3_j",
+          "symbol": "_ZNK12hb_hashmap_tIPKN22hb_serialize_context_t8object_tEjLb0EE13item_for_hashERKS3_j",
+          "target": "0x815a0be0",
+          "target_size": 296,
+          "target_sha256": "9b825d943ea125d9f72dadf438391c82ff669231ad91fcd9051957a0e2eddd42"
+        }
+      }
+    },
+    {
+      "library": "HarfBuzz-7.3.0",
+      "source": "src/hb-font.cc",
+      "symbol": "_ZNK2OT11SegmentMaps3mapEijj",
+      "va": "0x815a1540",
+      "size": 352,
+      "source_sha256": "385aa0e54a3ec7dff2d0a2443a4ae6027abe3058e34f83333b938b9c40b76ff3",
+      "compiler_override": "20.1.8",
+      "file_prefix": "D:/home/Project/Owl/App/Lib/NintendoWare/ui/Externals/harfbuzz/harfbuzz-7.3.0",
+      "extra_flags": [
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-fvisibility-inlines-hidden",
+        "-DHB_NO_MT",
+        "-UNDEBUG"
+      ]
+    },
+    {
+      "library": "HarfBuzz-7.3.0",
+      "source": "src/hb-ot-shaper-arabic.cc",
+      "symbol": "_ZN2OT7ArrayOfINS_6Layout6Common11RangeRecordINS1_10SmallTypesEEENS_7IntTypeItLj2EEEE9serializeEP22hb_serialize_context_tjb",
+      "va": "0x815d4ae0",
+      "size": 512,
+      "source_sha256": "de6cc02b404d2b637bae51056364fb9cffd9d68c861f859c094d8c08965f6571",
+      "compiler_override": "20.1.8",
+      "file_prefix": "D:/home/Project/Owl/App/Lib/NintendoWare/ui/Externals/harfbuzz/harfbuzz-7.3.0",
+      "extra_flags": [
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-fno-strict-aliasing",
+        "-fvisibility-inlines-hidden",
+        "-DHB_NO_MT",
+        "-UNDEBUG"
+      ],
+      "link": true,
+      "symbols": {
+        "memset": 2210800480,
+        "__assert_fail": 2210800512
+      },
+      "callsite_bindings": {
+        "0x88": "0x815d4b68",
+        "0x120": "0x815d4c00",
+        "0x1bc": "0x815d4c9c",
+        "0x1dc": "0x815d4cbc",
+        "0x1fc": "0x815d4cdc"
+      },
+      "string_bindings": {
+        ".rodata.str1.1": {
+          "0x168": {
+            "address": "0x83d96a7a",
+            "sha256": "1c0f8f33c5c22b2544185ad1e63cff5b60c8551abf36a3636cb4f1c664b60d5b"
+          },
+          "0xf6": {
+            "address": "0x83e19267",
+            "sha256": "ee9ad728cf00d0c006eebee7e1e4133c199888dc4772d477877e090f590928e0"
+          },
+          "0x184": {
+            "address": "0x83df13ba",
+            "sha256": "12f616e675fceccd8fcec87dd10cc051059cc81dde1287f278fe410eea64328c"
+          },
+          "0x190": {
+            "address": "0x83d561ed",
+            "sha256": "4d563babfdf7e542c65ecfa352528b857040d06582c358643636e62046dd7c57"
+          },
+          "0x1ab": {
+            "address": "0x83d1680b",
+            "sha256": "b4929ad7969c1e685ac1579c48a01c1fd30de642531880feb809bfe730e50c26"
+          }
+        }
+      }
+    },
+    {
+      "library": "HarfBuzz-7.3.0",
+      "source": "src/hb-ot-shaper-indic.cc",
+      "symbol": "_ZL21setup_syllables_indicPK18hb_ot_shape_plan_tP9hb_font_tP11hb_buffer_t",
+      "va": "0x815de300",
+      "size": 308,
+      "source_sha256": "4ec42ae235fa2818a753d75ae4927c6215c538a6ca1aa22ed7cdfdd84b38e16e",
+      "compiler_override": "20.1.8",
+      "file_prefix": "D:/home/Project/Owl/App/Lib/NintendoWare/ui/Externals/harfbuzz/harfbuzz-7.3.0",
+      "extra_flags": [
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-fvisibility-inlines-hidden",
+        "-DHB_NO_MT",
+        "-UNDEBUG",
+        "-mtune=cortex-x2"
+      ],
+      "link": true,
+      "symbols": {
+        "__assert_fail": 2210800512
+      },
+      "callsite_bindings": {
+        "0x2c": "0x815de32c",
+        "0xa8": "0x815de3a8",
+        "0x130": "0x815de430"
+      },
+      "local_call_bindings": {
+        "0x2c": {
+          "section": ".text._Z20find_syllables_indicP11hb_buffer_t",
+          "symbol": "_Z20find_syllables_indicP11hb_buffer_t",
+          "target": "0x815e1540",
+          "target_size": 2884,
+          "target_sha256": "2437d3ab7b1bab2297b3801fe78edb5c2e2538cb6f840265fb4dc4536cef24fa"
+        },
+        "0xa8": {
+          "section": ".text._ZN11hb_buffer_t16_set_glyph_flagsEjjjbb",
+          "symbol": "_ZN11hb_buffer_t16_set_glyph_flagsEjjjbb",
+          "target": "0x8159e2a0",
+          "target_size": 3216,
+          "target_sha256": "ca7a7535c618cfb7aa608e706342ac04431e75b7aba2db6f1e140b51f36a63b7"
+        }
+      },
+      "string_bindings": {
+        ".rodata.str1.1": {
+          "0x6c": {
+            "address": "0x83d3c8f4",
+            "sha256": "1b5739c8710669a0835cf08bef61aad42d752e40e1d531d54385df5c7551228b"
+          },
+          "0x0": {
+            "address": "0x83daff21",
+            "sha256": "d8f7944a12e012a38e3bd0d0b45d8fbf5bd14e9e7a366f0da2fa3a7b142ebb13"
+          },
+          "0x5f": {
+            "address": "0x83cbf3bd",
+            "sha256": "62c406f12ae4ec89d0682b5b06610c3564ba6478f43ab913e88607805a43df29"
+          }
+        }
+      }
+    },
+    {
+      "library": "HarfBuzz-7.3.0",
+      "source": "src/hb-ot-shaper-indic.cc",
+      "symbol": "_ZL21setup_syllables_indicPK18hb_ot_shape_plan_tP9hb_font_tP11hb_buffer_t",
+      "va": "0x815e20a0",
+      "size": 308,
+      "source_sha256": "4ec42ae235fa2818a753d75ae4927c6215c538a6ca1aa22ed7cdfdd84b38e16e",
+      "compiler_override": "20.1.8",
+      "file_prefix": "D:/home/Project/Owl/App/Lib/NintendoWare/ui/Externals/harfbuzz/harfbuzz-7.3.0",
+      "extra_flags": [
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-fvisibility-inlines-hidden",
+        "-DHB_NO_MT",
+        "-UNDEBUG",
+        "-mtune=cortex-x2"
+      ],
+      "link": true,
+      "symbols": {
+        "__assert_fail": 2210800512
+      },
+      "callsite_bindings": {
+        "0x2c": "0x815e20cc",
+        "0xa8": "0x815e2148",
+        "0x130": "0x815e21d0"
+      },
+      "local_call_bindings": {
+        "0x2c": {
+          "section": ".text._Z20find_syllables_indicP11hb_buffer_t",
+          "symbol": "_Z20find_syllables_indicP11hb_buffer_t",
+          "target": "0x815e27c0",
+          "target_size": 1740,
+          "target_sha256": "946b3df17d60ec57d477ff8af7b7e097a4d8a3b4ac1d8f63860ca6fa33f4a3c8"
+        },
+        "0xa8": {
+          "section": ".text._ZN11hb_buffer_t16_set_glyph_flagsEjjjbb",
+          "symbol": "_ZN11hb_buffer_t16_set_glyph_flagsEjjjbb",
+          "target": "0x8159e2a0",
+          "target_size": 3216,
+          "target_sha256": "ca7a7535c618cfb7aa608e706342ac04431e75b7aba2db6f1e140b51f36a63b7"
+        }
+      },
+      "string_bindings": {
+        ".rodata.str1.1": {
+          "0x6c": {
+            "address": "0x83d3c8f4",
+            "sha256": "1b5739c8710669a0835cf08bef61aad42d752e40e1d531d54385df5c7551228b"
+          },
+          "0x0": {
+            "address": "0x83daff21",
+            "sha256": "d8f7944a12e012a38e3bd0d0b45d8fbf5bd14e9e7a366f0da2fa3a7b142ebb13"
+          },
+          "0x5f": {
+            "address": "0x83cbf3bd",
+            "sha256": "62c406f12ae4ec89d0682b5b06610c3564ba6478f43ab913e88607805a43df29"
+          }
+        }
+      }
+    },
+    {
+      "library": "HarfBuzz-7.3.0",
+      "source": "src/hb-ot-shaper-indic.cc",
+      "symbol": "_ZL21setup_syllables_indicPK18hb_ot_shape_plan_tP9hb_font_tP11hb_buffer_t",
+      "va": "0x815e2ea0",
+      "size": 308,
+      "source_sha256": "4ec42ae235fa2818a753d75ae4927c6215c538a6ca1aa22ed7cdfdd84b38e16e",
+      "compiler_override": "20.1.8",
+      "file_prefix": "D:/home/Project/Owl/App/Lib/NintendoWare/ui/Externals/harfbuzz/harfbuzz-7.3.0",
+      "extra_flags": [
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-fvisibility-inlines-hidden",
+        "-DHB_NO_MT",
+        "-UNDEBUG",
+        "-mtune=cortex-x2"
+      ],
+      "link": true,
+      "symbols": {
+        "__assert_fail": 2210800512
+      },
+      "callsite_bindings": {
+        "0x2c": "0x815e2ecc",
+        "0xa8": "0x815e2f48",
+        "0x130": "0x815e2fd0"
+      },
+      "local_call_bindings": {
+        "0x2c": {
+          "section": ".text._Z20find_syllables_indicP11hb_buffer_t",
+          "symbol": "_Z20find_syllables_indicP11hb_buffer_t",
+          "target": "0x815e3c80",
+          "target_size": 1508,
+          "target_sha256": "59a6df43c86ff622b50775a52bcc8a9004c58bcf7e80ef73a5e026549c6b9e64"
+        },
+        "0xa8": {
+          "section": ".text._ZN11hb_buffer_t16_set_glyph_flagsEjjjbb",
+          "symbol": "_ZN11hb_buffer_t16_set_glyph_flagsEjjjbb",
+          "target": "0x8159e2a0",
+          "target_size": 3216,
+          "target_sha256": "ca7a7535c618cfb7aa608e706342ac04431e75b7aba2db6f1e140b51f36a63b7"
+        }
+      },
+      "string_bindings": {
+        ".rodata.str1.1": {
+          "0x6c": {
+            "address": "0x83d3c8f4",
+            "sha256": "1b5739c8710669a0835cf08bef61aad42d752e40e1d531d54385df5c7551228b"
+          },
+          "0x0": {
+            "address": "0x83daff21",
+            "sha256": "d8f7944a12e012a38e3bd0d0b45d8fbf5bd14e9e7a366f0da2fa3a7b142ebb13"
+          },
+          "0x5f": {
+            "address": "0x83cbf3bd",
+            "sha256": "62c406f12ae4ec89d0682b5b06610c3564ba6478f43ab913e88607805a43df29"
+          }
+        }
+      }
+    }
+  ]
+}

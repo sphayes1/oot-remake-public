@@ -1,0 +1,1825 @@
+{
+  "format": "upstream-shard-v1",
+  "lane": "task5-zero-quota",
+  "library": "Protobuf-3.12.4",
+  "archives": {},
+  "external_include_trees": {},
+  "freestanding_headers_sha256": {},
+  "matches": [
+    {
+      "library": "Protobuf-3.12.4",
+      "source": "src/google/protobuf/generated_message_reflection.cc",
+      "symbol": "_ZNK6google8protobuf10Reflection16GetUnknownFieldsERKNS0_7MessageE",
+      "va": "0x82155d80",
+      "size": 28,
+      "source_sha256": "0ca64f81e5f44f4b293dfa799fc59e25413c787cf9b766d4396de5205b5c42b8",
+      "compiler_override": "19.1.7",
+      "file_prefix": "external/protobuf+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ],
+      "link": true,
+      "symbols": {
+        "_ZN6google8protobuf15UnknownFieldSet16default_instanceEv": 2182946624
+      },
+      "callsite_bindings": {
+        "0xc": "0x82155d8c"
+      }
+    },
+    {
+      "library": "Protobuf-3.12.4",
+      "source": "src/google/protobuf/generated_message_reflection.cc",
+      "symbol": "_ZNK6google8protobuf10Reflection25SupportsUnknownEnumValuesEv",
+      "va": "0x8215f830",
+      "size": 24,
+      "source_sha256": "0ca64f81e5f44f4b293dfa799fc59e25413c787cf9b766d4396de5205b5c42b8",
+      "compiler_override": "19.1.7",
+      "file_prefix": "external/protobuf+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ]
+    },
+    {
+      "library": "Protobuf-3.12.4",
+      "source": "src/google/protobuf/any.cc",
+      "symbol": "_ZNSt3__117__call_once_proxyB8un170005INS_5tupleIJOPFvPKN6google8protobuf15FieldDescriptorEEOS6_EEEEEvPv",
+      "va": "0x821616b0",
+      "size": 20,
+      "source_sha256": "2248bd1b0baccc168184cd2ea4115f6864cc4f5bdfad21c801eea8ad1306d617",
+      "compiler_override": "19.1.7",
+      "file_prefix": "external/protobuf+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ]
+    },
+    {
+      "library": "Protobuf-3.12.4",
+      "source": "src/google/protobuf/generated_message_reflection.cc",
+      "symbol": "_ZN6google8protobuf8internal18GenericTypeHandlerINS0_7MessageEE5MergeERKS3_PS3_",
+      "va": "0x82163270",
+      "size": 24,
+      "source_sha256": "0ca64f81e5f44f4b293dfa799fc59e25413c787cf9b766d4396de5205b5c42b8",
+      "compiler_override": "19.1.7",
+      "file_prefix": "external/protobuf+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ]
+    },
+    {
+      "library": "Protobuf-3.12.4",
+      "source": "src/google/protobuf/generated_message_reflection.cc",
+      "symbol": "_ZNSt3__117__call_once_proxyB8un170005INS_5tupleIJRFvPKN6google8protobuf8internal15DescriptorTableEbERS7_RbEEEEEvPv",
+      "va": "0x821632e0",
+      "size": 24,
+      "source_sha256": "0ca64f81e5f44f4b293dfa799fc59e25413c787cf9b766d4396de5205b5c42b8",
+      "compiler_override": "19.1.7",
+      "file_prefix": "external/protobuf+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ]
+    },
+    {
+      "library": "Protobuf-3.12.4",
+      "source": "src/google/protobuf/descriptor.cc",
+      "symbol": "_ZNK6google8protobuf10Descriptor7map_keyEv",
+      "va": "0x821687c0",
+      "size": 20,
+      "source_sha256": "568d8bc11632d2425133911e0a894295cdeaf538b007912dcbc242b2131b332e",
+      "compiler_override": "19.1.7",
+      "file_prefix": "external/protobuf+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ]
+    },
+    {
+      "library": "Protobuf-3.12.4",
+      "source": "src/google/protobuf/descriptor.cc",
+      "symbol": "_ZNK6google8protobuf10Descriptor9map_valueEv",
+      "va": "0x821687e0",
+      "size": 24,
+      "source_sha256": "568d8bc11632d2425133911e0a894295cdeaf538b007912dcbc242b2131b332e",
+      "compiler_override": "19.1.7",
+      "file_prefix": "external/protobuf+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14",
+        "-mtune=cortex-x2"
+      ]
+    },
+    {
+      "library": "Protobuf-3.12.4",
+      "source": "src/google/protobuf/descriptor.cc",
+      "symbol": "_ZNK6google8protobuf14EnumDescriptor34FindValueByNumberCreatingIfUnknownEi",
+      "va": "0x82168850",
+      "size": 20,
+      "source_sha256": "568d8bc11632d2425133911e0a894295cdeaf538b007912dcbc242b2131b332e",
+      "compiler_override": "19.1.7",
+      "file_prefix": "external/protobuf+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ],
+      "link": true,
+      "callsite_bindings": {
+        "0x10": "0x82168860"
+      },
+      "local_call_bindings": {
+        "0x10": {
+          "section": ".text._ZNK6google8protobuf20FileDescriptorTables38FindEnumValueByNumberCreatingIfUnknownEPKNS0_14EnumDescriptorEi",
+          "symbol": "_ZNK6google8protobuf20FileDescriptorTables38FindEnumValueByNumberCreatingIfUnknownEPKNS0_14EnumDescriptorEi",
+          "target": "0x82168870",
+          "target_size": 1012,
+          "target_sha256": "a3000cacad5620331bb8e7e6195900643e580e8d7e8effe4dd1e2afaa71b4d11",
+          "rel_type": "R_AARCH64_JUMP26"
+        }
+      }
+    },
+    {
+      "library": "Protobuf-3.12.4",
+      "source": "src/google/protobuf/descriptor.cc",
+      "symbol": "_ZNK6google8protobuf15FieldDescriptor19is_map_message_typeEv",
+      "va": "0x82168fb0",
+      "size": 16,
+      "source_sha256": "568d8bc11632d2425133911e0a894295cdeaf538b007912dcbc242b2131b332e",
+      "compiler_override": "19.1.7",
+      "file_prefix": "external/protobuf+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ]
+    },
+    {
+      "library": "Protobuf-3.12.4",
+      "source": "src/google/protobuf/any.cc",
+      "symbol": "_ZNSt3__117__call_once_proxyB8un170005INS_5tupleIJOPFvPKN6google8protobuf15FieldDescriptorEEOS6_EEEEEvPv",
+      "va": "0x82186220",
+      "size": 20,
+      "source_sha256": "2248bd1b0baccc168184cd2ea4115f6864cc4f5bdfad21c801eea8ad1306d617",
+      "compiler_override": "19.1.7",
+      "file_prefix": "external/protobuf+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ]
+    },
+    {
+      "library": "Protobuf-3.12.4",
+      "source": "src/google/protobuf/descriptor.cc",
+      "symbol": "_ZNSt3__117__call_once_proxyB8un170005INS_5tupleIJRFvPKN6google8protobuf20FileDescriptorTablesEEOS6_EEEEEvPv",
+      "va": "0x8218f000",
+      "size": 16,
+      "source_sha256": "568d8bc11632d2425133911e0a894295cdeaf538b007912dcbc242b2131b332e",
+      "compiler_override": "19.1.7",
+      "file_prefix": "external/protobuf+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ]
+    },
+    {
+      "library": "Protobuf-3.12.4",
+      "source": "src/google/protobuf/descriptor.cc",
+      "symbol": "_ZNSt3__117__call_once_proxyB8un170005INS_5tupleIJRFvPKN6google8protobuf20FileDescriptorTablesEEOS6_EEEEEvPv",
+      "va": "0x8218f010",
+      "size": 16,
+      "source_sha256": "568d8bc11632d2425133911e0a894295cdeaf538b007912dcbc242b2131b332e",
+      "compiler_override": "19.1.7",
+      "file_prefix": "external/protobuf+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ]
+    },
+    {
+      "library": "Protobuf-3.12.4",
+      "source": "src/google/protobuf/descriptor.cc",
+      "symbol": "_ZNSt3__117__call_once_proxyB8un170005INS_5tupleIJRFvPKN6google8protobuf20FileDescriptorTablesEEOS6_EEEEEvPv",
+      "va": "0x8218f020",
+      "size": 16,
+      "source_sha256": "568d8bc11632d2425133911e0a894295cdeaf538b007912dcbc242b2131b332e",
+      "compiler_override": "19.1.7",
+      "file_prefix": "external/protobuf+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ]
+    },
+    {
+      "library": "Protobuf-3.12.4",
+      "source": "src/google/protobuf/descriptor.pb.cc",
+      "symbol": "_ZNK6google8protobuf20FieldDescriptorProto18_InternalSerializeEPhPNS0_2io19EpsCopyOutputStreamE",
+      "va": "0x8219ae40",
+      "size": 1704,
+      "source_sha256": "403370f52780d39c457fb73a1ea30e72aab359a1ff910535965b890b37c82018",
+      "compiler_override": "20.1.8",
+      "file_prefix": "external/protobuf+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14",
+        "-mtune=cortex-x2"
+      ],
+      "link": true,
+      "symbols": {
+        "memcpy": 2210800496,
+        "_ZN6google8protobuf2io19EpsCopyOutputStream30WriteStringMaybeAliasedOutlineEjRKNSt3__112basic_stringIcNS3_11char_traitsIcEENS3_9allocatorIcEEEEPh": 2183053504,
+        "_ZN6google8protobuf2io19EpsCopyOutputStream19EnsureSpaceFallbackEPh": 2183052736,
+        "_ZN6google8protobuf8internal10WireFormat37InternalSerializeUnknownFieldsToArrayERKNS0_15UnknownFieldSetEPhPNS0_2io19EpsCopyOutputStreamE": 2182957216
+      },
+      "callsite_bindings": {
+        "0xc8": "0x8219af08",
+        "0x134": "0x8219af74",
+        "0x178": "0x8219afb8",
+        "0x190": "0x8219afd0",
+        "0x1a8": "0x8219afe8",
+        "0x248": "0x8219b088",
+        "0x2e8": "0x8219b128",
+        "0x3b0": "0x8219b1f0",
+        "0x41c": "0x8219b25c",
+        "0x458": "0x8219b298",
+        "0x470": "0x8219b2b0",
+        "0x488": "0x8219b2c8",
+        "0x4a0": "0x8219b2e0",
+        "0x4e0": "0x8219b320",
+        "0x518": "0x8219b358",
+        "0x55c": "0x8219b39c",
+        "0x624": "0x8219b464",
+        "0x678": "0x8219b4b8",
+        "0x684": "0x8219b4c4",
+        "0x69c": "0x8219b4dc"
+      },
+      "local_call_bindings": {
+        "0x458": {
+          "section": ".text._ZNK6google8protobuf12FieldOptions18_InternalSerializeEPhPNS0_2io19EpsCopyOutputStreamE",
+          "symbol": "_ZNK6google8protobuf12FieldOptions18_InternalSerializeEPhPNS0_2io19EpsCopyOutputStreamE",
+          "target": "0x821a6340",
+          "target_size": 876,
+          "target_sha256": "8cf0eae7e4682319e9cec40af75fcf482ec1d7d8da79bf24df341c3070815704"
+        },
+        "0x4e0": {
+          "section": ".text._ZNK6google8protobuf12FieldOptions18_InternalSerializeEPhPNS0_2io19EpsCopyOutputStreamE",
+          "symbol": "_ZNK6google8protobuf12FieldOptions18_InternalSerializeEPhPNS0_2io19EpsCopyOutputStreamE",
+          "target": "0x821a6340",
+          "target_size": 876,
+          "target_sha256": "8cf0eae7e4682319e9cec40af75fcf482ec1d7d8da79bf24df341c3070815704"
+        },
+        "0x518": {
+          "section": ".text._ZNK6google8protobuf12FieldOptions18_InternalSerializeEPhPNS0_2io19EpsCopyOutputStreamE",
+          "symbol": "_ZNK6google8protobuf12FieldOptions18_InternalSerializeEPhPNS0_2io19EpsCopyOutputStreamE",
+          "target": "0x821a6340",
+          "target_size": 876,
+          "target_sha256": "8cf0eae7e4682319e9cec40af75fcf482ec1d7d8da79bf24df341c3070815704"
+        }
+      }
+    },
+    {
+      "library": "Protobuf-3.12.4",
+      "source": "src/google/protobuf/descriptor.pb.cc",
+      "symbol": "_ZNK6google8protobuf20OneofDescriptorProto18_InternalSerializeEPhPNS0_2io19EpsCopyOutputStreamE",
+      "va": "0x8219c700",
+      "size": 452,
+      "source_sha256": "403370f52780d39c457fb73a1ea30e72aab359a1ff910535965b890b37c82018",
+      "compiler_override": "20.1.8",
+      "file_prefix": "external/protobuf+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14",
+        "-mtune=cortex-x2"
+      ],
+      "link": true,
+      "symbols": {
+        "memcpy": 2210800496,
+        "_ZN6google8protobuf2io19EpsCopyOutputStream30WriteStringMaybeAliasedOutlineEjRKNSt3__112basic_stringIcNS3_11char_traitsIcEENS3_9allocatorIcEEEEPh": 2183053504,
+        "_ZN6google8protobuf2io19EpsCopyOutputStream19EnsureSpaceFallbackEPh": 2183052736,
+        "_ZN6google8protobuf8internal10WireFormat37InternalSerializeUnknownFieldsToArrayERKNS0_15UnknownFieldSetEPhPNS0_2io19EpsCopyOutputStreamE": 2182957216
+      },
+      "callsite_bindings": {
+        "0xa4": "0x8219c7a4",
+        "0xe0": "0x8219c7e0",
+        "0xfc": "0x8219c7fc",
+        "0x114": "0x8219c814",
+        "0x154": "0x8219c854",
+        "0x190": "0x8219c890",
+        "0x1c0": "0x8219c8c0"
+      },
+      "local_call_bindings": {
+        "0xe0": {
+          "section": ".text._ZNK6google8protobuf12OneofOptions18_InternalSerializeEPhPNS0_2io19EpsCopyOutputStreamE",
+          "symbol": "_ZNK6google8protobuf12OneofOptions18_InternalSerializeEPhPNS0_2io19EpsCopyOutputStreamE",
+          "target": "0x821a6fc0",
+          "target_size": 312,
+          "target_sha256": "e19790dda6cce494a546a54ffba5ff0525768ea214baadace712084cf59ef023"
+        },
+        "0x154": {
+          "section": ".text._ZNK6google8protobuf12OneofOptions18_InternalSerializeEPhPNS0_2io19EpsCopyOutputStreamE",
+          "symbol": "_ZNK6google8protobuf12OneofOptions18_InternalSerializeEPhPNS0_2io19EpsCopyOutputStreamE",
+          "target": "0x821a6fc0",
+          "target_size": 312,
+          "target_sha256": "e19790dda6cce494a546a54ffba5ff0525768ea214baadace712084cf59ef023"
+        },
+        "0x190": {
+          "section": ".text._ZNK6google8protobuf12OneofOptions18_InternalSerializeEPhPNS0_2io19EpsCopyOutputStreamE",
+          "symbol": "_ZNK6google8protobuf12OneofOptions18_InternalSerializeEPhPNS0_2io19EpsCopyOutputStreamE",
+          "target": "0x821a6fc0",
+          "target_size": 312,
+          "target_sha256": "e19790dda6cce494a546a54ffba5ff0525768ea214baadace712084cf59ef023"
+        }
+      }
+    },
+    {
+      "library": "Protobuf-3.12.4",
+      "source": "src/google/protobuf/descriptor.pb.cc",
+      "symbol": "_ZNK6google8protobuf24EnumValueDescriptorProto18_InternalSerializeEPhPNS0_2io19EpsCopyOutputStreamE",
+      "va": "0x8219fbc0",
+      "size": 616,
+      "source_sha256": "403370f52780d39c457fb73a1ea30e72aab359a1ff910535965b890b37c82018",
+      "compiler_override": "20.1.8",
+      "file_prefix": "external/protobuf+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14",
+        "-mtune=cortex-x2"
+      ],
+      "link": true,
+      "symbols": {
+        "memcpy": 2210800496,
+        "_ZN6google8protobuf2io19EpsCopyOutputStream30WriteStringMaybeAliasedOutlineEjRKNSt3__112basic_stringIcNS3_11char_traitsIcEENS3_9allocatorIcEEEEPh": 2183053504,
+        "_ZN6google8protobuf2io19EpsCopyOutputStream19EnsureSpaceFallbackEPh": 2183052736,
+        "_ZN6google8protobuf8internal10WireFormat37InternalSerializeUnknownFieldsToArrayERKNS0_15UnknownFieldSetEPhPNS0_2io19EpsCopyOutputStreamE": 2182957216
+      },
+      "callsite_bindings": {
+        "0xa8": "0x8219fc68",
+        "0xec": "0x8219fcac",
+        "0x104": "0x8219fcc4",
+        "0x19c": "0x8219fd5c",
+        "0x1b8": "0x8219fd78",
+        "0x1f8": "0x8219fdb8",
+        "0x234": "0x8219fdf4",
+        "0x264": "0x8219fe24"
+      },
+      "local_call_bindings": {
+        "0x19c": {
+          "section": ".text._ZNK6google8protobuf16EnumValueOptions18_InternalSerializeEPhPNS0_2io19EpsCopyOutputStreamE",
+          "symbol": "_ZNK6google8protobuf16EnumValueOptions18_InternalSerializeEPhPNS0_2io19EpsCopyOutputStreamE",
+          "target": "0x821a8500",
+          "target_size": 364,
+          "target_sha256": "4d094eb4967738b84ace1c7055dc399d07be43aa5f6475342b3fa047181c7cd5"
+        },
+        "0x1f8": {
+          "section": ".text._ZNK6google8protobuf16EnumValueOptions18_InternalSerializeEPhPNS0_2io19EpsCopyOutputStreamE",
+          "symbol": "_ZNK6google8protobuf16EnumValueOptions18_InternalSerializeEPhPNS0_2io19EpsCopyOutputStreamE",
+          "target": "0x821a8500",
+          "target_size": 364,
+          "target_sha256": "4d094eb4967738b84ace1c7055dc399d07be43aa5f6475342b3fa047181c7cd5"
+        },
+        "0x234": {
+          "section": ".text._ZNK6google8protobuf16EnumValueOptions18_InternalSerializeEPhPNS0_2io19EpsCopyOutputStreamE",
+          "symbol": "_ZNK6google8protobuf16EnumValueOptions18_InternalSerializeEPhPNS0_2io19EpsCopyOutputStreamE",
+          "target": "0x821a8500",
+          "target_size": 364,
+          "target_sha256": "4d094eb4967738b84ace1c7055dc399d07be43aa5f6475342b3fa047181c7cd5"
+        }
+      }
+    },
+    {
+      "library": "Protobuf-3.12.4",
+      "source": "src/google/protobuf/descriptor.pb.cc",
+      "symbol": "_ZNK6google8protobuf21MethodDescriptorProto18_InternalSerializeEPhPNS0_2io19EpsCopyOutputStreamE",
+      "va": "0x821a2370",
+      "size": 836,
+      "source_sha256": "403370f52780d39c457fb73a1ea30e72aab359a1ff910535965b890b37c82018",
+      "compiler_override": "20.1.8",
+      "file_prefix": "external/protobuf+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14",
+        "-mtune=cortex-x2"
+      ],
+      "link": true,
+      "symbols": {
+        "memcpy": 2210800496,
+        "_ZN6google8protobuf2io19EpsCopyOutputStream30WriteStringMaybeAliasedOutlineEjRKNSt3__112basic_stringIcNS3_11char_traitsIcEENS3_9allocatorIcEEEEPh": 2183053504,
+        "_ZN6google8protobuf2io19EpsCopyOutputStream19EnsureSpaceFallbackEPh": 2183052736,
+        "_ZN6google8protobuf8internal10WireFormat37InternalSerializeUnknownFieldsToArrayERKNS0_15UnknownFieldSetEPhPNS0_2io19EpsCopyOutputStreamE": 2182957216
+      },
+      "callsite_bindings": {
+        "0xb4": "0x821a2424",
+        "0x120": "0x821a2490",
+        "0x18c": "0x821a24fc",
+        "0x1c8": "0x821a2538",
+        "0x1e0": "0x821a2550",
+        "0x1f8": "0x821a2568",
+        "0x210": "0x821a2580",
+        "0x228": "0x821a2598",
+        "0x268": "0x821a25d8",
+        "0x2a0": "0x821a2610",
+        "0x318": "0x821a2688",
+        "0x324": "0x821a2694",
+        "0x338": "0x821a26a8"
+      },
+      "local_call_bindings": {
+        "0x1c8": {
+          "section": ".text._ZNK6google8protobuf13MethodOptions18_InternalSerializeEPhPNS0_2io19EpsCopyOutputStreamE",
+          "symbol": "_ZNK6google8protobuf13MethodOptions18_InternalSerializeEPhPNS0_2io19EpsCopyOutputStreamE",
+          "target": "0x821a9a60",
+          "target_size": 540,
+          "target_sha256": "f0ffd809bed5bdd1844169c6f2cfb94c560dc4345de0f6dea248f2c7274d01ae"
+        },
+        "0x268": {
+          "section": ".text._ZNK6google8protobuf13MethodOptions18_InternalSerializeEPhPNS0_2io19EpsCopyOutputStreamE",
+          "symbol": "_ZNK6google8protobuf13MethodOptions18_InternalSerializeEPhPNS0_2io19EpsCopyOutputStreamE",
+          "target": "0x821a9a60",
+          "target_size": 540,
+          "target_sha256": "f0ffd809bed5bdd1844169c6f2cfb94c560dc4345de0f6dea248f2c7274d01ae"
+        },
+        "0x2a0": {
+          "section": ".text._ZNK6google8protobuf13MethodOptions18_InternalSerializeEPhPNS0_2io19EpsCopyOutputStreamE",
+          "symbol": "_ZNK6google8protobuf13MethodOptions18_InternalSerializeEPhPNS0_2io19EpsCopyOutputStreamE",
+          "target": "0x821a9a60",
+          "target_size": 540,
+          "target_sha256": "f0ffd809bed5bdd1844169c6f2cfb94c560dc4345de0f6dea248f2c7274d01ae"
+        }
+      }
+    },
+    {
+      "library": "Protobuf-3.12.4",
+      "source": "src/google/protobuf/descriptor.pb.cc",
+      "symbol": "_ZNK6google8protobuf11FileOptions18_InternalSerializeEPhPNS0_2io19EpsCopyOutputStreamE",
+      "va": "0x821a3f40",
+      "size": 2380,
+      "source_sha256": "403370f52780d39c457fb73a1ea30e72aab359a1ff910535965b890b37c82018",
+      "compiler_override": "20.1.8",
+      "file_prefix": "external/protobuf+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14",
+        "-mtune=cortex-x2"
+      ],
+      "link": true,
+      "symbols": {
+        "memcpy": 2210800496,
+        "_ZN6google8protobuf2io19EpsCopyOutputStream30WriteStringMaybeAliasedOutlineEjRKNSt3__112basic_stringIcNS3_11char_traitsIcEENS3_9allocatorIcEEEEPh": 2183053504,
+        "_ZN6google8protobuf2io19EpsCopyOutputStream19EnsureSpaceFallbackEPh": 2183052736,
+        "_ZNK6google8protobuf8internal12ExtensionSet18_InternalSerializeEiiPhPNS0_2io19EpsCopyOutputStreamE": 2183026336,
+        "_ZN6google8protobuf8internal10WireFormat37InternalSerializeUnknownFieldsToArrayERKNS0_15UnknownFieldSetEPhPNS0_2io19EpsCopyOutputStreamE": 2182957216
+      },
+      "callsite_bindings": {
+        "0xdc": "0x821a401c",
+        "0x148": "0x821a4088",
+        "0x18c": "0x821a40cc",
+        "0x1a4": "0x821a40e4",
+        "0x1bc": "0x821a40fc",
+        "0x2a8": "0x821a41e8",
+        "0x410": "0x821a4350",
+        "0x47c": "0x821a43bc",
+        "0x4e8": "0x821a4428",
+        "0x554": "0x821a4494",
+        "0x5c0": "0x821a4500",
+        "0x650": "0x821a4590",
+        "0x6bc": "0x821a45fc",
+        "0x6ec": "0x821a462c",
+        "0x778": "0x821a46b8",
+        "0x78c": "0x821a46cc",
+        "0x7a4": "0x821a46e4",
+        "0x7bc": "0x821a46fc",
+        "0x7d4": "0x821a4714",
+        "0x7ec": "0x821a472c",
+        "0x804": "0x821a4744",
+        "0x81c": "0x821a475c",
+        "0x834": "0x821a4774",
+        "0x854": "0x821a4794",
+        "0x894": "0x821a47d4",
+        "0x8a0": "0x821a47e0",
+        "0x8b4": "0x821a47f4",
+        "0x8c8": "0x821a4808",
+        "0x8dc": "0x821a481c",
+        "0x8f0": "0x821a4830",
+        "0x904": "0x821a4844",
+        "0x918": "0x821a4858",
+        "0x92c": "0x821a486c",
+        "0x940": "0x821a4880"
+      },
+      "local_call_bindings": {
+        "0x6ec": {
+          "section": ".text._ZNK6google8protobuf19UninterpretedOption18_InternalSerializeEPhPNS0_2io19EpsCopyOutputStreamE",
+          "symbol": "_ZNK6google8protobuf19UninterpretedOption18_InternalSerializeEPhPNS0_2io19EpsCopyOutputStreamE",
+          "target": "0x821ab360",
+          "target_size": 1096,
+          "target_sha256": "1a227d185f2df1d815bbbc55a8c8fbdaa4d9b8c7de5b4be67e68a6c50421e006"
+        }
+      }
+    },
+    {
+      "library": "Protobuf-3.12.4",
+      "source": "src/google/protobuf/descriptor.pb.cc",
+      "symbol": "_ZNK6google8protobuf19UninterpretedOption18_InternalSerializeEPhPNS0_2io19EpsCopyOutputStreamE",
+      "va": "0x821ab360",
+      "size": 1096,
+      "source_sha256": "403370f52780d39c457fb73a1ea30e72aab359a1ff910535965b890b37c82018",
+      "compiler_override": "20.1.8",
+      "file_prefix": "external/protobuf+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14",
+        "-mtune=cortex-x2"
+      ],
+      "link": true,
+      "symbols": {
+        "_ZN6google8protobuf2io19EpsCopyOutputStream19EnsureSpaceFallbackEPh": 2183052736,
+        "memcpy": 2210800496,
+        "_ZN6google8protobuf2io19EpsCopyOutputStream30WriteStringMaybeAliasedOutlineEjRKNSt3__112basic_stringIcNS3_11char_traitsIcEENS3_9allocatorIcEEEEPh": 2183053504,
+        "_ZN6google8protobuf8internal10WireFormat37InternalSerializeUnknownFieldsToArrayERKNS0_15UnknownFieldSetEPhPNS0_2io19EpsCopyOutputStreamE": 2182957216
+      },
+      "callsite_bindings": {
+        "0x4c": "0x821ab3ac",
+        "0xd8": "0x821ab438",
+        "0x17c": "0x821ab4dc",
+        "0x1c0": "0x821ab520",
+        "0x1d8": "0x821ab538",
+        "0x278": "0x821ab5d8",
+        "0x360": "0x821ab6c0",
+        "0x3cc": "0x821ab72c",
+        "0x3fc": "0x821ab75c",
+        "0x408": "0x821ab768",
+        "0x420": "0x821ab780",
+        "0x43c": "0x821ab79c"
+      },
+      "local_call_bindings": {
+        "0x4c": {
+          "section": ".text._ZNK6google8protobuf28UninterpretedOption_NamePart18_InternalSerializeEPhPNS0_2io19EpsCopyOutputStreamE",
+          "symbol": "_ZNK6google8protobuf28UninterpretedOption_NamePart18_InternalSerializeEPhPNS0_2io19EpsCopyOutputStreamE",
+          "target": "0x821aa470",
+          "target_size": 296,
+          "target_sha256": "1334a37daa0f631e085573fba0308787a66b908148a93d8214808be6e0f4aea0"
+        }
+      }
+    },
+    {
+      "library": "Protobuf-3.12.4",
+      "source": "src/google/protobuf/message.cc",
+      "symbol": "_ZN6google8protobuf8internal18GenericTypeHandlerINS0_7MessageEE8GetArenaEPS3_",
+      "va": "0x821b3ae0",
+      "size": 24,
+      "source_sha256": "e62bc864fba5505bf470f8065db62c2c71d4714696cfa42f4773344fa6dc88b6",
+      "compiler_override": "19.1.7",
+      "file_prefix": "external/protobuf+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ]
+    },
+    {
+      "library": "Protobuf-3.12.4",
+      "source": "src/google/protobuf/message.cc",
+      "symbol": "_ZNK6google8protobuf8internal20RepeatedFieldWrapperIiE12SwapElementsEPvii",
+      "va": "0x821b4e40",
+      "size": 16,
+      "source_sha256": "e62bc864fba5505bf470f8065db62c2c71d4714696cfa42f4773344fa6dc88b6",
+      "compiler_override": "19.1.7",
+      "file_prefix": "external/protobuf+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ],
+      "link": true,
+      "symbols": {
+        "_ZN6google8protobuf13RepeatedFieldIiE12SwapElementsEii": 2183078352
+      },
+      "callsite_bindings": {
+        "0xc": "0x821b4e4c"
+      }
+    },
+    {
+      "library": "Protobuf-3.12.4",
+      "source": "src/google/protobuf/message.cc",
+      "symbol": "_ZNK6google8protobuf8internal20RepeatedFieldWrapperIiE12SwapElementsEPvii",
+      "va": "0x821b4f80",
+      "size": 16,
+      "source_sha256": "e62bc864fba5505bf470f8065db62c2c71d4714696cfa42f4773344fa6dc88b6",
+      "compiler_override": "19.1.7",
+      "file_prefix": "external/protobuf+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ],
+      "link": true,
+      "symbols": {
+        "_ZN6google8protobuf13RepeatedFieldIiE12SwapElementsEii": 2183079168
+      },
+      "callsite_bindings": {
+        "0xc": "0x821b4f8c"
+      }
+    },
+    {
+      "library": "Protobuf-3.12.4",
+      "source": "src/google/protobuf/message.cc",
+      "symbol": "_ZNK6google8protobuf8internal20RepeatedFieldWrapperIiE12SwapElementsEPvii",
+      "va": "0x821b50c0",
+      "size": 16,
+      "source_sha256": "e62bc864fba5505bf470f8065db62c2c71d4714696cfa42f4773344fa6dc88b6",
+      "compiler_override": "19.1.7",
+      "file_prefix": "external/protobuf+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ],
+      "link": true,
+      "symbols": {
+        "_ZN6google8protobuf13RepeatedFieldIiE12SwapElementsEii": 2183079984
+      },
+      "callsite_bindings": {
+        "0xc": "0x821b50cc"
+      }
+    },
+    {
+      "library": "Protobuf-3.12.4",
+      "source": "src/google/protobuf/message.cc",
+      "symbol": "_ZNK6google8protobuf8internal20RepeatedFieldWrapperIiE12SwapElementsEPvii",
+      "va": "0x821b5200",
+      "size": 16,
+      "source_sha256": "e62bc864fba5505bf470f8065db62c2c71d4714696cfa42f4773344fa6dc88b6",
+      "compiler_override": "19.1.7",
+      "file_prefix": "external/protobuf+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ],
+      "link": true,
+      "symbols": {
+        "_ZN6google8protobuf13RepeatedFieldIiE12SwapElementsEii": 2183080800
+      },
+      "callsite_bindings": {
+        "0xc": "0x821b520c"
+      }
+    },
+    {
+      "library": "Protobuf-3.12.4",
+      "source": "src/google/protobuf/message.cc",
+      "symbol": "_ZNK6google8protobuf8internal16MapFieldAccessor4SizeEPKv",
+      "va": "0x821b6150",
+      "size": 28,
+      "source_sha256": "e62bc864fba5505bf470f8065db62c2c71d4714696cfa42f4773344fa6dc88b6",
+      "compiler_override": "19.1.7",
+      "file_prefix": "external/protobuf+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ],
+      "link": true,
+      "symbols": {
+        "_ZNK6google8protobuf8internal12MapFieldBase16GetRepeatedFieldEv": 2182834976
+      },
+      "callsite_bindings": {
+        "0xc": "0x821b615c"
+      }
+    },
+    {
+      "library": "Protobuf-3.12.4",
+      "source": "src/google/protobuf/message.cc",
+      "symbol": "_ZNK6google8protobuf8internal16MapFieldAccessor3NewEPKv",
+      "va": "0x821b6430",
+      "size": 16,
+      "source_sha256": "e62bc864fba5505bf470f8065db62c2c71d4714696cfa42f4773344fa6dc88b6",
+      "compiler_override": "19.1.7",
+      "file_prefix": "external/protobuf+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ]
+    },
+    {
+      "library": "Protobuf-3.12.4",
+      "source": "src/google/protobuf/message.cc",
+      "symbol": "_ZNK6google8protobuf8internal16MapFieldAccessor14ConvertToEntryEPKvPNS0_7MessageE",
+      "va": "0x821b6440",
+      "size": 16,
+      "source_sha256": "e62bc864fba5505bf470f8065db62c2c71d4714696cfa42f4773344fa6dc88b6",
+      "compiler_override": "19.1.7",
+      "file_prefix": "external/protobuf+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ]
+    },
+    {
+      "library": "Protobuf-3.12.4",
+      "source": "src/google/protobuf/message.cc",
+      "symbol": "_ZNK6google8protobuf8internal23RepeatedPtrFieldWrapperINSt3__112basic_stringIcNS3_11char_traitsIcEENS3_9allocatorIcEEEEE12SwapElementsEPvii",
+      "va": "0x821b6a80",
+      "size": 28,
+      "source_sha256": "e62bc864fba5505bf470f8065db62c2c71d4714696cfa42f4773344fa6dc88b6",
+      "compiler_override": "19.1.7",
+      "file_prefix": "external/protobuf+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ]
+    },
+    {
+      "library": "Protobuf-3.12.4",
+      "source": "src/google/protobuf/map_field.cc",
+      "symbol": "_ZNK6google8protobuf8internal12MapFieldBase16GetRepeatedFieldEv",
+      "va": "0x821b6b20",
+      "size": 28,
+      "source_sha256": "606ba84a11288009e73ac95329bf63d3a411e1d97f11c8e360081909742f562a",
+      "compiler_override": "19.1.7",
+      "file_prefix": "external/protobuf+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ],
+      "link": true,
+      "callsite_bindings": {
+        "0xc": "0x821b6b2c"
+      },
+      "local_call_bindings": {
+        "0xc": {
+          "section": ".text._ZNK6google8protobuf8internal12MapFieldBase24SyncRepeatedFieldWithMapEv",
+          "symbol": "_ZNK6google8protobuf8internal12MapFieldBase24SyncRepeatedFieldWithMapEv",
+          "target": "0x821b6b40",
+          "target_size": 272,
+          "target_sha256": "2ed3f6ed4f845fe79d1130dcfc00c3a8154ce30525fae1dbdbcefdf48a1f3fb8"
+        }
+      }
+    },
+    {
+      "library": "Protobuf-3.12.4",
+      "source": "src/google/protobuf/map_field.cc",
+      "symbol": "_ZNK6google8protobuf8internal23TypeDefinedMapFieldBaseINS0_6MapKeyENS0_11MapValueRefEE13EqualIteratorERKNS0_11MapIteratorES8_",
+      "va": "0x821b9480",
+      "size": 28,
+      "source_sha256": "606ba84a11288009e73ac95329bf63d3a411e1d97f11c8e360081909742f562a",
+      "compiler_override": "19.1.7",
+      "file_prefix": "external/protobuf+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ]
+    },
+    {
+      "library": "Protobuf-3.12.4",
+      "source": "src/google/protobuf/descriptor_database.cc",
+      "symbol": "_ZN6google8protobuf24SimpleDescriptorDatabase16FindAllFileNamesEPNSt3__16vectorINS2_12basic_stringIcNS2_11char_traitsIcEENS2_9allocatorIcEEEENS7_IS9_EEEE",
+      "va": "0x821be540",
+      "size": 28,
+      "source_sha256": "8485798409d092d7bdba47e6b11b7f9e693ee841c7858ce20374e7c900b0d22c",
+      "compiler_override": "19.1.7",
+      "file_prefix": "external/protobuf+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ],
+      "link": true,
+      "callsite_bindings": {
+        "0xc": "0x821be54c"
+      },
+      "local_call_bindings": {
+        "0xc": {
+          "section": ".text._ZN6google8protobuf24SimpleDescriptorDatabase15DescriptorIndexIPKNS0_19FileDescriptorProtoEE16FindAllFileNamesEPNSt3__16vectorINS7_12basic_stringIcNS7_11char_traitsIcEENS7_9allocatorIcEEEENSC_ISE_EEEE",
+          "symbol": "_ZN6google8protobuf24SimpleDescriptorDatabase15DescriptorIndexIPKNS0_19FileDescriptorProtoEE16FindAllFileNamesEPNSt3__16vectorINS7_12basic_stringIcNS7_11char_traitsIcEENS7_9allocatorIcEEEENSC_ISE_EEEE",
+          "target": "0x821be560",
+          "target_size": 364,
+          "target_sha256": "d51a70faef55e0c8667c0c321f911db61f0ca0c8dabebeb672afb5cc46b83ec4"
+        }
+      }
+    },
+    {
+      "library": "Protobuf-3.12.4",
+      "source": "src/google/protobuf/text_format.cc",
+      "symbol": "_ZNK6google8protobuf10TextFormat6Finder11FindAnyTypeERKNS0_7MessageERKNSt3__112basic_stringIcNS6_11char_traitsIcEENS6_9allocatorIcEEEESE_",
+      "va": "0x821c05e0",
+      "size": 16,
+      "source_sha256": "387f494c6c1da00cc012493f28babb105ebe194f9fc81e4e5f94b291881fdac0",
+      "compiler_override": "19.1.7",
+      "file_prefix": "external/protobuf+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ],
+      "link": true,
+      "callsite_bindings": {
+        "0xc": "0x821c05ec"
+      },
+      "local_call_bindings": {
+        "0xc": {
+          "section": ".text._ZN6google8protobuf12_GLOBAL__N_124DefaultFinderFindAnyTypeERKNS0_7MessageERKNSt3__112basic_stringIcNS5_11char_traitsIcEENS5_9allocatorIcEEEESD_",
+          "symbol": "_ZN6google8protobuf12_GLOBAL__N_124DefaultFinderFindAnyTypeERKNS0_7MessageERKNSt3__112basic_stringIcNS5_11char_traitsIcEENS5_9allocatorIcEEEESD_",
+          "target": "0x821c05f0",
+          "target_size": 264,
+          "target_sha256": "1ab793a7ca8574de0eb6177e12ccd9829cbe9dfa9b2031b7dc39edf32071709d",
+          "rel_type": "R_AARCH64_JUMP26"
+        }
+      }
+    },
+    {
+      "library": "Protobuf-3.12.4",
+      "source": "src/google/protobuf/text_format.cc",
+      "symbol": "_ZN6google8protobuf10TextFormat6ParserC2Ev",
+      "va": "0x821c0710",
+      "size": 20,
+      "source_sha256": "387f494c6c1da00cc012493f28babb105ebe194f9fc81e4e5f94b291881fdac0",
+      "compiler_override": "19.1.7",
+      "file_prefix": "external/protobuf+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ]
+    },
+    {
+      "library": "Protobuf-3.12.4",
+      "source": "src/google/protobuf/text_format.cc",
+      "symbol": "_ZNK6google8protobuf10TextFormat21FastFieldValuePrinter14PrintFieldNameERKNS0_7MessageEiiPKNS0_10ReflectionEPKNS0_15FieldDescriptorEPNS1_17BaseTextGeneratorE",
+      "va": "0x821c17e0",
+      "size": 24,
+      "source_sha256": "387f494c6c1da00cc012493f28babb105ebe194f9fc81e4e5f94b291881fdac0",
+      "compiler_override": "19.1.7",
+      "file_prefix": "external/protobuf+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ]
+    },
+    {
+      "library": "Protobuf-3.12.4",
+      "source": "src/google/protobuf/text_format.cc",
+      "symbol": "_ZNK6google8protobuf10TextFormat7Printer23PrintShortRepeatedFieldERKNS0_7MessageEPKNS0_10ReflectionEPKNS0_15FieldDescriptorEPNS2_13TextGeneratorE",
+      "va": "0x821c40e0",
+      "size": 328,
+      "source_sha256": "387f494c6c1da00cc012493f28babb105ebe194f9fc81e4e5f94b291881fdac0",
+      "compiler_override": "20.1.8",
+      "file_prefix": "external/protobuf+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14",
+        "-mtune=cortex-x2"
+      ],
+      "link": true,
+      "symbols": {
+        "_ZNK6google8protobuf10Reflection9FieldSizeERKNS0_7MessageEPKNS0_15FieldDescriptorE": 2182457696
+      },
+      "callsite_bindings": {
+        "0x34": "0x821c4114",
+        "0x58": "0x821c4138",
+        "0x98": "0x821c4178",
+        "0xf0": "0x821c41d0"
+      },
+      "local_call_bindings": {
+        "0x58": {
+          "section": ".text._ZNK6google8protobuf10TextFormat7Printer14PrintFieldNameERKNS0_7MessageEiiPKNS0_10ReflectionEPKNS0_15FieldDescriptorEPNS2_13TextGeneratorE",
+          "symbol": "_ZNK6google8protobuf10TextFormat7Printer14PrintFieldNameERKNS0_7MessageEiiPKNS0_10ReflectionEPKNS0_15FieldDescriptorEPNS2_13TextGeneratorE",
+          "target": "0x821c4240",
+          "target_size": 440,
+          "target_sha256": "64278a123af60d166a510a5effa7c8e319902f0cace87501c222af6d8e1a8668"
+        },
+        "0x98": {
+          "section": ".text._ZNK6google8protobuf10TextFormat7Printer15PrintFieldValueERKNS0_7MessageEPKNS0_10ReflectionEPKNS0_15FieldDescriptorEiPNS2_13TextGeneratorE",
+          "symbol": "_ZNK6google8protobuf10TextFormat7Printer15PrintFieldValueERKNS0_7MessageEPKNS0_10ReflectionEPKNS0_15FieldDescriptorEiPNS2_13TextGeneratorE",
+          "target": "0x821c3040",
+          "target_size": 1724,
+          "target_sha256": "991880ebcbb715fe88b262b9cfb1c2054db20121ccd6f6d12cdd6b6dcf61c1de"
+        },
+        "0xf0": {
+          "section": ".text._ZNK6google8protobuf10TextFormat7Printer15PrintFieldValueERKNS0_7MessageEPKNS0_10ReflectionEPKNS0_15FieldDescriptorEiPNS2_13TextGeneratorE",
+          "symbol": "_ZNK6google8protobuf10TextFormat7Printer15PrintFieldValueERKNS0_7MessageEPKNS0_10ReflectionEPKNS0_15FieldDescriptorEiPNS2_13TextGeneratorE",
+          "target": "0x821c3040",
+          "target_size": 1724,
+          "target_sha256": "991880ebcbb715fe88b262b9cfb1c2054db20121ccd6f6d12cdd6b6dcf61c1de"
+        }
+      },
+      "string_bindings": {
+        ".rodata.str1.1": {
+          "0x144": {
+            "address": "0x83cb68c5",
+            "sha256": "73e2ceba97b63269421e2249265772c505da871c76d71e17ecb0908561ba8a66"
+          },
+          "0xbb": {
+            "address": "0x83ce59e8",
+            "sha256": "3d757ff595408954cec727b0d878225712ce19aec0114f97f903407756702d14"
+          },
+          "0x148": {
+            "address": "0x83d9b0e9",
+            "sha256": "2d5e4cd73329576f2d35d360899d2b3723308bc5d7091209034d8822efa20c34"
+          },
+          "0x14b": {
+            "address": "0x83d74cab",
+            "sha256": "ce8e257149b4d7981cd34e4bdfe8f495d3d78b4ff47c8ab752f05b91ff4fcf65"
+          }
+        }
+      }
+    },
+    {
+      "library": "Protobuf-3.12.4",
+      "source": "src/google/protobuf/text_format.cc",
+      "symbol": "_ZN6google8protobuf10TextFormat7Printer13TextGenerator6IndentEv",
+      "va": "0x821ca5a0",
+      "size": 16,
+      "source_sha256": "387f494c6c1da00cc012493f28babb105ebe194f9fc81e4e5f94b291881fdac0",
+      "compiler_override": "19.1.7",
+      "file_prefix": "external/protobuf+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ]
+    },
+    {
+      "library": "Protobuf-3.12.4",
+      "source": "src/google/protobuf/dynamic_message.cc",
+      "symbol": "_ZNK6google8protobuf14DynamicMessage3NewEv",
+      "va": "0x821d1340",
+      "size": 16,
+      "source_sha256": "3e2e31fe1d6ec8803154737cc9be0a70f8bea61332e80fa1b63d87f18bb20a64",
+      "compiler_override": "19.1.7",
+      "file_prefix": "external/protobuf+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ]
+    },
+    {
+      "library": "Protobuf-3.12.4",
+      "source": "src/google/protobuf/dynamic_message.cc",
+      "symbol": "_ZNK6google8protobuf14DynamicMessage11GetMetadataEv",
+      "va": "0x821d1430",
+      "size": 16,
+      "source_sha256": "3e2e31fe1d6ec8803154737cc9be0a70f8bea61332e80fa1b63d87f18bb20a64",
+      "compiler_override": "19.1.7",
+      "file_prefix": "external/protobuf+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ]
+    },
+    {
+      "library": "Protobuf-3.12.4",
+      "source": "src/google/protobuf/unknown_field_set.cc",
+      "symbol": "_ZN6google8protobuf8internal17UnknownFieldParseEmPNS0_15UnknownFieldSetEPKcPNS1_12ParseContextE",
+      "va": "0x821d30f0",
+      "size": 24,
+      "source_sha256": "2039725bc2c54fd8ba355ec3138601d1c121ae5388e7ada9e3a6a196ca4069a3",
+      "compiler_override": "19.1.7",
+      "file_prefix": "external/protobuf+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ],
+      "link": true,
+      "callsite_bindings": {
+        "0xc": "0x821d30fc"
+      },
+      "local_call_bindings": {
+        "0xc": {
+          "section": ".text._ZN6google8protobuf8internal11FieldParserINS1_24UnknownFieldParserHelperEEEPKcmRT_S5_PNS1_12ParseContextE",
+          "symbol": "_ZN6google8protobuf8internal11FieldParserINS1_24UnknownFieldParserHelperEEEPKcmRT_S5_PNS1_12ParseContextE",
+          "target": "0x821d3120",
+          "target_size": 760,
+          "target_sha256": "2960972f31a5922a74b4dd07a15d5badba121dc29ea51b74503a2db033e91c61"
+        }
+      }
+    },
+    {
+      "library": "Protobuf-3.12.4",
+      "source": "src/google/protobuf/util/time_util.cc",
+      "symbol": "_ZN6google8protobuf4util8TimeUtil21DurationToNanosecondsERKNS0_8DurationE",
+      "va": "0x821d3b20",
+      "size": 24,
+      "source_sha256": "72c3a867b28a2aa59e15a5b6819b37dbdf7e54c8fec72aa8108bfd493d09a5fa",
+      "compiler_override": "19.1.7",
+      "file_prefix": "external/protobuf+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14",
+        "-mtune=cortex-x2"
+      ]
+    },
+    {
+      "library": "Protobuf-3.12.4",
+      "source": "src/google/protobuf/util/time_util.cc",
+      "symbol": "_ZN6google8protobuf4util8TimeUtil21DurationToNanosecondsERKNS0_8DurationE",
+      "va": "0x821d3bc0",
+      "size": 24,
+      "source_sha256": "72c3a867b28a2aa59e15a5b6819b37dbdf7e54c8fec72aa8108bfd493d09a5fa",
+      "compiler_override": "19.1.7",
+      "file_prefix": "external/protobuf+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14",
+        "-mtune=cortex-x2"
+      ]
+    },
+    {
+      "library": "Protobuf-3.12.4",
+      "source": "src/google/protobuf/arena.cc",
+      "symbol": "_ZN6google8protobuf8internal9ArenaImpl5BlockC2EmPS3_",
+      "va": "0x821e0b20",
+      "size": 16,
+      "source_sha256": "8cbbc938a191bb2b06907c3e7a6be47c4e6b8dad6d0881b4f0885b4384b0af4d",
+      "compiler_override": "19.1.7",
+      "file_prefix": "external/protobuf+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ]
+    },
+    {
+      "library": "Protobuf-3.12.4",
+      "source": "src/google/protobuf/extension_set.cc",
+      "symbol": "_ZN6google8protobuf8internal12ExtensionSetC2EPNS0_5ArenaE",
+      "va": "0x821e1a10",
+      "size": 16,
+      "source_sha256": "6b29add1074a4d44f5a8cfe2bd5c68791716537a991f283cac77c4c58ec55217",
+      "compiler_override": "19.1.7",
+      "file_prefix": "external/protobuf+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ]
+    },
+    {
+      "library": "Protobuf-3.12.4",
+      "source": "src/google/protobuf/extension_set.cc",
+      "symbol": "_ZN6google8protobuf8internal12ExtensionSetC2Ev",
+      "va": "0x821e1a20",
+      "size": 16,
+      "source_sha256": "6b29add1074a4d44f5a8cfe2bd5c68791716537a991f283cac77c4c58ec55217",
+      "compiler_override": "19.1.7",
+      "file_prefix": "external/protobuf+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ]
+    },
+    {
+      "library": "Protobuf-3.12.4",
+      "source": "src/google/protobuf/parse_context.cc",
+      "symbol": "_ZN6google8protobuf8internal18EpsCopyInputStream4NextEii",
+      "va": "0x821ed720",
+      "size": 1044,
+      "source_sha256": "3663ce39a6359e391f206b946edf6f1352850c1d50af2a730472e18dc5b33968",
+      "compiler_override": "20.1.8",
+      "file_prefix": "external/protobuf+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14",
+        "-mtune=cortex-x2"
+      ],
+      "link": true,
+      "symbols": {
+        "memcpy": 2210800496
+      },
+      "callsite_bindings": {
+        "0x3dc": "0x821edafc"
+      }
+    },
+    {
+      "library": "Protobuf-3.12.4",
+      "source": "src/google/protobuf/parse_context.cc",
+      "symbol": "_ZN6google8protobuf8internal12ParseContext12ParseMessageINS0_11MessageLiteEEEPKcPT_S6_",
+      "va": "0x821ee5a0",
+      "size": 324,
+      "source_sha256": "3663ce39a6359e391f206b946edf6f1352850c1d50af2a730472e18dc5b33968",
+      "compiler_override": "20.1.8",
+      "file_prefix": "external/protobuf+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14",
+        "-mtune=cortex-x2"
+      ]
+    },
+    {
+      "library": "Protobuf-3.12.4",
+      "source": "src/google/protobuf/parse_context.cc",
+      "symbol": "_ZN6google8protobuf8internal17PackedInt32ParserEPvPKcPNS1_12ParseContextE",
+      "va": "0x821eed20",
+      "size": 16,
+      "source_sha256": "3663ce39a6359e391f206b946edf6f1352850c1d50af2a730472e18dc5b33968",
+      "compiler_override": "19.1.7",
+      "file_prefix": "external/protobuf+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ],
+      "link": true,
+      "callsite_bindings": {
+        "0xc": "0x821eed2c"
+      },
+      "local_call_bindings": {
+        "0xc": {
+          "section": ".text._ZN6google8protobuf8internal18EpsCopyInputStream16ReadPackedVarintIZNS1_12VarintParserIiLb0EEEPKcPvS6_PNS1_12ParseContextEEUlmE_EES6_S6_T_",
+          "symbol": "_ZN6google8protobuf8internal18EpsCopyInputStream16ReadPackedVarintIZNS1_12VarintParserIiLb0EEEPKcPvS6_PNS1_12ParseContextEEUlmE_EES6_S6_T_",
+          "target": "0x821ef820",
+          "target_size": 708,
+          "target_sha256": "a02bc43430f0d8c6f52d3eef89aa0a9ef56ae2fa7f87024c3980e281a1cfe3e5",
+          "rel_type": "R_AARCH64_JUMP26"
+        }
+      }
+    },
+    {
+      "library": "Protobuf-3.12.4",
+      "source": "src/google/protobuf/parse_context.cc",
+      "symbol": "_ZN6google8protobuf8internal17PackedInt32ParserEPvPKcPNS1_12ParseContextE",
+      "va": "0x821eed30",
+      "size": 16,
+      "source_sha256": "3663ce39a6359e391f206b946edf6f1352850c1d50af2a730472e18dc5b33968",
+      "compiler_override": "19.1.7",
+      "file_prefix": "external/protobuf+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ],
+      "link": true,
+      "callsite_bindings": {
+        "0xc": "0x821eed3c"
+      },
+      "local_call_bindings": {
+        "0xc": {
+          "section": ".text._ZN6google8protobuf8internal18EpsCopyInputStream16ReadPackedVarintIZNS1_12VarintParserIiLb0EEEPKcPvS6_PNS1_12ParseContextEEUlmE_EES6_S6_T_",
+          "symbol": "_ZN6google8protobuf8internal18EpsCopyInputStream16ReadPackedVarintIZNS1_12VarintParserIiLb0EEEPKcPvS6_PNS1_12ParseContextEEUlmE_EES6_S6_T_",
+          "target": "0x821efb00",
+          "target_size": 708,
+          "target_sha256": "71b98770a9bdcefa03b0c42bee5128ac013ea9c124bec2add63635613c6fb68b",
+          "rel_type": "R_AARCH64_JUMP26"
+        }
+      }
+    },
+    {
+      "library": "Protobuf-3.12.4",
+      "source": "src/google/protobuf/parse_context.cc",
+      "symbol": "_ZN6google8protobuf8internal17PackedInt32ParserEPvPKcPNS1_12ParseContextE",
+      "va": "0x821eed40",
+      "size": 16,
+      "source_sha256": "3663ce39a6359e391f206b946edf6f1352850c1d50af2a730472e18dc5b33968",
+      "compiler_override": "19.1.7",
+      "file_prefix": "external/protobuf+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ],
+      "link": true,
+      "callsite_bindings": {
+        "0xc": "0x821eed4c"
+      },
+      "local_call_bindings": {
+        "0xc": {
+          "section": ".text._ZN6google8protobuf8internal18EpsCopyInputStream16ReadPackedVarintIZNS1_12VarintParserIiLb0EEEPKcPvS6_PNS1_12ParseContextEEUlmE_EES6_S6_T_",
+          "symbol": "_ZN6google8protobuf8internal18EpsCopyInputStream16ReadPackedVarintIZNS1_12VarintParserIiLb0EEEPKcPvS6_PNS1_12ParseContextEEUlmE_EES6_S6_T_",
+          "target": "0x821efde0",
+          "target_size": 744,
+          "target_sha256": "ebb3336d44f36538781e7a067daa830766da8f39a58ade2b74a68d0d98d28be7",
+          "rel_type": "R_AARCH64_JUMP26"
+        }
+      }
+    },
+    {
+      "library": "Protobuf-3.12.4",
+      "source": "src/google/protobuf/parse_context.cc",
+      "symbol": "_ZN6google8protobuf8internal17PackedInt32ParserEPvPKcPNS1_12ParseContextE",
+      "va": "0x821eed50",
+      "size": 16,
+      "source_sha256": "3663ce39a6359e391f206b946edf6f1352850c1d50af2a730472e18dc5b33968",
+      "compiler_override": "19.1.7",
+      "file_prefix": "external/protobuf+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ],
+      "link": true,
+      "callsite_bindings": {
+        "0xc": "0x821eed5c"
+      },
+      "local_call_bindings": {
+        "0xc": {
+          "section": ".text._ZN6google8protobuf8internal18EpsCopyInputStream16ReadPackedVarintIZNS1_12VarintParserIiLb0EEEPKcPvS6_PNS1_12ParseContextEEUlmE_EES6_S6_T_",
+          "symbol": "_ZN6google8protobuf8internal18EpsCopyInputStream16ReadPackedVarintIZNS1_12VarintParserIiLb0EEEPKcPvS6_PNS1_12ParseContextEEUlmE_EES6_S6_T_",
+          "target": "0x821f00e0",
+          "target_size": 744,
+          "target_sha256": "316941a97a66d4bce42b3dae6e2181eb9e84bd6e1fc99aebbdd02bb1c2459b11",
+          "rel_type": "R_AARCH64_JUMP26"
+        }
+      }
+    },
+    {
+      "library": "Protobuf-3.12.4",
+      "source": "src/google/protobuf/parse_context.cc",
+      "symbol": "_ZN6google8protobuf8internal17PackedInt32ParserEPvPKcPNS1_12ParseContextE",
+      "va": "0x821eed60",
+      "size": 16,
+      "source_sha256": "3663ce39a6359e391f206b946edf6f1352850c1d50af2a730472e18dc5b33968",
+      "compiler_override": "19.1.7",
+      "file_prefix": "external/protobuf+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ],
+      "link": true,
+      "callsite_bindings": {
+        "0xc": "0x821eed6c"
+      },
+      "local_call_bindings": {
+        "0xc": {
+          "section": ".text._ZN6google8protobuf8internal18EpsCopyInputStream16ReadPackedVarintIZNS1_12VarintParserIiLb0EEEPKcPvS6_PNS1_12ParseContextEEUlmE_EES6_S6_T_",
+          "symbol": "_ZN6google8protobuf8internal18EpsCopyInputStream16ReadPackedVarintIZNS1_12VarintParserIiLb0EEEPKcPvS6_PNS1_12ParseContextEEUlmE_EES6_S6_T_",
+          "target": "0x821f03e0",
+          "target_size": 716,
+          "target_sha256": "e80c5bfd967e9f4ead67ca232740ff6bc8ded3afcc283a2404dac63d07bcae62",
+          "rel_type": "R_AARCH64_JUMP26"
+        }
+      }
+    },
+    {
+      "library": "Protobuf-3.12.4",
+      "source": "src/google/protobuf/parse_context.cc",
+      "symbol": "_ZN6google8protobuf8internal17PackedInt32ParserEPvPKcPNS1_12ParseContextE",
+      "va": "0x821eed70",
+      "size": 16,
+      "source_sha256": "3663ce39a6359e391f206b946edf6f1352850c1d50af2a730472e18dc5b33968",
+      "compiler_override": "19.1.7",
+      "file_prefix": "external/protobuf+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ],
+      "link": true,
+      "callsite_bindings": {
+        "0xc": "0x821eed7c"
+      },
+      "local_call_bindings": {
+        "0xc": {
+          "section": ".text._ZN6google8protobuf8internal18EpsCopyInputStream16ReadPackedVarintIZNS1_12VarintParserIiLb0EEEPKcPvS6_PNS1_12ParseContextEEUlmE_EES6_S6_T_",
+          "symbol": "_ZN6google8protobuf8internal18EpsCopyInputStream16ReadPackedVarintIZNS1_12VarintParserIiLb0EEEPKcPvS6_PNS1_12ParseContextEEUlmE_EES6_S6_T_",
+          "target": "0x821f06c0",
+          "target_size": 752,
+          "target_sha256": "017938097ccf3e685afc6992521e20dc6d45da208ddc242474973cc39c9a7841",
+          "rel_type": "R_AARCH64_JUMP26"
+        }
+      }
+    },
+    {
+      "library": "Protobuf-3.12.4",
+      "source": "src/google/protobuf/parse_context.cc",
+      "symbol": "_ZN6google8protobuf8internal17PackedInt32ParserEPvPKcPNS1_12ParseContextE",
+      "va": "0x821eed80",
+      "size": 16,
+      "source_sha256": "3663ce39a6359e391f206b946edf6f1352850c1d50af2a730472e18dc5b33968",
+      "compiler_override": "19.1.7",
+      "file_prefix": "external/protobuf+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ],
+      "link": true,
+      "callsite_bindings": {
+        "0xc": "0x821eed8c"
+      },
+      "local_call_bindings": {
+        "0xc": {
+          "section": ".text._ZN6google8protobuf8internal18EpsCopyInputStream16ReadPackedVarintIZNS1_12VarintParserIiLb0EEEPKcPvS6_PNS1_12ParseContextEEUlmE_EES6_S6_T_",
+          "symbol": "_ZN6google8protobuf8internal18EpsCopyInputStream16ReadPackedVarintIZNS1_12VarintParserIiLb0EEEPKcPvS6_PNS1_12ParseContextEEUlmE_EES6_S6_T_",
+          "target": "0x821ef820",
+          "target_size": 708,
+          "target_sha256": "a02bc43430f0d8c6f52d3eef89aa0a9ef56ae2fa7f87024c3980e281a1cfe3e5",
+          "rel_type": "R_AARCH64_JUMP26"
+        }
+      }
+    },
+    {
+      "library": "Protobuf-3.12.4",
+      "source": "src/google/protobuf/parse_context.cc",
+      "symbol": "_ZN6google8protobuf8internal17PackedInt32ParserEPvPKcPNS1_12ParseContextE",
+      "va": "0x821eed90",
+      "size": 16,
+      "source_sha256": "3663ce39a6359e391f206b946edf6f1352850c1d50af2a730472e18dc5b33968",
+      "compiler_override": "19.1.7",
+      "file_prefix": "external/protobuf+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ],
+      "link": true,
+      "callsite_bindings": {
+        "0xc": "0x821eed9c"
+      },
+      "local_call_bindings": {
+        "0xc": {
+          "section": ".text._ZN6google8protobuf8internal18EpsCopyInputStream16ReadPackedVarintIZNS1_12VarintParserIiLb0EEEPKcPvS6_PNS1_12ParseContextEEUlmE_EES6_S6_T_",
+          "symbol": "_ZN6google8protobuf8internal18EpsCopyInputStream16ReadPackedVarintIZNS1_12VarintParserIiLb0EEEPKcPvS6_PNS1_12ParseContextEEUlmE_EES6_S6_T_",
+          "target": "0x821f09c0",
+          "target_size": 752,
+          "target_sha256": "19b23f58a63c2a10967d3f13e880623b069d25628a6b5b7badf1e83496cbf464",
+          "rel_type": "R_AARCH64_JUMP26"
+        }
+      }
+    },
+    {
+      "library": "Protobuf-3.12.4",
+      "source": "src/google/protobuf/parse_context.cc",
+      "symbol": "_ZN6google8protobuf8internal17UnknownFieldParseEjPNSt3__112basic_stringIcNS2_11char_traitsIcEENS2_9allocatorIcEEEEPKcPNS1_12ParseContextE",
+      "va": "0x821ef470",
+      "size": 28,
+      "source_sha256": "3663ce39a6359e391f206b946edf6f1352850c1d50af2a730472e18dc5b33968",
+      "compiler_override": "20.1.8",
+      "file_prefix": "external/protobuf+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14",
+        "-mtune=cortex-x2"
+      ],
+      "link": true,
+      "callsite_bindings": {
+        "0x10": "0x821ef480"
+      },
+      "local_call_bindings": {
+        "0x10": {
+          "section": ".text._ZN6google8protobuf8internal11FieldParserINS1_28UnknownFieldLiteParserHelperEEEPKcmRT_S5_PNS1_12ParseContextE",
+          "symbol": "_ZN6google8protobuf8internal11FieldParserINS1_28UnknownFieldLiteParserHelperEEEPKcmRT_S5_PNS1_12ParseContextE",
+          "target": "0x821ef4a0",
+          "target_size": 888,
+          "target_sha256": "9db316e00fadf85b650f60945b6b37bda46def41868efff7b2530e47e6a78c38"
+        }
+      }
+    },
+    {
+      "library": "Protobuf-3.12.4",
+      "source": "src/google/protobuf/repeated_field.cc",
+      "symbol": "_ZN6google8protobuf13RepeatedFieldIiE12SwapElementsEii",
+      "va": "0x821f21d0",
+      "size": 24,
+      "source_sha256": "29c30377ca723582b3141d4625c21c518d292a294df3c79fe7dbfb06a854c11e",
+      "compiler_override": "19.1.7",
+      "file_prefix": "external/protobuf+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ]
+    },
+    {
+      "library": "Protobuf-3.12.4",
+      "source": "src/google/protobuf/repeated_field.cc",
+      "symbol": "_ZN6google8protobuf13RepeatedFieldIlE12SwapElementsEii",
+      "va": "0x821f2500",
+      "size": 24,
+      "source_sha256": "29c30377ca723582b3141d4625c21c518d292a294df3c79fe7dbfb06a854c11e",
+      "compiler_override": "19.1.7",
+      "file_prefix": "external/protobuf+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ]
+    },
+    {
+      "library": "Protobuf-3.12.4",
+      "source": "src/google/protobuf/repeated_field.cc",
+      "symbol": "_ZN6google8protobuf13RepeatedFieldIlE12SwapElementsEii",
+      "va": "0x821f2830",
+      "size": 24,
+      "source_sha256": "29c30377ca723582b3141d4625c21c518d292a294df3c79fe7dbfb06a854c11e",
+      "compiler_override": "19.1.7",
+      "file_prefix": "external/protobuf+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ]
+    },
+    {
+      "library": "Protobuf-3.12.4",
+      "source": "src/google/protobuf/repeated_field.cc",
+      "symbol": "_ZN6google8protobuf13RepeatedFieldIfE12SwapElementsEii",
+      "va": "0x821f2b60",
+      "size": 24,
+      "source_sha256": "29c30377ca723582b3141d4625c21c518d292a294df3c79fe7dbfb06a854c11e",
+      "compiler_override": "19.1.7",
+      "file_prefix": "external/protobuf+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ]
+    },
+    {
+      "library": "Protobuf-3.12.4",
+      "source": "src/google/protobuf/stubs/status.cc",
+      "symbol": "_ZN6google8protobuf4util6StatusC2Ev",
+      "va": "0x821f3ae0",
+      "size": 16,
+      "source_sha256": "837d6bef871722e3c90545f4355587b2f6494d37b6f568dfa2793e44a5cc388a",
+      "compiler_override": "19.1.7",
+      "file_prefix": "external/protobuf+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14",
+        "-mtune=cortex-x2"
+      ]
+    },
+    {
+      "library": "Protobuf-3.12.4",
+      "source": "src/google/protobuf/stubs/stringpiece.cc",
+      "symbol": "_ZN6google8protobuflsERNSt3__113basic_ostreamIcNS1_11char_traitsIcEEEENS0_11StringPieceE",
+      "va": "0x82205420",
+      "size": 28,
+      "source_sha256": "ce1cc8f0a53f38229b84bb4bd239f1f4a2fa67d6a1085d34846c0ed3b3aa110b",
+      "compiler_override": "19.1.7",
+      "file_prefix": "external/protobuf+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ],
+      "link": true,
+      "symbols": {
+        "_ZNSt3__113basic_ostreamIcNS_11char_traitsIcEEE5writeEPKcl": 2183163648
+      },
+      "callsite_bindings": {
+        "0xc": "0x8220542c"
+      }
+    },
+    {
+      "library": "Protobuf-3.12.4",
+      "source": "src/google/protobuf/wire_format_lite.cc",
+      "symbol": "_ZN6google8protobuf8internal29CodedOutputStreamFieldSkipper11SkipMessageEPNS0_2io16CodedInputStreamE",
+      "va": "0x8220c710",
+      "size": 16,
+      "source_sha256": "c14ca37276efd5ccc213650f3949d9723e102a39bf8bb236f213cf5bcac7581c",
+      "compiler_override": "19.1.7",
+      "file_prefix": "external/protobuf+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ],
+      "link": true,
+      "callsite_bindings": {
+        "0xc": "0x8220c71c"
+      },
+      "local_call_bindings": {
+        "0xc": {
+          "section": ".text._ZN6google8protobuf8internal14WireFormatLite11SkipMessageEPNS0_2io16CodedInputStreamEPNS3_17CodedOutputStreamE",
+          "symbol": "_ZN6google8protobuf8internal14WireFormatLite11SkipMessageEPNS0_2io16CodedInputStreamEPNS3_17CodedOutputStreamE",
+          "target": "0x82210e70",
+          "target_size": 16,
+          "target_sha256": "074c8d768c0fcfe3f4e2457e57b4ea238a6b05f7199d09d7af3004af98024eea",
+          "rel_type": "R_AARCH64_JUMP26"
+        }
+      }
+    },
+    {
+      "library": "Protobuf-3.12.4",
+      "source": "src/google/protobuf/wire_format_lite.cc",
+      "symbol": "_ZN6google8protobuf8internal29CodedOutputStreamFieldSkipper11SkipMessageEPNS0_2io16CodedInputStreamE",
+      "va": "0x8220c720",
+      "size": 16,
+      "source_sha256": "c14ca37276efd5ccc213650f3949d9723e102a39bf8bb236f213cf5bcac7581c",
+      "compiler_override": "19.1.7",
+      "file_prefix": "external/protobuf+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ],
+      "link": true,
+      "callsite_bindings": {
+        "0xc": "0x8220c72c"
+      },
+      "local_call_bindings": {
+        "0xc": {
+          "section": ".text._ZN6google8protobuf8internal14WireFormatLite11SkipMessageEPNS0_2io16CodedInputStreamEPNS3_17CodedOutputStreamE",
+          "symbol": "_ZN6google8protobuf8internal14WireFormatLite11SkipMessageEPNS0_2io16CodedInputStreamEPNS3_17CodedOutputStreamE",
+          "target": "0x82210f60",
+          "target_size": 16,
+          "target_sha256": "e5da0c3a6089712c9935a7b2732e8f95a666b07f3d5bdeb8c24e3af2b00eac08",
+          "rel_type": "R_AARCH64_JUMP26"
+        }
+      }
+    },
+    {
+      "library": "Protobuf-3.12.4",
+      "source": "src/google/protobuf/wire_format_lite.cc",
+      "symbol": "_ZN6google8protobuf8internal29CodedOutputStreamFieldSkipper11SkipMessageEPNS0_2io16CodedInputStreamE",
+      "va": "0x8220c730",
+      "size": 16,
+      "source_sha256": "c14ca37276efd5ccc213650f3949d9723e102a39bf8bb236f213cf5bcac7581c",
+      "compiler_override": "19.1.7",
+      "file_prefix": "external/protobuf+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ],
+      "link": true,
+      "callsite_bindings": {
+        "0xc": "0x8220c73c"
+      },
+      "local_call_bindings": {
+        "0xc": {
+          "section": ".text._ZN6google8protobuf8internal14WireFormatLite11SkipMessageEPNS0_2io16CodedInputStreamEPNS3_17CodedOutputStreamE",
+          "symbol": "_ZN6google8protobuf8internal14WireFormatLite11SkipMessageEPNS0_2io16CodedInputStreamEPNS3_17CodedOutputStreamE",
+          "target": "0x82210f70",
+          "target_size": 16,
+          "target_sha256": "d16c099e9a4e5c95021b598270dc52b93557a42961cb109d90f05a3d0780fb35",
+          "rel_type": "R_AARCH64_JUMP26"
+        }
+      }
+    },
+    {
+      "library": "Protobuf-3.12.4",
+      "source": "src/google/protobuf/stubs/stringpiece.cc",
+      "symbol": "_ZN6google8protobuflsERNSt3__113basic_ostreamIcNS1_11char_traitsIcEEEENS0_11StringPieceE",
+      "va": "0x8220e650",
+      "size": 28,
+      "source_sha256": "ce1cc8f0a53f38229b84bb4bd239f1f4a2fa67d6a1085d34846c0ed3b3aa110b",
+      "compiler_override": "19.1.7",
+      "file_prefix": "external/protobuf+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ],
+      "link": true,
+      "symbols": {
+        "_ZNSt3__113basic_ostreamIcNS_11char_traitsIcEEE5writeEPKcl": 2183163648
+      },
+      "callsite_bindings": {
+        "0xc": "0x8220e65c"
+      }
+    },
+    {
+      "library": "Protobuf-3.12.4",
+      "source": "src/google/protobuf/stubs/stringpiece.cc",
+      "symbol": "_ZN6google8protobuflsERNSt3__113basic_ostreamIcNS1_11char_traitsIcEEEENS0_11StringPieceE",
+      "va": "0x8220e6a0",
+      "size": 28,
+      "source_sha256": "ce1cc8f0a53f38229b84bb4bd239f1f4a2fa67d6a1085d34846c0ed3b3aa110b",
+      "compiler_override": "19.1.7",
+      "file_prefix": "external/protobuf+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ],
+      "link": true,
+      "symbols": {
+        "_ZNSt3__113basic_ostreamIcNS_11char_traitsIcEEE5writeEPKcl": 2183163648
+      },
+      "callsite_bindings": {
+        "0xc": "0x8220e6ac"
+      }
+    },
+    {
+      "library": "Protobuf-3.12.4",
+      "source": "src/google/protobuf/stubs/stringpiece.cc",
+      "symbol": "_ZN6google8protobuflsERNSt3__113basic_ostreamIcNS1_11char_traitsIcEEEENS0_11StringPieceE",
+      "va": "0x82216240",
+      "size": 28,
+      "source_sha256": "ce1cc8f0a53f38229b84bb4bd239f1f4a2fa67d6a1085d34846c0ed3b3aa110b",
+      "compiler_override": "19.1.7",
+      "file_prefix": "external/protobuf+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ],
+      "link": true,
+      "symbols": {
+        "_ZNSt3__113basic_ostreamIcNS_11char_traitsIcEEE5writeEPKcl": 2183163664
+      },
+      "callsite_bindings": {
+        "0xc": "0x8221624c"
+      }
+    },
+    {
+      "library": "Protobuf-3.12.4",
+      "source": "src/google/protobuf/stubs/stringpiece.cc",
+      "symbol": "_ZN6google8protobuflsERNSt3__113basic_ostreamIcNS1_11char_traitsIcEEEENS0_11StringPieceE",
+      "va": "0x82379b60",
+      "size": 28,
+      "source_sha256": "ce1cc8f0a53f38229b84bb4bd239f1f4a2fa67d6a1085d34846c0ed3b3aa110b",
+      "compiler_override": "19.1.7",
+      "file_prefix": "external/protobuf+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ],
+      "link": true,
+      "symbols": {
+        "_ZNSt3__113basic_ostreamIcNS_11char_traitsIcEEE5writeEPKcl": 2184691312
+      },
+      "callsite_bindings": {
+        "0xc": "0x82379b6c"
+      }
+    },
+    {
+      "library": "Protobuf-3.12.4",
+      "source": "src/google/protobuf/text_format.cc",
+      "symbol": "_ZNK6google8protobuf10TextFormat6Finder11FindAnyTypeERKNS0_7MessageERKNSt3__112basic_stringIcNS6_11char_traitsIcEENS6_9allocatorIcEEEESE_",
+      "va": "0x82434330",
+      "size": 16,
+      "source_sha256": "387f494c6c1da00cc012493f28babb105ebe194f9fc81e4e5f94b291881fdac0",
+      "compiler_override": "19.1.7",
+      "file_prefix": "external/protobuf+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ],
+      "link": true,
+      "callsite_bindings": {
+        "0xc": "0x8243433c"
+      },
+      "local_call_bindings": {
+        "0xc": {
+          "section": ".text._ZN6google8protobuf12_GLOBAL__N_124DefaultFinderFindAnyTypeERKNS0_7MessageERKNSt3__112basic_stringIcNS5_11char_traitsIcEENS5_9allocatorIcEEEESD_",
+          "symbol": "_ZN6google8protobuf12_GLOBAL__N_124DefaultFinderFindAnyTypeERKNS0_7MessageERKNSt3__112basic_stringIcNS5_11char_traitsIcEENS5_9allocatorIcEEEESD_",
+          "target": "0x82224070",
+          "target_size": 28,
+          "target_sha256": "10bf581f0d408012459492c4da7ec6bb0dd3ca6316914f66f4ea81115038ba39",
+          "rel_type": "R_AARCH64_JUMP26"
+        }
+      }
+    },
+    {
+      "library": "Protobuf-3.12.4",
+      "source": "src/google/protobuf/text_format.cc",
+      "symbol": "_ZNK6google8protobuf10TextFormat6Finder11FindAnyTypeERKNS0_7MessageERKNSt3__112basic_stringIcNS6_11char_traitsIcEENS6_9allocatorIcEEEESE_",
+      "va": "0x824345a0",
+      "size": 16,
+      "source_sha256": "387f494c6c1da00cc012493f28babb105ebe194f9fc81e4e5f94b291881fdac0",
+      "compiler_override": "19.1.7",
+      "file_prefix": "external/protobuf+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ],
+      "link": true,
+      "callsite_bindings": {
+        "0xc": "0x824345ac"
+      },
+      "local_call_bindings": {
+        "0xc": {
+          "section": ".text._ZN6google8protobuf12_GLOBAL__N_124DefaultFinderFindAnyTypeERKNS0_7MessageERKNSt3__112basic_stringIcNS5_11char_traitsIcEENS5_9allocatorIcEEEESD_",
+          "symbol": "_ZN6google8protobuf12_GLOBAL__N_124DefaultFinderFindAnyTypeERKNS0_7MessageERKNSt3__112basic_stringIcNS5_11char_traitsIcEENS5_9allocatorIcEEEESD_",
+          "target": "0x82207640",
+          "target_size": 124,
+          "target_sha256": "1b9c828388f5419a90dcd5624da81ff3090f3cd62957fc616bbdeab8ceff99f7",
+          "rel_type": "R_AARCH64_JUMP26"
+        }
+      }
+    },
+    {
+      "library": "Protobuf-3.12.4",
+      "source": "src/google/protobuf/empty.pb.cc",
+      "symbol": "_ZNK6google8protobuf5Empty18_InternalSerializeEPhPNS0_2io19EpsCopyOutputStreamE",
+      "va": "0x82437e50",
+      "size": 28,
+      "source_sha256": "84a3b61a90d7873c9b32568c3dc64b0e192266451134dcc8f022986003636c6e",
+      "compiler_override": "19.1.7",
+      "file_prefix": "external/protobuf+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ],
+      "link": true,
+      "symbols": {
+        "_ZN6google8protobuf8internal10WireFormat37InternalSerializeUnknownFieldsToArrayERKNS0_15UnknownFieldSetEPhPNS0_2io19EpsCopyOutputStreamE": 2182957216
+      },
+      "callsite_bindings": {
+        "0x18": "0x82437e68"
+      }
+    }
+  ]
+}

@@ -1,0 +1,341 @@
+{
+  "format": "upstream-shard-v1",
+  "lane": "task5-zero-quota",
+  "library": "abseil-cpp",
+  "archives": {},
+  "external_include_trees": {},
+  "freestanding_headers_sha256": {},
+  "matches": [
+    {
+      "library": "abseil-cpp",
+      "source": "absl/strings/numbers.cc",
+      "symbol": "_ZN4absl14lts_2020_02_2516numbers_internal15FastIntToBufferEiPc",
+      "va": "0x821f4eb0",
+      "size": 24,
+      "source_sha256": "4de134cbdfc3fe24fbfd2cf3528aeea706c08d8d439121ee1c00131b87add5ce",
+      "compiler_override": "19.1.7",
+      "file_prefix": "external/grpc++grpc_local_deps+com_google_absl",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ],
+      "link": true,
+      "callsite_bindings": {
+        "0x4": "0x821f4eb4",
+        "0x14": "0x821f4ec4"
+      },
+      "local_call_bindings": {
+        "0x4": {
+          "section": ".text._ZN4absl14lts_2020_02_2516numbers_internal15FastIntToBufferEjPc",
+          "symbol": "_ZN4absl14lts_2020_02_2516numbers_internal15FastIntToBufferEjPc",
+          "target": "0x821f4d10",
+          "target_size": 408,
+          "target_sha256": "b5f94b7cd22352345a615b4bd8a87880574f4e750e62968a443936cd3c69d85b",
+          "rel_type": "R_AARCH64_JUMP26"
+        },
+        "0x14": {
+          "section": ".text._ZN4absl14lts_2020_02_2516numbers_internal15FastIntToBufferEjPc",
+          "symbol": "_ZN4absl14lts_2020_02_2516numbers_internal15FastIntToBufferEjPc",
+          "target": "0x821f4d10",
+          "target_size": 408,
+          "target_sha256": "b5f94b7cd22352345a615b4bd8a87880574f4e750e62968a443936cd3c69d85b",
+          "rel_type": "R_AARCH64_JUMP26"
+        }
+      }
+    },
+    {
+      "library": "abseil-cpp",
+      "source": "absl/strings/numbers.cc",
+      "symbol": "_ZN4absl14lts_2020_02_2516numbers_internal15FastIntToBufferElPc",
+      "va": "0x821f4fd0",
+      "size": 24,
+      "source_sha256": "4de134cbdfc3fe24fbfd2cf3528aeea706c08d8d439121ee1c00131b87add5ce",
+      "compiler_override": "19.1.7",
+      "file_prefix": "external/grpc++grpc_local_deps+com_google_absl",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ],
+      "link": true,
+      "callsite_bindings": {
+        "0x4": "0x821f4fd4",
+        "0x14": "0x821f4fe4"
+      },
+      "local_call_bindings": {
+        "0x4": {
+          "section": ".text._ZN4absl14lts_2020_02_2516numbers_internal15FastIntToBufferEmPc",
+          "symbol": "_ZN4absl14lts_2020_02_2516numbers_internal15FastIntToBufferEmPc",
+          "target": "0x821f4ed0",
+          "target_size": 248,
+          "target_sha256": "5b099a87d9f6bd1e567bac6c9bf043164d0373ad0deb4e678dea93b1ab8c21c5",
+          "rel_type": "R_AARCH64_JUMP26"
+        },
+        "0x14": {
+          "section": ".text._ZN4absl14lts_2020_02_2516numbers_internal15FastIntToBufferEmPc",
+          "symbol": "_ZN4absl14lts_2020_02_2516numbers_internal15FastIntToBufferEmPc",
+          "target": "0x821f4ed0",
+          "target_size": 248,
+          "target_sha256": "5b099a87d9f6bd1e567bac6c9bf043164d0373ad0deb4e678dea93b1ab8c21c5",
+          "rel_type": "R_AARCH64_JUMP26"
+        }
+      }
+    },
+    {
+      "library": "abseil-cpp",
+      "source": "absl/strings/numbers.cc",
+      "symbol": "_ZN4absl14lts_2020_02_2516numbers_internal15FastIntToBufferEiPc",
+      "va": "0x821fb170",
+      "size": 24,
+      "source_sha256": "4de134cbdfc3fe24fbfd2cf3528aeea706c08d8d439121ee1c00131b87add5ce",
+      "compiler_override": "19.1.7",
+      "file_prefix": "external/grpc++grpc_local_deps+com_google_absl",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ],
+      "link": true,
+      "callsite_bindings": {
+        "0x4": "0x821fb174",
+        "0x14": "0x821fb184"
+      },
+      "local_call_bindings": {
+        "0x4": {
+          "section": ".text._ZN4absl14lts_2020_02_2516numbers_internal15FastIntToBufferEjPc",
+          "symbol": "_ZN4absl14lts_2020_02_2516numbers_internal15FastIntToBufferEjPc",
+          "target": "0x821faf90",
+          "target_size": 468,
+          "target_sha256": "64a583046fd0548909551b131b08059ce7df899603ca407aafc2fcc656fce2b9",
+          "rel_type": "R_AARCH64_JUMP26"
+        },
+        "0x14": {
+          "section": ".text._ZN4absl14lts_2020_02_2516numbers_internal15FastIntToBufferEjPc",
+          "symbol": "_ZN4absl14lts_2020_02_2516numbers_internal15FastIntToBufferEjPc",
+          "target": "0x821faf90",
+          "target_size": 468,
+          "target_sha256": "64a583046fd0548909551b131b08059ce7df899603ca407aafc2fcc656fce2b9",
+          "rel_type": "R_AARCH64_JUMP26"
+        }
+      }
+    },
+    {
+      "library": "abseil-cpp",
+      "source": "absl/strings/numbers.cc",
+      "symbol": "_ZN4absl14lts_2020_02_2516numbers_internal15FastIntToBufferElPc",
+      "va": "0x821fb2d0",
+      "size": 24,
+      "source_sha256": "4de134cbdfc3fe24fbfd2cf3528aeea706c08d8d439121ee1c00131b87add5ce",
+      "compiler_override": "19.1.7",
+      "file_prefix": "external/grpc++grpc_local_deps+com_google_absl",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ],
+      "link": true,
+      "callsite_bindings": {
+        "0x4": "0x821fb2d4",
+        "0x14": "0x821fb2e4"
+      },
+      "local_call_bindings": {
+        "0x4": {
+          "section": ".text._ZN4absl14lts_2020_02_2516numbers_internal15FastIntToBufferEmPc",
+          "symbol": "_ZN4absl14lts_2020_02_2516numbers_internal15FastIntToBufferEmPc",
+          "target": "0x821fb190",
+          "target_size": 316,
+          "target_sha256": "f03a6ad9443ab1c81023dd1480aee9e6fbf0b2bdb3c90ae7e0493bd8cda6942b",
+          "rel_type": "R_AARCH64_JUMP26"
+        },
+        "0x14": {
+          "section": ".text._ZN4absl14lts_2020_02_2516numbers_internal15FastIntToBufferEmPc",
+          "symbol": "_ZN4absl14lts_2020_02_2516numbers_internal15FastIntToBufferEmPc",
+          "target": "0x821fb190",
+          "target_size": 316,
+          "target_sha256": "f03a6ad9443ab1c81023dd1480aee9e6fbf0b2bdb3c90ae7e0493bd8cda6942b",
+          "rel_type": "R_AARCH64_JUMP26"
+        }
+      }
+    },
+    {
+      "library": "abseil-cpp",
+      "source": "absl/strings/internal/str_format/parser.cc",
+      "symbol": "_ZN4absl14lts_2020_02_2519str_format_internal24ConsumeUnboundConversionEPKcS3_PNS1_17UnboundConversionEPi",
+      "va": "0x82201d60",
+      "size": 768,
+      "source_sha256": "510a5fead0f0584fa55dde92b423d0645eb3df596f2df48d6db7f01bc10658aa",
+      "compiler_override": "20.1.8",
+      "file_prefix": "external/grpc++grpc_local_deps+com_google_absl",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ],
+      "link": true,
+      "callsite_bindings": {
+        "0xfc": "0x82201e5c",
+        "0x130": "0x82201e90",
+        "0x144": "0x82201ea4",
+        "0x1c8": "0x82201f28"
+      },
+      "local_call_bindings": {
+        "0xfc": {
+          "section": ".text._ZZN4absl14lts_2020_02_2519str_format_internal12_GLOBAL__N_117ConsumeConversionILb0EEEPKcS5_S5_PNS1_17UnboundConversionEPiENKUlvE_clEv",
+          "symbol": "_ZZN4absl14lts_2020_02_2519str_format_internal12_GLOBAL__N_117ConsumeConversionILb0EEEPKcS5_S5_PNS1_17UnboundConversionEPiENKUlvE_clEv",
+          "target": "0x82202610",
+          "target_size": 636,
+          "target_sha256": "4dba808f0d62e7cb2f7af5fe30a1e27110ef6440b8e050ddabffc73a2e8c3f17"
+        },
+        "0x130": {
+          "section": ".text._ZN4absl14lts_2020_02_2519str_format_internal12_GLOBAL__N_117ConsumeConversionILb1EEEPKcS5_S5_PNS1_17UnboundConversionEPi",
+          "symbol": "_ZN4absl14lts_2020_02_2519str_format_internal12_GLOBAL__N_117ConsumeConversionILb1EEEPKcS5_S5_PNS1_17UnboundConversionEPi",
+          "target": "0x82202060",
+          "target_size": 812,
+          "target_sha256": "fee83fc3003313fd3fc1465a51da29aa220bf5598b1683ef138f808948e2a819"
+        },
+        "0x144": {
+          "section": ".text._ZN4absl14lts_2020_02_2519str_format_internal12_GLOBAL__N_117ConsumeConversionILb1EEEPKcS5_S5_PNS1_17UnboundConversionEPi",
+          "symbol": "_ZN4absl14lts_2020_02_2519str_format_internal12_GLOBAL__N_117ConsumeConversionILb1EEEPKcS5_S5_PNS1_17UnboundConversionEPi",
+          "target": "0x82202060",
+          "target_size": 812,
+          "target_sha256": "fee83fc3003313fd3fc1465a51da29aa220bf5598b1683ef138f808948e2a819",
+          "rel_type": "R_AARCH64_JUMP26"
+        },
+        "0x1c8": {
+          "section": ".text._ZZN4absl14lts_2020_02_2519str_format_internal12_GLOBAL__N_117ConsumeConversionILb0EEEPKcS5_S5_PNS1_17UnboundConversionEPiENKUlvE_clEv",
+          "symbol": "_ZZN4absl14lts_2020_02_2519str_format_internal12_GLOBAL__N_117ConsumeConversionILb0EEEPKcS5_S5_PNS1_17UnboundConversionEPiENKUlvE_clEv",
+          "target": "0x82202610",
+          "target_size": 636,
+          "target_sha256": "4dba808f0d62e7cb2f7af5fe30a1e27110ef6440b8e050ddabffc73a2e8c3f17"
+        }
+      },
+      "data_bindings": {
+        ".rodata._ZN4absl14lts_2020_02_2519str_format_internal5kTagsE": {
+          "address": "0x83ec15f0",
+          "sha256": "ed2ab2539e5d55d9bee0b538b55bbb8c4f4ca1f29d4cfc61734444bc81fb7252"
+        }
+      }
+    },
+    {
+      "library": "abseil-cpp",
+      "source": "absl/strings/internal/str_format/parser.cc",
+      "symbol": "_ZN4absl14lts_2020_02_2519str_format_internal12_GLOBAL__N_117ConsumeConversionILb1EEEPKcS5_S5_PNS1_17UnboundConversionEPi",
+      "va": "0x82202060",
+      "size": 812,
+      "source_sha256": "510a5fead0f0584fa55dde92b423d0645eb3df596f2df48d6db7f01bc10658aa",
+      "compiler_override": "19.1.7",
+      "file_prefix": "external/grpc++grpc_local_deps+com_google_absl",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ],
+      "link": true,
+      "callsite_bindings": {
+        "0x4c": "0x822020ac",
+        "0x138": "0x82202198",
+        "0x178": "0x822021d8",
+        "0x1b8": "0x82202218",
+        "0x220": "0x82202280"
+      },
+      "local_call_bindings": {
+        "0x4c": {
+          "section": ".text._ZZN4absl14lts_2020_02_2519str_format_internal12_GLOBAL__N_117ConsumeConversionILb1EEEPKcS5_S5_PNS1_17UnboundConversionEPiENKUlvE_clEv",
+          "symbol": "_ZZN4absl14lts_2020_02_2519str_format_internal12_GLOBAL__N_117ConsumeConversionILb1EEEPKcS5_S5_PNS1_17UnboundConversionEPiENKUlvE_clEv",
+          "target": "0x82202390",
+          "target_size": 636,
+          "target_sha256": "4dba808f0d62e7cb2f7af5fe30a1e27110ef6440b8e050ddabffc73a2e8c3f17"
+        },
+        "0x138": {
+          "section": ".text._ZZN4absl14lts_2020_02_2519str_format_internal12_GLOBAL__N_117ConsumeConversionILb1EEEPKcS5_S5_PNS1_17UnboundConversionEPiENKUlvE_clEv",
+          "symbol": "_ZZN4absl14lts_2020_02_2519str_format_internal12_GLOBAL__N_117ConsumeConversionILb1EEEPKcS5_S5_PNS1_17UnboundConversionEPiENKUlvE_clEv",
+          "target": "0x82202390",
+          "target_size": 636,
+          "target_sha256": "4dba808f0d62e7cb2f7af5fe30a1e27110ef6440b8e050ddabffc73a2e8c3f17"
+        },
+        "0x178": {
+          "section": ".text._ZZN4absl14lts_2020_02_2519str_format_internal12_GLOBAL__N_117ConsumeConversionILb1EEEPKcS5_S5_PNS1_17UnboundConversionEPiENKUlvE_clEv",
+          "symbol": "_ZZN4absl14lts_2020_02_2519str_format_internal12_GLOBAL__N_117ConsumeConversionILb1EEEPKcS5_S5_PNS1_17UnboundConversionEPiENKUlvE_clEv",
+          "target": "0x82202390",
+          "target_size": 636,
+          "target_sha256": "4dba808f0d62e7cb2f7af5fe30a1e27110ef6440b8e050ddabffc73a2e8c3f17"
+        },
+        "0x1b8": {
+          "section": ".text._ZZN4absl14lts_2020_02_2519str_format_internal12_GLOBAL__N_117ConsumeConversionILb1EEEPKcS5_S5_PNS1_17UnboundConversionEPiENKUlvE_clEv",
+          "symbol": "_ZZN4absl14lts_2020_02_2519str_format_internal12_GLOBAL__N_117ConsumeConversionILb1EEEPKcS5_S5_PNS1_17UnboundConversionEPiENKUlvE_clEv",
+          "target": "0x82202390",
+          "target_size": 636,
+          "target_sha256": "4dba808f0d62e7cb2f7af5fe30a1e27110ef6440b8e050ddabffc73a2e8c3f17"
+        },
+        "0x220": {
+          "section": ".text._ZZN4absl14lts_2020_02_2519str_format_internal12_GLOBAL__N_117ConsumeConversionILb1EEEPKcS5_S5_PNS1_17UnboundConversionEPiENKUlvE_clEv",
+          "symbol": "_ZZN4absl14lts_2020_02_2519str_format_internal12_GLOBAL__N_117ConsumeConversionILb1EEEPKcS5_S5_PNS1_17UnboundConversionEPiENKUlvE_clEv",
+          "target": "0x82202390",
+          "target_size": 636,
+          "target_sha256": "4dba808f0d62e7cb2f7af5fe30a1e27110ef6440b8e050ddabffc73a2e8c3f17"
+        }
+      },
+      "data_bindings": {
+        ".rodata._ZN4absl14lts_2020_02_2519str_format_internal5kTagsE": {
+          "address": "0x83ec15f0",
+          "sha256": "ed2ab2539e5d55d9bee0b538b55bbb8c4f4ca1f29d4cfc61734444bc81fb7252"
+        }
+      }
+    },
+    {
+      "library": "abseil-cpp",
+      "source": "absl/numeric/int128.cc",
+      "symbol": "_ZN4absl14lts_2020_02_25dvENS0_7uint128ES1_",
+      "va": "0x82241ef0",
+      "size": 20,
+      "source_sha256": "5d98ecf4b6f7b5f2d6e62c05010c406e1728ed53e651f8a49c659205b27e4335",
+      "compiler_override": "19.1.7",
+      "file_prefix": "external/grpc++grpc_local_deps+com_google_absl",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ],
+      "link": true,
+      "symbols": {
+        "__udivti3": 2210814272
+      },
+      "callsite_bindings": {
+        "0x8": "0x82241ef8"
+      }
+    },
+    {
+      "library": "abseil-cpp",
+      "source": "absl/time/internal/cctz/src/time_zone_libc.cc",
+      "symbol": "_ZN4absl14lts_2020_02_2513time_internal4cctz12_GLOBAL__N_19make_timeERKNS2_6detail10civil_timeINS4_10second_tagEEEiPlPi",
+      "va": "0x8240c7e0",
+      "size": 252,
+      "source_sha256": "1ae54c8b6a0b6ec8f7c7248f0e06bacc7976128b325fac9f61ef7d4c1d2a5892",
+      "compiler_override": "20.1.8",
+      "file_prefix": "external/grpc++grpc_local_deps+com_google_absl",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-std=c++14"
+      ],
+      "link": true,
+      "symbols": {
+        "mktime": 2210814768,
+        "localtime_r": 2210808944
+      },
+      "callsite_bindings": {
+        "0x4c": "0x8240c82c",
+        "0x80": "0x8240c860"
+      }
+    }
+  ]
+}
