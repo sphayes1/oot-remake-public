@@ -2,1506 +2,2002 @@
 
 #include "game/cls/classDescriptor.h"
 
-namespace game::cls {
-
+namespace game::ai {
 class OneShotSetActorHomePosAndRot {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSetAgonyStoneDungeonRoomID {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSetAttentionSenderClientPriorityDistanceOffset {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSetBestTimeInfoForBossRush {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSetBgmLocalPropertyNextTimeDiv {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSetBgmWindmillRotateSpeed {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSetCharaReflectionCaustics {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSetContactAreaCanCallPierre {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSetCurrentMelodyBtnIndexForCursor {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSetCurrentMenuCategory {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSetDensityForBuoyancy {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSetDisableImpactIntensityToOtherAutoReset {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSetDisguiseSpeakerPos {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSetDisplayBossKey {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSetDisplayHeartGauge {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSetDisplayMiniMap {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSetDisplaySmallKey {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSetDoActionAttentionValidFLag {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSetDreamBossStageWarpPoint {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSetDreamWorldWarpPoint {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSetDropActiveOrDeactive {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSetDungeonRoomDirect {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSetDungeonRoomIDForWarpPoint {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSetFaroreWindPoint {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSetFootStepRayLength {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSetForceDisappearNoticeUI {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSetGameDataEnum {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSetGameDataInt {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSetGameDataUInt {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSetGameModelAlpha {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSetHavePlayedGetEvent {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSetHavePlayedGetEventAtShopFlag {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSetInteractiveFloorLayerHitMask {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSetIsEnableActionTriggerVoice {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
-class OneShotSetIsGreetToNpcFriend {
+namespace game {
+class ai_84a53910 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game
 
+namespace game::ai {
 class OneShotSetIsIgnoreAnyButHammerShockWaveAt {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSetIsOpenLocationIfInMainEvent {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSetIsPlayingMainEvent {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSetIsSheikahStoneOpen {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSetIsVisitLocation {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSetLastPlayedEventBgm {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSetLayerVisible {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSetMemoryActor {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSetMessageLogDisable {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSetMessageStringToScreen {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSetMiniGameTypeForPlayerStatus {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSetModelVisible {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSetNaviExtensionMessageId {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSetNoResetFlagStopUpdateSelectedItem {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSetNonStructGameDataBoolArrayAllOnce {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSetNonStructGameDataEnum {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSetNonStructGameDataFloat {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSetNonStructGameDataInt {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSetNonStructGameDataString16 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSetNonStructGameDataString32 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSetNonStructGameDataString64 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSetNonStructGameDataUInt {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSetNonStructGameDataUInt64 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSetNonStructGameDataVector3 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSetOcclusionReferenceToListener {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSetOwnAsInstrumentPlayer {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSetPerformerSystem {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSetPierrePerformanceGameData {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSetPondSoundShapeToFish {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSetRepresentativeBoneLocalPos {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSetRepresentativeBoneWorldPos {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSetScarecrowMelodyGameData {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSetScreenVisible {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSetSelectBottleInfoToShop {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSetStopEffect {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSetStrayDogTakenAwayDisableAll {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSetTargetSensorControllerIdxForAltoShape {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSetTimerInvalidAttentionLockOn {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSetTimerUnvisibleEvent {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSetUIMessageDialogScreenSLinkIsKakashiPlayProperty {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSetUngrayoutEvent {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSetUpOcarinaPreAuto {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSetVelocityToFracture {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSetVisibleForMiniGameOnEvent {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSetVolatileGeneralPurposeFlag {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSetWastelandRatioTargetForSound {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSetWaterResistanceScale {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSetWaterTurbidityRatioForFlowchart {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSetXLinkButterflyNoteProperty {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSetupCctGroundEdgeUnstuckerParam {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotShootableRequestSleep {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotShooterDropPreparedActor {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotShooterRequestChangeStateReflected {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotShooterRequestCreateShootableActors {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotShooterRequestSleep {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotShooterRequestSleepAll {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotShooterRequestSleepForPrepareStateShootable {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotShooterShoot {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
-class OneShotShooterShootShockwave {
+namespace game::ai {
+class OneShotShooterShootShockwavePorts {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotShopItemSendSoldOutMessage {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotShopItemSetModelLodManual {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotShowChallengeProgressUI {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotShowItemInvalidateShadow {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotShowItemPlayAS {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotShutterDoorDeathRequestToObstacle {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSimpleAddNPCTalkCount {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSliderConstraintSetting {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSmallFarmPlantedBeans {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSnapshotTextureEndSnapshot {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSnapshotTextureSetCameraAt {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSnapshotTextureSetCameraFar {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSnapshotTextureSetCameraFovyDeg {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSnapshotTextureSetCameraNear {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSnapshotTextureSetCameraPos {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSnapshotTextureStartSnapshot {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSoundBeginForbidDialogDucking {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSoundBgmIgnoreDucking {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSoundChangeActiveEnvSound {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSoundChangeAllowActionTriggerVoiceOnDialog {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSoundChangeBgmDetachOnFade {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSoundChangeEnableBgmInWaterFilter {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSoundChangeForbidEmitFootStep {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSoundChangeForbidEmitIfOutsideView {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSoundChangeIgnoreDuckingVolume {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSoundChangeListenerPreset {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSoundChangeScenery {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSoundControlCurrentBgm {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSoundEndForbidDialogDucking {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSoundEndForbidScreenDucking {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSoundForbidEmit {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSoundForbidEmitOnAI {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSoundIgnoreDuckingBaseEnv {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSoundIgnoreSceneChangeError {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSoundOverrideFootstepParam {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSoundPauseActorSound {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSoundReleaseDucking {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSoundReleaseDuckingDirectReset {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSoundRequestBgmEntryNode {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSoundRequestDucking {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSoundRequestIgnoreSkipDucking {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSoundRequestWaitSetupNextEvent {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSoundResetBattleBgmInfo {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSoundResetSuspendInfo {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSoundSetAllBgmLocalPropertyInt {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSoundSetAllBgmLocalPropertyString {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSoundSetBgmGlobalPropertyFloat {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSoundSetBgmGlobalPropertyInt {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSoundSetBgmGlobalPropertyString {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSoundSetBgmLocalPropertyFloat {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSoundSetBgmLocalPropertyInt {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSoundSetBgmLocalPropertyString {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSoundSetEnableEquipmentNoise {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSoundSetFaroreWarpOn {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSoundSetMessageVoiceNoPosVoiceMode {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSoundSetPortalIsOpened {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSoundSetReflectEffectSetting {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSoundSetReverbParamSnapshot {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSoundStartBattleBgmNameSyncTimer {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSoundStartBgmGetFanfare {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSoundStartCameraAnimKey {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSoundStartDungeonBGM {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSoundStartInGameBgm {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSoundStartMsgKey {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSoundStartSound {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSoundStartUISound {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSoundStopInGameBgm {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSoundStopSound {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSpiderWebSendMessage {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSplitOpenReadyGoScreen {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotStartModelAlphaFadeIn {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotStartModelAlphaFadeOut {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotStartToPrepareForCallOwnedHorse {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotStartVoice {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotStepSwitchGenericRequestCameraShake {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotStepSwitchSendMessageRequestPlayerPerformStepOnStepSwitch {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotStepSwitchSendMovableBoxToForceDynamicMessage {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotStopPlay {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotStopSoundOnMuteGroup {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSuspendSendRoomMessageVoice {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSweepOutRequestStartNoHit {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSweepOutRequestStartNoHitWithSweepOut {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSweepOutRequestSweepOutAndEnd {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSweepOutSetRigidBodyForIgnoreCluster {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSweepOutSetSweepOutDir {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSweepOutSetSystemClusterIdForSweepOutCheckCast {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSweepOutTryRequestForceEnd {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSweepOutTryRequestSweepOutAndEndIfNoHit {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotSyncPlayerEquipmentAndPouch {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotTargetChangeAutoUpdateSenseType {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
-class OneShotTargetClearSlotInfo {
+namespace game {
+class ai_84a605e8 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game
 
+namespace game::ai {
 class OneShotTargetCopyTargetSlot {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotTargetEquipTarget {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotTargetSetFromActor {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotTargetSetFromPerceptionID {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
-class OneShotTargetSetFromPosAndRot {
+namespace game {
+class ai_84a60c70 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game
 
+namespace game::ai {
 class OneShotTargetSetFromRiderTarget {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
-class OneShotTargetSetInfoFromPerceiveData {
+namespace game {
+class ai_84a60f10 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game
 
+namespace game::ai {
 class OneShotTargetSetInfoFromTargetInfo {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotTargetSetRiderAsTarget {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotTargetSetTargetInfoByPtr {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotTboxActorHolderChangePhysicsParamForGetDemo {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotTboxActorHolderSetVisibleModel {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotTestSample {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotTimerValue {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotTriggerTBoxPauseMask {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotTwinrovaMessageSendDamageField {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotUnloadScreen {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotUseSmallKey {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotVoiceChangeNoPosNpcVoiceMode {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotVolvagiaSendMessage {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotVolvagiaShootableSleepAll {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotWallmasterModelAlphaFade {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotWarpMgrRequestCancelForbidSet {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotWarpMgrRequestForbidSet {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotWarpNpcFairyToTagetPosAndRot {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotWarpShopHolderActor {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotWarpToHomeMatrix {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotWmResetDemoPaletteForFlowchart {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotWmResetWeatherForFlowchart {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotWmSetDemoPaletteForFlowchart {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotWmSetSunActor {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotWmSetUsePlayerPosForEvent {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotWmSetWeatherForFlowchart {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotWmThunderMgrSetIsUpdate {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotWmThunderOneShot {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
-class Node_8297a0e0 {
+namespace game::ai {
+class Class_84e1e918 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotXLinkCancelSleep {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotXLinkEmitThunder {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
-class OneShotXLinkFade {
+namespace game {
+class ai_84a63b48 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game
 
+namespace game::ai {
 class OneShotXLinkFadeByKey {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotXLinkRequestChangeAction {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
-class OneShotXLinkSearchAndEmit {
+namespace game {
+class ai_84a63f38 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game
 
+namespace game::ai {
 class OneShotXLinkSearchAndEmitRepresentativeUserInstance {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotXLinkSetCalcAll {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotXLinkSetMtx {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotXLinkSetRootMatrix {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotXLinkSetTargetPos {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotXLinkSleep {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneshotAIScheduleClearWaitMovePostTalkTimer {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneshotActorHolderAttentionSenderChangeValid {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneshotAutoPlacementMgrNotifyFixedSpawnAreaState {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneshotAutoPlacementMgrRequestIncrementDefeatCount {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneshotAutoPlacementMgrRequestUpdatePlayerPosAtEscape {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneshotAutoPlacementMgrReturnStalchildAnimeIndex {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneshotAutoPlacementMgrSetHasStrongGone {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneshotAutoPlacementMgrSetTakeOverLife {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneshotBSASetRideAttention {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneshotBarinadeCutArm {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneshotBecomeSpeaker {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneshotCctFollowSurfaceSetLinearKeepType {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneshotChainControllerSetEnable {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneshotChangeForceNoHitMode {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneshotCreateLocationalLight {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneshotCreateLocationalLightAtEventCenter {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneshotCustomPerceptionParam {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
-
-}  // namespace game::cls
+}  // namespace game::ai

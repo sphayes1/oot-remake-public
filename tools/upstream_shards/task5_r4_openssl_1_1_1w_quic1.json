@@ -1,0 +1,3129 @@
+{
+  "format": "upstream-shard-v1",
+  "lane": "task5-zero-quota",
+  "library": "OpenSSL-1.1.1w-quic1",
+  "archives": {
+    "zstd-1.4.4": {
+      "path": "../oot-remake-foundation/build/public-sources/zstd-1.4.4.tar.gz",
+      "sha256": "59ef70ebb757ffe74a7b3fe9c305e2ba3350021a918d168a046c6300aeea9315"
+    }
+  },
+  "external_include_trees": {},
+  "freestanding_headers_sha256": {},
+  "matches": [
+    {
+      "library": "OpenSSL-1.1.1w-quic1",
+      "source": "crypto/ec/ec_key.c",
+      "symbol": "EC_KEY_set_asn1_flag",
+      "va": "0x8212a970",
+      "size": 16,
+      "source_sha256": "8b2ad465fff773a540b3d8dc02aa290a542bf6b5baf19a27a39fea9aaf8eb31a",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/openssl+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-DZLIB",
+        "-DL_ENDIAN",
+        "-DOPENSSL_NO_ASM",
+        "-DOPENSSL_PIC",
+        "-DOPENSSL_NO_CT",
+        "-DOPENSSL_NO_ENGINE",
+        "-DOPENSSL_NO_DYNAMIC_ENGINE",
+        "-DDSO_NONE",
+        "-DOPENSSL_NO_UI_CONSOLE",
+        "-DOPENSSL_NO_EC_NISTP_64_GCC_128"
+      ],
+      "link": true,
+      "symbols": {
+        "EC_GROUP_set_asn1_flag": 2210812496
+      },
+      "callsite_bindings": {
+        "0x8": "0x8212a978"
+      }
+    },
+    {
+      "library": "OpenSSL-1.1.1w-quic1",
+      "source": "crypto/cms/cms_sd.c",
+      "symbol": "CMS_SignedData_init",
+      "va": "0x821bbcf0",
+      "size": 28,
+      "source_sha256": "6425e13df9b6ad1b3382def77c1fb45291eebcb0b094f3d993d26aad2c1c2fcd",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/openssl+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-DZLIB",
+        "-DL_ENDIAN",
+        "-DOPENSSL_NO_ASM",
+        "-DOPENSSL_PIC",
+        "-DOPENSSL_NO_CT",
+        "-DOPENSSL_NO_ENGINE",
+        "-DOPENSSL_NO_DYNAMIC_ENGINE",
+        "-DDSO_NONE",
+        "-DOPENSSL_NO_UI_CONSOLE",
+        "-DOPENSSL_NO_EC_NISTP_64_GCC_128"
+      ],
+      "link": true,
+      "callsite_bindings": {
+        "0x8": "0x821bbcf8"
+      },
+      "local_call_bindings": {
+        "0x8": {
+          "section": ".text.cms_signed_data_init",
+          "symbol": "cms_signed_data_init",
+          "target": "0x82168830",
+          "target_size": 24,
+          "target_sha256": "6f678adb0c872b51e7ee0f42f7514e36b7c6f6029b6161c0147e275da2b98c5f"
+        }
+      }
+    },
+    {
+      "library": "OpenSSL-1.1.1w-quic1",
+      "source": "crypto/bn/bn_lib.c",
+      "symbol": "BN_is_zero",
+      "va": "0x82218d90",
+      "size": 16,
+      "source_sha256": "70f3f8956b81c45e14806a4fc4aef988a8f28a4373188acab2d5b54cdf70a37c",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/openssl+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-DZLIB",
+        "-DL_ENDIAN",
+        "-DOPENSSL_NO_ASM",
+        "-DOPENSSL_PIC",
+        "-DOPENSSL_NO_CT",
+        "-DOPENSSL_NO_ENGINE",
+        "-DOPENSSL_NO_DYNAMIC_ENGINE",
+        "-DDSO_NONE",
+        "-DOPENSSL_NO_UI_CONSOLE",
+        "-DOPENSSL_NO_EC_NISTP_64_GCC_128"
+      ]
+    },
+    {
+      "library": "OpenSSL-1.1.1w-quic1",
+      "source": "crypto/bn/bn_lib.c",
+      "symbol": "BN_is_zero",
+      "va": "0x82219f80",
+      "size": 16,
+      "source_sha256": "70f3f8956b81c45e14806a4fc4aef988a8f28a4373188acab2d5b54cdf70a37c",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/openssl+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-DZLIB",
+        "-DL_ENDIAN",
+        "-DOPENSSL_NO_ASM",
+        "-DOPENSSL_PIC",
+        "-DOPENSSL_NO_CT",
+        "-DOPENSSL_NO_ENGINE",
+        "-DOPENSSL_NO_DYNAMIC_ENGINE",
+        "-DDSO_NONE",
+        "-DOPENSSL_NO_UI_CONSOLE",
+        "-DOPENSSL_NO_EC_NISTP_64_GCC_128"
+      ]
+    },
+    {
+      "library": "OpenSSL-1.1.1w-quic1",
+      "source": "crypto/evp/evp_enc.c",
+      "symbol": "EVP_CipherUpdate",
+      "va": "0x82262260",
+      "size": 16,
+      "source_sha256": "cce46922626fddde89b293e57d9618ade8162fba396dd3219cc05101a71b0d69",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/openssl+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-DZLIB",
+        "-DL_ENDIAN",
+        "-DOPENSSL_NO_ASM",
+        "-DOPENSSL_PIC",
+        "-DOPENSSL_NO_CT",
+        "-DOPENSSL_NO_ENGINE",
+        "-DOPENSSL_NO_DYNAMIC_ENGINE",
+        "-DDSO_NONE",
+        "-DOPENSSL_NO_UI_CONSOLE",
+        "-DOPENSSL_NO_EC_NISTP_64_GCC_128"
+      ],
+      "link": true,
+      "symbols": {
+        "EVP_DecryptUpdate": 2183537328
+      },
+      "callsite_bindings": {
+        "0x8": "0x82262268",
+        "0xc": "0x8226226c"
+      },
+      "local_call_bindings": {
+        "0x8": {
+          "section": ".text.evp_EncryptDecryptUpdate",
+          "symbol": "evp_EncryptDecryptUpdate",
+          "target": "0x82262a50",
+          "target_size": 776,
+          "target_sha256": "d58d6a3f9332c5780d5c3baba758a7273e9b27e135d9d22ffdae8c0e34c14925",
+          "rel_type": "R_AARCH64_JUMP26"
+        }
+      }
+    },
+    {
+      "library": "OpenSSL-1.1.1w-quic1",
+      "source": "crypto/evp/evp_enc.c",
+      "symbol": "EVP_CipherUpdate",
+      "va": "0x82262580",
+      "size": 16,
+      "source_sha256": "cce46922626fddde89b293e57d9618ade8162fba396dd3219cc05101a71b0d69",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/openssl+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-DZLIB",
+        "-DL_ENDIAN",
+        "-DOPENSSL_NO_ASM",
+        "-DOPENSSL_PIC",
+        "-DOPENSSL_NO_CT",
+        "-DOPENSSL_NO_ENGINE",
+        "-DOPENSSL_NO_DYNAMIC_ENGINE",
+        "-DDSO_NONE",
+        "-DOPENSSL_NO_UI_CONSOLE",
+        "-DOPENSSL_NO_EC_NISTP_64_GCC_128"
+      ],
+      "link": true,
+      "symbols": {
+        "EVP_DecryptUpdate": 2183538432
+      },
+      "callsite_bindings": {
+        "0x8": "0x82262588",
+        "0xc": "0x8226258c"
+      },
+      "local_call_bindings": {
+        "0x8": {
+          "section": ".text.evp_EncryptDecryptUpdate",
+          "symbol": "evp_EncryptDecryptUpdate",
+          "target": "0x82262590",
+          "target_size": 364,
+          "target_sha256": "f368c31c35388378f7dd96453608e5f15ffe77b48ae2d4019f18c1e0ee5491dc",
+          "rel_type": "R_AARCH64_JUMP26"
+        }
+      }
+    },
+    {
+      "library": "OpenSSL-1.1.1w-quic1",
+      "source": "crypto/ex_data.c",
+      "symbol": "cleanup_cb",
+      "va": "0x82273930",
+      "size": 16,
+      "source_sha256": "5623bb2a73d34b936fdea2beac22ad046b9369506c9d31397a09d82fd83de9b7",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/openssl+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-DZLIB",
+        "-DL_ENDIAN",
+        "-DOPENSSL_NO_ASM",
+        "-DOPENSSL_PIC",
+        "-DOPENSSL_NO_CT",
+        "-DOPENSSL_NO_ENGINE",
+        "-DOPENSSL_NO_DYNAMIC_ENGINE",
+        "-DDSO_NONE",
+        "-DOPENSSL_NO_UI_CONSOLE",
+        "-DOPENSSL_NO_EC_NISTP_64_GCC_128"
+      ],
+      "link": true,
+      "symbols": {
+        "CRYPTO_free": 2183390592
+      },
+      "callsite_bindings": {
+        "0xc": "0x8227393c"
+      },
+      "string_bindings": {
+        ".rodata.str1.1": {
+          "0x0": {
+            "address": "0x83ca8859",
+            "sha256": "fe378939955809742ccfb96c657be357ad8a6fb1202372181ceb90e93cb2d801"
+          }
+        }
+      }
+    },
+    {
+      "library": "OpenSSL-1.1.1w-quic1",
+      "source": "crypto/evp/evp_pbe.c",
+      "symbol": "free_evp_pbe_ctl",
+      "va": "0x82275640",
+      "size": 16,
+      "source_sha256": "d35b96f74c9a4abfbaed7b4331047ce2b74374d2ee1f253fe8f7ad1aa859a178",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/openssl+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-DZLIB",
+        "-DL_ENDIAN",
+        "-DOPENSSL_NO_ASM",
+        "-DOPENSSL_PIC",
+        "-DOPENSSL_NO_CT",
+        "-DOPENSSL_NO_ENGINE",
+        "-DOPENSSL_NO_DYNAMIC_ENGINE",
+        "-DDSO_NONE",
+        "-DOPENSSL_NO_UI_CONSOLE",
+        "-DOPENSSL_NO_EC_NISTP_64_GCC_128"
+      ],
+      "link": true,
+      "symbols": {
+        "CRYPTO_free": 2183390592
+      },
+      "callsite_bindings": {
+        "0xc": "0x8227564c"
+      },
+      "string_bindings": {
+        ".rodata.str1.1": {
+          "0x0": {
+            "address": "0x83da808a",
+            "sha256": "b322070c2b0c0c8339307fd3c1d2b2443b4992e4cc5f7e7657efd8bdf932462e"
+          }
+        }
+      }
+    },
+    {
+      "library": "OpenSSL-1.1.1w-quic1",
+      "source": "crypto/ocsp/ocsp_lib.c",
+      "symbol": "OCSP_CERTID_dup",
+      "va": "0x822799c0",
+      "size": 16,
+      "source_sha256": "87f1026201007222533ecaafc39d2e33018d422d336251080aaf26f03c833b02",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/openssl+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-DZLIB",
+        "-DL_ENDIAN",
+        "-DOPENSSL_NO_ASM",
+        "-DOPENSSL_PIC",
+        "-DOPENSSL_NO_CT",
+        "-DOPENSSL_NO_ENGINE",
+        "-DOPENSSL_NO_DYNAMIC_ENGINE",
+        "-DDSO_NONE",
+        "-DOPENSSL_NO_UI_CONSOLE",
+        "-DOPENSSL_NO_EC_NISTP_64_GCC_128"
+      ],
+      "link": true,
+      "symbols": {
+        "ASN1_item_dup": 2183556816,
+        "OCSP_CERTID_it": 2224410032
+      },
+      "callsite_bindings": {
+        "0xc": "0x822799cc"
+      }
+    },
+    {
+      "library": "OpenSSL-1.1.1w-quic1",
+      "source": "crypto/ocsp/ocsp_lib.c",
+      "symbol": "OCSP_CERTID_dup",
+      "va": "0x82279a10",
+      "size": 16,
+      "source_sha256": "87f1026201007222533ecaafc39d2e33018d422d336251080aaf26f03c833b02",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/openssl+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-DZLIB",
+        "-DL_ENDIAN",
+        "-DOPENSSL_NO_ASM",
+        "-DOPENSSL_PIC",
+        "-DOPENSSL_NO_CT",
+        "-DOPENSSL_NO_ENGINE",
+        "-DOPENSSL_NO_DYNAMIC_ENGINE",
+        "-DDSO_NONE",
+        "-DOPENSSL_NO_UI_CONSOLE",
+        "-DOPENSSL_NO_EC_NISTP_64_GCC_128"
+      ],
+      "link": true,
+      "symbols": {
+        "ASN1_item_dup": 2183556816,
+        "OCSP_CERTID_it": 2224410144
+      },
+      "callsite_bindings": {
+        "0xc": "0x82279a1c"
+      }
+    },
+    {
+      "library": "OpenSSL-1.1.1w-quic1",
+      "source": "crypto/asn1/a_strnid.c",
+      "symbol": "table_cmp_BSEARCH_CMP_FN",
+      "va": "0x8227bd60",
+      "size": 16,
+      "source_sha256": "46e07565ebb5adde365f69e5d8497f044ea9fd83f0b22ae8ecf0338f3f70703f",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/openssl+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-DZLIB",
+        "-DL_ENDIAN",
+        "-DOPENSSL_NO_ASM",
+        "-DOPENSSL_PIC",
+        "-DOPENSSL_NO_CT",
+        "-DOPENSSL_NO_ENGINE",
+        "-DOPENSSL_NO_DYNAMIC_ENGINE",
+        "-DDSO_NONE",
+        "-DOPENSSL_NO_UI_CONSOLE",
+        "-DOPENSSL_NO_EC_NISTP_64_GCC_128"
+      ]
+    },
+    {
+      "library": "OpenSSL-1.1.1w-quic1",
+      "source": "crypto/asn1/a_strnid.c",
+      "symbol": "table_cmp_BSEARCH_CMP_FN",
+      "va": "0x8229c430",
+      "size": 16,
+      "source_sha256": "46e07565ebb5adde365f69e5d8497f044ea9fd83f0b22ae8ecf0338f3f70703f",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/openssl+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-DZLIB",
+        "-DL_ENDIAN",
+        "-DOPENSSL_NO_ASM",
+        "-DOPENSSL_PIC",
+        "-DOPENSSL_NO_CT",
+        "-DOPENSSL_NO_ENGINE",
+        "-DOPENSSL_NO_DYNAMIC_ENGINE",
+        "-DDSO_NONE",
+        "-DOPENSSL_NO_UI_CONSOLE",
+        "-DOPENSSL_NO_EC_NISTP_64_GCC_128"
+      ]
+    },
+    {
+      "library": "OpenSSL-1.1.1w-quic1",
+      "source": "crypto/objects/obj_xref.c",
+      "symbol": "sid_free",
+      "va": "0x8229d580",
+      "size": 16,
+      "source_sha256": "4843391d202580b48bd01c603c595dcc4a8bdcb2e40cc67c53680d609ffe9f1c",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/openssl+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-DZLIB",
+        "-DL_ENDIAN",
+        "-DOPENSSL_NO_ASM",
+        "-DOPENSSL_PIC",
+        "-DOPENSSL_NO_CT",
+        "-DOPENSSL_NO_ENGINE",
+        "-DOPENSSL_NO_DYNAMIC_ENGINE",
+        "-DDSO_NONE",
+        "-DOPENSSL_NO_UI_CONSOLE",
+        "-DOPENSSL_NO_EC_NISTP_64_GCC_128"
+      ],
+      "link": true,
+      "symbols": {
+        "CRYPTO_free": 2183390592
+      },
+      "callsite_bindings": {
+        "0xc": "0x8229d58c"
+      },
+      "string_bindings": {
+        ".rodata.str1.1": {
+          "0x0": {
+            "address": "0x83ddc4ae",
+            "sha256": "1ed3c11ffe15eeb6af9d0caba0913bf39e1616db5e3be7577a4c585253a0ef47"
+          }
+        }
+      }
+    },
+    {
+      "library": "OpenSSL-1.1.1w-quic1",
+      "source": "crypto/asn1/a_strnid.c",
+      "symbol": "table_cmp_BSEARCH_CMP_FN",
+      "va": "0x8229d590",
+      "size": 16,
+      "source_sha256": "46e07565ebb5adde365f69e5d8497f044ea9fd83f0b22ae8ecf0338f3f70703f",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/openssl+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-DZLIB",
+        "-DL_ENDIAN",
+        "-DOPENSSL_NO_ASM",
+        "-DOPENSSL_PIC",
+        "-DOPENSSL_NO_CT",
+        "-DOPENSSL_NO_ENGINE",
+        "-DOPENSSL_NO_DYNAMIC_ENGINE",
+        "-DDSO_NONE",
+        "-DOPENSSL_NO_UI_CONSOLE",
+        "-DOPENSSL_NO_EC_NISTP_64_GCC_128"
+      ]
+    },
+    {
+      "library": "OpenSSL-1.1.1w-quic1",
+      "source": "crypto/x509/x509_vpm.c",
+      "symbol": "str_free",
+      "va": "0x822af1d0",
+      "size": 16,
+      "source_sha256": "d3c55c73b8211ba0cd5ca25c7e27a87ba1dc87a2b28ec8e25eddd4d7fa7cdfa7",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/openssl+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-DZLIB",
+        "-DL_ENDIAN",
+        "-DOPENSSL_NO_ASM",
+        "-DOPENSSL_PIC",
+        "-DOPENSSL_NO_CT",
+        "-DOPENSSL_NO_ENGINE",
+        "-DOPENSSL_NO_DYNAMIC_ENGINE",
+        "-DDSO_NONE",
+        "-DOPENSSL_NO_UI_CONSOLE",
+        "-DOPENSSL_NO_EC_NISTP_64_GCC_128"
+      ],
+      "link": true,
+      "symbols": {
+        "CRYPTO_free": 2183390592
+      },
+      "callsite_bindings": {
+        "0xc": "0x822af1dc"
+      },
+      "string_bindings": {
+        ".rodata.str1.1": {
+          "0x0": {
+            "address": "0x83d8eb76",
+            "sha256": "e0d4fbbe35f2afe4824fd274d77b40f4a61fc411c8f0d10be2ca3d021a533e33"
+          }
+        }
+      }
+    },
+    {
+      "library": "OpenSSL-1.1.1w-quic1",
+      "source": "crypto/x509/x509_vpm.c",
+      "symbol": "str_copy",
+      "va": "0x822af600",
+      "size": 16,
+      "source_sha256": "d3c55c73b8211ba0cd5ca25c7e27a87ba1dc87a2b28ec8e25eddd4d7fa7cdfa7",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/openssl+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-DZLIB",
+        "-DL_ENDIAN",
+        "-DOPENSSL_NO_ASM",
+        "-DOPENSSL_PIC",
+        "-DOPENSSL_NO_CT",
+        "-DOPENSSL_NO_ENGINE",
+        "-DOPENSSL_NO_DYNAMIC_ENGINE",
+        "-DDSO_NONE",
+        "-DOPENSSL_NO_UI_CONSOLE",
+        "-DOPENSSL_NO_EC_NISTP_64_GCC_128"
+      ],
+      "link": true,
+      "symbols": {
+        "CRYPTO_strdup": 2183414768
+      },
+      "callsite_bindings": {
+        "0xc": "0x822af60c"
+      },
+      "string_bindings": {
+        ".rodata.str1.1": {
+          "0x0": {
+            "address": "0x83d8eb76",
+            "sha256": "e0d4fbbe35f2afe4824fd274d77b40f4a61fc411c8f0d10be2ca3d021a533e33"
+          }
+        }
+      }
+    },
+    {
+      "library": "OpenSSL-1.1.1w-quic1",
+      "source": "crypto/comp/c_zlib.c",
+      "symbol": "zlib_zalloc",
+      "va": "0x822b9700",
+      "size": 20,
+      "source_sha256": "91cd791e519dce9e72bd1c95850bbfb28948314f72c89d186c1cf31018a4118c",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/openssl+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-DZLIB",
+        "-DL_ENDIAN",
+        "-DOPENSSL_NO_ASM",
+        "-DOPENSSL_PIC",
+        "-DOPENSSL_NO_CT",
+        "-DOPENSSL_NO_ENGINE",
+        "-DOPENSSL_NO_DYNAMIC_ENGINE",
+        "-DDSO_NONE",
+        "-DOPENSSL_NO_UI_CONSOLE",
+        "-DOPENSSL_NO_EC_NISTP_64_GCC_128"
+      ],
+      "link": true,
+      "symbols": {
+        "CRYPTO_zalloc": 2183389888
+      },
+      "callsite_bindings": {
+        "0x10": "0x822b9710"
+      },
+      "string_bindings": {
+        ".rodata.str1.1": {
+          "0x11": {
+            "address": "0x83d348ee",
+            "sha256": "361de52827753c817a140c0b8d7f7cca8e08795c9a716ba48003e21c288bb31b"
+          }
+        }
+      }
+    },
+    {
+      "library": "OpenSSL-1.1.1w-quic1",
+      "source": "crypto/comp/c_zlib.c",
+      "symbol": "zlib_zfree",
+      "va": "0x822b9720",
+      "size": 20,
+      "source_sha256": "91cd791e519dce9e72bd1c95850bbfb28948314f72c89d186c1cf31018a4118c",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/openssl+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-DZLIB",
+        "-DL_ENDIAN",
+        "-DOPENSSL_NO_ASM",
+        "-DOPENSSL_PIC",
+        "-DOPENSSL_NO_CT",
+        "-DOPENSSL_NO_ENGINE",
+        "-DOPENSSL_NO_DYNAMIC_ENGINE",
+        "-DDSO_NONE",
+        "-DOPENSSL_NO_UI_CONSOLE",
+        "-DOPENSSL_NO_EC_NISTP_64_GCC_128"
+      ],
+      "link": true,
+      "symbols": {
+        "CRYPTO_free": 2183390592
+      },
+      "callsite_bindings": {
+        "0x10": "0x822b9730"
+      },
+      "string_bindings": {
+        ".rodata.str1.1": {
+          "0x11": {
+            "address": "0x83d348ee",
+            "sha256": "361de52827753c817a140c0b8d7f7cca8e08795c9a716ba48003e21c288bb31b"
+          }
+        }
+      }
+    },
+    {
+      "library": "OpenSSL-1.1.1w-quic1",
+      "source": "crypto/evp/encode.c",
+      "symbol": "EVP_ENCODE_CTX_free",
+      "va": "0x822c6490",
+      "size": 16,
+      "source_sha256": "00bb9baa416979e8d4fdc3a8d035f974747d6fb707a874a0a5f5504a4ad27dfb",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/openssl+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-DZLIB",
+        "-DL_ENDIAN",
+        "-DOPENSSL_NO_ASM",
+        "-DOPENSSL_PIC",
+        "-DOPENSSL_NO_CT",
+        "-DOPENSSL_NO_ENGINE",
+        "-DOPENSSL_NO_DYNAMIC_ENGINE",
+        "-DDSO_NONE",
+        "-DOPENSSL_NO_UI_CONSOLE",
+        "-DOPENSSL_NO_EC_NISTP_64_GCC_128"
+      ],
+      "link": true,
+      "symbols": {
+        "CRYPTO_free": 2183390592
+      },
+      "callsite_bindings": {
+        "0xc": "0x822c649c"
+      },
+      "string_bindings": {
+        ".rodata.str1.1": {
+          "0x0": {
+            "address": "0x83d7544d",
+            "sha256": "d5e65f588f546b0e9e1ecdebf19027ce9b68677ef1c6752b8f5dd20a53a1f3bf"
+          }
+        }
+      }
+    },
+    {
+      "library": "OpenSSL-1.1.1w-quic1",
+      "source": "crypto/camellia/cmll_misc.c",
+      "symbol": "Camellia_encrypt",
+      "va": "0x82304ab0",
+      "size": 16,
+      "source_sha256": "d612139def8070bbc0eeee703e10620b55b74e92bdb66cb0cadef32640eebd4d",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/openssl+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-DZLIB",
+        "-DL_ENDIAN",
+        "-DOPENSSL_NO_ASM",
+        "-DOPENSSL_PIC",
+        "-DOPENSSL_NO_CT",
+        "-DOPENSSL_NO_ENGINE",
+        "-DOPENSSL_NO_DYNAMIC_ENGINE",
+        "-DDSO_NONE",
+        "-DOPENSSL_NO_UI_CONSOLE",
+        "-DOPENSSL_NO_EC_NISTP_64_GCC_128"
+      ],
+      "link": true,
+      "symbols": {
+        "Camellia_EncryptBlock_Rounds": 2184204832
+      },
+      "callsite_bindings": {
+        "0xc": "0x82304abc"
+      }
+    },
+    {
+      "library": "OpenSSL-1.1.1w-quic1",
+      "source": "crypto/camellia/cmll_misc.c",
+      "symbol": "Camellia_encrypt",
+      "va": "0x82304ac0",
+      "size": 16,
+      "source_sha256": "d612139def8070bbc0eeee703e10620b55b74e92bdb66cb0cadef32640eebd4d",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/openssl+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-DZLIB",
+        "-DL_ENDIAN",
+        "-DOPENSSL_NO_ASM",
+        "-DOPENSSL_PIC",
+        "-DOPENSSL_NO_CT",
+        "-DOPENSSL_NO_ENGINE",
+        "-DOPENSSL_NO_DYNAMIC_ENGINE",
+        "-DDSO_NONE",
+        "-DOPENSSL_NO_UI_CONSOLE",
+        "-DOPENSSL_NO_EC_NISTP_64_GCC_128"
+      ],
+      "link": true,
+      "symbols": {
+        "Camellia_EncryptBlock_Rounds": 2184205824
+      },
+      "callsite_bindings": {
+        "0xc": "0x82304acc"
+      }
+    },
+    {
+      "library": "OpenSSL-1.1.1w-quic1",
+      "source": "crypto/x509/by_dir.c",
+      "symbol": "by_dir_hash_free",
+      "va": "0x82350930",
+      "size": 16,
+      "source_sha256": "75cb278fa053382bbdabdd446a023dd598a4c52450b3677b37235dfdda0933f7",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/openssl+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-DZLIB",
+        "-DL_ENDIAN",
+        "-DOPENSSL_NO_ASM",
+        "-DOPENSSL_PIC",
+        "-DOPENSSL_NO_CT",
+        "-DOPENSSL_NO_ENGINE",
+        "-DOPENSSL_NO_DYNAMIC_ENGINE",
+        "-DDSO_NONE",
+        "-DOPENSSL_NO_UI_CONSOLE",
+        "-DOPENSSL_NO_EC_NISTP_64_GCC_128"
+      ],
+      "link": true,
+      "symbols": {
+        "CRYPTO_free": 2183390592
+      },
+      "callsite_bindings": {
+        "0xc": "0x8235093c"
+      },
+      "string_bindings": {
+        ".rodata.str1.1": {
+          "0x25": {
+            "address": "0x83d8f552",
+            "sha256": "cf48eba563cd0db12e520c79f91dc258a90903397a35729f1036a5599b4afd34"
+          }
+        }
+      }
+    },
+    {
+      "library": "OpenSSL-1.1.1w-quic1",
+      "source": "crypto/ocsp/ocsp_lib.c",
+      "symbol": "OCSP_CERTID_dup",
+      "va": "0x8238c3a0",
+      "size": 16,
+      "source_sha256": "87f1026201007222533ecaafc39d2e33018d422d336251080aaf26f03c833b02",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/openssl+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-DZLIB",
+        "-DL_ENDIAN",
+        "-DOPENSSL_NO_ASM",
+        "-DOPENSSL_PIC",
+        "-DOPENSSL_NO_CT",
+        "-DOPENSSL_NO_ENGINE",
+        "-DOPENSSL_NO_DYNAMIC_ENGINE",
+        "-DDSO_NONE",
+        "-DOPENSSL_NO_UI_CONSOLE",
+        "-DOPENSSL_NO_EC_NISTP_64_GCC_128"
+      ],
+      "link": true,
+      "symbols": {
+        "ASN1_item_dup": 2182435136,
+        "OCSP_CERTID_it": 2182435024
+      },
+      "callsite_bindings": {
+        "0xc": "0x8238c3ac"
+      }
+    },
+    {
+      "library": "OpenSSL-1.1.1w-quic1",
+      "source": "crypto/ocsp/ocsp_lib.c",
+      "symbol": "OCSP_CERTID_dup",
+      "va": "0x8238c7a0",
+      "size": 16,
+      "source_sha256": "87f1026201007222533ecaafc39d2e33018d422d336251080aaf26f03c833b02",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/openssl+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-DZLIB",
+        "-DL_ENDIAN",
+        "-DOPENSSL_NO_ASM",
+        "-DOPENSSL_PIC",
+        "-DOPENSSL_NO_CT",
+        "-DOPENSSL_NO_ENGINE",
+        "-DOPENSSL_NO_DYNAMIC_ENGINE",
+        "-DDSO_NONE",
+        "-DOPENSSL_NO_UI_CONSOLE",
+        "-DOPENSSL_NO_EC_NISTP_64_GCC_128"
+      ],
+      "link": true,
+      "symbols": {
+        "ASN1_item_dup": 2182435136,
+        "OCSP_CERTID_it": 2182435024
+      },
+      "callsite_bindings": {
+        "0xc": "0x8238c7ac"
+      }
+    },
+    {
+      "library": "OpenSSL-1.1.1w-quic1",
+      "source": "crypto/ocsp/ocsp_lib.c",
+      "symbol": "OCSP_CERTID_dup",
+      "va": "0x8238e8c0",
+      "size": 16,
+      "source_sha256": "87f1026201007222533ecaafc39d2e33018d422d336251080aaf26f03c833b02",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/openssl+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-DZLIB",
+        "-DL_ENDIAN",
+        "-DOPENSSL_NO_ASM",
+        "-DOPENSSL_PIC",
+        "-DOPENSSL_NO_CT",
+        "-DOPENSSL_NO_ENGINE",
+        "-DOPENSSL_NO_DYNAMIC_ENGINE",
+        "-DDSO_NONE",
+        "-DOPENSSL_NO_UI_CONSOLE",
+        "-DOPENSSL_NO_EC_NISTP_64_GCC_128"
+      ],
+      "link": true,
+      "symbols": {
+        "ASN1_item_dup": 2182435136,
+        "OCSP_CERTID_it": 2182435024
+      },
+      "callsite_bindings": {
+        "0xc": "0x8238e8cc"
+      }
+    },
+    {
+      "library": "OpenSSL-1.1.1w-quic1",
+      "source": "crypto/ocsp/ocsp_lib.c",
+      "symbol": "OCSP_CERTID_dup",
+      "va": "0x8238e980",
+      "size": 16,
+      "source_sha256": "87f1026201007222533ecaafc39d2e33018d422d336251080aaf26f03c833b02",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/openssl+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-DZLIB",
+        "-DL_ENDIAN",
+        "-DOPENSSL_NO_ASM",
+        "-DOPENSSL_PIC",
+        "-DOPENSSL_NO_CT",
+        "-DOPENSSL_NO_ENGINE",
+        "-DOPENSSL_NO_DYNAMIC_ENGINE",
+        "-DDSO_NONE",
+        "-DOPENSSL_NO_UI_CONSOLE",
+        "-DOPENSSL_NO_EC_NISTP_64_GCC_128"
+      ],
+      "link": true,
+      "symbols": {
+        "ASN1_item_dup": 2182435136,
+        "OCSP_CERTID_it": 2182435024
+      },
+      "callsite_bindings": {
+        "0xc": "0x8238e98c"
+      }
+    },
+    {
+      "library": "OpenSSL-1.1.1w-quic1",
+      "source": "crypto/ocsp/ocsp_lib.c",
+      "symbol": "OCSP_CERTID_dup",
+      "va": "0x8238ef20",
+      "size": 16,
+      "source_sha256": "87f1026201007222533ecaafc39d2e33018d422d336251080aaf26f03c833b02",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/openssl+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-DZLIB",
+        "-DL_ENDIAN",
+        "-DOPENSSL_NO_ASM",
+        "-DOPENSSL_PIC",
+        "-DOPENSSL_NO_CT",
+        "-DOPENSSL_NO_ENGINE",
+        "-DOPENSSL_NO_DYNAMIC_ENGINE",
+        "-DDSO_NONE",
+        "-DOPENSSL_NO_UI_CONSOLE",
+        "-DOPENSSL_NO_EC_NISTP_64_GCC_128"
+      ],
+      "link": true,
+      "symbols": {
+        "ASN1_item_dup": 2182435136,
+        "OCSP_CERTID_it": 2182435024
+      },
+      "callsite_bindings": {
+        "0xc": "0x8238ef2c"
+      }
+    },
+    {
+      "library": "OpenSSL-1.1.1w-quic1",
+      "source": "crypto/ocsp/ocsp_lib.c",
+      "symbol": "OCSP_CERTID_dup",
+      "va": "0x8238f0f0",
+      "size": 16,
+      "source_sha256": "87f1026201007222533ecaafc39d2e33018d422d336251080aaf26f03c833b02",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/openssl+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-DZLIB",
+        "-DL_ENDIAN",
+        "-DOPENSSL_NO_ASM",
+        "-DOPENSSL_PIC",
+        "-DOPENSSL_NO_CT",
+        "-DOPENSSL_NO_ENGINE",
+        "-DOPENSSL_NO_DYNAMIC_ENGINE",
+        "-DDSO_NONE",
+        "-DOPENSSL_NO_UI_CONSOLE",
+        "-DOPENSSL_NO_EC_NISTP_64_GCC_128"
+      ],
+      "link": true,
+      "symbols": {
+        "ASN1_item_dup": 2182435136,
+        "OCSP_CERTID_it": 2182435024
+      },
+      "callsite_bindings": {
+        "0xc": "0x8238f0fc"
+      }
+    },
+    {
+      "library": "OpenSSL-1.1.1w-quic1",
+      "source": "crypto/ocsp/ocsp_lib.c",
+      "symbol": "OCSP_CERTID_dup",
+      "va": "0x82390140",
+      "size": 16,
+      "source_sha256": "87f1026201007222533ecaafc39d2e33018d422d336251080aaf26f03c833b02",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/openssl+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-DZLIB",
+        "-DL_ENDIAN",
+        "-DOPENSSL_NO_ASM",
+        "-DOPENSSL_PIC",
+        "-DOPENSSL_NO_CT",
+        "-DOPENSSL_NO_ENGINE",
+        "-DOPENSSL_NO_DYNAMIC_ENGINE",
+        "-DDSO_NONE",
+        "-DOPENSSL_NO_UI_CONSOLE",
+        "-DOPENSSL_NO_EC_NISTP_64_GCC_128"
+      ],
+      "link": true,
+      "symbols": {
+        "ASN1_item_dup": 2182435136,
+        "OCSP_CERTID_it": 2182435024
+      },
+      "callsite_bindings": {
+        "0xc": "0x8239014c"
+      }
+    },
+    {
+      "library": "OpenSSL-1.1.1w-quic1",
+      "source": "crypto/ocsp/ocsp_lib.c",
+      "symbol": "OCSP_CERTID_dup",
+      "va": "0x82390390",
+      "size": 16,
+      "source_sha256": "87f1026201007222533ecaafc39d2e33018d422d336251080aaf26f03c833b02",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/openssl+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-DZLIB",
+        "-DL_ENDIAN",
+        "-DOPENSSL_NO_ASM",
+        "-DOPENSSL_PIC",
+        "-DOPENSSL_NO_CT",
+        "-DOPENSSL_NO_ENGINE",
+        "-DOPENSSL_NO_DYNAMIC_ENGINE",
+        "-DDSO_NONE",
+        "-DOPENSSL_NO_UI_CONSOLE",
+        "-DOPENSSL_NO_EC_NISTP_64_GCC_128"
+      ],
+      "link": true,
+      "symbols": {
+        "ASN1_item_dup": 2182435136,
+        "OCSP_CERTID_it": 2182435024
+      },
+      "callsite_bindings": {
+        "0xc": "0x8239039c"
+      }
+    },
+    {
+      "library": "OpenSSL-1.1.1w-quic1",
+      "source": "crypto/ocsp/ocsp_lib.c",
+      "symbol": "OCSP_CERTID_dup",
+      "va": "0x82390490",
+      "size": 16,
+      "source_sha256": "87f1026201007222533ecaafc39d2e33018d422d336251080aaf26f03c833b02",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/openssl+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-DZLIB",
+        "-DL_ENDIAN",
+        "-DOPENSSL_NO_ASM",
+        "-DOPENSSL_PIC",
+        "-DOPENSSL_NO_CT",
+        "-DOPENSSL_NO_ENGINE",
+        "-DOPENSSL_NO_DYNAMIC_ENGINE",
+        "-DDSO_NONE",
+        "-DOPENSSL_NO_UI_CONSOLE",
+        "-DOPENSSL_NO_EC_NISTP_64_GCC_128"
+      ],
+      "link": true,
+      "symbols": {
+        "ASN1_item_dup": 2182435136,
+        "OCSP_CERTID_it": 2182435024
+      },
+      "callsite_bindings": {
+        "0xc": "0x8239049c"
+      }
+    },
+    {
+      "library": "OpenSSL-1.1.1w-quic1",
+      "source": "crypto/ocsp/ocsp_lib.c",
+      "symbol": "OCSP_CERTID_dup",
+      "va": "0x82390510",
+      "size": 16,
+      "source_sha256": "87f1026201007222533ecaafc39d2e33018d422d336251080aaf26f03c833b02",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/openssl+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-DZLIB",
+        "-DL_ENDIAN",
+        "-DOPENSSL_NO_ASM",
+        "-DOPENSSL_PIC",
+        "-DOPENSSL_NO_CT",
+        "-DOPENSSL_NO_ENGINE",
+        "-DOPENSSL_NO_DYNAMIC_ENGINE",
+        "-DDSO_NONE",
+        "-DOPENSSL_NO_UI_CONSOLE",
+        "-DOPENSSL_NO_EC_NISTP_64_GCC_128"
+      ],
+      "link": true,
+      "symbols": {
+        "ASN1_item_dup": 2182435136,
+        "OCSP_CERTID_it": 2182435024
+      },
+      "callsite_bindings": {
+        "0xc": "0x8239051c"
+      }
+    },
+    {
+      "library": "OpenSSL-1.1.1w-quic1",
+      "source": "crypto/ocsp/ocsp_lib.c",
+      "symbol": "OCSP_CERTID_dup",
+      "va": "0x82390660",
+      "size": 16,
+      "source_sha256": "87f1026201007222533ecaafc39d2e33018d422d336251080aaf26f03c833b02",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/openssl+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-DZLIB",
+        "-DL_ENDIAN",
+        "-DOPENSSL_NO_ASM",
+        "-DOPENSSL_PIC",
+        "-DOPENSSL_NO_CT",
+        "-DOPENSSL_NO_ENGINE",
+        "-DOPENSSL_NO_DYNAMIC_ENGINE",
+        "-DDSO_NONE",
+        "-DOPENSSL_NO_UI_CONSOLE",
+        "-DOPENSSL_NO_EC_NISTP_64_GCC_128"
+      ],
+      "link": true,
+      "symbols": {
+        "ASN1_item_dup": 2182435136,
+        "OCSP_CERTID_it": 2182435024
+      },
+      "callsite_bindings": {
+        "0xc": "0x8239066c"
+      }
+    },
+    {
+      "library": "OpenSSL-1.1.1w-quic1",
+      "source": "crypto/ocsp/ocsp_lib.c",
+      "symbol": "OCSP_CERTID_dup",
+      "va": "0x82396660",
+      "size": 16,
+      "source_sha256": "87f1026201007222533ecaafc39d2e33018d422d336251080aaf26f03c833b02",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/openssl+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-DZLIB",
+        "-DL_ENDIAN",
+        "-DOPENSSL_NO_ASM",
+        "-DOPENSSL_PIC",
+        "-DOPENSSL_NO_CT",
+        "-DOPENSSL_NO_ENGINE",
+        "-DOPENSSL_NO_DYNAMIC_ENGINE",
+        "-DDSO_NONE",
+        "-DOPENSSL_NO_UI_CONSOLE",
+        "-DOPENSSL_NO_EC_NISTP_64_GCC_128"
+      ],
+      "link": true,
+      "symbols": {
+        "ASN1_item_dup": 2182435136,
+        "OCSP_CERTID_it": 2182435024
+      },
+      "callsite_bindings": {
+        "0xc": "0x8239666c"
+      }
+    },
+    {
+      "library": "OpenSSL-1.1.1w-quic1",
+      "source": "crypto/ocsp/ocsp_lib.c",
+      "symbol": "OCSP_CERTID_dup",
+      "va": "0x8239ef40",
+      "size": 16,
+      "source_sha256": "87f1026201007222533ecaafc39d2e33018d422d336251080aaf26f03c833b02",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/openssl+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-DZLIB",
+        "-DL_ENDIAN",
+        "-DOPENSSL_NO_ASM",
+        "-DOPENSSL_PIC",
+        "-DOPENSSL_NO_CT",
+        "-DOPENSSL_NO_ENGINE",
+        "-DOPENSSL_NO_DYNAMIC_ENGINE",
+        "-DDSO_NONE",
+        "-DOPENSSL_NO_UI_CONSOLE",
+        "-DOPENSSL_NO_EC_NISTP_64_GCC_128"
+      ],
+      "link": true,
+      "symbols": {
+        "ASN1_item_dup": 2182435136,
+        "OCSP_CERTID_it": 2182435024
+      },
+      "callsite_bindings": {
+        "0xc": "0x8239ef4c"
+      }
+    },
+    {
+      "library": "OpenSSL-1.1.1w-quic1",
+      "source": "crypto/ocsp/ocsp_lib.c",
+      "symbol": "OCSP_CERTID_dup",
+      "va": "0x8239f010",
+      "size": 16,
+      "source_sha256": "87f1026201007222533ecaafc39d2e33018d422d336251080aaf26f03c833b02",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/openssl+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-DZLIB",
+        "-DL_ENDIAN",
+        "-DOPENSSL_NO_ASM",
+        "-DOPENSSL_PIC",
+        "-DOPENSSL_NO_CT",
+        "-DOPENSSL_NO_ENGINE",
+        "-DOPENSSL_NO_DYNAMIC_ENGINE",
+        "-DDSO_NONE",
+        "-DOPENSSL_NO_UI_CONSOLE",
+        "-DOPENSSL_NO_EC_NISTP_64_GCC_128"
+      ],
+      "link": true,
+      "symbols": {
+        "ASN1_item_dup": 2182435136,
+        "OCSP_CERTID_it": 2182435024
+      },
+      "callsite_bindings": {
+        "0xc": "0x8239f01c"
+      }
+    },
+    {
+      "library": "OpenSSL-1.1.1w-quic1",
+      "source": "crypto/ocsp/ocsp_lib.c",
+      "symbol": "OCSP_CERTID_dup",
+      "va": "0x8239f120",
+      "size": 16,
+      "source_sha256": "87f1026201007222533ecaafc39d2e33018d422d336251080aaf26f03c833b02",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/openssl+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-DZLIB",
+        "-DL_ENDIAN",
+        "-DOPENSSL_NO_ASM",
+        "-DOPENSSL_PIC",
+        "-DOPENSSL_NO_CT",
+        "-DOPENSSL_NO_ENGINE",
+        "-DOPENSSL_NO_DYNAMIC_ENGINE",
+        "-DDSO_NONE",
+        "-DOPENSSL_NO_UI_CONSOLE",
+        "-DOPENSSL_NO_EC_NISTP_64_GCC_128"
+      ],
+      "link": true,
+      "symbols": {
+        "ASN1_item_dup": 2182435136,
+        "OCSP_CERTID_it": 2182435024
+      },
+      "callsite_bindings": {
+        "0xc": "0x8239f12c"
+      }
+    },
+    {
+      "library": "OpenSSL-1.1.1w-quic1",
+      "source": "crypto/ocsp/ocsp_lib.c",
+      "symbol": "OCSP_CERTID_dup",
+      "va": "0x823a0cc0",
+      "size": 16,
+      "source_sha256": "87f1026201007222533ecaafc39d2e33018d422d336251080aaf26f03c833b02",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/openssl+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-DZLIB",
+        "-DL_ENDIAN",
+        "-DOPENSSL_NO_ASM",
+        "-DOPENSSL_PIC",
+        "-DOPENSSL_NO_CT",
+        "-DOPENSSL_NO_ENGINE",
+        "-DOPENSSL_NO_DYNAMIC_ENGINE",
+        "-DDSO_NONE",
+        "-DOPENSSL_NO_UI_CONSOLE",
+        "-DOPENSSL_NO_EC_NISTP_64_GCC_128"
+      ],
+      "link": true,
+      "symbols": {
+        "ASN1_item_dup": 2182435136,
+        "OCSP_CERTID_it": 2182435024
+      },
+      "callsite_bindings": {
+        "0xc": "0x823a0ccc"
+      }
+    },
+    {
+      "library": "OpenSSL-1.1.1w-quic1",
+      "source": "crypto/ocsp/ocsp_lib.c",
+      "symbol": "OCSP_CERTID_dup",
+      "va": "0x823a2550",
+      "size": 16,
+      "source_sha256": "87f1026201007222533ecaafc39d2e33018d422d336251080aaf26f03c833b02",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/openssl+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-DZLIB",
+        "-DL_ENDIAN",
+        "-DOPENSSL_NO_ASM",
+        "-DOPENSSL_PIC",
+        "-DOPENSSL_NO_CT",
+        "-DOPENSSL_NO_ENGINE",
+        "-DOPENSSL_NO_DYNAMIC_ENGINE",
+        "-DDSO_NONE",
+        "-DOPENSSL_NO_UI_CONSOLE",
+        "-DOPENSSL_NO_EC_NISTP_64_GCC_128"
+      ],
+      "link": true,
+      "symbols": {
+        "ASN1_item_dup": 2182435136,
+        "OCSP_CERTID_it": 2182435024
+      },
+      "callsite_bindings": {
+        "0xc": "0x823a255c"
+      }
+    },
+    {
+      "library": "OpenSSL-1.1.1w-quic1",
+      "source": "crypto/ocsp/ocsp_lib.c",
+      "symbol": "OCSP_CERTID_dup",
+      "va": "0x823a30d0",
+      "size": 16,
+      "source_sha256": "87f1026201007222533ecaafc39d2e33018d422d336251080aaf26f03c833b02",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/openssl+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-DZLIB",
+        "-DL_ENDIAN",
+        "-DOPENSSL_NO_ASM",
+        "-DOPENSSL_PIC",
+        "-DOPENSSL_NO_CT",
+        "-DOPENSSL_NO_ENGINE",
+        "-DOPENSSL_NO_DYNAMIC_ENGINE",
+        "-DDSO_NONE",
+        "-DOPENSSL_NO_UI_CONSOLE",
+        "-DOPENSSL_NO_EC_NISTP_64_GCC_128"
+      ],
+      "link": true,
+      "symbols": {
+        "ASN1_item_dup": 2182435136,
+        "OCSP_CERTID_it": 2182435024
+      },
+      "callsite_bindings": {
+        "0xc": "0x823a30dc"
+      }
+    },
+    {
+      "library": "OpenSSL-1.1.1w-quic1",
+      "source": "crypto/ocsp/ocsp_lib.c",
+      "symbol": "OCSP_CERTID_dup",
+      "va": "0x823a36d0",
+      "size": 16,
+      "source_sha256": "87f1026201007222533ecaafc39d2e33018d422d336251080aaf26f03c833b02",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/openssl+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-DZLIB",
+        "-DL_ENDIAN",
+        "-DOPENSSL_NO_ASM",
+        "-DOPENSSL_PIC",
+        "-DOPENSSL_NO_CT",
+        "-DOPENSSL_NO_ENGINE",
+        "-DOPENSSL_NO_DYNAMIC_ENGINE",
+        "-DDSO_NONE",
+        "-DOPENSSL_NO_UI_CONSOLE",
+        "-DOPENSSL_NO_EC_NISTP_64_GCC_128"
+      ],
+      "link": true,
+      "symbols": {
+        "ASN1_item_dup": 2182435136,
+        "OCSP_CERTID_it": 2182435024
+      },
+      "callsite_bindings": {
+        "0xc": "0x823a36dc"
+      }
+    },
+    {
+      "library": "OpenSSL-1.1.1w-quic1",
+      "source": "crypto/ocsp/ocsp_lib.c",
+      "symbol": "OCSP_CERTID_dup",
+      "va": "0x823a3880",
+      "size": 16,
+      "source_sha256": "87f1026201007222533ecaafc39d2e33018d422d336251080aaf26f03c833b02",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/openssl+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-DZLIB",
+        "-DL_ENDIAN",
+        "-DOPENSSL_NO_ASM",
+        "-DOPENSSL_PIC",
+        "-DOPENSSL_NO_CT",
+        "-DOPENSSL_NO_ENGINE",
+        "-DOPENSSL_NO_DYNAMIC_ENGINE",
+        "-DDSO_NONE",
+        "-DOPENSSL_NO_UI_CONSOLE",
+        "-DOPENSSL_NO_EC_NISTP_64_GCC_128"
+      ],
+      "link": true,
+      "symbols": {
+        "ASN1_item_dup": 2182435136,
+        "OCSP_CERTID_it": 2182435024
+      },
+      "callsite_bindings": {
+        "0xc": "0x823a388c"
+      }
+    },
+    {
+      "library": "OpenSSL-1.1.1w-quic1",
+      "source": "crypto/ocsp/ocsp_lib.c",
+      "symbol": "OCSP_CERTID_dup",
+      "va": "0x823a3fe0",
+      "size": 16,
+      "source_sha256": "87f1026201007222533ecaafc39d2e33018d422d336251080aaf26f03c833b02",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/openssl+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-DZLIB",
+        "-DL_ENDIAN",
+        "-DOPENSSL_NO_ASM",
+        "-DOPENSSL_PIC",
+        "-DOPENSSL_NO_CT",
+        "-DOPENSSL_NO_ENGINE",
+        "-DOPENSSL_NO_DYNAMIC_ENGINE",
+        "-DDSO_NONE",
+        "-DOPENSSL_NO_UI_CONSOLE",
+        "-DOPENSSL_NO_EC_NISTP_64_GCC_128"
+      ],
+      "link": true,
+      "symbols": {
+        "ASN1_item_dup": 2182435136,
+        "OCSP_CERTID_it": 2182435024
+      },
+      "callsite_bindings": {
+        "0xc": "0x823a3fec"
+      }
+    },
+    {
+      "library": "OpenSSL-1.1.1w-quic1",
+      "source": "crypto/ocsp/ocsp_lib.c",
+      "symbol": "OCSP_CERTID_dup",
+      "va": "0x823a42a0",
+      "size": 16,
+      "source_sha256": "87f1026201007222533ecaafc39d2e33018d422d336251080aaf26f03c833b02",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/openssl+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-DZLIB",
+        "-DL_ENDIAN",
+        "-DOPENSSL_NO_ASM",
+        "-DOPENSSL_PIC",
+        "-DOPENSSL_NO_CT",
+        "-DOPENSSL_NO_ENGINE",
+        "-DOPENSSL_NO_DYNAMIC_ENGINE",
+        "-DDSO_NONE",
+        "-DOPENSSL_NO_UI_CONSOLE",
+        "-DOPENSSL_NO_EC_NISTP_64_GCC_128"
+      ],
+      "link": true,
+      "symbols": {
+        "ASN1_item_dup": 2182435136,
+        "OCSP_CERTID_it": 2182435024
+      },
+      "callsite_bindings": {
+        "0xc": "0x823a42ac"
+      }
+    },
+    {
+      "library": "OpenSSL-1.1.1w-quic1",
+      "source": "crypto/ocsp/ocsp_lib.c",
+      "symbol": "OCSP_CERTID_dup",
+      "va": "0x823bb2d0",
+      "size": 16,
+      "source_sha256": "87f1026201007222533ecaafc39d2e33018d422d336251080aaf26f03c833b02",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/openssl+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-DZLIB",
+        "-DL_ENDIAN",
+        "-DOPENSSL_NO_ASM",
+        "-DOPENSSL_PIC",
+        "-DOPENSSL_NO_CT",
+        "-DOPENSSL_NO_ENGINE",
+        "-DOPENSSL_NO_DYNAMIC_ENGINE",
+        "-DDSO_NONE",
+        "-DOPENSSL_NO_UI_CONSOLE",
+        "-DOPENSSL_NO_EC_NISTP_64_GCC_128"
+      ],
+      "link": true,
+      "symbols": {
+        "ASN1_item_dup": 2182435136,
+        "OCSP_CERTID_it": 2182435024
+      },
+      "callsite_bindings": {
+        "0xc": "0x823bb2dc"
+      }
+    },
+    {
+      "library": "OpenSSL-1.1.1w-quic1",
+      "source": "crypto/ocsp/ocsp_lib.c",
+      "symbol": "OCSP_CERTID_dup",
+      "va": "0x823bbb50",
+      "size": 16,
+      "source_sha256": "87f1026201007222533ecaafc39d2e33018d422d336251080aaf26f03c833b02",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/openssl+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-DZLIB",
+        "-DL_ENDIAN",
+        "-DOPENSSL_NO_ASM",
+        "-DOPENSSL_PIC",
+        "-DOPENSSL_NO_CT",
+        "-DOPENSSL_NO_ENGINE",
+        "-DOPENSSL_NO_DYNAMIC_ENGINE",
+        "-DDSO_NONE",
+        "-DOPENSSL_NO_UI_CONSOLE",
+        "-DOPENSSL_NO_EC_NISTP_64_GCC_128"
+      ],
+      "link": true,
+      "symbols": {
+        "ASN1_item_dup": 2182435136,
+        "OCSP_CERTID_it": 2182435024
+      },
+      "callsite_bindings": {
+        "0xc": "0x823bbb5c"
+      }
+    },
+    {
+      "library": "OpenSSL-1.1.1w-quic1",
+      "source": "crypto/ocsp/ocsp_lib.c",
+      "symbol": "OCSP_CERTID_dup",
+      "va": "0x823bc7b0",
+      "size": 16,
+      "source_sha256": "87f1026201007222533ecaafc39d2e33018d422d336251080aaf26f03c833b02",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/openssl+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-DZLIB",
+        "-DL_ENDIAN",
+        "-DOPENSSL_NO_ASM",
+        "-DOPENSSL_PIC",
+        "-DOPENSSL_NO_CT",
+        "-DOPENSSL_NO_ENGINE",
+        "-DOPENSSL_NO_DYNAMIC_ENGINE",
+        "-DDSO_NONE",
+        "-DOPENSSL_NO_UI_CONSOLE",
+        "-DOPENSSL_NO_EC_NISTP_64_GCC_128"
+      ],
+      "link": true,
+      "symbols": {
+        "ASN1_item_dup": 2182435136,
+        "OCSP_CERTID_it": 2182435024
+      },
+      "callsite_bindings": {
+        "0xc": "0x823bc7bc"
+      }
+    },
+    {
+      "library": "OpenSSL-1.1.1w-quic1",
+      "source": "crypto/ocsp/ocsp_lib.c",
+      "symbol": "OCSP_CERTID_dup",
+      "va": "0x823bd760",
+      "size": 16,
+      "source_sha256": "87f1026201007222533ecaafc39d2e33018d422d336251080aaf26f03c833b02",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/openssl+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-DZLIB",
+        "-DL_ENDIAN",
+        "-DOPENSSL_NO_ASM",
+        "-DOPENSSL_PIC",
+        "-DOPENSSL_NO_CT",
+        "-DOPENSSL_NO_ENGINE",
+        "-DOPENSSL_NO_DYNAMIC_ENGINE",
+        "-DDSO_NONE",
+        "-DOPENSSL_NO_UI_CONSOLE",
+        "-DOPENSSL_NO_EC_NISTP_64_GCC_128"
+      ],
+      "link": true,
+      "symbols": {
+        "ASN1_item_dup": 2182435136,
+        "OCSP_CERTID_it": 2182435024
+      },
+      "callsite_bindings": {
+        "0xc": "0x823bd76c"
+      }
+    },
+    {
+      "library": "OpenSSL-1.1.1w-quic1",
+      "source": "crypto/ocsp/ocsp_lib.c",
+      "symbol": "OCSP_CERTID_dup",
+      "va": "0x823bd7e0",
+      "size": 16,
+      "source_sha256": "87f1026201007222533ecaafc39d2e33018d422d336251080aaf26f03c833b02",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/openssl+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-DZLIB",
+        "-DL_ENDIAN",
+        "-DOPENSSL_NO_ASM",
+        "-DOPENSSL_PIC",
+        "-DOPENSSL_NO_CT",
+        "-DOPENSSL_NO_ENGINE",
+        "-DOPENSSL_NO_DYNAMIC_ENGINE",
+        "-DDSO_NONE",
+        "-DOPENSSL_NO_UI_CONSOLE",
+        "-DOPENSSL_NO_EC_NISTP_64_GCC_128"
+      ],
+      "link": true,
+      "symbols": {
+        "ASN1_item_dup": 2182435136,
+        "OCSP_CERTID_it": 2182435024
+      },
+      "callsite_bindings": {
+        "0xc": "0x823bd7ec"
+      }
+    },
+    {
+      "library": "OpenSSL-1.1.1w-quic1",
+      "source": "crypto/ocsp/ocsp_lib.c",
+      "symbol": "OCSP_CERTID_dup",
+      "va": "0x823bda60",
+      "size": 16,
+      "source_sha256": "87f1026201007222533ecaafc39d2e33018d422d336251080aaf26f03c833b02",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/openssl+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-DZLIB",
+        "-DL_ENDIAN",
+        "-DOPENSSL_NO_ASM",
+        "-DOPENSSL_PIC",
+        "-DOPENSSL_NO_CT",
+        "-DOPENSSL_NO_ENGINE",
+        "-DOPENSSL_NO_DYNAMIC_ENGINE",
+        "-DDSO_NONE",
+        "-DOPENSSL_NO_UI_CONSOLE",
+        "-DOPENSSL_NO_EC_NISTP_64_GCC_128"
+      ],
+      "link": true,
+      "symbols": {
+        "ASN1_item_dup": 2182435136,
+        "OCSP_CERTID_it": 2182435024
+      },
+      "callsite_bindings": {
+        "0xc": "0x823bda6c"
+      }
+    },
+    {
+      "library": "OpenSSL-1.1.1w-quic1",
+      "source": "crypto/ocsp/ocsp_lib.c",
+      "symbol": "OCSP_CERTID_dup",
+      "va": "0x823bdd10",
+      "size": 16,
+      "source_sha256": "87f1026201007222533ecaafc39d2e33018d422d336251080aaf26f03c833b02",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/openssl+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-DZLIB",
+        "-DL_ENDIAN",
+        "-DOPENSSL_NO_ASM",
+        "-DOPENSSL_PIC",
+        "-DOPENSSL_NO_CT",
+        "-DOPENSSL_NO_ENGINE",
+        "-DOPENSSL_NO_DYNAMIC_ENGINE",
+        "-DDSO_NONE",
+        "-DOPENSSL_NO_UI_CONSOLE",
+        "-DOPENSSL_NO_EC_NISTP_64_GCC_128"
+      ],
+      "link": true,
+      "symbols": {
+        "ASN1_item_dup": 2182435136,
+        "OCSP_CERTID_it": 2182435024
+      },
+      "callsite_bindings": {
+        "0xc": "0x823bdd1c"
+      }
+    },
+    {
+      "library": "OpenSSL-1.1.1w-quic1",
+      "source": "crypto/ocsp/ocsp_lib.c",
+      "symbol": "OCSP_CERTID_dup",
+      "va": "0x823bded0",
+      "size": 16,
+      "source_sha256": "87f1026201007222533ecaafc39d2e33018d422d336251080aaf26f03c833b02",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/openssl+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-DZLIB",
+        "-DL_ENDIAN",
+        "-DOPENSSL_NO_ASM",
+        "-DOPENSSL_PIC",
+        "-DOPENSSL_NO_CT",
+        "-DOPENSSL_NO_ENGINE",
+        "-DOPENSSL_NO_DYNAMIC_ENGINE",
+        "-DDSO_NONE",
+        "-DOPENSSL_NO_UI_CONSOLE",
+        "-DOPENSSL_NO_EC_NISTP_64_GCC_128"
+      ],
+      "link": true,
+      "symbols": {
+        "ASN1_item_dup": 2182435136,
+        "OCSP_CERTID_it": 2182435024
+      },
+      "callsite_bindings": {
+        "0xc": "0x823bdedc"
+      }
+    },
+    {
+      "library": "OpenSSL-1.1.1w-quic1",
+      "source": "crypto/ocsp/ocsp_lib.c",
+      "symbol": "OCSP_CERTID_dup",
+      "va": "0x823be050",
+      "size": 16,
+      "source_sha256": "87f1026201007222533ecaafc39d2e33018d422d336251080aaf26f03c833b02",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/openssl+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-DZLIB",
+        "-DL_ENDIAN",
+        "-DOPENSSL_NO_ASM",
+        "-DOPENSSL_PIC",
+        "-DOPENSSL_NO_CT",
+        "-DOPENSSL_NO_ENGINE",
+        "-DOPENSSL_NO_DYNAMIC_ENGINE",
+        "-DDSO_NONE",
+        "-DOPENSSL_NO_UI_CONSOLE",
+        "-DOPENSSL_NO_EC_NISTP_64_GCC_128"
+      ],
+      "link": true,
+      "symbols": {
+        "ASN1_item_dup": 2182435136,
+        "OCSP_CERTID_it": 2182435024
+      },
+      "callsite_bindings": {
+        "0xc": "0x823be05c"
+      }
+    },
+    {
+      "library": "OpenSSL-1.1.1w-quic1",
+      "source": "crypto/ocsp/ocsp_lib.c",
+      "symbol": "OCSP_CERTID_dup",
+      "va": "0x823be130",
+      "size": 16,
+      "source_sha256": "87f1026201007222533ecaafc39d2e33018d422d336251080aaf26f03c833b02",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/openssl+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-DZLIB",
+        "-DL_ENDIAN",
+        "-DOPENSSL_NO_ASM",
+        "-DOPENSSL_PIC",
+        "-DOPENSSL_NO_CT",
+        "-DOPENSSL_NO_ENGINE",
+        "-DOPENSSL_NO_DYNAMIC_ENGINE",
+        "-DDSO_NONE",
+        "-DOPENSSL_NO_UI_CONSOLE",
+        "-DOPENSSL_NO_EC_NISTP_64_GCC_128"
+      ],
+      "link": true,
+      "symbols": {
+        "ASN1_item_dup": 2182435136,
+        "OCSP_CERTID_it": 2182435024
+      },
+      "callsite_bindings": {
+        "0xc": "0x823be13c"
+      }
+    },
+    {
+      "library": "OpenSSL-1.1.1w-quic1",
+      "source": "crypto/ocsp/ocsp_lib.c",
+      "symbol": "OCSP_CERTID_dup",
+      "va": "0x823be1b0",
+      "size": 16,
+      "source_sha256": "87f1026201007222533ecaafc39d2e33018d422d336251080aaf26f03c833b02",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/openssl+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-DZLIB",
+        "-DL_ENDIAN",
+        "-DOPENSSL_NO_ASM",
+        "-DOPENSSL_PIC",
+        "-DOPENSSL_NO_CT",
+        "-DOPENSSL_NO_ENGINE",
+        "-DOPENSSL_NO_DYNAMIC_ENGINE",
+        "-DDSO_NONE",
+        "-DOPENSSL_NO_UI_CONSOLE",
+        "-DOPENSSL_NO_EC_NISTP_64_GCC_128"
+      ],
+      "link": true,
+      "symbols": {
+        "ASN1_item_dup": 2182435136,
+        "OCSP_CERTID_it": 2182435024
+      },
+      "callsite_bindings": {
+        "0xc": "0x823be1bc"
+      }
+    },
+    {
+      "library": "OpenSSL-1.1.1w-quic1",
+      "source": "crypto/ocsp/ocsp_lib.c",
+      "symbol": "OCSP_CERTID_dup",
+      "va": "0x8241c070",
+      "size": 16,
+      "source_sha256": "87f1026201007222533ecaafc39d2e33018d422d336251080aaf26f03c833b02",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/openssl+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-DZLIB",
+        "-DL_ENDIAN",
+        "-DOPENSSL_NO_ASM",
+        "-DOPENSSL_PIC",
+        "-DOPENSSL_NO_CT",
+        "-DOPENSSL_NO_ENGINE",
+        "-DOPENSSL_NO_DYNAMIC_ENGINE",
+        "-DDSO_NONE",
+        "-DOPENSSL_NO_UI_CONSOLE",
+        "-DOPENSSL_NO_EC_NISTP_64_GCC_128"
+      ],
+      "link": true,
+      "symbols": {
+        "ASN1_item_dup": 2182435136,
+        "OCSP_CERTID_it": 2182435024
+      },
+      "callsite_bindings": {
+        "0xc": "0x8241c07c"
+      }
+    },
+    {
+      "library": "OpenSSL-1.1.1w-quic1",
+      "source": "crypto/ocsp/ocsp_lib.c",
+      "symbol": "OCSP_CERTID_dup",
+      "va": "0x8241fd80",
+      "size": 16,
+      "source_sha256": "87f1026201007222533ecaafc39d2e33018d422d336251080aaf26f03c833b02",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/openssl+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-DZLIB",
+        "-DL_ENDIAN",
+        "-DOPENSSL_NO_ASM",
+        "-DOPENSSL_PIC",
+        "-DOPENSSL_NO_CT",
+        "-DOPENSSL_NO_ENGINE",
+        "-DOPENSSL_NO_DYNAMIC_ENGINE",
+        "-DDSO_NONE",
+        "-DOPENSSL_NO_UI_CONSOLE",
+        "-DOPENSSL_NO_EC_NISTP_64_GCC_128"
+      ],
+      "link": true,
+      "symbols": {
+        "ASN1_item_dup": 2182435136,
+        "OCSP_CERTID_it": 2182435024
+      },
+      "callsite_bindings": {
+        "0xc": "0x8241fd8c"
+      }
+    },
+    {
+      "library": "OpenSSL-1.1.1w-quic1",
+      "source": "crypto/ocsp/ocsp_lib.c",
+      "symbol": "OCSP_CERTID_dup",
+      "va": "0x8241ff20",
+      "size": 16,
+      "source_sha256": "87f1026201007222533ecaafc39d2e33018d422d336251080aaf26f03c833b02",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/openssl+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-DZLIB",
+        "-DL_ENDIAN",
+        "-DOPENSSL_NO_ASM",
+        "-DOPENSSL_PIC",
+        "-DOPENSSL_NO_CT",
+        "-DOPENSSL_NO_ENGINE",
+        "-DOPENSSL_NO_DYNAMIC_ENGINE",
+        "-DDSO_NONE",
+        "-DOPENSSL_NO_UI_CONSOLE",
+        "-DOPENSSL_NO_EC_NISTP_64_GCC_128"
+      ],
+      "link": true,
+      "symbols": {
+        "ASN1_item_dup": 2182435136,
+        "OCSP_CERTID_it": 2182435024
+      },
+      "callsite_bindings": {
+        "0xc": "0x8241ff2c"
+      }
+    },
+    {
+      "library": "OpenSSL-1.1.1w-quic1",
+      "source": "crypto/ocsp/ocsp_lib.c",
+      "symbol": "OCSP_CERTID_dup",
+      "va": "0x82423570",
+      "size": 16,
+      "source_sha256": "87f1026201007222533ecaafc39d2e33018d422d336251080aaf26f03c833b02",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/openssl+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-DZLIB",
+        "-DL_ENDIAN",
+        "-DOPENSSL_NO_ASM",
+        "-DOPENSSL_PIC",
+        "-DOPENSSL_NO_CT",
+        "-DOPENSSL_NO_ENGINE",
+        "-DOPENSSL_NO_DYNAMIC_ENGINE",
+        "-DDSO_NONE",
+        "-DOPENSSL_NO_UI_CONSOLE",
+        "-DOPENSSL_NO_EC_NISTP_64_GCC_128"
+      ],
+      "link": true,
+      "symbols": {
+        "ASN1_item_dup": 2182435136,
+        "OCSP_CERTID_it": 2182435024
+      },
+      "callsite_bindings": {
+        "0xc": "0x8242357c"
+      }
+    },
+    {
+      "library": "OpenSSL-1.1.1w-quic1",
+      "source": "crypto/ocsp/ocsp_lib.c",
+      "symbol": "OCSP_CERTID_dup",
+      "va": "0x824268f0",
+      "size": 16,
+      "source_sha256": "87f1026201007222533ecaafc39d2e33018d422d336251080aaf26f03c833b02",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/openssl+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-DZLIB",
+        "-DL_ENDIAN",
+        "-DOPENSSL_NO_ASM",
+        "-DOPENSSL_PIC",
+        "-DOPENSSL_NO_CT",
+        "-DOPENSSL_NO_ENGINE",
+        "-DOPENSSL_NO_DYNAMIC_ENGINE",
+        "-DDSO_NONE",
+        "-DOPENSSL_NO_UI_CONSOLE",
+        "-DOPENSSL_NO_EC_NISTP_64_GCC_128"
+      ],
+      "link": true,
+      "symbols": {
+        "ASN1_item_dup": 2182435136,
+        "OCSP_CERTID_it": 2182435024
+      },
+      "callsite_bindings": {
+        "0xc": "0x824268fc"
+      }
+    },
+    {
+      "library": "OpenSSL-1.1.1w-quic1",
+      "source": "crypto/ocsp/ocsp_lib.c",
+      "symbol": "OCSP_CERTID_dup",
+      "va": "0x8242fd30",
+      "size": 16,
+      "source_sha256": "87f1026201007222533ecaafc39d2e33018d422d336251080aaf26f03c833b02",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/openssl+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-DZLIB",
+        "-DL_ENDIAN",
+        "-DOPENSSL_NO_ASM",
+        "-DOPENSSL_PIC",
+        "-DOPENSSL_NO_CT",
+        "-DOPENSSL_NO_ENGINE",
+        "-DOPENSSL_NO_DYNAMIC_ENGINE",
+        "-DDSO_NONE",
+        "-DOPENSSL_NO_UI_CONSOLE",
+        "-DOPENSSL_NO_EC_NISTP_64_GCC_128"
+      ],
+      "link": true,
+      "symbols": {
+        "ASN1_item_dup": 2182435136,
+        "OCSP_CERTID_it": 2182435024
+      },
+      "callsite_bindings": {
+        "0xc": "0x8242fd3c"
+      }
+    },
+    {
+      "library": "OpenSSL-1.1.1w-quic1",
+      "source": "crypto/ocsp/ocsp_lib.c",
+      "symbol": "OCSP_CERTID_dup",
+      "va": "0x8242ffd0",
+      "size": 16,
+      "source_sha256": "87f1026201007222533ecaafc39d2e33018d422d336251080aaf26f03c833b02",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/openssl+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-DZLIB",
+        "-DL_ENDIAN",
+        "-DOPENSSL_NO_ASM",
+        "-DOPENSSL_PIC",
+        "-DOPENSSL_NO_CT",
+        "-DOPENSSL_NO_ENGINE",
+        "-DOPENSSL_NO_DYNAMIC_ENGINE",
+        "-DDSO_NONE",
+        "-DOPENSSL_NO_UI_CONSOLE",
+        "-DOPENSSL_NO_EC_NISTP_64_GCC_128"
+      ],
+      "link": true,
+      "symbols": {
+        "ASN1_item_dup": 2182435136,
+        "OCSP_CERTID_it": 2182435024
+      },
+      "callsite_bindings": {
+        "0xc": "0x8242ffdc"
+      }
+    },
+    {
+      "library": "OpenSSL-1.1.1w-quic1",
+      "source": "crypto/ocsp/ocsp_lib.c",
+      "symbol": "OCSP_CERTID_dup",
+      "va": "0x824370b0",
+      "size": 16,
+      "source_sha256": "87f1026201007222533ecaafc39d2e33018d422d336251080aaf26f03c833b02",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/openssl+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-DZLIB",
+        "-DL_ENDIAN",
+        "-DOPENSSL_NO_ASM",
+        "-DOPENSSL_PIC",
+        "-DOPENSSL_NO_CT",
+        "-DOPENSSL_NO_ENGINE",
+        "-DOPENSSL_NO_DYNAMIC_ENGINE",
+        "-DDSO_NONE",
+        "-DOPENSSL_NO_UI_CONSOLE",
+        "-DOPENSSL_NO_EC_NISTP_64_GCC_128"
+      ],
+      "link": true,
+      "symbols": {
+        "ASN1_item_dup": 2182435136,
+        "OCSP_CERTID_it": 2182435024
+      },
+      "callsite_bindings": {
+        "0xc": "0x824370bc"
+      }
+    },
+    {
+      "library": "OpenSSL-1.1.1w-quic1",
+      "source": "crypto/ocsp/ocsp_lib.c",
+      "symbol": "OCSP_CERTID_dup",
+      "va": "0x82437650",
+      "size": 16,
+      "source_sha256": "87f1026201007222533ecaafc39d2e33018d422d336251080aaf26f03c833b02",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/openssl+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-DZLIB",
+        "-DL_ENDIAN",
+        "-DOPENSSL_NO_ASM",
+        "-DOPENSSL_PIC",
+        "-DOPENSSL_NO_CT",
+        "-DOPENSSL_NO_ENGINE",
+        "-DOPENSSL_NO_DYNAMIC_ENGINE",
+        "-DDSO_NONE",
+        "-DOPENSSL_NO_UI_CONSOLE",
+        "-DOPENSSL_NO_EC_NISTP_64_GCC_128"
+      ],
+      "link": true,
+      "symbols": {
+        "ASN1_item_dup": 2182435136,
+        "OCSP_CERTID_it": 2182435024
+      },
+      "callsite_bindings": {
+        "0xc": "0x8243765c"
+      }
+    },
+    {
+      "library": "OpenSSL-1.1.1w-quic1",
+      "source": "crypto/ocsp/ocsp_lib.c",
+      "symbol": "OCSP_CERTID_dup",
+      "va": "0x82489aa0",
+      "size": 16,
+      "source_sha256": "87f1026201007222533ecaafc39d2e33018d422d336251080aaf26f03c833b02",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/openssl+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-DZLIB",
+        "-DL_ENDIAN",
+        "-DOPENSSL_NO_ASM",
+        "-DOPENSSL_PIC",
+        "-DOPENSSL_NO_CT",
+        "-DOPENSSL_NO_ENGINE",
+        "-DOPENSSL_NO_DYNAMIC_ENGINE",
+        "-DDSO_NONE",
+        "-DOPENSSL_NO_UI_CONSOLE",
+        "-DOPENSSL_NO_EC_NISTP_64_GCC_128"
+      ],
+      "link": true,
+      "symbols": {
+        "ASN1_item_dup": 2182435136,
+        "OCSP_CERTID_it": 2182435024
+      },
+      "callsite_bindings": {
+        "0xc": "0x82489aac"
+      }
+    },
+    {
+      "library": "OpenSSL-1.1.1w-quic1",
+      "source": "crypto/ocsp/ocsp_lib.c",
+      "symbol": "OCSP_CERTID_dup",
+      "va": "0x8248ad80",
+      "size": 16,
+      "source_sha256": "87f1026201007222533ecaafc39d2e33018d422d336251080aaf26f03c833b02",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/openssl+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-DZLIB",
+        "-DL_ENDIAN",
+        "-DOPENSSL_NO_ASM",
+        "-DOPENSSL_PIC",
+        "-DOPENSSL_NO_CT",
+        "-DOPENSSL_NO_ENGINE",
+        "-DOPENSSL_NO_DYNAMIC_ENGINE",
+        "-DDSO_NONE",
+        "-DOPENSSL_NO_UI_CONSOLE",
+        "-DOPENSSL_NO_EC_NISTP_64_GCC_128"
+      ],
+      "link": true,
+      "symbols": {
+        "ASN1_item_dup": 2182435136,
+        "OCSP_CERTID_it": 2182435024
+      },
+      "callsite_bindings": {
+        "0xc": "0x8248ad8c"
+      }
+    },
+    {
+      "library": "OpenSSL-1.1.1w-quic1",
+      "source": "crypto/ocsp/ocsp_lib.c",
+      "symbol": "OCSP_CERTID_dup",
+      "va": "0x8248f980",
+      "size": 16,
+      "source_sha256": "87f1026201007222533ecaafc39d2e33018d422d336251080aaf26f03c833b02",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/openssl+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-DZLIB",
+        "-DL_ENDIAN",
+        "-DOPENSSL_NO_ASM",
+        "-DOPENSSL_PIC",
+        "-DOPENSSL_NO_CT",
+        "-DOPENSSL_NO_ENGINE",
+        "-DOPENSSL_NO_DYNAMIC_ENGINE",
+        "-DDSO_NONE",
+        "-DOPENSSL_NO_UI_CONSOLE",
+        "-DOPENSSL_NO_EC_NISTP_64_GCC_128"
+      ],
+      "link": true,
+      "symbols": {
+        "ASN1_item_dup": 2182435136,
+        "OCSP_CERTID_it": 2182435024
+      },
+      "callsite_bindings": {
+        "0xc": "0x8248f98c"
+      }
+    },
+    {
+      "library": "OpenSSL-1.1.1w-quic1",
+      "source": "crypto/ocsp/ocsp_lib.c",
+      "symbol": "OCSP_CERTID_dup",
+      "va": "0x82493800",
+      "size": 16,
+      "source_sha256": "87f1026201007222533ecaafc39d2e33018d422d336251080aaf26f03c833b02",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/openssl+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-DZLIB",
+        "-DL_ENDIAN",
+        "-DOPENSSL_NO_ASM",
+        "-DOPENSSL_PIC",
+        "-DOPENSSL_NO_CT",
+        "-DOPENSSL_NO_ENGINE",
+        "-DOPENSSL_NO_DYNAMIC_ENGINE",
+        "-DDSO_NONE",
+        "-DOPENSSL_NO_UI_CONSOLE",
+        "-DOPENSSL_NO_EC_NISTP_64_GCC_128"
+      ],
+      "link": true,
+      "symbols": {
+        "ASN1_item_dup": 2182435136,
+        "OCSP_CERTID_it": 2182435024
+      },
+      "callsite_bindings": {
+        "0xc": "0x8249380c"
+      }
+    },
+    {
+      "library": "OpenSSL-1.1.1w-quic1",
+      "source": "crypto/ocsp/ocsp_lib.c",
+      "symbol": "OCSP_CERTID_dup",
+      "va": "0x82497680",
+      "size": 16,
+      "source_sha256": "87f1026201007222533ecaafc39d2e33018d422d336251080aaf26f03c833b02",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/openssl+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-DZLIB",
+        "-DL_ENDIAN",
+        "-DOPENSSL_NO_ASM",
+        "-DOPENSSL_PIC",
+        "-DOPENSSL_NO_CT",
+        "-DOPENSSL_NO_ENGINE",
+        "-DOPENSSL_NO_DYNAMIC_ENGINE",
+        "-DDSO_NONE",
+        "-DOPENSSL_NO_UI_CONSOLE",
+        "-DOPENSSL_NO_EC_NISTP_64_GCC_128"
+      ],
+      "link": true,
+      "symbols": {
+        "ASN1_item_dup": 2182435136,
+        "OCSP_CERTID_it": 2182435024
+      },
+      "callsite_bindings": {
+        "0xc": "0x8249768c"
+      }
+    },
+    {
+      "library": "OpenSSL-1.1.1w-quic1",
+      "source": "crypto/ocsp/ocsp_lib.c",
+      "symbol": "OCSP_CERTID_dup",
+      "va": "0x8249b500",
+      "size": 16,
+      "source_sha256": "87f1026201007222533ecaafc39d2e33018d422d336251080aaf26f03c833b02",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/openssl+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-DZLIB",
+        "-DL_ENDIAN",
+        "-DOPENSSL_NO_ASM",
+        "-DOPENSSL_PIC",
+        "-DOPENSSL_NO_CT",
+        "-DOPENSSL_NO_ENGINE",
+        "-DOPENSSL_NO_DYNAMIC_ENGINE",
+        "-DDSO_NONE",
+        "-DOPENSSL_NO_UI_CONSOLE",
+        "-DOPENSSL_NO_EC_NISTP_64_GCC_128"
+      ],
+      "link": true,
+      "symbols": {
+        "ASN1_item_dup": 2182435136,
+        "OCSP_CERTID_it": 2182435024
+      },
+      "callsite_bindings": {
+        "0xc": "0x8249b50c"
+      }
+    },
+    {
+      "library": "OpenSSL-1.1.1w-quic1",
+      "source": "crypto/ocsp/ocsp_lib.c",
+      "symbol": "OCSP_CERTID_dup",
+      "va": "0x8249f380",
+      "size": 16,
+      "source_sha256": "87f1026201007222533ecaafc39d2e33018d422d336251080aaf26f03c833b02",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/openssl+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-DZLIB",
+        "-DL_ENDIAN",
+        "-DOPENSSL_NO_ASM",
+        "-DOPENSSL_PIC",
+        "-DOPENSSL_NO_CT",
+        "-DOPENSSL_NO_ENGINE",
+        "-DOPENSSL_NO_DYNAMIC_ENGINE",
+        "-DDSO_NONE",
+        "-DOPENSSL_NO_UI_CONSOLE",
+        "-DOPENSSL_NO_EC_NISTP_64_GCC_128"
+      ],
+      "link": true,
+      "symbols": {
+        "ASN1_item_dup": 2182435136,
+        "OCSP_CERTID_it": 2182435024
+      },
+      "callsite_bindings": {
+        "0xc": "0x8249f38c"
+      }
+    },
+    {
+      "library": "OpenSSL-1.1.1w-quic1",
+      "source": "crypto/ocsp/ocsp_lib.c",
+      "symbol": "OCSP_CERTID_dup",
+      "va": "0x824a3200",
+      "size": 16,
+      "source_sha256": "87f1026201007222533ecaafc39d2e33018d422d336251080aaf26f03c833b02",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/openssl+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-DZLIB",
+        "-DL_ENDIAN",
+        "-DOPENSSL_NO_ASM",
+        "-DOPENSSL_PIC",
+        "-DOPENSSL_NO_CT",
+        "-DOPENSSL_NO_ENGINE",
+        "-DOPENSSL_NO_DYNAMIC_ENGINE",
+        "-DDSO_NONE",
+        "-DOPENSSL_NO_UI_CONSOLE",
+        "-DOPENSSL_NO_EC_NISTP_64_GCC_128"
+      ],
+      "link": true,
+      "symbols": {
+        "ASN1_item_dup": 2182435136,
+        "OCSP_CERTID_it": 2182435024
+      },
+      "callsite_bindings": {
+        "0xc": "0x824a320c"
+      }
+    },
+    {
+      "library": "OpenSSL-1.1.1w-quic1",
+      "source": "crypto/ocsp/ocsp_lib.c",
+      "symbol": "OCSP_CERTID_dup",
+      "va": "0x824b27c0",
+      "size": 16,
+      "source_sha256": "87f1026201007222533ecaafc39d2e33018d422d336251080aaf26f03c833b02",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/openssl+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-DZLIB",
+        "-DL_ENDIAN",
+        "-DOPENSSL_NO_ASM",
+        "-DOPENSSL_PIC",
+        "-DOPENSSL_NO_CT",
+        "-DOPENSSL_NO_ENGINE",
+        "-DOPENSSL_NO_DYNAMIC_ENGINE",
+        "-DDSO_NONE",
+        "-DOPENSSL_NO_UI_CONSOLE",
+        "-DOPENSSL_NO_EC_NISTP_64_GCC_128"
+      ],
+      "link": true,
+      "symbols": {
+        "ASN1_item_dup": 2182435136,
+        "OCSP_CERTID_it": 2182435024
+      },
+      "callsite_bindings": {
+        "0xc": "0x824b27cc"
+      }
+    },
+    {
+      "library": "OpenSSL-1.1.1w-quic1",
+      "source": "crypto/ocsp/ocsp_lib.c",
+      "symbol": "OCSP_CERTID_dup",
+      "va": "0x82522540",
+      "size": 16,
+      "source_sha256": "87f1026201007222533ecaafc39d2e33018d422d336251080aaf26f03c833b02",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/openssl+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-DZLIB",
+        "-DL_ENDIAN",
+        "-DOPENSSL_NO_ASM",
+        "-DOPENSSL_PIC",
+        "-DOPENSSL_NO_CT",
+        "-DOPENSSL_NO_ENGINE",
+        "-DOPENSSL_NO_DYNAMIC_ENGINE",
+        "-DDSO_NONE",
+        "-DOPENSSL_NO_UI_CONSOLE",
+        "-DOPENSSL_NO_EC_NISTP_64_GCC_128"
+      ],
+      "link": true,
+      "symbols": {
+        "ASN1_item_dup": 2182435136,
+        "OCSP_CERTID_it": 2182435024
+      },
+      "callsite_bindings": {
+        "0xc": "0x8252254c"
+      }
+    },
+    {
+      "library": "OpenSSL-1.1.1w-quic1",
+      "source": "crypto/ocsp/ocsp_lib.c",
+      "symbol": "OCSP_CERTID_dup",
+      "va": "0x82524560",
+      "size": 16,
+      "source_sha256": "87f1026201007222533ecaafc39d2e33018d422d336251080aaf26f03c833b02",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/openssl+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-DZLIB",
+        "-DL_ENDIAN",
+        "-DOPENSSL_NO_ASM",
+        "-DOPENSSL_PIC",
+        "-DOPENSSL_NO_CT",
+        "-DOPENSSL_NO_ENGINE",
+        "-DOPENSSL_NO_DYNAMIC_ENGINE",
+        "-DDSO_NONE",
+        "-DOPENSSL_NO_UI_CONSOLE",
+        "-DOPENSSL_NO_EC_NISTP_64_GCC_128"
+      ],
+      "link": true,
+      "symbols": {
+        "ASN1_item_dup": 2182435136,
+        "OCSP_CERTID_it": 2182435024
+      },
+      "callsite_bindings": {
+        "0xc": "0x8252456c"
+      }
+    },
+    {
+      "library": "OpenSSL-1.1.1w-quic1",
+      "source": "crypto/ocsp/ocsp_lib.c",
+      "symbol": "OCSP_CERTID_dup",
+      "va": "0x825246e0",
+      "size": 16,
+      "source_sha256": "87f1026201007222533ecaafc39d2e33018d422d336251080aaf26f03c833b02",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/openssl+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-DZLIB",
+        "-DL_ENDIAN",
+        "-DOPENSSL_NO_ASM",
+        "-DOPENSSL_PIC",
+        "-DOPENSSL_NO_CT",
+        "-DOPENSSL_NO_ENGINE",
+        "-DOPENSSL_NO_DYNAMIC_ENGINE",
+        "-DDSO_NONE",
+        "-DOPENSSL_NO_UI_CONSOLE",
+        "-DOPENSSL_NO_EC_NISTP_64_GCC_128"
+      ],
+      "link": true,
+      "symbols": {
+        "ASN1_item_dup": 2182435136,
+        "OCSP_CERTID_it": 2182435024
+      },
+      "callsite_bindings": {
+        "0xc": "0x825246ec"
+      }
+    },
+    {
+      "library": "OpenSSL-1.1.1w-quic1",
+      "source": "crypto/ocsp/ocsp_lib.c",
+      "symbol": "OCSP_CERTID_dup",
+      "va": "0x82524860",
+      "size": 16,
+      "source_sha256": "87f1026201007222533ecaafc39d2e33018d422d336251080aaf26f03c833b02",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/openssl+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-DZLIB",
+        "-DL_ENDIAN",
+        "-DOPENSSL_NO_ASM",
+        "-DOPENSSL_PIC",
+        "-DOPENSSL_NO_CT",
+        "-DOPENSSL_NO_ENGINE",
+        "-DOPENSSL_NO_DYNAMIC_ENGINE",
+        "-DDSO_NONE",
+        "-DOPENSSL_NO_UI_CONSOLE",
+        "-DOPENSSL_NO_EC_NISTP_64_GCC_128"
+      ],
+      "link": true,
+      "symbols": {
+        "ASN1_item_dup": 2182435136,
+        "OCSP_CERTID_it": 2182435024
+      },
+      "callsite_bindings": {
+        "0xc": "0x8252486c"
+      }
+    },
+    {
+      "library": "OpenSSL-1.1.1w-quic1",
+      "source": "crypto/ocsp/ocsp_lib.c",
+      "symbol": "OCSP_CERTID_dup",
+      "va": "0x825269c0",
+      "size": 16,
+      "source_sha256": "87f1026201007222533ecaafc39d2e33018d422d336251080aaf26f03c833b02",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/openssl+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-DZLIB",
+        "-DL_ENDIAN",
+        "-DOPENSSL_NO_ASM",
+        "-DOPENSSL_PIC",
+        "-DOPENSSL_NO_CT",
+        "-DOPENSSL_NO_ENGINE",
+        "-DOPENSSL_NO_DYNAMIC_ENGINE",
+        "-DDSO_NONE",
+        "-DOPENSSL_NO_UI_CONSOLE",
+        "-DOPENSSL_NO_EC_NISTP_64_GCC_128"
+      ],
+      "link": true,
+      "symbols": {
+        "ASN1_item_dup": 2182435136,
+        "OCSP_CERTID_it": 2182435024
+      },
+      "callsite_bindings": {
+        "0xc": "0x825269cc"
+      }
+    },
+    {
+      "library": "OpenSSL-1.1.1w-quic1",
+      "source": "crypto/ocsp/ocsp_lib.c",
+      "symbol": "OCSP_CERTID_dup",
+      "va": "0x8252a840",
+      "size": 16,
+      "source_sha256": "87f1026201007222533ecaafc39d2e33018d422d336251080aaf26f03c833b02",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/openssl+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-DZLIB",
+        "-DL_ENDIAN",
+        "-DOPENSSL_NO_ASM",
+        "-DOPENSSL_PIC",
+        "-DOPENSSL_NO_CT",
+        "-DOPENSSL_NO_ENGINE",
+        "-DOPENSSL_NO_DYNAMIC_ENGINE",
+        "-DDSO_NONE",
+        "-DOPENSSL_NO_UI_CONSOLE",
+        "-DOPENSSL_NO_EC_NISTP_64_GCC_128"
+      ],
+      "link": true,
+      "symbols": {
+        "ASN1_item_dup": 2182435136,
+        "OCSP_CERTID_it": 2182435024
+      },
+      "callsite_bindings": {
+        "0xc": "0x8252a84c"
+      }
+    },
+    {
+      "library": "OpenSSL-1.1.1w-quic1",
+      "source": "crypto/ocsp/ocsp_lib.c",
+      "symbol": "OCSP_CERTID_dup",
+      "va": "0x82542d60",
+      "size": 16,
+      "source_sha256": "87f1026201007222533ecaafc39d2e33018d422d336251080aaf26f03c833b02",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/openssl+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-DZLIB",
+        "-DL_ENDIAN",
+        "-DOPENSSL_NO_ASM",
+        "-DOPENSSL_PIC",
+        "-DOPENSSL_NO_CT",
+        "-DOPENSSL_NO_ENGINE",
+        "-DOPENSSL_NO_DYNAMIC_ENGINE",
+        "-DDSO_NONE",
+        "-DOPENSSL_NO_UI_CONSOLE",
+        "-DOPENSSL_NO_EC_NISTP_64_GCC_128"
+      ],
+      "link": true,
+      "symbols": {
+        "ASN1_item_dup": 2182435136,
+        "OCSP_CERTID_it": 2182435024
+      },
+      "callsite_bindings": {
+        "0xc": "0x82542d6c"
+      }
+    },
+    {
+      "library": "OpenSSL-1.1.1w-quic1",
+      "source": "crypto/ocsp/ocsp_lib.c",
+      "symbol": "OCSP_CERTID_dup",
+      "va": "0x82546be0",
+      "size": 16,
+      "source_sha256": "87f1026201007222533ecaafc39d2e33018d422d336251080aaf26f03c833b02",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/openssl+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-DZLIB",
+        "-DL_ENDIAN",
+        "-DOPENSSL_NO_ASM",
+        "-DOPENSSL_PIC",
+        "-DOPENSSL_NO_CT",
+        "-DOPENSSL_NO_ENGINE",
+        "-DOPENSSL_NO_DYNAMIC_ENGINE",
+        "-DDSO_NONE",
+        "-DOPENSSL_NO_UI_CONSOLE",
+        "-DOPENSSL_NO_EC_NISTP_64_GCC_128"
+      ],
+      "link": true,
+      "symbols": {
+        "ASN1_item_dup": 2182435136,
+        "OCSP_CERTID_it": 2182435024
+      },
+      "callsite_bindings": {
+        "0xc": "0x82546bec"
+      }
+    },
+    {
+      "library": "OpenSSL-1.1.1w-quic1",
+      "source": "crypto/ocsp/ocsp_lib.c",
+      "symbol": "OCSP_CERTID_dup",
+      "va": "0x82577100",
+      "size": 16,
+      "source_sha256": "87f1026201007222533ecaafc39d2e33018d422d336251080aaf26f03c833b02",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/openssl+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-DZLIB",
+        "-DL_ENDIAN",
+        "-DOPENSSL_NO_ASM",
+        "-DOPENSSL_PIC",
+        "-DOPENSSL_NO_CT",
+        "-DOPENSSL_NO_ENGINE",
+        "-DOPENSSL_NO_DYNAMIC_ENGINE",
+        "-DDSO_NONE",
+        "-DOPENSSL_NO_UI_CONSOLE",
+        "-DOPENSSL_NO_EC_NISTP_64_GCC_128"
+      ],
+      "link": true,
+      "symbols": {
+        "ASN1_item_dup": 2182435136,
+        "OCSP_CERTID_it": 2182435024
+      },
+      "callsite_bindings": {
+        "0xc": "0x8257710c"
+      }
+    },
+    {
+      "library": "OpenSSL-1.1.1w-quic1",
+      "source": "crypto/ocsp/ocsp_lib.c",
+      "symbol": "OCSP_CERTID_dup",
+      "va": "0x825e1e40",
+      "size": 16,
+      "source_sha256": "87f1026201007222533ecaafc39d2e33018d422d336251080aaf26f03c833b02",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/openssl+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-DZLIB",
+        "-DL_ENDIAN",
+        "-DOPENSSL_NO_ASM",
+        "-DOPENSSL_PIC",
+        "-DOPENSSL_NO_CT",
+        "-DOPENSSL_NO_ENGINE",
+        "-DOPENSSL_NO_DYNAMIC_ENGINE",
+        "-DDSO_NONE",
+        "-DOPENSSL_NO_UI_CONSOLE",
+        "-DOPENSSL_NO_EC_NISTP_64_GCC_128"
+      ],
+      "link": true,
+      "symbols": {
+        "ASN1_item_dup": 2182435136,
+        "OCSP_CERTID_it": 2182435024
+      },
+      "callsite_bindings": {
+        "0xc": "0x825e1e4c"
+      }
+    },
+    {
+      "library": "OpenSSL-1.1.1w-quic1",
+      "source": "crypto/ocsp/ocsp_lib.c",
+      "symbol": "OCSP_CERTID_dup",
+      "va": "0x825e5620",
+      "size": 16,
+      "source_sha256": "87f1026201007222533ecaafc39d2e33018d422d336251080aaf26f03c833b02",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/openssl+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-DZLIB",
+        "-DL_ENDIAN",
+        "-DOPENSSL_NO_ASM",
+        "-DOPENSSL_PIC",
+        "-DOPENSSL_NO_CT",
+        "-DOPENSSL_NO_ENGINE",
+        "-DOPENSSL_NO_DYNAMIC_ENGINE",
+        "-DDSO_NONE",
+        "-DOPENSSL_NO_UI_CONSOLE",
+        "-DOPENSSL_NO_EC_NISTP_64_GCC_128"
+      ],
+      "link": true,
+      "symbols": {
+        "ASN1_item_dup": 2182435136,
+        "OCSP_CERTID_it": 2182435024
+      },
+      "callsite_bindings": {
+        "0xc": "0x825e562c"
+      }
+    },
+    {
+      "library": "OpenSSL-1.1.1w-quic1",
+      "source": "crypto/ocsp/ocsp_lib.c",
+      "symbol": "OCSP_CERTID_dup",
+      "va": "0x825e7640",
+      "size": 16,
+      "source_sha256": "87f1026201007222533ecaafc39d2e33018d422d336251080aaf26f03c833b02",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/openssl+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-DZLIB",
+        "-DL_ENDIAN",
+        "-DOPENSSL_NO_ASM",
+        "-DOPENSSL_PIC",
+        "-DOPENSSL_NO_CT",
+        "-DOPENSSL_NO_ENGINE",
+        "-DOPENSSL_NO_DYNAMIC_ENGINE",
+        "-DDSO_NONE",
+        "-DOPENSSL_NO_UI_CONSOLE",
+        "-DOPENSSL_NO_EC_NISTP_64_GCC_128"
+      ],
+      "link": true,
+      "symbols": {
+        "ASN1_item_dup": 2182435136,
+        "OCSP_CERTID_it": 2182435024
+      },
+      "callsite_bindings": {
+        "0xc": "0x825e764c"
+      }
+    },
+    {
+      "library": "OpenSSL-1.1.1w-quic1",
+      "source": "crypto/ocsp/ocsp_lib.c",
+      "symbol": "OCSP_CERTID_dup",
+      "va": "0x825e77c0",
+      "size": 16,
+      "source_sha256": "87f1026201007222533ecaafc39d2e33018d422d336251080aaf26f03c833b02",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/openssl+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-DZLIB",
+        "-DL_ENDIAN",
+        "-DOPENSSL_NO_ASM",
+        "-DOPENSSL_PIC",
+        "-DOPENSSL_NO_CT",
+        "-DOPENSSL_NO_ENGINE",
+        "-DOPENSSL_NO_DYNAMIC_ENGINE",
+        "-DDSO_NONE",
+        "-DOPENSSL_NO_UI_CONSOLE",
+        "-DOPENSSL_NO_EC_NISTP_64_GCC_128"
+      ],
+      "link": true,
+      "symbols": {
+        "ASN1_item_dup": 2182435136,
+        "OCSP_CERTID_it": 2182435024
+      },
+      "callsite_bindings": {
+        "0xc": "0x825e77cc"
+      }
+    },
+    {
+      "library": "OpenSSL-1.1.1w-quic1",
+      "source": "crypto/ocsp/ocsp_lib.c",
+      "symbol": "OCSP_CERTID_dup",
+      "va": "0x825e7940",
+      "size": 16,
+      "source_sha256": "87f1026201007222533ecaafc39d2e33018d422d336251080aaf26f03c833b02",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/openssl+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-DZLIB",
+        "-DL_ENDIAN",
+        "-DOPENSSL_NO_ASM",
+        "-DOPENSSL_PIC",
+        "-DOPENSSL_NO_CT",
+        "-DOPENSSL_NO_ENGINE",
+        "-DOPENSSL_NO_DYNAMIC_ENGINE",
+        "-DDSO_NONE",
+        "-DOPENSSL_NO_UI_CONSOLE",
+        "-DOPENSSL_NO_EC_NISTP_64_GCC_128"
+      ],
+      "link": true,
+      "symbols": {
+        "ASN1_item_dup": 2182435136,
+        "OCSP_CERTID_it": 2182435024
+      },
+      "callsite_bindings": {
+        "0xc": "0x825e794c"
+      }
+    },
+    {
+      "library": "OpenSSL-1.1.1w-quic1",
+      "source": "crypto/ocsp/ocsp_lib.c",
+      "symbol": "OCSP_CERTID_dup",
+      "va": "0x825e9400",
+      "size": 16,
+      "source_sha256": "87f1026201007222533ecaafc39d2e33018d422d336251080aaf26f03c833b02",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/openssl+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-DZLIB",
+        "-DL_ENDIAN",
+        "-DOPENSSL_NO_ASM",
+        "-DOPENSSL_PIC",
+        "-DOPENSSL_NO_CT",
+        "-DOPENSSL_NO_ENGINE",
+        "-DOPENSSL_NO_DYNAMIC_ENGINE",
+        "-DDSO_NONE",
+        "-DOPENSSL_NO_UI_CONSOLE",
+        "-DOPENSSL_NO_EC_NISTP_64_GCC_128"
+      ],
+      "link": true,
+      "symbols": {
+        "ASN1_item_dup": 2182435136,
+        "OCSP_CERTID_it": 2182435024
+      },
+      "callsite_bindings": {
+        "0xc": "0x825e940c"
+      }
+    },
+    {
+      "library": "OpenSSL-1.1.1w-quic1",
+      "source": "crypto/ocsp/ocsp_lib.c",
+      "symbol": "OCSP_CERTID_dup",
+      "va": "0x825eb420",
+      "size": 16,
+      "source_sha256": "87f1026201007222533ecaafc39d2e33018d422d336251080aaf26f03c833b02",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/openssl+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-DZLIB",
+        "-DL_ENDIAN",
+        "-DOPENSSL_NO_ASM",
+        "-DOPENSSL_PIC",
+        "-DOPENSSL_NO_CT",
+        "-DOPENSSL_NO_ENGINE",
+        "-DOPENSSL_NO_DYNAMIC_ENGINE",
+        "-DDSO_NONE",
+        "-DOPENSSL_NO_UI_CONSOLE",
+        "-DOPENSSL_NO_EC_NISTP_64_GCC_128"
+      ],
+      "link": true,
+      "symbols": {
+        "ASN1_item_dup": 2182435136,
+        "OCSP_CERTID_it": 2182435024
+      },
+      "callsite_bindings": {
+        "0xc": "0x825eb42c"
+      }
+    },
+    {
+      "library": "OpenSSL-1.1.1w-quic1",
+      "source": "crypto/ocsp/ocsp_lib.c",
+      "symbol": "OCSP_CERTID_dup",
+      "va": "0x825eb5a0",
+      "size": 16,
+      "source_sha256": "87f1026201007222533ecaafc39d2e33018d422d336251080aaf26f03c833b02",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/openssl+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-DZLIB",
+        "-DL_ENDIAN",
+        "-DOPENSSL_NO_ASM",
+        "-DOPENSSL_PIC",
+        "-DOPENSSL_NO_CT",
+        "-DOPENSSL_NO_ENGINE",
+        "-DOPENSSL_NO_DYNAMIC_ENGINE",
+        "-DDSO_NONE",
+        "-DOPENSSL_NO_UI_CONSOLE",
+        "-DOPENSSL_NO_EC_NISTP_64_GCC_128"
+      ],
+      "link": true,
+      "symbols": {
+        "ASN1_item_dup": 2182435136,
+        "OCSP_CERTID_it": 2182435024
+      },
+      "callsite_bindings": {
+        "0xc": "0x825eb5ac"
+      }
+    },
+    {
+      "library": "OpenSSL-1.1.1w-quic1",
+      "source": "crypto/ocsp/ocsp_lib.c",
+      "symbol": "OCSP_CERTID_dup",
+      "va": "0x825eb720",
+      "size": 16,
+      "source_sha256": "87f1026201007222533ecaafc39d2e33018d422d336251080aaf26f03c833b02",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/openssl+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-DZLIB",
+        "-DL_ENDIAN",
+        "-DOPENSSL_NO_ASM",
+        "-DOPENSSL_PIC",
+        "-DOPENSSL_NO_CT",
+        "-DOPENSSL_NO_ENGINE",
+        "-DOPENSSL_NO_DYNAMIC_ENGINE",
+        "-DDSO_NONE",
+        "-DOPENSSL_NO_UI_CONSOLE",
+        "-DOPENSSL_NO_EC_NISTP_64_GCC_128"
+      ],
+      "link": true,
+      "symbols": {
+        "ASN1_item_dup": 2182435136,
+        "OCSP_CERTID_it": 2182435024
+      },
+      "callsite_bindings": {
+        "0xc": "0x825eb72c"
+      }
+    },
+    {
+      "library": "OpenSSL-1.1.1w-quic1",
+      "source": "crypto/ocsp/ocsp_lib.c",
+      "symbol": "OCSP_CERTID_dup",
+      "va": "0x825ed880",
+      "size": 16,
+      "source_sha256": "87f1026201007222533ecaafc39d2e33018d422d336251080aaf26f03c833b02",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/openssl+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-DZLIB",
+        "-DL_ENDIAN",
+        "-DOPENSSL_NO_ASM",
+        "-DOPENSSL_PIC",
+        "-DOPENSSL_NO_CT",
+        "-DOPENSSL_NO_ENGINE",
+        "-DOPENSSL_NO_DYNAMIC_ENGINE",
+        "-DDSO_NONE",
+        "-DOPENSSL_NO_UI_CONSOLE",
+        "-DOPENSSL_NO_EC_NISTP_64_GCC_128"
+      ],
+      "link": true,
+      "symbols": {
+        "ASN1_item_dup": 2182435136,
+        "OCSP_CERTID_it": 2182435024
+      },
+      "callsite_bindings": {
+        "0xc": "0x825ed88c"
+      }
+    },
+    {
+      "library": "OpenSSL-1.1.1w-quic1",
+      "source": "crypto/ocsp/ocsp_lib.c",
+      "symbol": "OCSP_CERTID_dup",
+      "va": "0x825f9400",
+      "size": 16,
+      "source_sha256": "87f1026201007222533ecaafc39d2e33018d422d336251080aaf26f03c833b02",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/openssl+",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted",
+        "-DZLIB",
+        "-DL_ENDIAN",
+        "-DOPENSSL_NO_ASM",
+        "-DOPENSSL_PIC",
+        "-DOPENSSL_NO_CT",
+        "-DOPENSSL_NO_ENGINE",
+        "-DOPENSSL_NO_DYNAMIC_ENGINE",
+        "-DDSO_NONE",
+        "-DOPENSSL_NO_UI_CONSOLE",
+        "-DOPENSSL_NO_EC_NISTP_64_GCC_128"
+      ],
+      "link": true,
+      "symbols": {
+        "ASN1_item_dup": 2182435136,
+        "OCSP_CERTID_it": 2182435024
+      },
+      "callsite_bindings": {
+        "0xc": "0x825f940c"
+      }
+    }
+  ]
+}

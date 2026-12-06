@@ -3,1505 +3,2001 @@
 #include "game/cls/classDescriptor.h"
 
 namespace game::cls {
-
-class Node_82f98540 {
+class Class_84e52848 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82f98770 {
+namespace game::cls {
+class Class_84e52858 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82f98950 {
+namespace game::cls {
+class Class_84e52868 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82f98b70 {
+namespace game::cls {
+class Class_84e52878 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82f98cb0 {
+namespace game::cls {
+class Class_84e52888 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82f99230 {
+namespace game::cls {
+class Class_84e52898 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82f99a60 {
+namespace game::cls {
+class Class_84e528a8 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82f99bd0 {
+namespace game::cls {
+class Class_84e528b8 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82f99df0 {
+namespace game::cls {
+class Class_84e528c8 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82f9a040 {
+namespace game::cls {
+class Class_84e528d8 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82f9a1a0 {
+namespace game::cls {
+class Class_84e528e8 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82f9a420 {
+namespace game::cls {
+class Class_84e528f8 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82f9a6e0 {
+namespace game::cls {
+class Class_84e52908 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82f9ac20 {
+namespace game::cls {
+class Class_84e52918 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82f9ae10 {
+namespace game::cls {
+class Class_84e52928 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82f9b140 {
+namespace game::cls {
+class Class_84e52938 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82f9b4a0 {
+namespace game::cls {
+class Class_84e52958 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82f9b790 {
+namespace game::cls {
+class Class_84e52968 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82f9bec0 {
+namespace game::cls {
+class Class_84e52978 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82f9c3e0 {
+namespace game::cls {
+class Class_84e52988 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82f9c530 {
+namespace game::cls {
+class Class_84e52998 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82f9eb40 {
+namespace game::cls {
+class Class_84e52a08 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82f9ed40 {
+namespace game::cls {
+class Class_84e52a18 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82f9eec0 {
+namespace game::cls {
+class Class_84e52a28 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82f9f060 {
+namespace game::cls {
+class Class_84e52a38 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82f9f270 {
+namespace game::cls {
+class Class_84e52a48 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82f9f4d0 {
+namespace game::cls {
+class Class_84e52a58 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82f9f620 {
+namespace game::cls {
+class Class_84e52a68 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82f9f9e0 {
+namespace game::cls {
+class Class_84e52a78 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82f9fb70 {
+namespace game::cls {
+class Class_84e52a88 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82f9fd10 {
+namespace game::cls {
+class Class_84e52a98 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82f9fe40 {
+namespace game::cls {
+class Class_84e52aa8 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82f9ffd0 {
+namespace game::cls {
+class Class_84e52ab8 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82fa0190 {
+namespace game::cls {
+class Class_84e52ac8 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82fa0340 {
+namespace game::cls {
+class Class_84e52ad8 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82fa0480 {
+namespace game::cls {
+class Class_84e52ae8 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82fa0720 {
+namespace game::cls {
+class Class_84e52af8 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82fa08a0 {
+namespace game::cls {
+class Class_84e52b08 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82fa0b30 {
+namespace game::cls {
+class Class_84e52b18 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82fa52d0 {
+namespace game::cls {
+class Class_84e52bd0 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82fa55d0 {
+namespace game::cls {
+class Class_84e52be0 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82fa58d0 {
+namespace game::cls {
+class Class_84e52bf0 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82fa5a90 {
+namespace game::cls {
+class Class_84e52c00 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82fa5e90 {
+namespace game::cls {
+class Class_84e52c70 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82fa61b0 {
+namespace game::cls {
+class Class_84e52c80 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82fa64b0 {
+namespace game::cls {
+class Class_84e52c90 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82fa66e0 {
+namespace game::cls {
+class Class_84e52ca0 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82fa6940 {
+namespace game::cls {
+class Class_84e52cb0 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82fa6a90 {
+namespace game::cls {
+class Class_84e52cc0 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82fa6cb0 {
+namespace game::cls {
+class Class_84e52cd0 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82fa6e60 {
+namespace game::cls {
+class Class_84e52ce0 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82fa7180 {
+namespace game::cls {
+class Class_84e52cf0 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82fa7330 {
+namespace game::cls {
+class Class_84e52d00 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82fa7490 {
+namespace game::cls {
+class Class_84e52d10 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82fa7610 {
+namespace game::cls {
+class Class_84e52d20 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82fa77b0 {
+namespace game::cls {
+class Class_84e52d30 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82fa7a20 {
+namespace game::cls {
+class Class_84e52d40 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82fa7ba0 {
+namespace game::cls {
+class Class_84e52d50 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82fa7e50 {
+namespace game::cls {
+class Class_84e52d60 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82fa81e0 {
+namespace game::cls {
+class Class_84e52d70 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82fa8d80 {
+namespace game::cls {
+class Class_84e52d90 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82fa9030 {
+namespace game::cls {
+class Class_84e52da0 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82fa9400 {
+namespace game::cls {
+class Class_84e52db0 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82fa9770 {
+namespace game::cls {
+class Class_84e52dc0 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82fa9ac0 {
+namespace game::cls {
+class Class_84e52dd0 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82fa9cb0 {
+namespace game::cls {
+class Class_84e52de0 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82fa9e60 {
+namespace game::cls {
+class Class_84e52df0 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82faa060 {
+namespace game::cls {
+class Class_84e52e00 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82faa6f0 {
+namespace game::cls {
+class Class_84e52e70 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82faab90 {
+namespace game::cls {
+class Class_84e52e80 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82faadb0 {
+namespace game::cls {
+class Class_84e52e90 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82faaf60 {
+namespace game::cls {
+class Class_84e52ea0 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82fab130 {
+namespace game::cls {
+class Class_84e52eb0 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82fab390 {
+namespace game::cls {
+class Class_84e52ec0 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82fab700 {
+namespace game::cls {
+class Class_84e52ed0 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82fab8c0 {
+namespace game::cls {
+class Class_84e52ee0 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82fabe10 {
+namespace game::cls {
+class Class_84e52f00 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82fac080 {
+namespace game::cls {
+class Class_84e52f10 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82fac340 {
+namespace game::cls {
+class Class_84e52f20 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82fac5a0 {
+namespace game::cls {
+class Class_84e52f30 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82fac710 {
+namespace game::cls {
+class Class_84e52f40 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82fac8e0 {
+namespace game::cls {
+class Class_84e52f50 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82facba0 {
+namespace game::cls {
+class Class_84e52f60 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82facf40 {
+namespace game::cls {
+class Class_84e52f70 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82fad210 {
+namespace game::cls {
+class Class_84e52f80 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82fad400 {
+namespace game::cls {
+class Class_84e52f90 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82fadea0 {
+namespace game::cls {
+class Class_84e53020 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82fb1090 {
+namespace game::cls {
+class Class_84e530c8 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82fb12d0 {
+namespace game::cls {
+class Class_84e530d8 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82fb1510 {
+namespace game::cls {
+class Class_84e530e8 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82fb1860 {
+namespace game::cls {
+class Class_84e530f8 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82fb2e50 {
+namespace game::cls {
+class Class_84e53178 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82fb3200 {
+namespace game::cls {
+class Class_84e53188 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82fb40e0 {
+namespace game::cls {
+class Class_84e531d0 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82fb4e70 {
+namespace game::cls {
+class Class_84e53228 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82fb7560 {
+namespace game::cls {
+class Class_84e53288 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82fb90e0 {
+namespace game::cls {
+class Class_84e53298 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82fb9850 {
+namespace game::cls {
+class Class_84e532c8 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82fb9ef0 {
+namespace game::cls {
+class Class_84e532d8 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82fba1c0 {
+namespace game::cls {
+class Class_84e532e8 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82fca8d0 {
+namespace game::cls {
+class Class_84e53538 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82fcad10 {
+namespace game::cls {
+class Class_84e53548 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82fcb150 {
+namespace game::cls {
+class Class_84e53558 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82fcdf00 {
+namespace game::cls {
+class Class_84e535f8 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82fce360 {
+namespace game::cls {
+class Class_84e53608 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82fce6d0 {
+namespace game::cls {
+class Class_84e53618 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82fceba0 {
+namespace game::cls {
+class Class_84e53628 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82fcefc0 {
+namespace game::cls {
+class Class_84e53638 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82fcf3f0 {
+namespace game::cls {
+class Class_84e53648 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82fcf810 {
+namespace game::cls {
+class Class_84e53658 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82fcfc30 {
+namespace game::cls {
+class Class_84e53668 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82fd82f0 {
+namespace game::cls {
+class Class_84e53978 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
+namespace game::npc {
 class Kakashi_AxisParam {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::npc
 
-class Curve {
+namespace game {
+class object_84b869e0 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game
 
+namespace game::object {
 class FakeEyeSwitch {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::object
 
+namespace game::object {
 class MiniGameHitTarget {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::object
 
+namespace game::object {
 class Shutter {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::object
 
-class Node_82fe0750 {
+namespace game::cls {
+class Class_84e53df0 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82fe27d0 {
+namespace game::cls {
+class Class_84e53e88 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82fe2af0 {
+namespace game::cls {
+class Class_84e53e98 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82fe5610 {
+namespace game::cls {
+class Class_84e53fa0 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82fe9150 {
+namespace game::cls {
+class Class_84e540e0 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82fe9650 {
+namespace game::cls {
+class Class_84e54100 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82feb2d0 {
+namespace game::cls {
+class Class_84e54180 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82febb40 {
+namespace game::cls {
+class Class_84e541e0 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82febec0 {
+namespace game::cls {
+class Class_84e54200 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82fec7b0 {
+namespace game::cls {
+class Class_84e54260 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82fece10 {
+namespace game::cls {
+class Class_84e54280 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82fed0b0 {
+namespace game::cls {
+class Class_84e542a0 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82fed2e0 {
+namespace game::cls {
+class Class_84e542c0 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82fedb70 {
+namespace game::cls {
+class Class_84e542e0 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82fee1d0 {
+namespace game::cls {
+class Class_84e542f0 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82fef560 {
+namespace game::cls {
+class Class_84e54320 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82fefbf0 {
+namespace game::cls {
+class Class_84e54340 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82ff03f0 {
+namespace game::cls {
+class Class_84e54360 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82ff1be0 {
+namespace game::cls {
+class Class_84e543f0 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class DetectorCheckParamGroundCctContactResult {
+namespace game {
+class DetectorCheckParamGroundCctContactResult__vfn_0 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game
 
-class Node_82ff88e0 {
+namespace game::cls {
+class Class_84e547a0 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82ff8d20 {
+namespace game::cls {
+class Class_84e547b0 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82ff9160 {
+namespace game::cls {
+class Class_84e547c0 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82ff9b50 {
+namespace game::cls {
+class Class_84e54808 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82ffbbd0 {
+namespace game::cls {
+class Class_84e54940 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82ffbde0 {
+namespace game::cls {
+class Class_84e54950 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82ffd510 {
+namespace game::cls {
+class Class_84e549f0 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82ffde10 {
+namespace game::cls {
+class Class_84e54a48 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82ffedb0 {
+namespace game::cls {
+class Class_84e54ab0 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82fff690 {
+namespace game::cls {
+class Class_84e54af8 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_82fff960 {
+namespace game::cls {
+class Class_84e54b08 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_83000be0 {
+namespace game::cls {
+class Class_84e54b60 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_830039d0 {
+namespace game::cls {
+class Class_84e54c30 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_83006880 {
+namespace game::cls {
+class Class_84e54dd8 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_83010c80 {
+namespace game::cls {
+class Class_84e55088 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_830118c0 {
+namespace game::cls {
+class Class_84e550b8 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_83012a00 {
+namespace game::cls {
+class Class_84e550d8 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_83012a80 {
+namespace game::cls {
+class Class_84e550c8 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_83012ce0 {
+namespace game::cls {
+class Class_84e550e8 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_83013010 {
+namespace game::cls {
+class Class_84e550f8 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_830141b0 {
+namespace game::cls {
+class Class_84e55138 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_83014de0 {
+namespace game::cls {
+class Class_84e55148 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_830160f0 {
+namespace game::cls {
+class Class_84e55188 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_83017670 {
+namespace game::cls {
+class Class_84e55240 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_83018a40 {
+namespace game::cls {
+class Class_84e55300 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_83019740 {
+namespace game::cls {
+class Class_84e55348 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_83019b60 {
+namespace game::cls {
+class Class_84e55358 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_8301a840 {
+namespace game::cls {
+class Class_84e553b8 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_83023200 {
+namespace game::cls {
+class Class_84e55498 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_830238e0 {
+namespace game::cls {
+class Class_84e554e0 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_83024310 {
+namespace game::cls {
+class Class_84e55528 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_83026950 {
+namespace game::cls {
+class Class_84e55568 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_83026c10 {
+namespace game::cls {
+class Class_84e55578 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_83027f10 {
+namespace game::cls {
+class Class_84e55588 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_83028190 {
+namespace game::cls {
+class Class_84e55598 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_83028c70 {
+namespace game::cls {
+class Class_84e555a8 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_83029510 {
+namespace game::cls {
+class Class_84e555b8 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_83046810 {
+namespace game::cls {
+class Class_84e55890 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_83046b70 {
+namespace game::cls {
+class Class_84e558a0 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_83047880 {
+namespace game::cls {
+class Class_84e558e8 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_8304cab0 {
+namespace game::cls {
+class Class_84e55b00 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_8304ced0 {
+namespace game::cls {
+class Class_84e55b10 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
+namespace game::scene {
 class SystemCullingMgr {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::scene
 
-class Node_83055890 {
+namespace game::cls {
+class Class_84e55d60 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_83059260 {
+namespace game::cls {
+class Class_84e55dd0 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_8305a150 {
+namespace game::cls {
+class Class_84e55de0 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_8305a340 {
+namespace game::cls {
+class Class_84e55df0 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_8305c4e0 {
+namespace game::cls {
+class Class_84e55e20 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_8305e8c0 {
+namespace game::cls {
+class Class_84e55e90 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_83067710 {
+namespace game::cls {
+class Class_84e55f70 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_83068460 {
+namespace game::cls {
+class Class_84e55f80 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_83069390 {
+namespace game::cls {
+class Class_84e55f90 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_8306a0b0 {
+namespace game::cls {
+class Class_84e55fa0 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_8306a9e0 {
+namespace game::cls {
+class Class_84e55fb0 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_8306ecd0 {
+namespace game::cls {
+class Class_84e55fd0 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_83070ad0 {
+namespace game::cls {
+class Class_84e560e0 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_83070d30 {
+namespace game::cls {
+class Class_84e560f0 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_83073a40 {
+namespace game::cls {
+class Class_84e56300 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_83076a70 {
+namespace game::cls {
+class Class_84e56470 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_830777a0 {
+namespace game::cls {
+class Class_84e56520 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class PosInfoDynamicSet {
+namespace game::param {
+class PosInfoDynamicSet__vfn_0 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::param
 
-class Node_8307bfa0 {
+namespace game::cls {
+class Class_84e56838 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class SweepOutCheckNoHitRigidBody {
+namespace game::param {
+class SweepOutCheckNoHitRigidBody__vfn_0 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::param
 
-class Node_8307f0b0 {
+namespace game::cls {
+class Class_84e569c8 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_83086b70 {
+namespace game::cls {
+class Class_84e56b18 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_83086ca0 {
+namespace game::cls {
+class Class_84e56b28 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_83086dc0 {
+namespace game::cls {
+class Class_84e56b38 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_83089e70 {
+namespace game::cls {
+class Class_84e56ce8 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
+namespace game {
 class GameSafetySetting {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game
 
-class Node_8308dba0 {
+namespace game::cls {
+class Class_84e56ec0 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_8308fc00 {
+namespace game::cls {
+class Class_84e56fe0 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_83093860 {
+namespace game::cls {
+class Class_84e570e8 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_830946e0 {
+namespace game::cls {
+class Class_84e57130 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
+namespace game::gamebalance {
 class DifficultyRangeParameter {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::gamebalance
 
-class Node_83096120 {
+namespace game::cls {
+class Class_84e571c0 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
+namespace game::actor {
 class ASParam {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::actor
 
-class Node_830990d0 {
+namespace game::cls {
+class Class_84e572a8 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
+namespace game::actor {
 class ExpansionAbilityActor {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::actor
 
-class Node_8309aee0 {
+namespace game::cls {
+class Class_84e57338 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
+namespace game::actor {
 class PaddleShipParam {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::actor
 
+namespace game::actor {
 class PlayerEquipmentActor {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::actor
 
-class Node_8309d3d0 {
+namespace game::cls {
+class Class_84e574a8 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
+namespace game::actor {
 class TwistedCorridorParam {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::actor
 
-class Node_8309e280 {
+namespace game::cls {
+class Class_84e57538 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_8309f070 {
+namespace game::cls {
+class Class_84e57580 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_8309f2b0 {
+namespace game::cls {
+class Class_84e57590 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
+namespace game::animal {
 class AnimalButterflyToFairyParam {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::animal
 
+namespace game::animal {
 class Cow_MQ_InsideJabuJabuBelly_Switch {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::animal
 
+namespace game::animal {
 class FlockCuccoParam {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::animal
 
+namespace game::animal {
 class Frog {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::animal
 
+namespace game::animal {
 class SharkParam {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::animal
 
+namespace game::attention {
 class AttentionActor {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::attention
 
-class Node_830a7210 {
+namespace game::cls {
+class Class_84e579a8 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_830a7450 {
+namespace game::cls {
+class Class_84e579b8 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_830a77a0 {
+namespace game::cls {
+class Class_84e579c8 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_830a9550 {
+namespace game::cls {
+class Class_84e57ac8 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_830a99b0 {
+namespace game::cls {
+class Class_84e57ad8 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_830aab70 {
+namespace game::cls {
+class Class_84e57b20 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
+namespace game::drop {
 class ForceDropPos {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::drop
 
+namespace game::enemy {
 class AnubisParam {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::enemy
 
+namespace game::enemy {
 class BabyDodongoParam {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::enemy
 
+namespace game::enemy {
 class BeamosParam {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::enemy
 
-class Node_830b1520 {
+namespace game::cls {
+class Class_84e57c88 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_830be910 {
+namespace game::cls {
+class Class_84e57e18 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_830bf240 {
+namespace game::cls {
+class Class_84e57e60 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
+namespace game::enemy {
 class DeadHandHand {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::enemy
 
+namespace game::enemy {
 class DekuStickDropParam {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::enemy
 
+namespace game::enemy {
 class DodongoParam {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::enemy
 
-class Node_830d7a70 {
+namespace game::cls {
+class Class_84e581d8 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class Node_830d7d80 {
+namespace game::cls {
+class Class_84e581e8 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
-class DungeonBossDodongoRollingWallHitMoveParam {
+namespace game {
+class enemy_84b970b8 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game
 
-class Node_830dbf90 {
+namespace game::cls {
+class Class_84e584c8 {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
+}  // namespace game::cls
 
+namespace game::enemy {
 class DungeonBossGohmaParam {
 public:
-    const ClassDescriptor* classDescriptor() const;
-    static void* cast(void* node, const ClassDescriptor* requested);
+    const ::game::cls::ClassDescriptor* classDescriptor() const;
+    static void* cast(void* node, const ::game::cls::ClassDescriptor* requested);
 };
-
-}  // namespace game::cls
+}  // namespace game::enemy

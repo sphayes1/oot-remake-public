@@ -1,255 +1,316 @@
 #pragma once
 
-namespace game::cls {
-
-class ExecuteObjHatUpdateEntityLayer_8278ac70 {
+namespace game::ai {
+class ExecuteObjHatUpdateEntityLayer {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x20];
 };
+}  // namespace game::ai
 
-class ExecuteOcarinaDialogTurnOver_8278aeb0 {
+namespace game::ai {
+class ExecuteOcarinaDialogTurnOver {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x20];
 };
+}  // namespace game::ai
 
-class ExecuteOctorokBulletReflected_8278bd10 {
+namespace game::ai {
+class ExecuteOctorokBulletReflected {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x38];
 };
+}  // namespace game::ai
 
-class ExecuteOctorokModelAlpha_8278c1a0 {
+namespace game::ai {
+class ExecuteOctorokModelAlpha {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x38];
 };
+}  // namespace game::ai
 
-class ExecuteOctorokPeceptionOffset_8278c750 {
+namespace game::ai {
+class ExecuteOctorokPeceptionOffset {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x38];
 };
+}  // namespace game::ai
 
-class ExecuteOpenFinishUI_8278ca60 {
+namespace game::ai {
+class ExecuteOpenFinishUI {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x38];
 };
+}  // namespace game::ai
 
-class ExecuteOpenHeartGaugeAndRecoverForTimeline_8278cc50 {
+namespace game::ai {
+class ExecuteOpenHeartGaugeAndRecoverForTimeline {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x30];
 };
+}  // namespace game::ai
 
-class ExecuteOpenLoadingFade_8278cf30 {
+namespace game::ai {
+class ExecuteOpenLoadingFade {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x38];
 };
+}  // namespace game::ai
 
-class ExecuteOpenNumDisplay_8278d390 {
+namespace game::ai {
+class ExecuteOpenNumDisplay {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x50];
 };
+}  // namespace game::ai
 
-class ExecuteOpenNumDisplayMiniGame_8278d730 {
+namespace game::ai {
+class ExecuteOpenNumDisplayMiniGame {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x38];
 };
+}  // namespace game::ai
 
-class ExecuteOpenOpeningTitle_8278da80 {
+namespace game::ai {
+class ExecuteOpenOpeningTitle {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x40];
 };
+}  // namespace game::ai
 
-class ExecuteOpenPerformanceImportantMenu_8278dda0 {
+namespace game::ai {
+class ExecuteOpenPerformanceImportantMenu {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x20];
 };
+}  // namespace game::ai
 
-class ExecuteOpenStaffRollEnd_8278e230 {
+namespace game::ai {
+class ExecuteOpenStaffRollEnd {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x20];
 };
+}  // namespace game::ai
 
-class ExecutePathfindingAddNonAvoidTarget_827906c0 {
+namespace game::ai {
+class ExecutePathfindingAddNonAvoidTarget {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x40];
 };
+}  // namespace game::ai
 
-class ExecutePathfindingAddNonAvoidTargetSelfNavMeshObject_82790a00 {
+namespace game::ai {
+class ExecutePathfindingAddNonAvoidTargetSelfNavMeshObject {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x28];
 };
+}  // namespace game::ai
 
-class ExecutePathfindingReduceCostOfRoad_82791c50 {
+namespace game::ai {
+class ExecutePathfindingReduceCostOfRoad {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x20];
 };
+}  // namespace game::ai
 
-class ExecutePathfindingRequestChangeSilhouetteModeToTargetActor_82791f70 {
+namespace game::ai {
+class ExecutePathfindingRequestChangeSilhouetteModeToTargetActor {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x30];
 };
+}  // namespace game::ai
 
-class ExecutePathfindingRequestPathWithAngleContinuouslyModule_82792400 {
+namespace game::ai {
+class ExecutePathfindingRequestPathWithAngleContinuouslyModule {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x90];
 };
+}  // namespace game::ai
 
-class ExecutePathfindingRequestPathWithLimitedAngle_827927a0 {
+namespace game::ai {
+class ExecutePathfindingRequestPathWithLimitedAngle {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x50];
 };
+}  // namespace game::ai
 
-class ExecutePathfindingScaleVerticalSearchDistance_82792e90 {
+namespace game::ai {
+class ExecutePathfindingScaleVerticalSearchDistance {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x30];
 };
+}  // namespace game::ai
 
-class ExecutePhantomGanonCalcFlyMoveBasePos_827a1d10 {
+namespace game::ai {
+class ExecutePhantomGanonCalcFlyMoveBasePos {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x80];
 };
+}  // namespace game::ai
 
-class ExecutePhantomGanonPaintingProc_827a4d10 {
+namespace game::ai {
+class ExecutePhantomGanonPaintingProc {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x30];
 };
+}  // namespace game::ai
 
-class ExecutePhantomGanonReceivedAppearNorification_827a4fc0 {
+namespace game::ai {
+class ExecutePhantomGanonReceivedAppearNorification {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x20];
 };
+}  // namespace game::ai
 
-class ExecutePhantomGanonRequestAppearPointShuffle_827a5260 {
+namespace game::ai {
+class ExecutePhantomGanonRequestAppearPointShuffle {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x20];
 };
+}  // namespace game::ai
 
-class ExecutePhantomGanonSetASBBKKeyInJumpAttackAction_827a6b60 {
+namespace game::ai {
+class ExecutePhantomGanonSetASBBKKeyInJumpAttackAction {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x20];
 };
+}  // namespace game::ai
 
-class ExecutePhantomGanonSetNaviExtensionMessageId_827a6e10 {
+namespace game::ai {
+class ExecutePhantomGanonSetNaviExtensionMessageId {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x28];
 };
+}  // namespace game::ai
 
-class ExecutePhantomGanonSyncASFrame_827a70d0 {
+namespace game::ai {
+class ExecutePhantomGanonSyncASFrame {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x20];
 };
+}  // namespace game::ai
 
-class ExecutePhysicsActivateHandIK_827a7550 {
+namespace game::ai {
+class ExecutePhysicsActivateHandIK {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x20];
 };
+}  // namespace game::ai
 
-class ExecutePhysicsBoneModifierEnableAll_827a8530 {
+namespace game::ai {
+class ExecutePhysicsBoneModifierEnableAll {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x38];
 };
+}  // namespace game::ai
 
-class ExecutePhysicsCctMoveBase_827a9180 {
+namespace game::ai {
+class ExecutePhysicsCctMoveBase {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x58];
 };
+}  // namespace game::ai
 
-class ExecutePhysicsCctReduceJumpUpSpeed_827a9490 {
+namespace game::ai {
+class ExecutePhysicsCctReduceJumpUpSpeed {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x28];
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class ExecutePhysicsCctReduceVelocityBase {
 public:
     void destroy();
@@ -257,63 +318,79 @@ public:
 private:
     [[maybe_unused]] unsigned char mStorage[0x20];
 };
+}  // namespace game::ai
 
-class ExecutePhysicsCctSetForwardSpeedAndDir_827ab6d0 {
+namespace game::ai {
+class ExecutePhysicsCctSetForwardSpeedAndDir {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x28];
 };
+}  // namespace game::ai
 
-class ExecutePhysicsCctSetForwardSpeedMpf_827abbd0 {
+namespace game::ai {
+class ExecutePhysicsCctSetForwardSpeedMpf {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x28];
 };
+}  // namespace game::ai
 
-class ExecutePhysicsCctSetSpeedRateForLockOnMove_827ac560 {
+namespace game::ai {
+class ExecutePhysicsCctSetSpeedRateForLockOnMove {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x28];
 };
+}  // namespace game::ai
 
-class ExecutePhysicsCctSetVelocityToMoveTo_827ac820 {
+namespace game::ai {
+class ExecutePhysicsCctSetVelocityToMoveTo {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x28];
 };
+}  // namespace game::ai
 
-class ExecutePhysicsDisableCalcImpactIntensityAutoReset_827ad2c0 {
+namespace game::ai {
+class ExecutePhysicsDisableCalcImpactIntensityAutoReset {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x20];
 };
+}  // namespace game::ai
 
-class ExecutePhysicsMainRigidBodyChangeCenterOfMassLocal_827ad7f0 {
+namespace game::ai {
+class ExecutePhysicsMainRigidBodyChangeCenterOfMassLocal {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x38];
 };
+}  // namespace game::ai
 
-class ExecutePhysicsRemoveDroppedArmorForIronKnuckle_827ae1e0 {
+namespace game::ai {
+class ExecutePhysicsRemoveDroppedArmorForIronKnuckle {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x60];
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class ExecutePhysicsRigidBodyChangePositionAndRotationByName {
 public:
     void destroy();
@@ -321,95 +398,119 @@ public:
 private:
     [[maybe_unused]] unsigned char mStorage[0x50];
 };
+}  // namespace game::ai
 
-class ExecutePhysicsRigidBodySetVelocityByAlias_827af540 {
+namespace game::ai {
+class ExecutePhysicsRigidBodySetVelocityByAlias {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x48];
 };
+}  // namespace game::ai
 
-class ExecutePhysicsRigidBodySetVelocityInLocalSpace_827af9b0 {
+namespace game::ai {
+class ExecutePhysicsRigidBodySetVelocityInLocalSpace {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x48];
 };
+}  // namespace game::ai
 
-class ExecutePhysicsSetBoneAxisRotationSpeedFactor_827b0320 {
+namespace game::ai {
+class ExecutePhysicsSetBoneAxisRotationSpeedFactor {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x58];
 };
+}  // namespace game::ai
 
-class ExecutePhysicsSetBoneAxisTranslationSpeedFactor_827b06b0 {
+namespace game::ai {
+class ExecutePhysicsSetBoneAxisTranslationSpeedFactor {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x58];
 };
+}  // namespace game::ai
 
-class ExecutePhysicsSetBoneModifierPause_827b0980 {
+namespace game::ai {
+class ExecutePhysicsSetBoneModifierPause {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x20];
 };
+}  // namespace game::ai
 
-class ExecutePhysicsSetNoRestitutionAutoReset_827b1b50 {
+namespace game::ai {
+class ExecutePhysicsSetNoRestitutionAutoReset {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x30];
 };
+}  // namespace game::ai
 
-class ExecutePhysicsShapeCylinderSetHeightScale_827b2010 {
+namespace game::ai {
+class ExecutePhysicsShapeCylinderSetHeightScale {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x58];
 };
+}  // namespace game::ai
 
-class ExecutePhysicsShapePolytopeChangeScale_827b2310 {
+namespace game::ai {
+class ExecutePhysicsShapePolytopeChangeScale {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x30];
 };
+}  // namespace game::ai
 
-class ExecutePhysicsSliderConstraintSetMortorVelocity_827b26d0 {
+namespace game::ai {
+class ExecutePhysicsSliderConstraintSetMortorVelocity {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x38];
 };
+}  // namespace game::ai
 
-class ExecutePlayExampleForSession_827b2920 {
+namespace game::ai {
+class ExecutePlayExampleForSession {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x30];
 };
+}  // namespace game::ai
 
-class ExecutePlayWaitIfOnetimeAsEnd_827b2c40 {
+namespace game::ai {
+class ExecutePlayWaitIfOnetimeAsEnd {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x38];
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class ExecutePlayerAbyssBase {
 public:
     void destroy();
@@ -417,7 +518,9 @@ public:
 private:
     [[maybe_unused]] unsigned char mStorage[0x20];
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class ExecutePlayerActionBase {
 public:
     void destroy();
@@ -425,7 +528,9 @@ public:
 private:
     [[maybe_unused]] unsigned char mStorage[0x20];
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class ExecutePlayerBadConditionActionBase {
 public:
     void destroy();
@@ -433,31 +538,39 @@ public:
 private:
     [[maybe_unused]] unsigned char mStorage[0x20];
 };
+}  // namespace game::ai
 
-class ExecutePlayerCalcKey_827bd7c0 {
+namespace game::ai {
+class ExecutePlayerCalcKey {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x58];
 };
+}  // namespace game::ai
 
-class ExecutePlayerCalcPreInput_827bda40 {
+namespace game::ai {
+class ExecutePlayerCalcPreInput {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x20];
 };
+}  // namespace game::ai
 
-class ExecutePlayerCalcStick_827be960 {
+namespace game::ai {
+class ExecutePlayerCalcStick {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x100];
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class ExecutePlayerCameraAIBase {
 public:
     void destroy();
@@ -465,7 +578,9 @@ public:
 private:
     [[maybe_unused]] unsigned char mStorage[0x40];
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class ExecutePlayerCameraBase {
 public:
     void destroy();
@@ -473,7 +588,9 @@ public:
 private:
     [[maybe_unused]] unsigned char mStorage[0x88];
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class ExecutePlayerCameraEventDefaultAIBase {
 public:
     void destroy();
@@ -481,7 +598,9 @@ public:
 private:
     [[maybe_unused]] unsigned char mStorage[0x40];
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class ExecutePlayerCameraEventDefaultBase {
 public:
     void destroy();
@@ -489,7 +608,9 @@ public:
 private:
     [[maybe_unused]] unsigned char mStorage[0xa0];
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class ExecutePlayerCameraEventMovePosBase {
 public:
     void destroy();
@@ -497,7 +618,9 @@ public:
 private:
     [[maybe_unused]] unsigned char mStorage[0xa0];
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class ExecutePlayerCameraEventMultiTalkBase {
 public:
     void destroy();
@@ -505,7 +628,9 @@ public:
 private:
     [[maybe_unused]] unsigned char mStorage[0x1c0];
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class ExecutePlayerCameraTarget {
 public:
     void destroy();
@@ -513,23 +638,29 @@ public:
 private:
     [[maybe_unused]] unsigned char mStorage[0x168];
 };
+}  // namespace game::ai
 
-class Node_827fdea0 {
+namespace game::cls {
+class Class_849e38b8 {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0xed0];
 };
+}  // namespace game::cls
 
-class ExecutePlayerHoldSpActionStatus_82801fd0 {
+namespace game::ai {
+class ExecutePlayerHoldSpActionStatus {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x28];
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class ExecutePlayerMoveBase {
 public:
     void destroy();
@@ -537,327 +668,409 @@ public:
 private:
     [[maybe_unused]] unsigned char mStorage[0x38];
 };
+}  // namespace game::ai
 
-class ExecutePlayerSetASDefaultBBParameter_828261e0 {
+namespace game::ai {
+class ExecutePlayerSetASDefaultBBParameter {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x28];
 };
+}  // namespace game::ai
 
-class ExecutePlayerUseItem_82833a40 {
+namespace game::ai {
+class ExecutePlayerUseItem {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x20];
 };
+}  // namespace game::ai
 
-class ExecutePoeAlphaParamProc_82836870 {
+namespace game::ai {
+class ExecutePoeAlphaParamProc {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x20];
 };
+}  // namespace game::ai
 
-class ExecutePoeBaseModelAlphaApplyProc_82836d90 {
+namespace game::ai {
+class ExecutePoeBaseModelAlphaApplyProc {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x20];
 };
+}  // namespace game::ai
 
-class ExecutePoeBaseModelAlphaFadeInOutProc_82837770 {
+namespace game::ai {
+class ExecutePoeBaseModelAlphaFadeInOutProc {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x60];
 };
+}  // namespace game::ai
 
-class ExecutePoeBigFenceProc_828382b0 {
+namespace game::ai {
+class ExecutePoeBigFenceProc {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x48];
 };
+}  // namespace game::ai
 
-class ExecutePoeBigRailMoveHeightCurveMove_82838d30 {
+namespace game::ai {
+class ExecutePoeBigRailMoveHeightCurveMove {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x80];
 };
+}  // namespace game::ai
 
-class ExecutePoeCalcVirticalShakeSpeed_82839220 {
+namespace game::ai {
+class ExecutePoeCalcVirticalShakeSpeed {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x50];
 };
+}  // namespace game::ai
 
-class ExecutePoeCanteraAlphaProc_82839440 {
+namespace game::ai {
+class ExecutePoeCanteraAlphaProc {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x20];
 };
+}  // namespace game::ai
 
-class ExecutePoeCanteraFallProc_828397d0 {
+namespace game::ai {
+class ExecutePoeCanteraFallProc {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x30];
 };
+}  // namespace game::ai
 
-class ExecutePoeCommonNoCalcSkipModelAlphaProc_82839fa0 {
+namespace game::ai {
+class ExecutePoeCommonNoCalcSkipModelAlphaProc {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x50];
 };
+}  // namespace game::ai
 
-class ExecutePoeHyruleCalcBasePos_8283b510 {
+namespace game::ai {
+class ExecutePoeHyruleCalcBasePos {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0xe0];
 };
+}  // namespace game::ai
 
-class ExecutePoeHyruleCalcBasePosOffset_8283c160 {
+namespace game::ai {
+class ExecutePoeHyruleCalcBasePosOffset {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x60];
 };
+}  // namespace game::ai
 
-class ExecutePoeMegMessageReceiver_8283c6a0 {
+namespace game::ai {
+class ExecutePoeMegMessageReceiver {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0xb0];
 };
+}  // namespace game::ai
 
-class ExecutePosVibrateCheckerEnterOnLeaveOff_8283cb30 {
+namespace game::ai {
+class ExecutePosVibrateCheckerEnterOnLeaveOff {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x20];
 };
+}  // namespace game::ai
 
-class ExecutePushPerceiveDataListToMemory_8283cfc0 {
+namespace game::ai {
+class ExecutePushPerceiveDataListToMemory {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x30];
 };
+}  // namespace game::ai
 
-class ExecuteQuadrupedMoveToStraight_8283fb70 {
+namespace game::ai {
+class ExecuteQuadrupedMoveToStraight {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0xe0];
 };
+}  // namespace game::ai
 
-class ExecuteQuadrupedMoveToTarget_828404b0 {
+namespace game::ai {
+class ExecuteQuadrupedMoveToTarget {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0xb0];
 };
+}  // namespace game::ai
 
-class ExecuteQuadrupedRequestControllerRumbleByASEvent_828406d0 {
+namespace game::ai {
+class ExecuteQuadrupedRequestControllerRumbleByASEvent {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x20];
 };
+}  // namespace game::ai
 
-class ExecuteQuadrupedRequestUpdateBrain_828414f0 {
+namespace game::ai {
+class ExecuteQuadrupedRequestUpdateBrain {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x28];
 };
+}  // namespace game::ai
 
-class ExecuteQuadrupedSetPlayRate_82841960 {
+namespace game::ai {
+class ExecuteQuadrupedSetPlayRate {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x38];
 };
+}  // namespace game::ai
 
-class ExecuteQuadrupedUpdateNavMeshParamOnEscape_82841dc0 {
+namespace game::ai {
+class ExecuteQuadrupedUpdateNavMeshParamOnEscape {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x40];
 };
+}  // namespace game::ai
 
-class ExecuteRagdollReactionsetIsEnableAutoReaction_82843020 {
+namespace game::ai {
+class ExecuteRagdollReactionsetIsEnableAutoReaction {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x20];
 };
+}  // namespace game::ai
 
-class ExecuteRailMoveNextPoint_82843b10 {
+namespace game::ai {
+class ExecuteRailMoveNextPoint {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x138];
 };
+}  // namespace game::ai
 
-class ExecuteRailMoveObjectMotion_82844970 {
+namespace game::ai {
+class ExecuteRailMoveObjectMotion {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x60];
 };
+}  // namespace game::ai
 
-class ExecuteReceiveMessageThatFoundFoodToMogurudoBaby_82849460 {
+namespace game::ai {
+class ExecuteReceiveMessageThatFoundFoodToMogurudoBaby {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x40];
 };
+}  // namespace game::ai
 
-class ExecuteRegisterLocatorPosLostWoodBgm_82849730 {
+namespace game::ai {
+class ExecuteRegisterLocatorPosLostWoodBgm {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x20];
 };
+}  // namespace game::ai
 
-class ExecuteRemoveProjectiles_8284a550 {
+namespace game::ai {
+class ExecuteRemoveProjectiles {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x20];
 };
+}  // namespace game::ai
 
-class Node_8284b770 {
+namespace game::cls {
+class Class_849f0920 {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0xb8];
 };
+}  // namespace game::cls
 
-class ExecuteRequestDeathInsideLava_8284cca0 {
+namespace game::ai {
+class ExecuteRequestDeathInsideLava {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x30];
 };
+}  // namespace game::ai
 
-class ExecuteRequestTurnToActor_8284d2b0 {
+namespace game::ai {
+class ExecuteRequestTurnToActor {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x48];
 };
+}  // namespace game::ai
 
-class ExecuteRidableRequestWaitingForEventStartInterval_8284e0f0 {
+namespace game::ai {
+class ExecuteRidableRequestWaitingForEventStartInterval {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x20];
 };
+}  // namespace game::ai
 
-class ExecuteRiderSetDesiredGear_8284fe70 {
+namespace game::ai {
+class ExecuteRiderSetDesiredGear {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x28];
 };
+}  // namespace game::ai
 
-class ExecuteRiderSetInput_82850380 {
+namespace game::ai {
+class ExecuteRiderSetInput {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x70];
 };
+}  // namespace game::ai
 
-class ExecuteRiderSetTargetPos_82850780 {
+namespace game::ai {
+class ExecuteRiderSetTargetPos {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x28];
 };
+}  // namespace game::ai
 
-class ExecuteRidingNPCPlayASInWalk_82850c60 {
+namespace game::ai {
+class ExecuteRidingNPCPlayASInWalk {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x28];
 };
+}  // namespace game::ai
 
-class ExecuteRollingRockEmitWaterFallEffect_828514a0 {
+namespace game::ai {
+class ExecuteRollingRockEmitWaterFallEffect {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x48];
 };
+}  // namespace game::ai
 
-class Node_82851610 {
+namespace game::cls {
+class Class_84e05180 {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x12e8];
 };
+}  // namespace game::cls
 
-class ExecuteRollingRockGerudoTrainingGroundAddImpulse_82851a40 {
+namespace game::ai {
+class ExecuteRollingRockGerudoTrainingGroundAddImpulse {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x30];
 };
+}  // namespace game::ai
 
-class ExecuteRollingRockSpawnActorControl_82852de0 {
+namespace game::ai {
+class ExecuteRollingRockSpawnActorControl {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x38];
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class ExecuteRollingRockSpeedDecayRailMove {
 public:
     void destroy();
@@ -865,175 +1078,219 @@ public:
 private:
     [[maybe_unused]] unsigned char mStorage[0x120];
 };
+}  // namespace game::ai
 
-class ExecuteRupeeCounterView_828564c0 {
+namespace game::ai {
+class ExecuteRupeeCounterView {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x28];
 };
+}  // namespace game::ai
 
-class ExecuteScarecrowPlayAuto_828568b0 {
+namespace game::ai {
+class ExecuteScarecrowPlayAuto {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x28];
 };
+}  // namespace game::ai
 
-class ExecuteScrubDekuBrothersMessageReceiver_82856bd0 {
+namespace game::ai {
+class ExecuteScrubDekuBrothersMessageReceiver {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x70];
 };
+}  // namespace game::ai
 
-class ExecuteScrubForestStageAttackOrderMessageReceiver_82859230 {
+namespace game::ai {
+class ExecuteScrubForestStageAttackOrderMessageReceiver {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x78];
 };
+}  // namespace game::ai
 
-class ExecuteScrubForestStageElderPermitElderEventMessageReceiver_82859560 {
+namespace game::ai {
+class ExecuteScrubForestStageElderPermitElderEventMessageReceiver {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x60];
 };
+}  // namespace game::ai
 
-class ExecuteSendCapstanMirrorXLinkProperty_8285bd50 {
+namespace game::ai {
+class ExecuteSendCapstanMirrorXLinkProperty {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x58];
 };
+}  // namespace game::ai
 
-class ExecuteSendFloormasterDivideInEnlargement_8285c060 {
+namespace game::ai {
+class ExecuteSendFloormasterDivideInEnlargement {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x60];
 };
+}  // namespace game::ai
 
-class ExecuteSendLikeLikeMouthOpenSLinkProperty_8285caa0 {
+namespace game::ai {
+class ExecuteSendLikeLikeMouthOpenSLinkProperty {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x28];
 };
+}  // namespace game::ai
 
-class ExecuteSensorHitSetupAttackForTailpasaran_8285e8e0 {
+namespace game::ai {
+class ExecuteSensorHitSetupAttackForTailpasaran {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x20];
 };
+}  // namespace game::ai
 
-class ExecuteSetAddDistanceSoundPortalByRange_8285f170 {
+namespace game::ai {
+class ExecuteSetAddDistanceSoundPortalByRange {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x60];
 };
+}  // namespace game::ai
 
-class ExecuteSetAgonyStoneDungeonRoomID_8285f4c0 {
+namespace game::ai {
+class ExecuteSetAgonyStoneDungeonRoomID {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x20];
 };
+}  // namespace game::ai
 
-class ExecuteSetDisableSunCamPosForTimeline_82869a10 {
+namespace game::ai {
+class ExecuteSetDisableSunCamPosForTimeline {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x20];
 };
+}  // namespace game::ai
 
-class ExecuteSetFilterThunderSLink_8286a9f0 {
+namespace game::ai {
+class ExecuteSetFilterThunderSLink {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x40];
 };
+}  // namespace game::ai
 
-class ExecuteSetOneTimeEnemyDamageColor_8286c1a0 {
+namespace game::ai {
+class ExecuteSetOneTimeEnemyDamageColor {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x30];
 };
+}  // namespace game::ai
 
-class ExecuteSetSolarSwitchXLinkProperty_8286caa0 {
+namespace game::ai {
+class ExecuteSetSolarSwitchXLinkProperty {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x28];
 };
+}  // namespace game::ai
 
-class ExecuteSetXLinkPropertyPhysicsSliderConstraintDistanceToEdge_8286d5b0 {
+namespace game::ai {
+class ExecuteSetXLinkPropertyPhysicsSliderConstraintDistanceToEdge {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x48];
 };
+}  // namespace game::ai
 
-class ExecuteShabomMove_8286f120 {
+namespace game::ai {
+class ExecuteShabomMove {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0xb0];
 };
+}  // namespace game::ai
 
-class ExecuteShootableCalcHitStop_8286f8b0 {
+namespace game::ai {
+class ExecuteShootableCalcHitStop {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x30];
 };
+}  // namespace game::ai
 
-class ExecuteShooterUpdateShootableActorDataOverrideStartPos_82870830 {
+namespace game::ai {
+class ExecuteShooterUpdateShootableActorDataOverrideStartPos {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x40];
 };
+}  // namespace game::ai
 
-class ExecuteShowCaption_82871af0 {
+namespace game::ai {
+class ExecuteShowCaption {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x38];
 };
+}  // namespace game::ai
 
-class ExecuteShowDemoNicknameUIForFlowchart_82871df0 {
+namespace game::ai {
+class ExecuteShowDemoNicknameUIForFlowchart {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x50];
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class ExecuteSimpleRailMove {
 public:
     void destroy();
@@ -1041,423 +1298,529 @@ public:
 private:
     [[maybe_unused]] unsigned char mStorage[0xc0];
 };
+}  // namespace game::ai
 
-class ExecuteSkullKidSetDirectionAngle_82874020 {
+namespace game::ai {
+class ExecuteSkullKidSetDirectionAngle {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x30];
 };
+}  // namespace game::ai
 
-class ExecuteSkullKidSetStrafeDir_82874700 {
+namespace game::ai {
+class ExecuteSkullKidSetStrafeDir {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x48];
 };
+}  // namespace game::ai
 
-class ExecuteSkullPotDropControlActor_828751f0 {
+namespace game::ai {
+class ExecuteSkullPotDropControlActor {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x98];
 };
+}  // namespace game::ai
 
-class ExecuteSliderBoxControl_82879fc0 {
+namespace game::ai {
+class ExecuteSliderBoxControl {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x48];
 };
+}  // namespace game::ai
 
-class ExecuteSongOfTimeBlockControl_8287a9a0 {
+namespace game::ai {
+class ExecuteSongOfTimeBlockControl {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x80];
 };
+}  // namespace game::ai
 
-class ExecuteSongOfTimeSymbolControl_8287b490 {
+namespace game::ai {
+class ExecuteSongOfTimeSymbolControl {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x80];
 };
+}  // namespace game::ai
 
-class ExecuteSoundBgmFade_8287b9b0 {
+namespace game::ai {
+class ExecuteSoundBgmFade {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x50];
 };
+}  // namespace game::ai
 
-class ExecuteSoundHoldDucking_8287bc10 {
+namespace game::ai {
+class ExecuteSoundHoldDucking {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x30];
 };
+}  // namespace game::ai
 
-class ExecuteSoundPortal_8287c610 {
+namespace game::ai {
+class ExecuteSoundPortal {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x30];
 };
+}  // namespace game::ai
 
-class ExecuteSoundWaitForBgmLayerSetFinished_8287d710 {
+namespace game::ai {
+class ExecuteSoundWaitForBgmLayerSetFinished {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x50];
 };
+}  // namespace game::ai
 
-class ExecuteSoundWaitForEventSoundFinishded_8287d960 {
+namespace game::ai {
+class ExecuteSoundWaitForEventSoundFinishded {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x40];
 };
+}  // namespace game::ai
 
-class ExecuteSoundWaitForOcarinaMelodyFinished_8287dcc0 {
+namespace game::ai {
+class ExecuteSoundWaitForOcarinaMelodyFinished {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x38];
 };
+}  // namespace game::ai
 
-class ExecuteSpoutLavaControlRigidBody_82880d60 {
+namespace game::ai {
+class ExecuteSpoutLavaControlRigidBody {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0xb8];
 };
+}  // namespace game::ai
 
-class Node_82881020 {
+namespace game::cls {
+class Class_84e067c8 {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x12d0];
 };
+}  // namespace game::cls
 
-class ExecuteSpoutLavaControlSound_828815f0 {
+namespace game::ai {
+class ExecuteSpoutLavaControlSound {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x60];
 };
+}  // namespace game::ai
 
-class ExecuteSpringOutEnemyDelete_82881ba0 {
+namespace game::ai {
+class ExecuteSpringOutEnemyDelete {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x30];
 };
+}  // namespace game::ai
 
-class ExecuteSpringPistonReceiveMessage_82881e80 {
+namespace game::ai {
+class ExecuteSpringPistonReceiveMessage {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x58];
 };
+}  // namespace game::ai
 
-class ExecuteStartRecoverOrAddHeartGauge_82882730 {
+namespace game::ai {
+class ExecuteStartRecoverOrAddHeartGauge {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x28];
 };
+}  // namespace game::ai
 
-class ExecuteStingerAirWanderModule_828855e0 {
+namespace game::ai {
+class ExecuteStingerAirWanderModule {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x160];
 };
+}  // namespace game::ai
 
-class ExecuteStingerAttackAngleControl_82886210 {
+namespace game::ai {
+class ExecuteStingerAttackAngleControl {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0xb8];
 };
+}  // namespace game::ai
 
-class ExecuteSweepOutEventAction_82889fb0 {
+namespace game::ai {
+class ExecuteSweepOutEventAction {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x90];
 };
+}  // namespace game::ai
 
-class Node_8288a120 {
+namespace game::cls {
+class Class_84e06ae8 {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0xed0];
 };
+}  // namespace game::cls
 
-class Node_8288a3c0 {
+namespace game::cls {
+class Class_84e06af8 {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0xae0];
 };
+}  // namespace game::cls
 
-class ExecuteSyncPlacementWithMaterialAnimation_8288b8b0 {
+namespace game::ai {
+class ExecuteSyncPlacementWithMaterialAnimation {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x20];
 };
+}  // namespace game::ai
 
-class ExecuteSystemSetCpuBoostModeFastLoad_8288bb00 {
+namespace game::ai {
+class ExecuteSystemSetCpuBoostModeFastLoad {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x28];
 };
+}  // namespace game::ai
 
-class ExecuteTargetRequestCameraBehaviorAtFix_8288c460 {
+namespace game::ai {
+class ExecuteTargetRequestCameraBehaviorAtFix {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x40];
 };
+}  // namespace game::ai
 
-class ExecuteTargetRequestSituationLockOnToSelf_8288ca90 {
+namespace game::ai {
+class ExecuteTargetRequestSituationLockOnToSelf {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x48];
 };
+}  // namespace game::ai
 
-class ExecuteTargetRequestSpCameraAnmToSelf_8288cf00 {
+namespace game::ai {
+class ExecuteTargetRequestSpCameraAnmToSelf {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x30];
 };
+}  // namespace game::ai
 
-class ExecuteTektiteEdgeSlip_8288d410 {
+namespace game::ai {
+class ExecuteTektiteEdgeSlip {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x20];
 };
+}  // namespace game::ai
 
-class ExecuteTektiteJumpWaitPosition_8288d8b0 {
+namespace game::ai {
+class ExecuteTektiteJumpWaitPosition {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x30];
 };
+}  // namespace game::ai
 
-class ExecuteTektiteUtility_8288e810 {
+namespace game::ai {
+class ExecuteTektiteUtility {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0xc8];
 };
+}  // namespace game::ai
 
-class ExecuteTektiteVolumeStatsPathFinding_8288f730 {
+namespace game::ai {
+class ExecuteTektiteVolumeStatsPathFinding {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x48];
 };
+}  // namespace game::ai
 
-class ExecuteTektiteWanderWait_8288fff0 {
+namespace game::ai {
+class ExecuteTektiteWanderWait {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x80];
 };
+}  // namespace game::ai
 
-class ExecuteTestSample_82890af0 {
+namespace game::ai {
+class ExecuteTestSample {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x28];
 };
+}  // namespace game::ai
 
-class ExecuteTorchSlugEscapeMove_828969a0 {
+namespace game::ai {
+class ExecuteTorchSlugEscapeMove {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0xc8];
 };
+}  // namespace game::ai
 
-class ExecuteTorchSlugKnockBack_82897010 {
+namespace game::ai {
+class ExecuteTorchSlugKnockBack {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x48];
 };
+}  // namespace game::ai
 
-class ExecuteTorchSlugMaterial_828977d0 {
+namespace game::ai {
+class ExecuteTorchSlugMaterial {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x48];
 };
+}  // namespace game::ai
 
-class ExecuteTraverseAround_828979b0 {
+namespace game::ai {
+class ExecuteTraverseAround {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x20];
 };
+}  // namespace game::ai
 
-class ExecuteTrickyDoorPushObject_82897e50 {
+namespace game::ai {
+class ExecuteTrickyDoorPushObject {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x38];
 };
+}  // namespace game::ai
 
-class ExecuteTwinrovaAnimeDrivenStop_82898390 {
+namespace game::ai {
+class ExecuteTwinrovaAnimeDrivenStop {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x20];
 };
+}  // namespace game::ai
 
-class ExecuteTwinrovaDamageFieldAI_8289a7c0 {
+namespace game::ai {
+class ExecuteTwinrovaDamageFieldAI {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x818];
 };
+}  // namespace game::ai
 
-class ExecuteTwinrovaDownChangeRigidBodyEnableLayerMask_8289b240 {
+namespace game::ai {
+class ExecuteTwinrovaDownChangeRigidBodyEnableLayerMask {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x40];
 };
+}  // namespace game::ai
 
-class ExecuteTwistCorridor_8289c8d0 {
+namespace game::ai {
+class ExecuteTwistCorridor {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x80];
 };
+}  // namespace game::ai
 
-class ExecuteUpDownLiftDeathCheckAndRequest_8289cfe0 {
+namespace game::ai {
+class ExecuteUpDownLiftDeathCheckAndRequest {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x50];
 };
+}  // namespace game::ai
 
-class ExecuteUpdateFireTempleLavaSoundShape_8289ec60 {
+namespace game::ai {
+class ExecuteUpdateFireTempleLavaSoundShape {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x58];
 };
+}  // namespace game::ai
 
-class ExecuteUpdateFlockCucco_8289f380 {
+namespace game::ai {
+class ExecuteUpdateFlockCucco {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x48];
 };
+}  // namespace game::ai
 
-class ExecuteUpdateTitleLogoActor_828a3440 {
+namespace game::ai {
+class ExecuteUpdateTitleLogoActor {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x28];
 };
+}  // namespace game::ai
 
-class ExecuteUpdateTorchSubtype_828a3630 {
+namespace game::ai {
+class ExecuteUpdateTorchSubtype {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x20];
 };
+}  // namespace game::ai
 
-class ExecuteVisibleOnOffEffect_828a39d0 {
+namespace game::ai {
+class ExecuteVisibleOnOffEffect {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x48];
 };
+}  // namespace game::ai
 
-class ExecuteVolvagiaAppearSignReceiveMessage_828a3db0 {
+namespace game::ai {
+class ExecuteVolvagiaAppearSignReceiveMessage {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x98];
 };
+}  // namespace game::ai
 
-class ExecuteVolvagiaCalcAnimeDrivenTurn_828a47f0 {
+namespace game::ai {
+class ExecuteVolvagiaCalcAnimeDrivenTurn {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x30];
 };
+}  // namespace game::ai
 
-class ExecuteVolvagiaFireBreathFieldManager_828a5950 {
+namespace game::ai {
+class ExecuteVolvagiaFireBreathFieldManager {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x48];
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class ExecuteVolvagiaPhysicsRigidBodyRotateToTargetForwardDir {
 public:
     void destroy();
@@ -1465,375 +1828,469 @@ public:
 private:
     [[maybe_unused]] unsigned char mStorage[0x58];
 };
+}  // namespace game::ai
 
-class ExecuteWaitCloseScreen_828a6ea0 {
+namespace game::ai {
+class ExecuteWaitCloseScreen {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x38];
 };
+}  // namespace game::ai
 
-class ExecuteWaitCompleteMessageDialog_828a7060 {
+namespace game::ai {
+class ExecuteWaitCompleteMessageDialog {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x20];
 };
+}  // namespace game::ai
 
-class ExecuteWaitCreateActor_828a7340 {
+namespace game::ai {
+class ExecuteWaitCreateActor {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x30];
 };
+}  // namespace game::ai
 
-class ExecuteWaitDisplayStaffRollEndNext_828a7590 {
+namespace game::ai {
+class ExecuteWaitDisplayStaffRollEndNext {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x38];
 };
+}  // namespace game::ai
 
-class ExecuteWaitEnemyInfoScreenInput_828a7850 {
+namespace game::ai {
+class ExecuteWaitEnemyInfoScreenInput {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x20];
 };
+}  // namespace game::ai
 
-class ExecuteWaitForLoadPreComputedCulling_828a8410 {
+namespace game::ai {
+class ExecuteWaitForLoadPreComputedCulling {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x20];
 };
+}  // namespace game::ai
 
-class ExecuteWaitFrameOrInput_828a8650 {
+namespace game::ai {
+class ExecuteWaitFrameOrInput {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x38];
 };
+}  // namespace game::ai
 
-class ExecuteWaitFrameOrSkip_828a8ab0 {
+namespace game::ai {
+class ExecuteWaitFrameOrSkip {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x38];
 };
+}  // namespace game::ai
 
-class ExecuteWaitInputStaffRollTheEndNext_828a8ca0 {
+namespace game::ai {
+class ExecuteWaitInputStaffRollTheEndNext {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x20];
 };
+}  // namespace game::ai
 
-class ExecuteWaitLoadScreen_828a90a0 {
+namespace game::ai {
+class ExecuteWaitLoadScreen {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x38];
 };
+}  // namespace game::ai
 
-class ExecuteWaitOcarinaInputCommon_828a9610 {
+namespace game::ai {
+class ExecuteWaitOcarinaInputCommon {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x50];
 };
+}  // namespace game::ai
 
-class ExecuteWaitStableNumDisplay_828ac010 {
+namespace game::ai {
+class ExecuteWaitStableNumDisplay {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x28];
 };
+}  // namespace game::ai
 
-class ExecuteWallmasterAppearEffectEmit_828ac630 {
+namespace game::ai {
+class ExecuteWallmasterAppearEffectEmit {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x58];
 };
+}  // namespace game::ai
 
-class ExecuteWallmasterAttackSignEffectEmit_828acd70 {
+namespace game::ai {
+class ExecuteWallmasterAttackSignEffectEmit {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0xc0];
 };
+}  // namespace game::ai
 
-class ExecuteWmRequestImmTrans_828ae4e0 {
+namespace game::ai {
+class ExecuteWmRequestImmTrans {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x20];
 };
+}  // namespace game::ai
 
-class ExecuteWmResetDisableLensFlare_828ae680 {
+namespace game::ai {
+class ExecuteWmResetDisableLensFlare {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x20];
 };
+}  // namespace game::ai
 
-class ExecuteWmResetEnvPaletteForFlowchart_828ae930 {
+namespace game::ai {
+class ExecuteWmResetEnvPaletteForFlowchart {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x20];
 };
+}  // namespace game::ai
 
-class ExecuteWmResetWindForFlowchart_828aeeb0 {
+namespace game::ai {
+class ExecuteWmResetWindForFlowchart {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x28];
 };
+}  // namespace game::ai
 
-class ExecuteWmSetCloudAlphaTransitionForTimeline_828af100 {
+namespace game::ai {
+class ExecuteWmSetCloudAlphaTransitionForTimeline {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x50];
 };
+}  // namespace game::ai
 
-class ExecuteWmSetCloudShadowOffForTimeline_828af2a0 {
+namespace game::ai {
+class ExecuteWmSetCloudShadowOffForTimeline {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x20];
 };
+}  // namespace game::ai
 
-class ExecuteWmSetCloudShadowPos_828af460 {
+namespace game::ai {
+class ExecuteWmSetCloudShadowPos {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x30];
 };
+}  // namespace game::ai
 
-class ExecuteWmSetCloudShape_828af630 {
+namespace game::ai {
+class ExecuteWmSetCloudShape {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x38];
 };
+}  // namespace game::ai
 
-class ExecuteWmSetDemoPaletteForTimeline_828af9e0 {
+namespace game::ai {
+class ExecuteWmSetDemoPaletteForTimeline {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x30];
 };
+}  // namespace game::ai
 
-class ExecuteWmSetDemoPaletteTransitionForTimeline_828afc90 {
+namespace game::ai {
+class ExecuteWmSetDemoPaletteTransitionForTimeline {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x60];
 };
+}  // namespace game::ai
 
-class ExecuteWmSetDepthShadowTransitionForTimeline_828afec0 {
+namespace game::ai {
+class ExecuteWmSetDepthShadowTransitionForTimeline {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x40];
 };
+}  // namespace game::ai
 
-class ExecuteWmSetDisableLensFlare_828b0060 {
+namespace game::ai {
+class ExecuteWmSetDisableLensFlare {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x20];
 };
+}  // namespace game::ai
 
-class ExecuteWmSetEnvPaletteForFlowchart_828b03c0 {
+namespace game::ai {
+class ExecuteWmSetEnvPaletteForFlowchart {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x48];
 };
+}  // namespace game::ai
 
-class ExecuteWmSetEnvPaletteForTimeline_828b06f0 {
+namespace game::ai {
+class ExecuteWmSetEnvPaletteForTimeline {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x48];
 };
+}  // namespace game::ai
 
-class ExecuteWmSetEnvPaletteTransitionForTimeline_828b0a60 {
+namespace game::ai {
+class ExecuteWmSetEnvPaletteTransitionForTimeline {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x60];
 };
+}  // namespace game::ai
 
-class ExecuteWmSetLunarAgeForTimeline_828b0c00 {
+namespace game::ai {
+class ExecuteWmSetLunarAgeForTimeline {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x28];
 };
+}  // namespace game::ai
 
-class ExecuteWmSetSunMoonModelInvisibleForTimeline_828b0d90 {
+namespace game::ai {
+class ExecuteWmSetSunMoonModelInvisibleForTimeline {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x20];
 };
+}  // namespace game::ai
 
-class ExecuteWmSetTime_828b0f60 {
+namespace game::ai {
+class ExecuteWmSetTime {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x30];
 };
+}  // namespace game::ai
 
-class ExecuteWmSetTimeTransitionForTimeline_828b1230 {
+namespace game::ai {
+class ExecuteWmSetTimeTransitionForTimeline {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x70];
 };
+}  // namespace game::ai
 
-class ExecuteWmSetWeatherTransitionForTimeline_828b1420 {
+namespace game::ai {
+class ExecuteWmSetWeatherTransitionForTimeline {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x38];
 };
+}  // namespace game::ai
 
-class ExecuteWmSetWindForFlowchart_828b15f0 {
+namespace game::ai {
+class ExecuteWmSetWindForFlowchart {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x40];
 };
+}  // namespace game::ai
 
-class ExecuteWmSetWindForTimeline_828b17c0 {
+namespace game::ai {
+class ExecuteWmSetWindForTimeline {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x40];
 };
+}  // namespace game::ai
 
-class ExecuteWmSetWindTransitionForTimeline_828b1a10 {
+namespace game::ai {
+class ExecuteWmSetWindTransitionForTimeline {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x50];
 };
+}  // namespace game::ai
 
-class ExecuteWmSetWorldBaseParamForTimeline_828b1c20 {
+namespace game::ai {
+class ExecuteWmSetWorldBaseParamForTimeline {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x38];
 };
+}  // namespace game::ai
 
-class ExecuteWmSetWorldShadowForTimeline_828b1dc0 {
+namespace game::ai {
+class ExecuteWmSetWorldShadowForTimeline {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x28];
 };
+}  // namespace game::ai
 
-class ExecuteWorldMgrThunderMgrOverwriteLightningRot_828b2bf0 {
+namespace game::ai {
+class ExecuteWorldMgrThunderMgrOverwriteLightningRot {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x28];
 };
+}  // namespace game::ai
 
-class ExecuteXLinkMorphaSplashEmit_828b31f0 {
+namespace game::ai {
+class ExecuteXLinkMorphaSplashEmit {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x40];
 };
+}  // namespace game::ai
 
-class ExecuteXLinkMorphaVortexEmit_828b3560 {
+namespace game::ai {
+class ExecuteXLinkMorphaVortexEmit {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x48];
 };
+}  // namespace game::ai
 
-class Node_828b9e00 {
+namespace game::cls {
+class Class_84a04bd8 {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x60];
 };
+}  // namespace game::cls
 
-class PathFindingRequestPathIfGoalChangesWithTargetSlotModule_828bfb20 {
+namespace game::ai {
+class PathFindingRequestPathIfGoalChangesWithTargetSlotModule {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x58];
 };
+}  // namespace game::ai
 
-class PathFindingRequestPathIfTargetSlotChangeWithTargetSlotModule_828bfe10 {
+namespace game::ai {
+class PathFindingRequestPathIfTargetSlotChangeWithTargetSlotModule {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x40];
 };
+}  // namespace game::ai
 
-class QuadrupedCommon_EscapeActionseqModule_828c2f80 {
+namespace game::ai {
+class QuadrupedCommon_EscapeActionseqModule {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x248];
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class TurnToHomeRotModule {
 public:
     void destroy();
@@ -1841,79 +2298,99 @@ public:
 private:
     [[maybe_unused]] unsigned char mStorage[0x120];
 };
+}  // namespace game::ai
 
-class WaitHeartGaugeStable_828c4520 {
+namespace game::ai {
+class WaitHeartGaugeStable {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x28];
 };
+}  // namespace game::ai
 
-class _LocalModule_3141d4b9dbd3Module_828c49e0 {
+namespace game::ai {
+class _LocalModule_3141d4b9dbd3Module {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x48];
 };
+}  // namespace game::ai
 
-class _LocalModule_8fa3177099afModule_828c4e60 {
+namespace game::ai {
+class _LocalModule_8fa3177099afModule {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x8e0];
 };
+}  // namespace game::ai
 
-class _LocalModule_9a4293976cceModule_828c5370 {
+namespace game::ai {
+class _LocalModule_9a4293976cceModule {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x50];
 };
+}  // namespace game::ai
 
-class executeDebugEntryString_828c5640 {
+namespace game::ai {
+class executeDebugEntryString {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x50];
 };
+}  // namespace game::ai
 
-class ExecuteDynamicEquipmentDeleteEquipmentFromMemoryForStalfos_828c5ed0 {
+namespace game::ai {
+class ExecuteDynamicEquipmentDeleteEquipmentFromMemoryForStalfos {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x20];
 };
+}  // namespace game::ai
 
-class ExecutePhysicsAliasSensorShapeCompoundChangeEnable_828c65f0 {
+namespace game::ai {
+class ExecutePhysicsAliasSensorShapeCompoundChangeEnable {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x50];
 };
+}  // namespace game::ai
 
-class OnShotPhysicsCctEnableChainController_828c6da0 {
+namespace game::ai {
+class OnShotPhysicsCctEnableChainController {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x28];
 };
+}  // namespace game::ai
 
-class OnShotStartWindFlowRadial_828c72d0 {
+namespace game::ai {
+class OnShotStartWindFlowRadial {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x38];
 };
+}  // namespace game::ai
 
+namespace game::ai {
 class OneShotAIScheduleChangePhysicsSettingBase {
 public:
     void destroy();
@@ -1921,85 +2398,104 @@ public:
 private:
     [[maybe_unused]] unsigned char mStorage[0x20];
 };
+}  // namespace game::ai
 
-class OneShotAIScheduleRailTraceSetArrivalDistance_828c9950 {
+namespace game {
+class ai_84a09700 {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x28];
 };
+}  // namespace game
 
-class OneShotAIScheduleRailTraceSetIndicateDistance_828c9c00 {
+namespace game {
+class ai_84a099a0 {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x28];
 };
+}  // namespace game
 
-class OneShotAIScheduleReflectSectionFlagChange_828ca150 {
+namespace game::ai {
+class OneShotAIScheduleReflectSectionFlagChange {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x38];
 };
+}  // namespace game::ai
 
-class OneShotAIScheduleResetLastInterestReceiveInfo_828cae10 {
+namespace game::ai {
+class OneShotAIScheduleResetLastInterestReceiveInfo {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x20];
 };
+}  // namespace game::ai
 
-class OneShotAIScheduleSetAfterTerrorTimer_828cb7a0 {
+namespace game::ai {
+class OneShotAIScheduleSetAfterTerrorTimer {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x28];
 };
+}  // namespace game::ai
 
-class OneShotAIScheduleSetChaseState_828cb900 {
+namespace game {
+class ai_84a0ac00 {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x28];
 };
+}  // namespace game
 
-class OneShotAIScheduleSetFlyMoveFirstRailPointIndex_828cbce0 {
+namespace game::ai {
+class OneShotAIScheduleSetFlyMoveFirstRailPointIndex {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x20];
 };
+}  // namespace game::ai
 
-class OneShotAIScheduleSetReactionDelayTimer_828cd220 {
+namespace game::ai {
+class OneShotAIScheduleSetReactionDelayTimer {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x28];
 };
+}  // namespace game::ai
 
-class OneShotAIScheduleTryResetCurrentRailTrace_828cdc50 {
+namespace game::ai {
+class OneShotAIScheduleTryResetCurrentRailTrace {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x20];
 };
+}  // namespace game::ai
 
-class OneShotASChangeKakashiDancePartialSetting_828ce620 {
+namespace game::ai {
+class OneShotASChangeKakashiDancePartialSetting {
 public:
     void destroy();
 
 private:
     [[maybe_unused]] unsigned char mStorage[0x28];
 };
-
-}  // namespace game::cls
+}  // namespace game::ai

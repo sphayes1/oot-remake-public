@@ -1,7 +1,7 @@
 # The Legend of Zelda: Ocarina of Time Remake (Switch 2) — Decompilation
 
-![Matched Code](https://img.shields.io/badge/matched-13.93%25-2ea043?style=flat-square)
-![Exact Functions](https://img.shields.io/badge/exact%20functions-52,045-1f6feb?style=flat-square)
+![Matched Code](https://img.shields.io/badge/matched-14.29%25-2ea043?style=flat-square)
+![Exact Functions](https://img.shields.io/badge/exact%20functions-56,541-1f6feb?style=flat-square)
 ![Target](https://img.shields.io/badge/target-Switch%202%20ARM64%20v1.1.1-e60012?style=flat-square)
 ![Language](https://img.shields.io/badge/C%2B%2B-C%2B%2B20%20%2F%20Clang%2022-00599C?style=flat-square)
 
@@ -21,11 +21,11 @@ An ongoing **byte-exact matching C++20 decompilation** of *The Legend of Zelda: 
 
 | Category | Exact Functions | Matched `.text` Bytes | Share of `main` `.text` |
 | --- | ---: | ---: | ---: |
-| C++20 Game & Engine (`src/` + `lib/`) | **47,533** | **7,922,516 B** (7.923 MB) | 12.535% |
-| Public Open-Source Middleware (`tools/upstream_matches.json`) | **4,512** | **879,668 B** (0.880 MB) | 1.392% |
-| **Total Verified Byte-Exact** | **52,045** | **8,802,184 B** (8.802 MB) | **13.927%** |
+| C++20 Game & Engine (`src/` + `lib/`) | **51,810** | **8,144,704 B** (8.145 MB) | 12.887% |
+| Public Open-Source Middleware (`tools/upstream_matches.json`) | **4,731** | **883,772 B** (0.884 MB) | 1.398% |
+| **Total Verified Byte-Exact** | **56,541** | **9,028,476 B** (9.028 MB) | **14.285%** |
 
-- **Reconstructed Source Tree:** `2,758` C++20 translation units under [`src/`](src/) and `2,131` headers under [`lib/`](lib/).
+- **Reconstructed Source Tree:** `2,777` C++20 translation units under [`src/`](src/) and `2,150` headers under [`lib/`](lib/).
 - **Retail Parameter Defaults:** `8,309` scalar defaults from `.rodata` annotated inline across `910` parameter tables under [`src/Game/Param/`](src/Game/Param/) (and indexed in [`docs/param_defaults_rodata.json`](docs/param_defaults_rodata.json)).
 
 ---
@@ -39,7 +39,8 @@ An ongoing **byte-exact matching C++20 decompilation** of *The Legend of Zelda: 
 │   │   ├── Param/          # Actor, boss, animal, camera, & environment parameter tables (with retail .rodata defaults)
 │   │   ├── Gameplay/       # Player combat & weapons (Link's charge/jump attacks, Bow, Hookshot, Boomerang, Hammer, Bombs)
 │   │   ├── BigAlgo/        # Large reconstructed state machines & dispatchers
-│   │   └── AI/             # AI behavior nodes, blackboard/observer/query templates, navigation
+│   │   ├── AI/             # AI behavior nodes, blackboard/observer/query templates, navigation
+│   │   └── Auto/           # Vtable-linked RTTI descriptors, casts, factories, & static registrations
 │   ├── engine/             # Core engine & framework subsystems
 │   ├── sead/               # Nintendo sead standard library
 │   ├── agl/                # Nintendo agl graphics & lighting library
@@ -47,8 +48,9 @@ An ongoing **byte-exact matching C++20 decompilation** of *The Legend of Zelda: 
 │   ├── phive/              # Physics & Havok bridge layer
 │   └── pp/                 # Parameter & curve serialization layer
 ├── lib/                    # Clean C++20 headers mirroring game/sead/agl/gsys/phive/pp/engine
-├── tools/                  # Byte-exact verification, objdiff generation, & shard manifests
-├── docs/                   # Switch 2 Clang compiler playbook, middleware playbook, LLVM patch, & param catalog
+├── tools/                  # Byte-exact verification, vtable linker, collab QA audit, & shard manifests
+├── docs/                   # Binary memory map, compiler & middleware playbooks, LLVM patch, & param catalog
+├── CONTRIBUTING.md         # BYO-NSO setup, conflict-free shard workflow, & C++20 hygiene standards
 ├── CMakeLists.txt          # CMake build configuration for reconstructed translation units
 └── objdiff.json            # objdiff unit configuration
 ```
@@ -65,7 +67,7 @@ Empirical bisection established that the retail Switch 2 `main` binary was compi
 
 - **Primary Compiler (`22.1.8-switch2`):** Open-source `llvmorg-22.1.8` built with [`docs/patches/llvm-22.1.8-switch2.patch`](docs/patches/llvm-22.1.8-switch2.patch).
 - **Additional Audited Compilers:** Stock Clang `22.1.8` and Clang `21.1.8` (used on specific middleware and pre-remat TUs).
-- See [`docs/COMPILER-PLAYBOOK.md`](docs/COMPILER-PLAYBOOK.md) and [`docs/MIDDLEWARE-PLAYBOOK.md`](docs/MIDDLEWARE-PLAYBOOK.md) for full flag recipes and open-source middleware pins (`FreeType`, `HarfBuzz`, `zlib`, `OpenSSL/quictls`, `Protobuf`, `gRPC`, `RE2`, `libcurl`, `nghttp2`, `abseil-cpp`).
+- See [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md), [`docs/COMPILER-PLAYBOOK.md`](docs/COMPILER-PLAYBOOK.md), and [`docs/MIDDLEWARE-PLAYBOOK.md`](docs/MIDDLEWARE-PLAYBOOK.md) for the `.text` subsystem memory map (including the fenced-off `0x81696000..0x82210000` proprietary Havok physics band), flag recipes, and open-source middleware pins (`FreeType`, `HarfBuzz`, `zlib`, `zstd`, `OpenSSL/quictls`, `Protobuf`, `gRPC`, `RE2`, `libcurl`, `nghttp2`, `upb`, `abseil-cpp`).
 
 ---
 
@@ -90,4 +92,6 @@ Empirical bisection established that the retail Switch 2 `main` binary was compi
 ## Contributing & Code Standards
 
 - **100% clean ISO C++20** — zero inline assembly (`__asm__`), zero `volatile` hacks, and zero copyrighted retail disassembly dumps or binary assets in commits.
-- Every matched function in `tools/cpp_matches.json` is verified instruction-for-instruction against the retail `main` NSO (with relocations normalized for linkable targets).
+- Every matched function in `tools/cpp_matches.json` and `tools/upstream_matches.json` is verified instruction-for-instruction against the retail `main` NSO (with relocations normalized for linkable targets).
+- Retail Itanium vtables, RTTI descriptors, and static registries (`17,387` primary vtables) are indexed in [`tools/vtable_map.json`](tools/vtable_map.json).
+- See [`CONTRIBUTING.md`](CONTRIBUTING.md) for BYO-NSO setup, parallel conflict-free shard workflows (`tools/cpp_shards/` and `tools/upstream_shards/`), and auditing external C++ drafts with `python tools/collab_audit.py`.

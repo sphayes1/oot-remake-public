@@ -890,6 +890,94 @@
       }
     },
     {
+      "name": "src/Game/Auto/auto_node_create_01.cpp [-Os -funwind-tables]",
+      "base_path": "build/objdiff/CMakeFiles/unit_de4d19d906c5fedffcc4244c93747bcdf540a1b260bb02dbf172f49afa01222c.dir/src/Game/Auto/auto_node_create_01.cpp.obj",
+      "target_path": "build/objdiff/reference/de4d19d906c5fedffcc4244c93747bcdf540a1b260bb02dbf172f49afa01222c.o",
+      "metadata": {
+        "source_path": "src/Game/Auto/auto_node_create_01.cpp"
+      }
+    },
+    {
+      "name": "src/Game/Auto/auto_node_create_02.cpp [-Os -funwind-tables]",
+      "base_path": "build/objdiff/CMakeFiles/unit_9c59da949a176ab6a88abf3cc665c219a30c363dd76efeeee4d64091e048ac08.dir/src/Game/Auto/auto_node_create_02.cpp.obj",
+      "target_path": "build/objdiff/reference/9c59da949a176ab6a88abf3cc665c219a30c363dd76efeeee4d64091e048ac08.o",
+      "metadata": {
+        "source_path": "src/Game/Auto/auto_node_create_02.cpp"
+      }
+    },
+    {
+      "name": "src/Game/Auto/auto_node_create_03.cpp [-Os -funwind-tables]",
+      "base_path": "build/objdiff/CMakeFiles/unit_2e2db32c9fd9ed0b3265af50223a075acfd952d5fdea3144c4617903e29b1290.dir/src/Game/Auto/auto_node_create_03.cpp.obj",
+      "target_path": "build/objdiff/reference/2e2db32c9fd9ed0b3265af50223a075acfd952d5fdea3144c4617903e29b1290.o",
+      "metadata": {
+        "source_path": "src/Game/Auto/auto_node_create_03.cpp"
+      }
+    },
+    {
+      "name": "src/Game/Auto/auto_node_create_04.cpp [-Os -funwind-tables]",
+      "base_path": "build/objdiff/CMakeFiles/unit_2b15b5e922624bdeee9fcacd79623c1ad6c9548fd7945978f46e22b973c5bc34.dir/src/Game/Auto/auto_node_create_04.cpp.obj",
+      "target_path": "build/objdiff/reference/2b15b5e922624bdeee9fcacd79623c1ad6c9548fd7945978f46e22b973c5bc34.o",
+      "metadata": {
+        "source_path": "src/Game/Auto/auto_node_create_04.cpp"
+      }
+    },
+    {
+      "name": "src/Game/Auto/auto_node_create_05.cpp [-Os -funwind-tables]",
+      "base_path": "build/objdiff/CMakeFiles/unit_7fed28bd6528aae1fbf9a1d8851728b95e6362701d7bdca689561d6e93989078.dir/src/Game/Auto/auto_node_create_05.cpp.obj",
+      "target_path": "build/objdiff/reference/7fed28bd6528aae1fbf9a1d8851728b95e6362701d7bdca689561d6e93989078.o",
+      "metadata": {
+        "source_path": "src/Game/Auto/auto_node_create_05.cpp"
+      }
+    },
+    {
+      "name": "src/Game/Auto/auto_node_create_06.cpp [-Os -funwind-tables]",
+      "base_path": "build/objdiff/CMakeFiles/unit_8518e4eefe9b3d80c69fa40635683c8b1365dfa13be9157c0bc9d616d3d52155.dir/src/Game/Auto/auto_node_create_06.cpp.obj",
+      "target_path": "build/objdiff/reference/8518e4eefe9b3d80c69fa40635683c8b1365dfa13be9157c0bc9d616d3d52155.o",
+      "metadata": {
+        "source_path": "src/Game/Auto/auto_node_create_06.cpp"
+      }
+    },
+    {
+      "name": "src/Game/Auto/auto_node_create_07.cpp [-Os -funwind-tables]",
+      "base_path": "build/objdiff/CMakeFiles/unit_2f02a97e23e7060d1c80801af2c4280942ae44ae0bf391cb7791fa97b9c532b4.dir/src/Game/Auto/auto_node_create_07.cpp.obj",
+      "target_path": "build/objdiff/reference/2f02a97e23e7060d1c80801af2c4280942ae44ae0bf391cb7791fa97b9c532b4.o",
+      "metadata": {
+        "source_path": "src/Game/Auto/auto_node_create_07.cpp"
+      }
+    },
+    {
+      "name": "src/Game/Auto/auto_node_create_08.cpp [-Os -funwind-tables]",
+      "base_path": "build/objdiff/CMakeFiles/unit_75ebb58feefff46747bbe65b5f22b389cd6eab0817e681f1d8b1632dcac97057.dir/src/Game/Auto/auto_node_create_08.cpp.obj",
+      "target_path": "build/objdiff/reference/75ebb58feefff46747bbe65b5f22b389cd6eab0817e681f1d8b1632dcac97057.o",
+      "metadata": {
+        "source_path": "src/Game/Auto/auto_node_create_08.cpp"
+      }
+    },
+    {
+      "name": "src/Game/Auto/auto_node_create_09.cpp [-Os -funwind-tables]",
+      "base_path": "build/objdiff/CMakeFiles/unit_92083bec138f44f1db921281264036ba4bd2ec063af4ca6e1971fa317a0309e0.dir/src/Game/Auto/auto_node_create_09.cpp.obj",
+      "target_path": "build/objdiff/reference/92083bec138f44f1db921281264036ba4bd2ec063af4ca6e1971fa317a0309e0.o",
+      "metadata": {
+        "source_path": "src/Game/Auto/auto_node_create_09.cpp"
+      }
+    },
+    {
+      "name": "src/Game/Auto/auto_node_create_10.cpp [-Os -funwind-tables -mgeneral-regs-only]",
+      "base_path": "build/objdiff/CMakeFiles/unit_ec9f9ed9173b277f135d4119182f9b6a2cca91df4db361147f299c0930cfde9f.dir/src/Game/Auto/auto_node_create_10.cpp.obj",
+      "target_path": "build/objdiff/reference/ec9f9ed9173b277f135d4119182f9b6a2cca91df4db361147f299c0930cfde9f.o",
+      "metadata": {
+        "source_path": "src/Game/Auto/auto_node_create_10.cpp"
+      }
+    },
+    {
+      "name": "src/Game/Auto/auto_node_create_11.cpp [-Os -funwind-tables -mgeneral-regs-only]",
+      "base_path": "build/objdiff/CMakeFiles/unit_62abd6ebce8b1a3fb8aff31fbb7145061f3270fd2002d1d8cc130a91f4f8f680.dir/src/Game/Auto/auto_node_create_11.cpp.obj",
+      "target_path": "build/objdiff/reference/62abd6ebce8b1a3fb8aff31fbb7145061f3270fd2002d1d8cc130a91f4f8f680.o",
+      "metadata": {
+        "source_path": "src/Game/Auto/auto_node_create_11.cpp"
+      }
+    },
+    {
       "name": "src/Game/Auto/auto_node_destroy_01.cpp [-Os -funwind-tables]",
       "base_path": "build/objdiff/CMakeFiles/unit_e2ba0bcea6e2600eb5bfd17336e3112c5398f9b180730f650d714e84733ebfb6.dir/src/Game/Auto/auto_node_destroy_01.cpp.obj",
       "target_path": "build/objdiff/reference/e2ba0bcea6e2600eb5bfd17336e3112c5398f9b180730f650d714e84733ebfb6.o",
@@ -1103,6 +1191,70 @@
       "target_path": "build/objdiff/reference/b021afefb350b23c2798a23c45faeb532a5528e987c52a36bdf634139e3c4d88.o",
       "metadata": {
         "source_path": "src/Game/Auto/auto_node_destroy_27.cpp"
+      }
+    },
+    {
+      "name": "src/Game/Auto/auto_param_visitors_01.cpp [-O2 -funwind-tables]",
+      "base_path": "build/objdiff/CMakeFiles/unit_f7e269a5aa017300b9b1da2b5436dac9efcef0a5d401baa36f869e5d23f2788b.dir/src/Game/Auto/auto_param_visitors_01.cpp.obj",
+      "target_path": "build/objdiff/reference/f7e269a5aa017300b9b1da2b5436dac9efcef0a5d401baa36f869e5d23f2788b.o",
+      "metadata": {
+        "source_path": "src/Game/Auto/auto_param_visitors_01.cpp"
+      }
+    },
+    {
+      "name": "src/Game/Auto/auto_param_visitors_02.cpp [-O2 -funwind-tables]",
+      "base_path": "build/objdiff/CMakeFiles/unit_bc6361ad54d9a6892841cb51ee43c6a36cdf0fcc063a4861afa6fe19bbaf9c92.dir/src/Game/Auto/auto_param_visitors_02.cpp.obj",
+      "target_path": "build/objdiff/reference/bc6361ad54d9a6892841cb51ee43c6a36cdf0fcc063a4861afa6fe19bbaf9c92.o",
+      "metadata": {
+        "source_path": "src/Game/Auto/auto_param_visitors_02.cpp"
+      }
+    },
+    {
+      "name": "src/Game/Auto/auto_param_visitors_03.cpp [-O2 -funwind-tables]",
+      "base_path": "build/objdiff/CMakeFiles/unit_814258e514c73986c44079a64bd4fcb761b0c50203f33b624bd5d32e67e12412.dir/src/Game/Auto/auto_param_visitors_03.cpp.obj",
+      "target_path": "build/objdiff/reference/814258e514c73986c44079a64bd4fcb761b0c50203f33b624bd5d32e67e12412.o",
+      "metadata": {
+        "source_path": "src/Game/Auto/auto_param_visitors_03.cpp"
+      }
+    },
+    {
+      "name": "src/Game/Auto/auto_param_visitors_04.cpp [-O2 -funwind-tables]",
+      "base_path": "build/objdiff/CMakeFiles/unit_91ccc2c180e46f4b43d0467f6bba51a4ac12a5df7b98c73d3a6cf65dc1cefca6.dir/src/Game/Auto/auto_param_visitors_04.cpp.obj",
+      "target_path": "build/objdiff/reference/91ccc2c180e46f4b43d0467f6bba51a4ac12a5df7b98c73d3a6cf65dc1cefca6.o",
+      "metadata": {
+        "source_path": "src/Game/Auto/auto_param_visitors_04.cpp"
+      }
+    },
+    {
+      "name": "src/Game/Auto/auto_param_visitors_05.cpp [-O2 -funwind-tables]",
+      "base_path": "build/objdiff/CMakeFiles/unit_58859b0f53e1aaa006208ec9020b9993a51eeba64dcf94daf9f0bcba3cec8114.dir/src/Game/Auto/auto_param_visitors_05.cpp.obj",
+      "target_path": "build/objdiff/reference/58859b0f53e1aaa006208ec9020b9993a51eeba64dcf94daf9f0bcba3cec8114.o",
+      "metadata": {
+        "source_path": "src/Game/Auto/auto_param_visitors_05.cpp"
+      }
+    },
+    {
+      "name": "src/Game/Auto/auto_param_visitors_06.cpp [-O2 -funwind-tables]",
+      "base_path": "build/objdiff/CMakeFiles/unit_2f810728bfb45a1b9cf5108271e45c8c543354d88ba7e0b90bdc828496c191aa.dir/src/Game/Auto/auto_param_visitors_06.cpp.obj",
+      "target_path": "build/objdiff/reference/2f810728bfb45a1b9cf5108271e45c8c543354d88ba7e0b90bdc828496c191aa.o",
+      "metadata": {
+        "source_path": "src/Game/Auto/auto_param_visitors_06.cpp"
+      }
+    },
+    {
+      "name": "src/Game/Auto/auto_param_visitors_07.cpp [-O2 -funwind-tables]",
+      "base_path": "build/objdiff/CMakeFiles/unit_1a3fee45d638bf71779b2174dbdee600fa735099f9a7474c9ead6dc9ccfcfed9.dir/src/Game/Auto/auto_param_visitors_07.cpp.obj",
+      "target_path": "build/objdiff/reference/1a3fee45d638bf71779b2174dbdee600fa735099f9a7474c9ead6dc9ccfcfed9.o",
+      "metadata": {
+        "source_path": "src/Game/Auto/auto_param_visitors_07.cpp"
+      }
+    },
+    {
+      "name": "src/Game/Auto/auto_param_visitors_08.cpp [-O2 -funwind-tables]",
+      "base_path": "build/objdiff/CMakeFiles/unit_989140652c898859f0752ffbc5d1715155d03a5b5344d3a3014276d190f39752.dir/src/Game/Auto/auto_param_visitors_08.cpp.obj",
+      "target_path": "build/objdiff/reference/989140652c898859f0752ffbc5d1715155d03a5b5344d3a3014276d190f39752.o",
+      "metadata": {
+        "source_path": "src/Game/Auto/auto_param_visitors_08.cpp"
       }
     },
     {

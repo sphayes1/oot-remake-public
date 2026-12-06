@@ -1,0 +1,66 @@
+{
+  "format": "upstream-shard-v1",
+  "lane": "task5-zero-quota",
+  "library": "curl-7.64.1",
+  "archives": {},
+  "external_include_trees": {},
+  "freestanding_headers_sha256": {},
+  "matches": [
+    {
+      "library": "curl-7.64.1",
+      "source": "lib/version.c",
+      "symbol": "Curl_version_init",
+      "va": "0x8220ab30",
+      "size": 24,
+      "source_sha256": "d2f070d35985e5840db2f76effd18a264cba4a9f537ccd1241aca0497fb464c2",
+      "compiler_override": "22.1.8-switch2",
+      "extra_flags": [
+        "-Os",
+        "-DHAVE_CONFIG_H",
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fno-strict-aliasing",
+        "-fhosted",
+        "-fPIC",
+        "-DOPENSSL_NO_ENGINE=1"
+      ],
+      "link": true,
+      "symbols": {
+        "curl_version": 2183215536,
+        "curl_version_info": 2183202592
+      },
+      "callsite_bindings": {
+        "0x8": "0x8220ab38",
+        "0x14": "0x8220ab44"
+      }
+    },
+    {
+      "library": "curl-7.64.1",
+      "source": "lib/version.c",
+      "symbol": "Curl_version_init",
+      "va": "0x8220ab60",
+      "size": 24,
+      "source_sha256": "d2f070d35985e5840db2f76effd18a264cba4a9f537ccd1241aca0497fb464c2",
+      "compiler_override": "22.1.8-switch2",
+      "extra_flags": [
+        "-Os",
+        "-DHAVE_CONFIG_H",
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fno-strict-aliasing",
+        "-fhosted",
+        "-fPIC",
+        "-DOPENSSL_NO_ENGINE=1"
+      ],
+      "link": true,
+      "symbols": {
+        "curl_version": 2183204064,
+        "curl_version_info": 2183215616
+      },
+      "callsite_bindings": {
+        "0x8": "0x8220ab68",
+        "0x14": "0x8220ab74"
+      }
+    }
+  ]
+}

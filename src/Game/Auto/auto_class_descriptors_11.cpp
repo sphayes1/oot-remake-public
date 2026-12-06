@@ -1,2008 +1,2504 @@
 #include "game/cls/autoClassDescriptors11.h"
 
 extern "C" {
-extern long long gOneshotDeleteTargetFromMemoryClassGuard;
-extern game::cls::ClassDescriptor gOneshotDeleteTargetFromMemoryClass;
-extern const void* const* const gOneshotDeleteTargetFromMemoryClassMethods;
-extern long long gOneshotDisableAmiiboMaskTalkFlagClassGuard;
-extern game::cls::ClassDescriptor gOneshotDisableAmiiboMaskTalkFlagClass;
-extern const void* const* const gOneshotDisableAmiiboMaskTalkFlagClassMethods;
-extern long long gOneshotDisableMaskTalkFlagClassGuard;
-extern game::cls::ClassDescriptor gOneshotDisableMaskTalkFlagClass;
-extern const void* const* const gOneshotDisableMaskTalkFlagClassMethods;
-extern long long gOneshotDisableRecentTalkFlagClassGuard;
-extern game::cls::ClassDescriptor gOneshotDisableRecentTalkFlagClass;
-extern const void* const* const gOneshotDisableRecentTalkFlagClassMethods;
-extern long long gOneshotDoNothingClassGuard;
-extern game::cls::ClassDescriptor gOneshotDoNothingClass;
-extern const void* const* const gOneshotDoNothingClassMethods;
-extern long long gOneshotDynamicEquipmentChangeChemicalTemporaryFlagClassGuard;
-extern game::cls::ClassDescriptor gOneshotDynamicEquipmentChangeChemicalTemporaryFlagClass;
-extern const void* const* const gOneshotDynamicEquipmentChangeChemicalTemporaryFlagClassMethods;
-extern long long gOneshotEditLocationalLightClassGuard;
-extern game::cls::ClassDescriptor gOneshotEditLocationalLightClass;
-extern const void* const* const gOneshotEditLocationalLightClassMethods;
-extern long long gOneshotEditLocationalLightAmplifierClassGuard;
-extern game::cls::ClassDescriptor gOneshotEditLocationalLightAmplifierClass;
-extern const void* const* const gOneshotEditLocationalLightAmplifierClassMethods;
-extern long long gOneshotEnterGameSafetySectionClassGuard;
-extern game::cls::ClassDescriptor gOneshotEnterGameSafetySectionClass;
-extern const void* const* const gOneshotEnterGameSafetySectionClassMethods;
-extern long long gOneshotEventPlayerClimbOffClassGuard;
-extern game::cls::ClassDescriptor gOneshotEventPlayerClimbOffClass;
-extern const void* const* const gOneshotEventPlayerClimbOffClassMethods;
-extern long long gOneshotEventPlayerGetOffClassGuard;
-extern game::cls::ClassDescriptor gOneshotEventPlayerGetOffClass;
-extern const void* const* const gOneshotEventPlayerGetOffClassMethods;
-extern long long gOneshotEventPlayerLookAtObjectClassGuard;
-extern game::cls::ClassDescriptor gOneshotEventPlayerLookAtObjectClass;
-extern const void* const* const gOneshotEventPlayerLookAtObjectClassMethods;
-extern long long gOneshotEventPlayerRequestUpdateFallDistancePosClassGuard;
-extern game::cls::ClassDescriptor gOneshotEventPlayerRequestUpdateFallDistancePosClass;
-extern const void* const* const gOneshotEventPlayerRequestUpdateFallDistancePosClassMethods;
-extern long long gOneshotEventPlayerResetBoneControlClassGuard;
-extern game::cls::ClassDescriptor gOneshotEventPlayerResetBoneControlClass;
-extern const void* const* const gOneshotEventPlayerResetBoneControlClassMethods;
-extern long long gOneshotGameBalanceReleaseMeleeBattlePermissionClassGuard;
-extern game::cls::ClassDescriptor gOneshotGameBalanceReleaseMeleeBattlePermissionClass;
-extern const void* const* const gOneshotGameBalanceReleaseMeleeBattlePermissionClassMethods;
-extern long long gOneshotGenericClearSpeakerClassGuard;
-extern game::cls::ClassDescriptor gOneshotGenericClearSpeakerClass;
-extern const void* const* const gOneshotGenericClearSpeakerClassMethods;
-extern long long gOneshotHandIKSetExternalTargetClassGuard;
-extern game::cls::ClassDescriptor gOneshotHandIKSetExternalTargetClass;
-extern const void* const* const gOneshotHandIKSetExternalTargetClassMethods;
-extern long long gOneshotHorseCancelJumpClassGuard;
-extern game::cls::ClassDescriptor gOneshotHorseCancelJumpClass;
-extern const void* const* const gOneshotHorseCancelJumpClassMethods;
-extern long long gOneshotIncreaseRupeeClassGuard;
-extern game::cls::ClassDescriptor gOneshotIncreaseRupeeClass;
-extern const void* const* const gOneshotIncreaseRupeeClassMethods;
-extern long long gOneshotLeaveGameSafetySectionClassGuard;
-extern game::cls::ClassDescriptor gOneshotLeaveGameSafetySectionClass;
-extern const void* const* const gOneshotLeaveGameSafetySectionClassMethods;
-extern long long gOneshotLookIKArbiterActivateByTargetSlotClassGuard;
-extern game::cls::ClassDescriptor gOneshotLookIKArbiterActivateByTargetSlotClass;
-extern const void* const* const gOneshotLookIKArbiterActivateByTargetSlotClassMethods;
-extern long long gOneshotLookIKArbiterDeactivateClassGuard;
-extern game::cls::ClassDescriptor gOneshotLookIKArbiterDeactivateClass;
-extern const void* const* const gOneshotLookIKArbiterDeactivateClassMethods;
-extern long long gOneshotLookIKArbiterForbidFromEventClassGuard;
-extern game::cls::ClassDescriptor gOneshotLookIKArbiterForbidFromEventClass;
-extern const void* const* const gOneshotLookIKArbiterForbidFromEventClassMethods;
-extern long long gOneshotLookIKArbiterResetForbidFromEventClassGuard;
-extern game::cls::ClassDescriptor gOneshotLookIKArbiterResetForbidFromEventClass;
-extern const void* const* const gOneshotLookIKArbiterResetForbidFromEventClassMethods;
-extern long long gOneshotModelSetMaterialVisibleClassGuard;
-extern game::cls::ClassDescriptor gOneshotModelSetMaterialVisibleClass;
-extern const void* const* const gOneshotModelSetMaterialVisibleClassMethods;
-extern long long gOneshotNavMeshObjectRequestChangeSilhouetteModeByIndexClassGuard;
-extern game::cls::ClassDescriptor gOneshotNavMeshObjectRequestChangeSilhouetteModeByIndexClass;
-extern const void* const* const gOneshotNavMeshObjectRequestChangeSilhouetteModeByIndexClassMethods;
-extern long long gOneshotNorifyCutChangeForGraphicsClassGuard;
-extern game::cls::ClassDescriptor gOneshotNorifyCutChangeForGraphicsClass;
-extern const void* const* const gOneshotNorifyCutChangeForGraphicsClassMethods;
-extern long long gOneshotOverwriteSceneShadingParamsClassGuard;
-extern game::cls::ClassDescriptor gOneshotOverwriteSceneShadingParamsClass;
-extern const void* const* const gOneshotOverwriteSceneShadingParamsClassMethods;
-extern long long gOneshotOwnedHorseRequestParticipateInPlayingMainEventClassGuard;
-extern game::cls::ClassDescriptor gOneshotOwnedHorseRequestParticipateInPlayingMainEventClass;
-extern const void* const* const gOneshotOwnedHorseRequestParticipateInPlayingMainEventClassMethods;
-extern long long gOneshotPhysicsChangeNoClamberClassGuard;
-extern game::cls::ClassDescriptor gOneshotPhysicsChangeNoClamberClass;
-extern const void* const* const gOneshotPhysicsChangeNoClamberClassMethods;
-extern long long gOneshotPlayerCameraNotifyCameraSwitchAlphaControllerClassGuard;
-extern game::cls::ClassDescriptor gOneshotPlayerCameraNotifyCameraSwitchAlphaControllerClass;
-extern const void* const* const gOneshotPlayerCameraNotifyCameraSwitchAlphaControllerClassMethods;
-extern long long gOneshotPlayerResetVirtualKeyTrigAttackWithPreInputClassGuard;
-extern game::cls::ClassDescriptor gOneshotPlayerResetVirtualKeyTrigAttackWithPreInputClass;
-extern const void* const* const gOneshotPlayerResetVirtualKeyTrigAttackWithPreInputClassMethods;
-extern long long gOneshotPlayerResetVirtualKeyTrigUseItemWithPreInputClassGuard;
-extern game::cls::ClassDescriptor gOneshotPlayerResetVirtualKeyTrigUseItemWithPreInputClass;
-extern const void* const* const gOneshotPlayerResetVirtualKeyTrigUseItemWithPreInputClassMethods;
-extern long long gOneshotQuadRupedSetGearPauseClassGuard;
-extern game::cls::ClassDescriptor gOneshotQuadRupedSetGearPauseClass;
-extern const void* const* const gOneshotQuadRupedSetGearPauseClassMethods;
-extern long long gOneshotRagdollReactionControllerChangeCollisionModeClassGuard;
-extern game::cls::ClassDescriptor gOneshotRagdollReactionControllerChangeCollisionModeClass;
-extern const void* const* const gOneshotRagdollReactionControllerChangeCollisionModeClassMethods;
-extern long long gOneshotRefindRangeGameSafetySectionClassGuard;
-extern game::cls::ClassDescriptor gOneshotRefindRangeGameSafetySectionClass;
-extern const void* const* const gOneshotRefindRangeGameSafetySectionClassMethods;
-extern long long gOneshotRequestPathQueryClassGuard;
-extern game::cls::ClassDescriptor gOneshotRequestPathQueryClass;
-extern const void* const* const gOneshotRequestPathQueryClassMethods;
-extern long long gOneshotRequestUpdateBrainShiledWasteClassGuard;
-extern game::cls::ClassDescriptor gOneshotRequestUpdateBrainShiledWasteClass;
-extern const void* const* const gOneshotRequestUpdateBrainShiledWasteClassMethods;
-extern long long gOneshotResetMassScaleClassGuard;
-extern game::cls::ClassDescriptor gOneshotResetMassScaleClass;
-extern const void* const* const gOneshotResetMassScaleClassMethods;
-extern long long gOneshotResetOneShotActionSeqContainerKeyClassGuard;
-extern game::cls::ClassDescriptor gOneshotResetOneShotActionSeqContainerKeyClass;
-extern const void* const* const gOneshotResetOneShotActionSeqContainerKeyClassMethods;
-extern long long gOneshotResetPerceptionParamClassGuard;
-extern game::cls::ClassDescriptor gOneshotResetPerceptionParamClass;
-extern const void* const* const gOneshotResetPerceptionParamClassMethods;
-extern long long gOneshotResetStopGeneralCounterClassGuard;
-extern game::cls::ClassDescriptor gOneshotResetStopGeneralCounterClass;
-extern const void* const* const gOneshotResetStopGeneralCounterClassMethods;
-extern long long gOneshotSelectChallengeClassGuard;
-extern game::cls::ClassDescriptor gOneshotSelectChallengeClass;
-extern const void* const* const gOneshotSelectChallengeClassMethods;
-extern long long gOneshotSetCutChangeCopyFrameNumClassGuard;
-extern game::cls::ClassDescriptor gOneshotSetCutChangeCopyFrameNumClass;
-extern const void* const* const gOneshotSetCutChangeCopyFrameNumClassMethods;
-extern long long gOneshotSetDynamicResolutionLoadThresholdClassGuard;
-extern game::cls::ClassDescriptor gOneshotSetDynamicResolutionLoadThresholdClass;
-extern const void* const* const gOneshotSetDynamicResolutionLoadThresholdClassMethods;
-extern long long gOneshotSetEnableHandIKExternalTargetClassGuard;
-extern game::cls::ClassDescriptor gOneshotSetEnableHandIKExternalTargetClass;
-extern const void* const* const gOneshotSetEnableHandIKExternalTargetClassMethods;
-extern long long gOneshotSetFadeTypeToEventFadeClassGuard;
-extern game::cls::ClassDescriptor gOneshotSetFadeTypeToEventFadeClass;
-extern const void* const* const gOneshotSetFadeTypeToEventFadeClassMethods;
-extern long long gOneshotSetLODDisableCounterClassGuard;
-extern game::cls::ClassDescriptor gOneshotSetLODDisableCounterClass;
-extern const void* const* const gOneshotSetLODDisableCounterClassMethods;
-extern long long gOneshotSetLookIKPauseEnableClassGuard;
-extern game::cls::ClassDescriptor gOneshotSetLookIKPauseEnableClass;
-extern const void* const* const gOneshotSetLookIKPauseEnableClassMethods;
-extern long long gOneshotSetMassScaleClassGuard;
-extern game::cls::ClassDescriptor gOneshotSetMassScaleClass;
-extern const void* const* const gOneshotSetMassScaleClassMethods;
-extern long long gOneshotSetMessageAdditionalChoiceClassGuard;
-extern game::cls::ClassDescriptor gOneshotSetMessageAdditionalChoiceClass;
-extern const void* const* const gOneshotSetMessageAdditionalChoiceClassMethods;
-extern long long gOneshotSetOverwriteMaxWindSpeedClassGuard;
-extern game::cls::ClassDescriptor gOneshotSetOverwriteMaxWindSpeedClass;
-extern const void* const* const gOneshotSetOverwriteMaxWindSpeedClassMethods;
-extern long long gOneshotSetPixelScaleForModelLodClassGuard;
-extern game::cls::ClassDescriptor gOneshotSetPixelScaleForModelLodClass;
-extern const void* const* const gOneshotSetPixelScaleForModelLodClassMethods;
-extern long long gOneshotSetTargetToMemoryClassGuard;
-extern game::cls::ClassDescriptor gOneshotSetTargetToMemoryClass;
-extern const void* const* const gOneshotSetTargetToMemoryClassMethods;
-extern long long gOneshotStopGeneralCounterClassGuard;
-extern game::cls::ClassDescriptor gOneshotStopGeneralCounterClass;
-extern const void* const* const gOneshotStopGeneralCounterClassMethods;
-extern long long gOneshotTryCutFoliageClassGuard;
-extern game::cls::ClassDescriptor gOneshotTryCutFoliageClass;
-extern const void* const* const gOneshotTryCutFoliageClassMethods;
-extern long long gOneshotTrySetBoolToASBlackboardClassGuard;
-extern game::cls::ClassDescriptor gOneshotTrySetBoolToASBlackboardClass;
-extern const void* const* const gOneshotTrySetBoolToASBlackboardClassMethods;
-extern long long gOneshotTrySetF32ToASBlackboardClassGuard;
-extern game::cls::ClassDescriptor gOneshotTrySetF32ToASBlackboardClass;
-extern const void* const* const gOneshotTrySetF32ToASBlackboardClassMethods;
-extern long long gOneshotWarpRidableAnimalToTargetPosAndRotClassGuard;
-extern game::cls::ClassDescriptor gOneshotWarpRidableAnimalToTargetPosAndRotClass;
-extern const void* const* const gOneshotWarpRidableAnimalToTargetPosAndRotClassMethods;
-extern long long gOneshotWarpToNearAnchorClassGuard;
-extern game::cls::ClassDescriptor gOneshotWarpToNearAnchorClass;
-extern const void* const* const gOneshotWarpToNearAnchorClassMethods;
-extern long long gOneshotWarpToStarterLinkAnchorClassGuard;
-extern game::cls::ClassDescriptor gOneshotWarpToStarterLinkAnchorClass;
-extern const void* const* const gOneshotWarpToStarterLinkAnchorClassMethods;
-extern long long gOneshotWarpToTargetPosAndRotClassGuard;
-extern game::cls::ClassDescriptor gOneshotWarpToTargetPosAndRotClass;
-extern const void* const* const gOneshotWarpToTargetPosAndRotClassMethods;
-extern long long gOneshotWarpToTargetPosAndYRotClassGuard;
-extern game::cls::ClassDescriptor gOneshotWarpToTargetPosAndYRotClass;
-extern const void* const* const gOneshotWarpToTargetPosAndYRotClassMethods;
-extern long long gOneshotXLinkSetPropertyF32ClassGuard;
-extern game::cls::ClassDescriptor gOneshotXLinkSetPropertyF32Class;
-extern const void* const* const gOneshotXLinkSetPropertyF32ClassMethods;
-extern long long gOneshotXLinkSetPropertyS32ClassGuard;
-extern game::cls::ClassDescriptor gOneshotXLinkSetPropertyS32Class;
-extern const void* const* const gOneshotXLinkSetPropertyS32ClassMethods;
-extern long long gPathFindingRequestPathWithTargetSlotModuleClassGuard;
-extern game::cls::ClassDescriptor gPathFindingRequestPathWithTargetSlotModuleClass;
-extern const void* const* const gPathFindingRequestPathWithTargetSlotModuleClassMethods;
-extern long long gSetGeneralCounterClassGuard;
-extern game::cls::ClassDescriptor gSetGeneralCounterClass;
-extern const void* const* const gSetGeneralCounterClassMethods;
-extern long long gSetIsAttackMotionClassGuard;
-extern game::cls::ClassDescriptor gSetIsAttackMotionClass;
-extern const void* const* const gSetIsAttackMotionClassMethods;
-extern long long gWmClearHountedWastelandOutAreaTimeRatioClassGuard;
-extern game::cls::ClassDescriptor gWmClearHountedWastelandOutAreaTimeRatioClass;
-extern const void* const* const gWmClearHountedWastelandOutAreaTimeRatioClassMethods;
-extern long long gCommonIsReturnFromExternalDamageModuleClassGuard;
-extern game::cls::ClassDescriptor gCommonIsReturnFromExternalDamageModuleClass;
-extern const void* const* const gCommonIsReturnFromExternalDamageModuleClassMethods;
-extern long long gCommonPhysicsCheckWallHitModuleClassGuard;
-extern game::cls::ClassDescriptor gCommonPhysicsCheckWallHitModuleClass;
-extern const void* const* const gCommonPhysicsCheckWallHitModuleClassMethods;
-extern long long gEnemyCommonCommonChecktargetsuspiciousindividualModuleClassGuard;
-extern game::cls::ClassDescriptor gEnemyCommonCommonChecktargetsuspiciousindividualModuleClass;
-extern const void* const* const gEnemyCommonCommonChecktargetsuspiciousindividualModuleClassMethods;
-extern long long gExecuteGetMessageDataForReturnFromDamageClassGuard;
-extern game::cls::ClassDescriptor gExecuteGetMessageDataForReturnFromDamageClass;
-extern const void* const* const gExecuteGetMessageDataForReturnFromDamageClassMethods;
-extern long long gGetIsMaxNumZeroClassGuard;
-extern game::cls::ClassDescriptor gGetIsMaxNumZeroClass;
-extern const void* const* const gGetIsMaxNumZeroClassMethods;
-extern long long gGetNextLinearVelocityClassGuard;
-extern game::cls::ClassDescriptor gGetNextLinearVelocityClass;
-extern const void* const* const gGetNextLinearVelocityClassMethods;
-extern long long gIsQueryCctJumpRequestedClassGuard;
-extern game::cls::ClassDescriptor gIsQueryCctJumpRequestedClass;
-extern const void* const* const gIsQueryCctJumpRequestedClassMethods;
-extern long long gOneShotPhysicsGetWaterSinkRateClassGuard;
-extern game::cls::ClassDescriptor gOneShotPhysicsGetWaterSinkRateClass;
-extern const void* const* const gOneShotPhysicsGetWaterSinkRateClassMethods;
-extern long long gQUeryMathInterpolationCubicBezierCurveClassGuard;
-extern game::cls::ClassDescriptor gQUeryMathInterpolationCubicBezierCurveClass;
-extern const void* const* const gQUeryMathInterpolationCubicBezierCurveClassMethods;
-extern long long gQieryAIScheduleIsIgnoreAnimDrivenTurnClassGuard;
-extern game::cls::ClassDescriptor gQieryAIScheduleIsIgnoreAnimDrivenTurnClass;
-extern const void* const* const gQieryAIScheduleIsIgnoreAnimDrivenTurnClassMethods;
-extern long long gQieryAIScheduleIsRailMoveReverseClassGuard;
-extern game::cls::ClassDescriptor gQieryAIScheduleIsRailMoveReverseClass;
-extern const void* const* const gQieryAIScheduleIsRailMoveReverseClassMethods;
-extern long long gQueryAABBInScreenClassGuard;
-extern game::cls::ClassDescriptor gQueryAABBInScreenClass;
-extern const void* const* const gQueryAABBInScreenClassMethods;
-extern long long gQueryAIScheduleCalcChaseTargetPosClassGuard;
-extern game::cls::ClassDescriptor gQueryAIScheduleCalcChaseTargetPosClass;
-extern const void* const* const gQueryAIScheduleCalcChaseTargetPosClassMethods;
-extern long long gQueryAIScheduleCalcFlyMoveReachHeightClassGuard;
-extern game::cls::ClassDescriptor gQueryAIScheduleCalcFlyMoveReachHeightClass;
-extern const void* const* const gQueryAIScheduleCalcFlyMoveReachHeightClassMethods;
-extern long long gQueryAIScheduleExistNavMeshCutAreaClassGuard;
-extern game::cls::ClassDescriptor gQueryAIScheduleExistNavMeshCutAreaClass;
-extern const void* const* const gQueryAIScheduleExistNavMeshCutAreaClassMethods;
-extern long long gQueryAIScheduleExistNextRailPointWaitASClassGuard;
-extern game::cls::ClassDescriptor gQueryAIScheduleExistNextRailPointWaitASClass;
-extern const void* const* const gQueryAIScheduleExistNextRailPointWaitASClassMethods;
-extern long long gQueryAIScheduleGetAnchorClassGuard;
-extern game::cls::ClassDescriptor gQueryAIScheduleGetAnchorClass;
-extern const void* const* const gQueryAIScheduleGetAnchorClassMethods;
-extern long long gQueryAIScheduleGetAnchorByActionTypeClassGuard;
-extern game::cls::ClassDescriptor gQueryAIScheduleGetAnchorByActionTypeClass;
-extern const void* const* const gQueryAIScheduleGetAnchorByActionTypeClassMethods;
-extern long long gQueryAIScheduleGetArrivalASNameClassGuard;
-extern game::cls::ClassDescriptor gQueryAIScheduleGetArrivalASNameClass;
-extern const void* const* const gQueryAIScheduleGetArrivalASNameClassMethods;
-extern long long gQueryAIScheduleGetBalloonMessageDisplayRestrictionInfoClassGuard;
-extern game::cls::ClassDescriptor gQueryAIScheduleGetBalloonMessageDisplayRestrictionInfoClass;
-extern const void* const* const gQueryAIScheduleGetBalloonMessageDisplayRestrictionInfoClassMethods;
-extern long long gQueryAIScheduleGetCanAwakeClassGuard;
-extern game::cls::ClassDescriptor gQueryAIScheduleGetCanAwakeClass;
-extern const void* const* const gQueryAIScheduleGetCanAwakeClassMethods;
-extern long long gQueryAIScheduleGetChaseReachASClassGuard;
-extern game::cls::ClassDescriptor gQueryAIScheduleGetChaseReachASClass;
-extern const void* const* const gQueryAIScheduleGetChaseReachASClassMethods;
-extern long long gQueryAIScheduleGetChaseStateClassGuard;
-extern game::cls::ClassDescriptor gQueryAIScheduleGetChaseStateClass;
-extern const void* const* const gQueryAIScheduleGetChaseStateClassMethods;
-extern long long gQueryAIScheduleGetCurRailIndexRelatedToChallengeProgressClassGuard;
-extern game::cls::ClassDescriptor gQueryAIScheduleGetCurRailIndexRelatedToChallengeProgressClass;
-extern const void* const* const gQueryAIScheduleGetCurRailIndexRelatedToChallengeProgressClassMethods;
-extern long long gQueryAIScheduleGetDesiredGearClassGuard;
-extern game::cls::ClassDescriptor gQueryAIScheduleGetDesiredGearClass;
-extern const void* const* const gQueryAIScheduleGetDesiredGearClassMethods;
-extern long long gQueryAIScheduleGetDistanceConsideredAsArrivalClassGuard;
-extern game::cls::ClassDescriptor gQueryAIScheduleGetDistanceConsideredAsArrivalClass;
-extern const void* const* const gQueryAIScheduleGetDistanceConsideredAsArrivalClassMethods;
-extern long long gQueryAIScheduleGetEmotionClassGuard;
-extern game::cls::ClassDescriptor gQueryAIScheduleGetEmotionClass;
-extern const void* const* const gQueryAIScheduleGetEmotionClassMethods;
-extern long long gQueryAIScheduleGetEquipmentStateClassGuard;
-extern game::cls::ClassDescriptor gQueryAIScheduleGetEquipmentStateClass;
-extern const void* const* const gQueryAIScheduleGetEquipmentStateClassMethods;
-extern long long gQueryAIScheduleGetEquipmentStateNoOverWriteClassGuard;
-extern game::cls::ClassDescriptor gQueryAIScheduleGetEquipmentStateNoOverWriteClass;
-extern const void* const* const gQueryAIScheduleGetEquipmentStateNoOverWriteClassMethods;
-extern long long gQueryAIScheduleGetEventTurnTargetPosClassGuard;
-extern game::cls::ClassDescriptor gQueryAIScheduleGetEventTurnTargetPosClass;
-extern const void* const* const gQueryAIScheduleGetEventTurnTargetPosClassMethods;
-extern long long gQueryAIScheduleGetEventTurnTypeClassGuard;
-extern game::cls::ClassDescriptor gQueryAIScheduleGetEventTurnTypeClass;
-extern const void* const* const gQueryAIScheduleGetEventTurnTypeClassMethods;
-extern long long gQueryAIScheduleGetFlyMoveClampVerticalImpulseClassGuard;
-extern game::cls::ClassDescriptor gQueryAIScheduleGetFlyMoveClampVerticalImpulseClass;
-extern const void* const* const gQueryAIScheduleGetFlyMoveClampVerticalImpulseClassMethods;
-extern long long gQueryAIScheduleGetFlyMoveSpeedApproachRateClassGuard;
-extern game::cls::ClassDescriptor gQueryAIScheduleGetFlyMoveSpeedApproachRateClass;
-extern const void* const* const gQueryAIScheduleGetFlyMoveSpeedApproachRateClassMethods;
-extern long long gQueryAIScheduleGetFlyWaitDistanceClassGuard;
-extern game::cls::ClassDescriptor gQueryAIScheduleGetFlyWaitDistanceClass;
-extern const void* const* const gQueryAIScheduleGetFlyWaitDistanceClassMethods;
-extern long long gQueryAIScheduleGetGatherLookTargetPosClassGuard;
-extern game::cls::ClassDescriptor gQueryAIScheduleGetGatherLookTargetPosClass;
-extern const void* const* const gQueryAIScheduleGetGatherLookTargetPosClassMethods;
-extern long long gQueryAIScheduleGetGatheringASNameClassGuard;
-extern game::cls::ClassDescriptor gQueryAIScheduleGetGatheringASNameClass;
-extern const void* const* const gQueryAIScheduleGetGatheringASNameClassMethods;
-extern long long gQueryAIScheduleGetGatheringStateTypeClassGuard;
-extern game::cls::ClassDescriptor gQueryAIScheduleGetGatheringStateTypeClass;
-extern const void* const* const gQueryAIScheduleGetGatheringStateTypeClassMethods;
-extern long long gQueryAIScheduleGetGreetTypeClassGuard;
-extern game::cls::ClassDescriptor gQueryAIScheduleGetGreetTypeClass;
-extern const void* const* const gQueryAIScheduleGetGreetTypeClassMethods;
-extern long long gQueryAIScheduleGetGuestGatherAndMoveInfoClassGuard;
-extern game::cls::ClassDescriptor gQueryAIScheduleGetGuestGatherAndMoveInfoClass;
-extern const void* const* const gQueryAIScheduleGetGuestGatherAndMoveInfoClassMethods;
-extern long long gQueryAIScheduleGetHostGatherAndMoveInfoClassGuard;
-extern game::cls::ClassDescriptor gQueryAIScheduleGetHostGatherAndMoveInfoClass;
-extern const void* const* const gQueryAIScheduleGetHostGatherAndMoveInfoClassMethods;
-extern long long gQueryAIScheduleGetIsAIScheduleBSAClassGuard;
-extern game::cls::ClassDescriptor gQueryAIScheduleGetIsAIScheduleBSAClass;
-extern const void* const* const gQueryAIScheduleGetIsAIScheduleBSAClassMethods;
-extern long long gQueryAIScheduleGetIsAlignmentWaitPositionClassGuard;
-extern game::cls::ClassDescriptor gQueryAIScheduleGetIsAlignmentWaitPositionClass;
-extern const void* const* const gQueryAIScheduleGetIsAlignmentWaitPositionClassMethods;
-extern long long gQueryAIScheduleGetIsChaseClassGuard;
-extern game::cls::ClassDescriptor gQueryAIScheduleGetIsChaseClass;
-extern const void* const* const gQueryAIScheduleGetIsChaseClassMethods;
-extern long long gQueryAIScheduleGetIsTargetInChaseAreaClassGuard;
-extern game::cls::ClassDescriptor gQueryAIScheduleGetIsTargetInChaseAreaClass;
-extern const void* const* const gQueryAIScheduleGetIsTargetInChaseAreaClassMethods;
-extern long long gQueryAIScheduleGetIsThreatEndAnimClassGuard;
-extern game::cls::ClassDescriptor gQueryAIScheduleGetIsThreatEndAnimClass;
-extern const void* const* const gQueryAIScheduleGetIsThreatEndAnimClassMethods;
-extern long long gQueryAIScheduleGetIsWarpTriggeredByOcarinaSunSongClassGuard;
-extern game::cls::ClassDescriptor gQueryAIScheduleGetIsWarpTriggeredByOcarinaSunSongClass;
-extern const void* const* const gQueryAIScheduleGetIsWarpTriggeredByOcarinaSunSongClassMethods;
-extern long long gQueryAIScheduleGetLastArrivedPositionClassGuard;
-extern game::cls::ClassDescriptor gQueryAIScheduleGetLastArrivedPositionClass;
-extern const void* const* const gQueryAIScheduleGetLastArrivedPositionClassMethods;
-extern long long gQueryAIScheduleGetLastRailPointIndexClassGuard;
-extern game::cls::ClassDescriptor gQueryAIScheduleGetLastRailPointIndexClass;
-extern const void* const* const gQueryAIScheduleGetLastRailPointIndexClassMethods;
-extern long long gQueryAIScheduleGetLastTerrorLevelClassGuard;
-extern game::cls::ClassDescriptor gQueryAIScheduleGetLastTerrorLevelClass;
-extern const void* const* const gQueryAIScheduleGetLastTerrorLevelClassMethods;
-extern long long gQueryAIScheduleGetLastTerrorTypeClassGuard;
-extern game::cls::ClassDescriptor gQueryAIScheduleGetLastTerrorTypeClass;
-extern const void* const* const gQueryAIScheduleGetLastTerrorTypeClassMethods;
-extern long long gQueryAIScheduleGetLogCategoryClassGuard;
-extern game::cls::ClassDescriptor gQueryAIScheduleGetLogCategoryClass;
-extern const void* const* const gQueryAIScheduleGetLogCategoryClassMethods;
-extern long long gQueryAIScheduleGetMoveTargetPosClassGuard;
-extern game::cls::ClassDescriptor gQueryAIScheduleGetMoveTargetPosClass;
-extern const void* const* const gQueryAIScheduleGetMoveTargetPosClassMethods;
-extern long long gQueryAIScheduleGetMovingASNameClassGuard;
-extern game::cls::ClassDescriptor gQueryAIScheduleGetMovingASNameClass;
-extern const void* const* const gQueryAIScheduleGetMovingASNameClassMethods;
-extern long long gQueryAIScheduleGetMovingUpperASNameClassGuard;
-extern game::cls::ClassDescriptor gQueryAIScheduleGetMovingUpperASNameClass;
-extern const void* const* const gQueryAIScheduleGetMovingUpperASNameClassMethods;
-extern long long gQueryAIScheduleGetNotArrivalHeightClassGuard;
-extern game::cls::ClassDescriptor gQueryAIScheduleGetNotArrivalHeightClass;
-extern const void* const* const gQueryAIScheduleGetNotArrivalHeightClassMethods;
-extern long long gQueryAIScheduleGetPostureClassGuard;
-extern game::cls::ClassDescriptor gQueryAIScheduleGetPostureClass;
-extern const void* const* const gQueryAIScheduleGetPostureClassMethods;
-extern long long gQueryAIScheduleGetPreTargetAnchorClassGuard;
-extern game::cls::ClassDescriptor gQueryAIScheduleGetPreTargetAnchorClass;
-extern const void* const* const gQueryAIScheduleGetPreTargetAnchorClassMethods;
-extern long long gQueryAIScheduleGetRailCurrentIndexClassGuard;
-extern game::cls::ClassDescriptor gQueryAIScheduleGetRailCurrentIndexClass;
-extern const void* const* const gQueryAIScheduleGetRailCurrentIndexClassMethods;
-extern long long gQueryAIScheduleGetRailDirectionAngleClassGuard;
-extern game::cls::ClassDescriptor gQueryAIScheduleGetRailDirectionAngleClass;
-extern const void* const* const gQueryAIScheduleGetRailDirectionAngleClassMethods;
-extern long long gQueryAIScheduleGetRailIndexClassGuard;
-extern game::cls::ClassDescriptor gQueryAIScheduleGetRailIndexClass;
-extern const void* const* const gQueryAIScheduleGetRailIndexClassMethods;
-extern long long gQueryAIScheduleGetRailPointClassGuard;
-extern game::cls::ClassDescriptor gQueryAIScheduleGetRailPointClass;
-extern const void* const* const gQueryAIScheduleGetRailPointClassMethods;
-extern long long gQueryAIScheduleGetRailTraceTargetPosClassGuard;
-extern game::cls::ClassDescriptor gQueryAIScheduleGetRailTraceTargetPosClass;
-extern const void* const* const gQueryAIScheduleGetRailTraceTargetPosClassMethods;
-extern long long gQueryAIScheduleGetRailWaitASClassGuard;
-extern game::cls::ClassDescriptor gQueryAIScheduleGetRailWaitASClass;
-extern const void* const* const gQueryAIScheduleGetRailWaitASClassMethods;
-extern long long gQueryAIScheduleGetRescueWarpAnchorClassGuard;
-extern game::cls::ClassDescriptor gQueryAIScheduleGetRescueWarpAnchorClass;
-extern const void* const* const gQueryAIScheduleGetRescueWarpAnchorClassMethods;
-extern long long gQueryAIScheduleGetRoamWaitTimeClassGuard;
-extern game::cls::ClassDescriptor gQueryAIScheduleGetRoamWaitTimeClass;
-extern const void* const* const gQueryAIScheduleGetRoamWaitTimeClassMethods;
-extern long long gQueryAIScheduleGetTakeOffHeightAndFrameClassGuard;
-extern game::cls::ClassDescriptor gQueryAIScheduleGetTakeOffHeightAndFrameClass;
-extern const void* const* const gQueryAIScheduleGetTakeOffHeightAndFrameClassMethods;
-extern long long gQueryAIScheduleGetTargetAnchorClassGuard;
-extern game::cls::ClassDescriptor gQueryAIScheduleGetTargetAnchorClass;
-extern const void* const* const gQueryAIScheduleGetTargetAnchorClassMethods;
-extern long long gQueryAIScheduleGetTerrorAffiliationClassGuard;
-extern game::cls::ClassDescriptor gQueryAIScheduleGetTerrorAffiliationClass;
-extern const void* const* const gQueryAIScheduleGetTerrorAffiliationClassMethods;
-extern long long gQueryAIScheduleGetTerrorLevelClassGuard;
-extern game::cls::ClassDescriptor gQueryAIScheduleGetTerrorLevelClass;
-extern const void* const* const gQueryAIScheduleGetTerrorLevelClassMethods;
-extern long long gQueryAIScheduleGetTerrorTargetPosClassGuard;
-extern game::cls::ClassDescriptor gQueryAIScheduleGetTerrorTargetPosClass;
-extern const void* const* const gQueryAIScheduleGetTerrorTargetPosClassMethods;
-extern long long gQueryAIScheduleGetTerrorTypeClassGuard;
-extern game::cls::ClassDescriptor gQueryAIScheduleGetTerrorTypeClass;
-extern const void* const* const gQueryAIScheduleGetTerrorTypeClassMethods;
-extern long long gQueryAIScheduleGetTimerClassGuard;
-extern game::cls::ClassDescriptor gQueryAIScheduleGetTimerClass;
-extern const void* const* const gQueryAIScheduleGetTimerClassMethods;
-extern long long gQueryAIScheduleGetTurnASNameClassGuard;
-extern game::cls::ClassDescriptor gQueryAIScheduleGetTurnASNameClass;
-extern const void* const* const gQueryAIScheduleGetTurnASNameClassMethods;
-extern long long gQueryAIScheduleGetVectorDegree180ClassGuard;
-extern game::cls::ClassDescriptor gQueryAIScheduleGetVectorDegree180Class;
-extern const void* const* const gQueryAIScheduleGetVectorDegree180ClassMethods;
-extern long long gQueryAIScheduleGetWaitASByCurrentPostureClassGuard;
-extern game::cls::ClassDescriptor gQueryAIScheduleGetWaitASByCurrentPostureClass;
-extern const void* const* const gQueryAIScheduleGetWaitASByCurrentPostureClassMethods;
-extern long long gQueryAIScheduleGetWaitASNameWhenVeryCloseClassGuard;
-extern game::cls::ClassDescriptor gQueryAIScheduleGetWaitASNameWhenVeryCloseClass;
-extern const void* const* const gQueryAIScheduleGetWaitASNameWhenVeryCloseClassMethods;
-extern long long gQueryAIScheduleGetWaitASPostThreatendClassGuard;
-extern game::cls::ClassDescriptor gQueryAIScheduleGetWaitASPostThreatendClass;
-extern const void* const* const gQueryAIScheduleGetWaitASPostThreatendClassMethods;
-extern long long gQueryAIScheduleGetWaitArrivalASNameClassGuard;
-extern game::cls::ClassDescriptor gQueryAIScheduleGetWaitArrivalASNameClass;
-extern const void* const* const gQueryAIScheduleGetWaitArrivalASNameClassMethods;
-extern long long gQueryAIScheduleHaveTalkEventRelatedClassGuard;
-extern game::cls::ClassDescriptor gQueryAIScheduleHaveTalkEventRelatedClass;
-extern const void* const* const gQueryAIScheduleHaveTalkEventRelatedClassMethods;
-extern long long gQueryAIScheduleIsAIScheduleFlagClassGuard;
-extern game::cls::ClassDescriptor gQueryAIScheduleIsAIScheduleFlagClass;
-extern const void* const* const gQueryAIScheduleIsAIScheduleFlagClassMethods;
-extern long long gQueryAIScheduleIsArriveTransformFixedClassGuard;
-extern game::cls::ClassDescriptor gQueryAIScheduleIsArriveTransformFixedClass;
-extern const void* const* const gQueryAIScheduleIsArriveTransformFixedClassMethods;
-extern long long gQueryAIScheduleIsArrivedClassGuard;
-extern game::cls::ClassDescriptor gQueryAIScheduleIsArrivedClass;
-extern const void* const* const gQueryAIScheduleIsArrivedClassMethods;
-extern long long gQueryAIScheduleIsBalloonMessageDisplayRestrictionSpecialEntryClassGuard;
-extern game::cls::ClassDescriptor gQueryAIScheduleIsBalloonMessageDisplayRestrictionSpecialEntryClass;
-extern const void* const* const gQueryAIScheduleIsBalloonMessageDisplayRestrictionSpecialEntryClassMethods;
-extern long long gQueryAIScheduleIsDisplayTerrorMessageOnlyClassGuard;
-extern game::cls::ClassDescriptor gQueryAIScheduleIsDisplayTerrorMessageOnlyClass;
-extern const void* const* const gQueryAIScheduleIsDisplayTerrorMessageOnlyClassMethods;
-extern long long gQueryAIScheduleIsEventContinueArrivalASClassGuard;
-extern game::cls::ClassDescriptor gQueryAIScheduleIsEventContinueArrivalASClass;
-extern const void* const* const gQueryAIScheduleIsEventContinueArrivalASClassMethods;
-extern long long gQueryAIScheduleIsFloatingWaterClassGuard;
-extern game::cls::ClassDescriptor gQueryAIScheduleIsFloatingWaterClass;
-extern const void* const* const gQueryAIScheduleIsFloatingWaterClassMethods;
-extern long long gQueryAIScheduleIsFlyMoveClassGuard;
-extern game::cls::ClassDescriptor gQueryAIScheduleIsFlyMoveClass;
-extern const void* const* const gQueryAIScheduleIsFlyMoveClassMethods;
-extern long long gQueryAIScheduleIsFlyingClassGuard;
-extern game::cls::ClassDescriptor gQueryAIScheduleIsFlyingClass;
-extern const void* const* const gQueryAIScheduleIsFlyingClassMethods;
-extern long long gQueryAIScheduleIsForceArrivedClassGuard;
-extern game::cls::ClassDescriptor gQueryAIScheduleIsForceArrivedClass;
-extern const void* const* const gQueryAIScheduleIsForceArrivedClassMethods;
-extern long long gQueryAIScheduleIsGetUpWhenTalkClassGuard;
-extern game::cls::ClassDescriptor gQueryAIScheduleIsGetUpWhenTalkClass;
-extern const void* const* const gQueryAIScheduleIsGetUpWhenTalkClassMethods;
-extern long long gQueryAIScheduleIsGreetClassGuard;
-extern game::cls::ClassDescriptor gQueryAIScheduleIsGreetClass;
-extern const void* const* const gQueryAIScheduleIsGreetClassMethods;
-extern long long gQueryAIScheduleIsInRailTraceRatePosClassGuard;
-extern game::cls::ClassDescriptor gQueryAIScheduleIsInRailTraceRatePosClass;
-extern const void* const* const gQueryAIScheduleIsInRailTraceRatePosClassMethods;
-extern long long gQueryAIScheduleIsKeepPostureWhenGetUpClassGuard;
-extern game::cls::ClassDescriptor gQueryAIScheduleIsKeepPostureWhenGetUpClass;
-extern const void* const* const gQueryAIScheduleIsKeepPostureWhenGetUpClassMethods;
-extern long long gQueryAIScheduleIsNeedCalcInLODClassGuard;
-extern game::cls::ClassDescriptor gQueryAIScheduleIsNeedCalcInLODClass;
-extern const void* const* const gQueryAIScheduleIsNeedCalcInLODClassMethods;
-extern long long gQueryAIScheduleIsOverCurrentPointWaitFrameClassGuard;
-extern game::cls::ClassDescriptor gQueryAIScheduleIsOverCurrentPointWaitFrameClass;
-extern const void* const* const gQueryAIScheduleIsOverCurrentPointWaitFrameClassMethods;
-extern long long gQueryAIScheduleIsOwnerSleepInBedClassGuard;
-extern game::cls::ClassDescriptor gQueryAIScheduleIsOwnerSleepInBedClass;
-extern const void* const* const gQueryAIScheduleIsOwnerSleepInBedClassMethods;
-extern long long gQueryAIScheduleIsOwnerSleepingClassGuard;
-extern game::cls::ClassDescriptor gQueryAIScheduleIsOwnerSleepingClass;
-extern const void* const* const gQueryAIScheduleIsOwnerSleepingClassMethods;
-extern long long gQueryAIScheduleIsRailMoveClassGuard;
-extern game::cls::ClassDescriptor gQueryAIScheduleIsRailMoveClass;
-extern const void* const* const gQueryAIScheduleIsRailMoveClassMethods;
-extern long long gQueryAIScheduleIsSleepBedAndGroundClassGuard;
-extern game::cls::ClassDescriptor gQueryAIScheduleIsSleepBedAndGroundClass;
-extern const void* const* const gQueryAIScheduleIsSleepBedAndGroundClassMethods;
-extern long long gQueryAIScheduleIsSwimmingClassGuard;
-extern game::cls::ClassDescriptor gQueryAIScheduleIsSwimmingClass;
-extern const void* const* const gQueryAIScheduleIsSwimmingClassMethods;
-extern long long gQueryAIScheduleIsThroughGroundClassGuard;
-extern game::cls::ClassDescriptor gQueryAIScheduleIsThroughGroundClass;
-extern const void* const* const gQueryAIScheduleIsThroughGroundClassMethods;
-extern long long gQueryAIScheduleIsTurnToTargetFromVeryCloseClassGuard;
-extern game::cls::ClassDescriptor gQueryAIScheduleIsTurnToTargetFromVeryCloseClass;
-extern const void* const* const gQueryAIScheduleIsTurnToTargetFromVeryCloseClassMethods;
-extern long long gQueryAIScheduleIsTurnToTerrorClassGuard;
-extern game::cls::ClassDescriptor gQueryAIScheduleIsTurnToTerrorClass;
-extern const void* const* const gQueryAIScheduleIsTurnToTerrorClassMethods;
-extern long long gQueryAIScheduleIsWaitingAtRailPointClassGuard;
-extern game::cls::ClassDescriptor gQueryAIScheduleIsWaitingAtRailPointClass;
-extern const void* const* const gQueryAIScheduleIsWaitingAtRailPointClassMethods;
-extern long long gQueryAIScheduleJudgeEndTurnClassGuard;
-extern game::cls::ClassDescriptor gQueryAIScheduleJudgeEndTurnClass;
-extern const void* const* const gQueryAIScheduleJudgeEndTurnClassMethods;
-extern long long gQueryAIScheduleRailIsAdjustAndRotateClassGuard;
-extern game::cls::ClassDescriptor gQueryAIScheduleRailIsAdjustAndRotateClass;
-extern const void* const* const gQueryAIScheduleRailIsAdjustAndRotateClassMethods;
-extern long long gQueryAIScheduleTryGetGatherActorLinkClassGuard;
-extern game::cls::ClassDescriptor gQueryAIScheduleTryGetGatherActorLinkClass;
-extern const void* const* const gQueryAIScheduleTryGetGatherActorLinkClassMethods;
-extern long long gQueryAIScheduleTryGetRailTraceRatePosClassGuard;
-extern game::cls::ClassDescriptor gQueryAIScheduleTryGetRailTraceRatePosClass;
-extern const void* const* const gQueryAIScheduleTryGetRailTraceRatePosClassMethods;
-extern long long gQueryAIScheduleTurnToFriendlyActorClassGuard;
-extern game::cls::ClassDescriptor gQueryAIScheduleTurnToFriendlyActorClass;
-extern const void* const* const gQueryAIScheduleTurnToFriendlyActorClassMethods;
-extern long long gQueryAIScheduleUseCustomTerrorMessageClassGuard;
-extern game::cls::ClassDescriptor gQueryAIScheduleUseCustomTerrorMessageClass;
-extern const void* const* const gQueryAIScheduleUseCustomTerrorMessageClassMethods;
-extern long long gQueryAIScheduleUseDefaultInterruptDamageActionClassGuard;
-extern game::cls::ClassDescriptor gQueryAIScheduleUseDefaultInterruptDamageActionClass;
-extern const void* const* const gQueryAIScheduleUseDefaultInterruptDamageActionClassMethods;
-extern long long gQueryAISchedulergetCurrentAIScheduleClassGuard;
-extern game::cls::ClassDescriptor gQueryAISchedulergetCurrentAIScheduleClass;
-extern const void* const* const gQueryAISchedulergetCurrentAIScheduleClassMethods;
-extern long long gQueryASCalcAnimeDrivenDeltaPosAndRotClassGuard;
-extern game::cls::ClassDescriptor gQueryASCalcAnimeDrivenDeltaPosAndRotClass;
-extern const void* const* const gQueryASCalcAnimeDrivenDeltaPosAndRotClassMethods;
-extern long long gQueryASCheckEnableAndSearchPartialSlotClassGuard;
-extern game::cls::ClassDescriptor gQueryASCheckEnableAndSearchPartialSlotClass;
-extern const void* const* const gQueryASCheckEnableAndSearchPartialSlotClassMethods;
-extern long long gQueryASGetCurrentCommandClassGuard;
-extern game::cls::ClassDescriptor gQueryASGetCurrentCommandClass;
-extern const void* const* const gQueryASGetCurrentCommandClassMethods;
-extern long long gQueryASGetCurrentCommandFromActorLinkClassGuard;
-extern game::cls::ClassDescriptor gQueryASGetCurrentCommandFromActorLinkClass;
-extern const void* const* const gQueryASGetCurrentCommandFromActorLinkClassMethods;
-extern long long gQueryASGetCurrentFrameClassGuard;
-extern game::cls::ClassDescriptor gQueryASGetCurrentFrameClass;
-extern const void* const* const gQueryASGetCurrentFrameClassMethods;
-extern long long gQueryASGetCurrentModelMorphTypeClassGuard;
-extern game::cls::ClassDescriptor gQueryASGetCurrentModelMorphTypeClass;
-extern const void* const* const gQueryASGetCurrentModelMorphTypeClassMethods;
-extern long long gQueryASGetEndFrameClassGuard;
-extern game::cls::ClassDescriptor gQueryASGetEndFrameClass;
-extern const void* const* const gQueryASGetEndFrameClassMethods;
-extern long long gQueryASGetHoldEventClassGuard;
-extern game::cls::ClassDescriptor gQueryASGetHoldEventClass;
-extern const void* const* const gQueryASGetHoldEventClassMethods;
-extern long long gQueryASGetHoldEventAccelerationClassGuard;
-extern game::cls::ClassDescriptor gQueryASGetHoldEventAccelerationClass;
-extern const void* const* const gQueryASGetHoldEventAccelerationClassMethods;
-extern long long gQueryASGetHoldEventAcceptInputClassGuard;
-extern game::cls::ClassDescriptor gQueryASGetHoldEventAcceptInputClass;
-extern const void* const* const gQueryASGetHoldEventAcceptInputClassMethods;
-extern long long gQueryASGetHoldEventAnmGroupClassGuard;
-extern game::cls::ClassDescriptor gQueryASGetHoldEventAnmGroupClass;
-extern const void* const* const gQueryASGetHoldEventAnmGroupClassMethods;
-extern long long gQueryASGetHoldEventAnmSeqCancelClassGuard;
-extern game::cls::ClassDescriptor gQueryASGetHoldEventAnmSeqCancelClass;
-extern const void* const* const gQueryASGetHoldEventAnmSeqCancelClassMethods;
-extern long long gQueryASGetHoldEventAtCollisionClassGuard;
-extern game::cls::ClassDescriptor gQueryASGetHoldEventAtCollisionClass;
-extern const void* const* const gQueryASGetHoldEventAtCollisionClassMethods;
-extern long long gQueryASGetHoldEventAttachmentVisibleOnClassGuard;
-extern game::cls::ClassDescriptor gQueryASGetHoldEventAttachmentVisibleOnClass;
-extern const void* const* const gQueryASGetHoldEventAttachmentVisibleOnClassMethods;
-extern long long gQueryASGetHoldEventAwarenessScaleClassGuard;
-extern game::cls::ClassDescriptor gQueryASGetHoldEventAwarenessScaleClass;
-extern const void* const* const gQueryASGetHoldEventAwarenessScaleClassMethods;
-extern long long gQueryASGetHoldEventBindFairyClassGuard;
-extern game::cls::ClassDescriptor gQueryASGetHoldEventBindFairyClass;
-extern const void* const* const gQueryASGetHoldEventBindFairyClassMethods;
-extern long long gQueryASGetHoldEventBounceSuppressorClassGuard;
-extern game::cls::ClassDescriptor gQueryASGetHoldEventBounceSuppressorClass;
-extern const void* const* const gQueryASGetHoldEventBounceSuppressorClassMethods;
-extern long long gQueryASGetHoldEventBowChargeClassGuard;
-extern game::cls::ClassDescriptor gQueryASGetHoldEventBowChargeClass;
-extern const void* const* const gQueryASGetHoldEventBowChargeClassMethods;
-extern long long gQueryASGetHoldEventBurstPeriodClassGuard;
-extern game::cls::ClassDescriptor gQueryASGetHoldEventBurstPeriodClass;
-extern const void* const* const gQueryASGetHoldEventBurstPeriodClassMethods;
-extern long long gQueryASGetHoldEventChanceAttackAfterClassGuard;
-extern game::cls::ClassDescriptor gQueryASGetHoldEventChanceAttackAfterClass;
-extern const void* const* const gQueryASGetHoldEventChanceAttackAfterClassMethods;
-extern long long gQueryASGetHoldEventChangeFormClassGuard;
-extern game::cls::ClassDescriptor gQueryASGetHoldEventChangeFormClass;
-extern const void* const* const gQueryASGetHoldEventChangeFormClassMethods;
-extern long long gQueryASGetHoldEventChangeSeFloorContactClassGuard;
-extern game::cls::ClassDescriptor gQueryASGetHoldEventChangeSeFloorContactClass;
-extern const void* const* const gQueryASGetHoldEventChangeSeFloorContactClassMethods;
-extern long long gQueryASGetHoldEventDecelerationClassGuard;
-extern game::cls::ClassDescriptor gQueryASGetHoldEventDecelerationClass;
-extern const void* const* const gQueryASGetHoldEventDecelerationClassMethods;
-extern long long gQueryASGetHoldEventDisableAIScheduleLODClassGuard;
-extern game::cls::ClassDescriptor gQueryASGetHoldEventDisableAIScheduleLODClass;
-extern const void* const* const gQueryASGetHoldEventDisableAIScheduleLODClassMethods;
-extern long long gQueryASGetHoldEventDisableArmFaceEventClassGuard;
-extern game::cls::ClassDescriptor gQueryASGetHoldEventDisableArmFaceEventClass;
-extern const void* const* const gQueryASGetHoldEventDisableArmFaceEventClassMethods;
-extern long long gQueryASGetHoldEventDisableBoneModifierClassGuard;
-extern game::cls::ClassDescriptor gQueryASGetHoldEventDisableBoneModifierClass;
-extern const void* const* const gQueryASGetHoldEventDisableBoneModifierClassMethods;
-extern long long gQueryASGetHoldEventDisableGuardClassGuard;
-extern game::cls::ClassDescriptor gQueryASGetHoldEventDisableGuardClass;
-extern const void* const* const gQueryASGetHoldEventDisableGuardClassMethods;
-extern long long gQueryASGetHoldEventDiveClassGuard;
-extern game::cls::ClassDescriptor gQueryASGetHoldEventDiveClass;
-extern const void* const* const gQueryASGetHoldEventDiveClassMethods;
-extern long long gQueryASGetHoldEventDodgeClassGuard;
-extern game::cls::ClassDescriptor gQueryASGetHoldEventDodgeClass;
-extern const void* const* const gQueryASGetHoldEventDodgeClassMethods;
-extern long long gQueryASGetHoldEventEffectOnClassGuard;
-extern game::cls::ClassDescriptor gQueryASGetHoldEventEffectOnClass;
-extern const void* const* const gQueryASGetHoldEventEffectOnClassMethods;
-extern long long gQueryASGetHoldEventFailedCancelClassGuard;
-extern game::cls::ClassDescriptor gQueryASGetHoldEventFailedCancelClass;
-extern const void* const* const gQueryASGetHoldEventFailedCancelClassMethods;
-extern long long gQueryASGetHoldEventFixedMoveDirectionClassGuard;
-extern game::cls::ClassDescriptor gQueryASGetHoldEventFixedMoveDirectionClass;
-extern const void* const* const gQueryASGetHoldEventFixedMoveDirectionClassMethods;
-extern long long gQueryASGetHoldEventFloorContactClassGuard;
-extern game::cls::ClassDescriptor gQueryASGetHoldEventFloorContactClass;
-extern const void* const* const gQueryASGetHoldEventFloorContactClassMethods;
-extern long long gQueryASGetHoldEventFootIKClassGuard;
-extern game::cls::ClassDescriptor gQueryASGetHoldEventFootIKClass;
-extern const void* const* const gQueryASGetHoldEventFootIKClassMethods;
-extern long long gQueryASGetHoldEventFreeMovingClassGuard;
-extern game::cls::ClassDescriptor gQueryASGetHoldEventFreeMovingClass;
-extern const void* const* const gQueryASGetHoldEventFreeMovingClassMethods;
-extern long long gQueryASGetHoldEventGanonGanonSweepOutClassGuard;
-extern game::cls::ClassDescriptor gQueryASGetHoldEventGanonGanonSweepOutClass;
-extern const void* const* const gQueryASGetHoldEventGanonGanonSweepOutClassMethods;
-extern long long gQueryASGetHoldEventGetOffBackClassGuard;
-extern game::cls::ClassDescriptor gQueryASGetHoldEventGetOffBackClass;
-extern const void* const* const gQueryASGetHoldEventGetOffBackClassMethods;
-extern long long gQueryASGetHoldEventGohmaPointLightTypeClassGuard;
-extern game::cls::ClassDescriptor gQueryASGetHoldEventGohmaPointLightTypeClass;
-extern const void* const* const gQueryASGetHoldEventGohmaPointLightTypeClassMethods;
-extern long long gQueryASGetHoldEventGuardClassGuard;
-extern game::cls::ClassDescriptor gQueryASGetHoldEventGuardClass;
-extern const void* const* const gQueryASGetHoldEventGuardClassMethods;
-extern long long gQueryASGetHoldEventGuardBreakClassGuard;
-extern game::cls::ClassDescriptor gQueryASGetHoldEventGuardBreakClass;
-extern const void* const* const gQueryASGetHoldEventGuardBreakClassMethods;
-extern long long gQueryASGetHoldEventHandIKClassGuard;
-extern game::cls::ClassDescriptor gQueryASGetHoldEventHandIKClass;
-extern const void* const* const gQueryASGetHoldEventHandIKClassMethods;
-extern long long gQueryASGetHoldEventHasToSyncRiderAnmClassGuard;
-extern game::cls::ClassDescriptor gQueryASGetHoldEventHasToSyncRiderAnmClass;
-extern const void* const* const gQueryASGetHoldEventHasToSyncRiderAnmClassMethods;
-extern long long gQueryASGetHoldEventHoldingEyeBoneVariationClassGuard;
-extern game::cls::ClassDescriptor gQueryASGetHoldEventHoldingEyeBoneVariationClass;
-extern const void* const* const gQueryASGetHoldEventHoldingEyeBoneVariationClassMethods;
-extern long long gQueryASGetHoldEventHoldingEyeTextureVariationClassGuard;
-extern game::cls::ClassDescriptor gQueryASGetHoldEventHoldingEyeTextureVariationClass;
-extern const void* const* const gQueryASGetHoldEventHoldingEyeTextureVariationClassMethods;
-extern long long gQueryASGetHoldEventInfoBindFairyFromActorLinkClassGuard;
-extern game::cls::ClassDescriptor gQueryASGetHoldEventInfoBindFairyFromActorLinkClass;
-extern const void* const* const gQueryASGetHoldEventInfoBindFairyFromActorLinkClassMethods;
-extern long long gQueryASGetHoldEventInvalidAutoHeadLookIKClassGuard;
-extern game::cls::ClassDescriptor gQueryASGetHoldEventInvalidAutoHeadLookIKClass;
-extern const void* const* const gQueryASGetHoldEventInvalidAutoHeadLookIKClassMethods;
-extern long long gQueryASGetHoldEventJstAvdRecClassGuard;
-extern game::cls::ClassDescriptor gQueryASGetHoldEventJstAvdRecClass;
-extern const void* const* const gQueryASGetHoldEventJstAvdRecClassMethods;
-extern long long gQueryASGetHoldEventJumpCancelClassGuard;
-extern game::cls::ClassDescriptor gQueryASGetHoldEventJumpCancelClass;
-extern const void* const* const gQueryASGetHoldEventJumpCancelClassMethods;
-extern long long gQueryASGetHoldEventKeepBoneControlAngleClassGuard;
-extern game::cls::ClassDescriptor gQueryASGetHoldEventKeepBoneControlAngleClass;
-extern const void* const* const gQueryASGetHoldEventKeepBoneControlAngleClassMethods;
-extern long long gQueryASGetHoldEventLadderStepSyncClassGuard;
-extern game::cls::ClassDescriptor gQueryASGetHoldEventLadderStepSyncClass;
-extern const void* const* const gQueryASGetHoldEventLadderStepSyncClassMethods;
-extern long long gQueryASGetHoldEventLieClassGuard;
-extern game::cls::ClassDescriptor gQueryASGetHoldEventLieClass;
-extern const void* const* const gQueryASGetHoldEventLieClassMethods;
-extern long long gQueryASGetHoldEventLimitLookIKClassGuard;
-extern game::cls::ClassDescriptor gQueryASGetHoldEventLimitLookIKClass;
-extern const void* const* const gQueryASGetHoldEventLimitLookIKClassMethods;
-extern long long gQueryASGetHoldEventLookIKClassGuard;
-extern game::cls::ClassDescriptor gQueryASGetHoldEventLookIKClass;
-extern const void* const* const gQueryASGetHoldEventLookIKClassMethods;
-extern long long gQueryASGetHoldEventModelInvisibleClassGuard;
-extern game::cls::ClassDescriptor gQueryASGetHoldEventModelInvisibleClass;
-extern const void* const* const gQueryASGetHoldEventModelInvisibleClassMethods;
-extern long long gQueryASGetHoldEventMogurudoWaitEatingClassGuard;
-extern game::cls::ClassDescriptor gQueryASGetHoldEventMogurudoWaitEatingClass;
-extern const void* const* const gQueryASGetHoldEventMogurudoWaitEatingClassMethods;
-extern long long gQueryASGetHoldEventNaviRotateRateClassGuard;
-extern game::cls::ClassDescriptor gQueryASGetHoldEventNaviRotateRateClass;
-extern const void* const* const gQueryASGetHoldEventNaviRotateRateClassMethods;
-extern long long gQueryASGetHoldEventNoAutoAimClassGuard;
-extern game::cls::ClassDescriptor gQueryASGetHoldEventNoAutoAimClass;
-extern const void* const* const gQueryASGetHoldEventNoAutoAimClassMethods;
-extern long long gQueryASGetHoldEventNoBlinkChangeFaceEmotionClassGuard;
-extern game::cls::ClassDescriptor gQueryASGetHoldEventNoBlinkChangeFaceEmotionClass;
-extern const void* const* const gQueryASGetHoldEventNoBlinkChangeFaceEmotionClassMethods;
-extern long long gQueryASGetHoldEventNoChangeASClassGuard;
-extern game::cls::ClassDescriptor gQueryASGetHoldEventNoChangeASClass;
-extern const void* const* const gQueryASGetHoldEventNoChangeASClassMethods;
-extern long long gQueryASGetHoldEventNoChangeFaceASClassGuard;
-extern game::cls::ClassDescriptor gQueryASGetHoldEventNoChangeFaceASClass;
-extern const void* const* const gQueryASGetHoldEventNoChangeFaceASClassMethods;
-extern long long gQueryASGetHoldEventNoCurveInputASClassGuard;
-extern game::cls::ClassDescriptor gQueryASGetHoldEventNoCurveInputASClass;
-extern const void* const* const gQueryASGetHoldEventNoCurveInputASClassMethods;
-extern long long gQueryASGetHoldEventNoFaceControllClassGuard;
-extern game::cls::ClassDescriptor gQueryASGetHoldEventNoFaceControllClass;
-extern const void* const* const gQueryASGetHoldEventNoFaceControllClassMethods;
-extern long long gQueryASGetHoldEventNoFeedbackControlClassGuard;
-extern game::cls::ClassDescriptor gQueryASGetHoldEventNoFeedbackControlClass;
-extern const void* const* const gQueryASGetHoldEventNoFeedbackControlClassMethods;
-extern long long gQueryASGetHoldEventNoSeFloorContactClassGuard;
-extern game::cls::ClassDescriptor gQueryASGetHoldEventNoSeFloorContactClass;
-extern const void* const* const gQueryASGetHoldEventNoSeFloorContactClassMethods;
-extern long long gQueryASGetHoldEventNoSpursClassGuard;
-extern game::cls::ClassDescriptor gQueryASGetHoldEventNoSpursClass;
-extern const void* const* const gQueryASGetHoldEventNoSpursClassMethods;
-extern long long gQueryASGetHoldEventNoiseClassGuard;
-extern game::cls::ClassDescriptor gQueryASGetHoldEventNoiseClass;
-extern const void* const* const gQueryASGetHoldEventNoiseClassMethods;
-extern long long gQueryASGetHoldEventOffClothClassGuard;
-extern game::cls::ClassDescriptor gQueryASGetHoldEventOffClothClass;
-extern const void* const* const gQueryASGetHoldEventOffClothClassMethods;
-extern long long gQueryASGetHoldEventOffHelperBoneClassGuard;
-extern game::cls::ClassDescriptor gQueryASGetHoldEventOffHelperBoneClass;
-extern const void* const* const gQueryASGetHoldEventOffHelperBoneClassMethods;
-extern long long gQueryASGetHoldEventOffTgSensorFilterClassGuard;
-extern game::cls::ClassDescriptor gQueryASGetHoldEventOffTgSensorFilterClass;
-extern const void* const* const gQueryASGetHoldEventOffTgSensorFilterClassMethods;
-}
-
-namespace game::cls {
-
-const ClassDescriptor* OneshotDeleteTargetFromMemory::classDescriptor() const {
-    initializeClassDescriptor(gOneshotDeleteTargetFromMemoryClassGuard, [] { gOneshotDeleteTargetFromMemoryClass.methods = gOneshotDeleteTargetFromMemoryClassMethods + 2; });
-    return &gOneshotDeleteTargetFromMemoryClass;
-}
-
-const ClassDescriptor* OneshotDisableAmiiboMaskTalkFlag::classDescriptor() const {
-    initializeClassDescriptor(gOneshotDisableAmiiboMaskTalkFlagClassGuard, [] { gOneshotDisableAmiiboMaskTalkFlagClass.methods = gOneshotDisableAmiiboMaskTalkFlagClassMethods + 2; });
-    return &gOneshotDisableAmiiboMaskTalkFlagClass;
-}
-
-const ClassDescriptor* OneshotDisableMaskTalkFlag::classDescriptor() const {
-    initializeClassDescriptor(gOneshotDisableMaskTalkFlagClassGuard, [] { gOneshotDisableMaskTalkFlagClass.methods = gOneshotDisableMaskTalkFlagClassMethods + 2; });
-    return &gOneshotDisableMaskTalkFlagClass;
-}
-
-const ClassDescriptor* OneshotDisableRecentTalkFlag::classDescriptor() const {
-    initializeClassDescriptor(gOneshotDisableRecentTalkFlagClassGuard, [] { gOneshotDisableRecentTalkFlagClass.methods = gOneshotDisableRecentTalkFlagClassMethods + 2; });
-    return &gOneshotDisableRecentTalkFlagClass;
-}
-
-const ClassDescriptor* OneshotDoNothing::classDescriptor() const {
-    initializeClassDescriptor(gOneshotDoNothingClassGuard, [] { gOneshotDoNothingClass.methods = gOneshotDoNothingClassMethods + 2; });
-    return &gOneshotDoNothingClass;
-}
-
-const ClassDescriptor* OneshotDynamicEquipmentChangeChemicalTemporaryFlag::classDescriptor() const {
-    initializeClassDescriptor(gOneshotDynamicEquipmentChangeChemicalTemporaryFlagClassGuard, [] { gOneshotDynamicEquipmentChangeChemicalTemporaryFlagClass.methods = gOneshotDynamicEquipmentChangeChemicalTemporaryFlagClassMethods + 2; });
-    return &gOneshotDynamicEquipmentChangeChemicalTemporaryFlagClass;
-}
-
-const ClassDescriptor* OneshotEditLocationalLight::classDescriptor() const {
-    initializeClassDescriptor(gOneshotEditLocationalLightClassGuard, [] { gOneshotEditLocationalLightClass.methods = gOneshotEditLocationalLightClassMethods + 2; });
-    return &gOneshotEditLocationalLightClass;
-}
-
-const ClassDescriptor* OneshotEditLocationalLightAmplifier::classDescriptor() const {
-    initializeClassDescriptor(gOneshotEditLocationalLightAmplifierClassGuard, [] { gOneshotEditLocationalLightAmplifierClass.methods = gOneshotEditLocationalLightAmplifierClassMethods + 2; });
-    return &gOneshotEditLocationalLightAmplifierClass;
-}
-
-const ClassDescriptor* OneshotEnterGameSafetySection::classDescriptor() const {
-    initializeClassDescriptor(gOneshotEnterGameSafetySectionClassGuard, [] { gOneshotEnterGameSafetySectionClass.methods = gOneshotEnterGameSafetySectionClassMethods + 2; });
-    return &gOneshotEnterGameSafetySectionClass;
-}
-
-const ClassDescriptor* OneshotEventPlayerClimbOff::classDescriptor() const {
-    initializeClassDescriptor(gOneshotEventPlayerClimbOffClassGuard, [] { gOneshotEventPlayerClimbOffClass.methods = gOneshotEventPlayerClimbOffClassMethods + 2; });
-    return &gOneshotEventPlayerClimbOffClass;
-}
-
-const ClassDescriptor* OneshotEventPlayerGetOff::classDescriptor() const {
-    initializeClassDescriptor(gOneshotEventPlayerGetOffClassGuard, [] { gOneshotEventPlayerGetOffClass.methods = gOneshotEventPlayerGetOffClassMethods + 2; });
-    return &gOneshotEventPlayerGetOffClass;
-}
-
-const ClassDescriptor* OneshotEventPlayerLookAtObject::classDescriptor() const {
-    initializeClassDescriptor(gOneshotEventPlayerLookAtObjectClassGuard, [] { gOneshotEventPlayerLookAtObjectClass.methods = gOneshotEventPlayerLookAtObjectClassMethods + 2; });
-    return &gOneshotEventPlayerLookAtObjectClass;
-}
-
-const ClassDescriptor* OneshotEventPlayerRequestUpdateFallDistancePos::classDescriptor() const {
-    initializeClassDescriptor(gOneshotEventPlayerRequestUpdateFallDistancePosClassGuard, [] { gOneshotEventPlayerRequestUpdateFallDistancePosClass.methods = gOneshotEventPlayerRequestUpdateFallDistancePosClassMethods + 2; });
-    return &gOneshotEventPlayerRequestUpdateFallDistancePosClass;
-}
-
-const ClassDescriptor* OneshotEventPlayerResetBoneControl::classDescriptor() const {
-    initializeClassDescriptor(gOneshotEventPlayerResetBoneControlClassGuard, [] { gOneshotEventPlayerResetBoneControlClass.methods = gOneshotEventPlayerResetBoneControlClassMethods + 2; });
-    return &gOneshotEventPlayerResetBoneControlClass;
-}
-
-const ClassDescriptor* OneshotGameBalanceReleaseMeleeBattlePermission::classDescriptor() const {
-    initializeClassDescriptor(gOneshotGameBalanceReleaseMeleeBattlePermissionClassGuard, [] { gOneshotGameBalanceReleaseMeleeBattlePermissionClass.methods = gOneshotGameBalanceReleaseMeleeBattlePermissionClassMethods + 2; });
-    return &gOneshotGameBalanceReleaseMeleeBattlePermissionClass;
-}
-
-const ClassDescriptor* OneshotGenericClearSpeaker::classDescriptor() const {
-    initializeClassDescriptor(gOneshotGenericClearSpeakerClassGuard, [] { gOneshotGenericClearSpeakerClass.methods = gOneshotGenericClearSpeakerClassMethods + 2; });
-    return &gOneshotGenericClearSpeakerClass;
-}
-
-const ClassDescriptor* OneshotHandIKSetExternalTarget::classDescriptor() const {
-    initializeClassDescriptor(gOneshotHandIKSetExternalTargetClassGuard, [] { gOneshotHandIKSetExternalTargetClass.methods = gOneshotHandIKSetExternalTargetClassMethods + 2; });
-    return &gOneshotHandIKSetExternalTargetClass;
-}
-
-const ClassDescriptor* OneshotHorseCancelJump::classDescriptor() const {
-    initializeClassDescriptor(gOneshotHorseCancelJumpClassGuard, [] { gOneshotHorseCancelJumpClass.methods = gOneshotHorseCancelJumpClassMethods + 2; });
-    return &gOneshotHorseCancelJumpClass;
-}
-
-const ClassDescriptor* OneshotIncreaseRupee::classDescriptor() const {
-    initializeClassDescriptor(gOneshotIncreaseRupeeClassGuard, [] { gOneshotIncreaseRupeeClass.methods = gOneshotIncreaseRupeeClassMethods + 2; });
-    return &gOneshotIncreaseRupeeClass;
-}
-
-const ClassDescriptor* OneshotLeaveGameSafetySection::classDescriptor() const {
-    initializeClassDescriptor(gOneshotLeaveGameSafetySectionClassGuard, [] { gOneshotLeaveGameSafetySectionClass.methods = gOneshotLeaveGameSafetySectionClassMethods + 2; });
-    return &gOneshotLeaveGameSafetySectionClass;
-}
-
-const ClassDescriptor* OneshotLookIKArbiterActivateByTargetSlot::classDescriptor() const {
-    initializeClassDescriptor(gOneshotLookIKArbiterActivateByTargetSlotClassGuard, [] { gOneshotLookIKArbiterActivateByTargetSlotClass.methods = gOneshotLookIKArbiterActivateByTargetSlotClassMethods + 2; });
-    return &gOneshotLookIKArbiterActivateByTargetSlotClass;
-}
-
-const ClassDescriptor* OneshotLookIKArbiterDeactivate::classDescriptor() const {
-    initializeClassDescriptor(gOneshotLookIKArbiterDeactivateClassGuard, [] { gOneshotLookIKArbiterDeactivateClass.methods = gOneshotLookIKArbiterDeactivateClassMethods + 2; });
-    return &gOneshotLookIKArbiterDeactivateClass;
-}
-
-const ClassDescriptor* OneshotLookIKArbiterForbidFromEvent::classDescriptor() const {
-    initializeClassDescriptor(gOneshotLookIKArbiterForbidFromEventClassGuard, [] { gOneshotLookIKArbiterForbidFromEventClass.methods = gOneshotLookIKArbiterForbidFromEventClassMethods + 2; });
-    return &gOneshotLookIKArbiterForbidFromEventClass;
-}
-
-const ClassDescriptor* OneshotLookIKArbiterResetForbidFromEvent::classDescriptor() const {
-    initializeClassDescriptor(gOneshotLookIKArbiterResetForbidFromEventClassGuard, [] { gOneshotLookIKArbiterResetForbidFromEventClass.methods = gOneshotLookIKArbiterResetForbidFromEventClassMethods + 2; });
-    return &gOneshotLookIKArbiterResetForbidFromEventClass;
-}
-
-const ClassDescriptor* OneshotModelSetMaterialVisible::classDescriptor() const {
-    initializeClassDescriptor(gOneshotModelSetMaterialVisibleClassGuard, [] { gOneshotModelSetMaterialVisibleClass.methods = gOneshotModelSetMaterialVisibleClassMethods + 2; });
-    return &gOneshotModelSetMaterialVisibleClass;
-}
-
-const ClassDescriptor* OneshotNavMeshObjectRequestChangeSilhouetteModeByIndex::classDescriptor() const {
-    initializeClassDescriptor(gOneshotNavMeshObjectRequestChangeSilhouetteModeByIndexClassGuard, [] { gOneshotNavMeshObjectRequestChangeSilhouetteModeByIndexClass.methods = gOneshotNavMeshObjectRequestChangeSilhouetteModeByIndexClassMethods + 2; });
-    return &gOneshotNavMeshObjectRequestChangeSilhouetteModeByIndexClass;
-}
-
-const ClassDescriptor* OneshotNorifyCutChangeForGraphics::classDescriptor() const {
-    initializeClassDescriptor(gOneshotNorifyCutChangeForGraphicsClassGuard, [] { gOneshotNorifyCutChangeForGraphicsClass.methods = gOneshotNorifyCutChangeForGraphicsClassMethods + 2; });
-    return &gOneshotNorifyCutChangeForGraphicsClass;
-}
-
-const ClassDescriptor* OneshotOverwriteSceneShadingParams::classDescriptor() const {
-    initializeClassDescriptor(gOneshotOverwriteSceneShadingParamsClassGuard, [] { gOneshotOverwriteSceneShadingParamsClass.methods = gOneshotOverwriteSceneShadingParamsClassMethods + 2; });
-    return &gOneshotOverwriteSceneShadingParamsClass;
-}
-
-const ClassDescriptor* OneshotOwnedHorseRequestParticipateInPlayingMainEvent::classDescriptor() const {
-    initializeClassDescriptor(gOneshotOwnedHorseRequestParticipateInPlayingMainEventClassGuard, [] { gOneshotOwnedHorseRequestParticipateInPlayingMainEventClass.methods = gOneshotOwnedHorseRequestParticipateInPlayingMainEventClassMethods + 2; });
-    return &gOneshotOwnedHorseRequestParticipateInPlayingMainEventClass;
-}
-
-const ClassDescriptor* OneshotPhysicsChangeNoClamber::classDescriptor() const {
-    initializeClassDescriptor(gOneshotPhysicsChangeNoClamberClassGuard, [] { gOneshotPhysicsChangeNoClamberClass.methods = gOneshotPhysicsChangeNoClamberClassMethods + 2; });
-    return &gOneshotPhysicsChangeNoClamberClass;
-}
-
-const ClassDescriptor* OneshotPlayerCameraNotifyCameraSwitchAlphaController::classDescriptor() const {
-    initializeClassDescriptor(gOneshotPlayerCameraNotifyCameraSwitchAlphaControllerClassGuard, [] { gOneshotPlayerCameraNotifyCameraSwitchAlphaControllerClass.methods = gOneshotPlayerCameraNotifyCameraSwitchAlphaControllerClassMethods + 2; });
-    return &gOneshotPlayerCameraNotifyCameraSwitchAlphaControllerClass;
-}
-
-const ClassDescriptor* OneshotPlayerResetVirtualKeyTrigAttackWithPreInput::classDescriptor() const {
-    initializeClassDescriptor(gOneshotPlayerResetVirtualKeyTrigAttackWithPreInputClassGuard, [] { gOneshotPlayerResetVirtualKeyTrigAttackWithPreInputClass.methods = gOneshotPlayerResetVirtualKeyTrigAttackWithPreInputClassMethods + 2; });
-    return &gOneshotPlayerResetVirtualKeyTrigAttackWithPreInputClass;
-}
-
-const ClassDescriptor* OneshotPlayerResetVirtualKeyTrigUseItemWithPreInput::classDescriptor() const {
-    initializeClassDescriptor(gOneshotPlayerResetVirtualKeyTrigUseItemWithPreInputClassGuard, [] { gOneshotPlayerResetVirtualKeyTrigUseItemWithPreInputClass.methods = gOneshotPlayerResetVirtualKeyTrigUseItemWithPreInputClassMethods + 2; });
-    return &gOneshotPlayerResetVirtualKeyTrigUseItemWithPreInputClass;
-}
-
-const ClassDescriptor* OneshotQuadRupedSetGearPause::classDescriptor() const {
-    initializeClassDescriptor(gOneshotQuadRupedSetGearPauseClassGuard, [] { gOneshotQuadRupedSetGearPauseClass.methods = gOneshotQuadRupedSetGearPauseClassMethods + 2; });
-    return &gOneshotQuadRupedSetGearPauseClass;
-}
-
-const ClassDescriptor* OneshotRagdollReactionControllerChangeCollisionMode::classDescriptor() const {
-    initializeClassDescriptor(gOneshotRagdollReactionControllerChangeCollisionModeClassGuard, [] { gOneshotRagdollReactionControllerChangeCollisionModeClass.methods = gOneshotRagdollReactionControllerChangeCollisionModeClassMethods + 2; });
-    return &gOneshotRagdollReactionControllerChangeCollisionModeClass;
-}
-
-const ClassDescriptor* OneshotRefindRangeGameSafetySection::classDescriptor() const {
-    initializeClassDescriptor(gOneshotRefindRangeGameSafetySectionClassGuard, [] { gOneshotRefindRangeGameSafetySectionClass.methods = gOneshotRefindRangeGameSafetySectionClassMethods + 2; });
-    return &gOneshotRefindRangeGameSafetySectionClass;
-}
-
-const ClassDescriptor* OneshotRequestPathQuery::classDescriptor() const {
-    initializeClassDescriptor(gOneshotRequestPathQueryClassGuard, [] { gOneshotRequestPathQueryClass.methods = gOneshotRequestPathQueryClassMethods + 2; });
-    return &gOneshotRequestPathQueryClass;
-}
-
-const ClassDescriptor* OneshotRequestUpdateBrainShiledWaste::classDescriptor() const {
-    initializeClassDescriptor(gOneshotRequestUpdateBrainShiledWasteClassGuard, [] { gOneshotRequestUpdateBrainShiledWasteClass.methods = gOneshotRequestUpdateBrainShiledWasteClassMethods + 2; });
-    return &gOneshotRequestUpdateBrainShiledWasteClass;
-}
-
-const ClassDescriptor* OneshotResetMassScale::classDescriptor() const {
-    initializeClassDescriptor(gOneshotResetMassScaleClassGuard, [] { gOneshotResetMassScaleClass.methods = gOneshotResetMassScaleClassMethods + 2; });
-    return &gOneshotResetMassScaleClass;
-}
-
-const ClassDescriptor* OneshotResetOneShotActionSeqContainerKey::classDescriptor() const {
-    initializeClassDescriptor(gOneshotResetOneShotActionSeqContainerKeyClassGuard, [] { gOneshotResetOneShotActionSeqContainerKeyClass.methods = gOneshotResetOneShotActionSeqContainerKeyClassMethods + 2; });
-    return &gOneshotResetOneShotActionSeqContainerKeyClass;
-}
-
-const ClassDescriptor* OneshotResetPerceptionParam::classDescriptor() const {
-    initializeClassDescriptor(gOneshotResetPerceptionParamClassGuard, [] { gOneshotResetPerceptionParamClass.methods = gOneshotResetPerceptionParamClassMethods + 2; });
-    return &gOneshotResetPerceptionParamClass;
-}
-
-const ClassDescriptor* OneshotResetStopGeneralCounter::classDescriptor() const {
-    initializeClassDescriptor(gOneshotResetStopGeneralCounterClassGuard, [] { gOneshotResetStopGeneralCounterClass.methods = gOneshotResetStopGeneralCounterClassMethods + 2; });
-    return &gOneshotResetStopGeneralCounterClass;
-}
-
-const ClassDescriptor* OneshotSelectChallenge::classDescriptor() const {
-    initializeClassDescriptor(gOneshotSelectChallengeClassGuard, [] { gOneshotSelectChallengeClass.methods = gOneshotSelectChallengeClassMethods + 2; });
-    return &gOneshotSelectChallengeClass;
-}
-
-const ClassDescriptor* OneshotSetCutChangeCopyFrameNum::classDescriptor() const {
-    initializeClassDescriptor(gOneshotSetCutChangeCopyFrameNumClassGuard, [] { gOneshotSetCutChangeCopyFrameNumClass.methods = gOneshotSetCutChangeCopyFrameNumClassMethods + 2; });
-    return &gOneshotSetCutChangeCopyFrameNumClass;
-}
-
-const ClassDescriptor* OneshotSetDynamicResolutionLoadThreshold::classDescriptor() const {
-    initializeClassDescriptor(gOneshotSetDynamicResolutionLoadThresholdClassGuard, [] { gOneshotSetDynamicResolutionLoadThresholdClass.methods = gOneshotSetDynamicResolutionLoadThresholdClassMethods + 2; });
-    return &gOneshotSetDynamicResolutionLoadThresholdClass;
-}
-
-const ClassDescriptor* OneshotSetEnableHandIKExternalTarget::classDescriptor() const {
-    initializeClassDescriptor(gOneshotSetEnableHandIKExternalTargetClassGuard, [] { gOneshotSetEnableHandIKExternalTargetClass.methods = gOneshotSetEnableHandIKExternalTargetClassMethods + 2; });
-    return &gOneshotSetEnableHandIKExternalTargetClass;
-}
-
-const ClassDescriptor* OneshotSetFadeTypeToEventFade::classDescriptor() const {
-    initializeClassDescriptor(gOneshotSetFadeTypeToEventFadeClassGuard, [] { gOneshotSetFadeTypeToEventFadeClass.methods = gOneshotSetFadeTypeToEventFadeClassMethods + 2; });
-    return &gOneshotSetFadeTypeToEventFadeClass;
-}
-
-const ClassDescriptor* OneshotSetLODDisableCounter::classDescriptor() const {
-    initializeClassDescriptor(gOneshotSetLODDisableCounterClassGuard, [] { gOneshotSetLODDisableCounterClass.methods = gOneshotSetLODDisableCounterClassMethods + 2; });
-    return &gOneshotSetLODDisableCounterClass;
-}
-
-const ClassDescriptor* OneshotSetLookIKPauseEnable::classDescriptor() const {
-    initializeClassDescriptor(gOneshotSetLookIKPauseEnableClassGuard, [] { gOneshotSetLookIKPauseEnableClass.methods = gOneshotSetLookIKPauseEnableClassMethods + 2; });
-    return &gOneshotSetLookIKPauseEnableClass;
-}
-
-const ClassDescriptor* OneshotSetMassScale::classDescriptor() const {
-    initializeClassDescriptor(gOneshotSetMassScaleClassGuard, [] { gOneshotSetMassScaleClass.methods = gOneshotSetMassScaleClassMethods + 2; });
-    return &gOneshotSetMassScaleClass;
-}
-
-const ClassDescriptor* OneshotSetMessageAdditionalChoice::classDescriptor() const {
-    initializeClassDescriptor(gOneshotSetMessageAdditionalChoiceClassGuard, [] { gOneshotSetMessageAdditionalChoiceClass.methods = gOneshotSetMessageAdditionalChoiceClassMethods + 2; });
-    return &gOneshotSetMessageAdditionalChoiceClass;
-}
-
-const ClassDescriptor* OneshotSetOverwriteMaxWindSpeed::classDescriptor() const {
-    initializeClassDescriptor(gOneshotSetOverwriteMaxWindSpeedClassGuard, [] { gOneshotSetOverwriteMaxWindSpeedClass.methods = gOneshotSetOverwriteMaxWindSpeedClassMethods + 2; });
-    return &gOneshotSetOverwriteMaxWindSpeedClass;
-}
-
-const ClassDescriptor* OneshotSetPixelScaleForModelLod::classDescriptor() const {
-    initializeClassDescriptor(gOneshotSetPixelScaleForModelLodClassGuard, [] { gOneshotSetPixelScaleForModelLodClass.methods = gOneshotSetPixelScaleForModelLodClassMethods + 2; });
-    return &gOneshotSetPixelScaleForModelLodClass;
-}
-
-const ClassDescriptor* OneshotSetTargetToMemory::classDescriptor() const {
-    initializeClassDescriptor(gOneshotSetTargetToMemoryClassGuard, [] { gOneshotSetTargetToMemoryClass.methods = gOneshotSetTargetToMemoryClassMethods + 2; });
-    return &gOneshotSetTargetToMemoryClass;
-}
-
-const ClassDescriptor* OneshotStopGeneralCounter::classDescriptor() const {
-    initializeClassDescriptor(gOneshotStopGeneralCounterClassGuard, [] { gOneshotStopGeneralCounterClass.methods = gOneshotStopGeneralCounterClassMethods + 2; });
-    return &gOneshotStopGeneralCounterClass;
-}
-
-const ClassDescriptor* OneshotTryCutFoliage::classDescriptor() const {
-    initializeClassDescriptor(gOneshotTryCutFoliageClassGuard, [] { gOneshotTryCutFoliageClass.methods = gOneshotTryCutFoliageClassMethods + 2; });
-    return &gOneshotTryCutFoliageClass;
-}
-
-const ClassDescriptor* OneshotTrySetBoolToASBlackboard::classDescriptor() const {
-    initializeClassDescriptor(gOneshotTrySetBoolToASBlackboardClassGuard, [] { gOneshotTrySetBoolToASBlackboardClass.methods = gOneshotTrySetBoolToASBlackboardClassMethods + 2; });
-    return &gOneshotTrySetBoolToASBlackboardClass;
-}
-
-const ClassDescriptor* OneshotTrySetF32ToASBlackboard::classDescriptor() const {
-    initializeClassDescriptor(gOneshotTrySetF32ToASBlackboardClassGuard, [] { gOneshotTrySetF32ToASBlackboardClass.methods = gOneshotTrySetF32ToASBlackboardClassMethods + 2; });
-    return &gOneshotTrySetF32ToASBlackboardClass;
-}
-
-const ClassDescriptor* OneshotWarpRidableAnimalToTargetPosAndRot::classDescriptor() const {
-    initializeClassDescriptor(gOneshotWarpRidableAnimalToTargetPosAndRotClassGuard, [] { gOneshotWarpRidableAnimalToTargetPosAndRotClass.methods = gOneshotWarpRidableAnimalToTargetPosAndRotClassMethods + 2; });
-    return &gOneshotWarpRidableAnimalToTargetPosAndRotClass;
-}
-
-const ClassDescriptor* OneshotWarpToNearAnchor::classDescriptor() const {
-    initializeClassDescriptor(gOneshotWarpToNearAnchorClassGuard, [] { gOneshotWarpToNearAnchorClass.methods = gOneshotWarpToNearAnchorClassMethods + 2; });
-    return &gOneshotWarpToNearAnchorClass;
-}
-
-const ClassDescriptor* OneshotWarpToStarterLinkAnchor::classDescriptor() const {
-    initializeClassDescriptor(gOneshotWarpToStarterLinkAnchorClassGuard, [] { gOneshotWarpToStarterLinkAnchorClass.methods = gOneshotWarpToStarterLinkAnchorClassMethods + 2; });
-    return &gOneshotWarpToStarterLinkAnchorClass;
-}
-
-const ClassDescriptor* OneshotWarpToTargetPosAndRot::classDescriptor() const {
-    initializeClassDescriptor(gOneshotWarpToTargetPosAndRotClassGuard, [] { gOneshotWarpToTargetPosAndRotClass.methods = gOneshotWarpToTargetPosAndRotClassMethods + 2; });
-    return &gOneshotWarpToTargetPosAndRotClass;
-}
-
-const ClassDescriptor* OneshotWarpToTargetPosAndYRot::classDescriptor() const {
-    initializeClassDescriptor(gOneshotWarpToTargetPosAndYRotClassGuard, [] { gOneshotWarpToTargetPosAndYRotClass.methods = gOneshotWarpToTargetPosAndYRotClassMethods + 2; });
-    return &gOneshotWarpToTargetPosAndYRotClass;
-}
-
-const ClassDescriptor* OneshotXLinkSetPropertyF32::classDescriptor() const {
-    initializeClassDescriptor(gOneshotXLinkSetPropertyF32ClassGuard, [] { gOneshotXLinkSetPropertyF32Class.methods = gOneshotXLinkSetPropertyF32ClassMethods + 2; });
-    return &gOneshotXLinkSetPropertyF32Class;
-}
-
-const ClassDescriptor* OneshotXLinkSetPropertyS32::classDescriptor() const {
-    initializeClassDescriptor(gOneshotXLinkSetPropertyS32ClassGuard, [] { gOneshotXLinkSetPropertyS32Class.methods = gOneshotXLinkSetPropertyS32ClassMethods + 2; });
-    return &gOneshotXLinkSetPropertyS32Class;
-}
-
-const ClassDescriptor* PathFindingRequestPathWithTargetSlotModule::classDescriptor() const {
-    initializeClassDescriptor(gPathFindingRequestPathWithTargetSlotModuleClassGuard, [] { gPathFindingRequestPathWithTargetSlotModuleClass.methods = gPathFindingRequestPathWithTargetSlotModuleClassMethods + 2; });
-    return &gPathFindingRequestPathWithTargetSlotModuleClass;
-}
-
-const ClassDescriptor* SetGeneralCounter::classDescriptor() const {
-    initializeClassDescriptor(gSetGeneralCounterClassGuard, [] { gSetGeneralCounterClass.methods = gSetGeneralCounterClassMethods + 2; });
-    return &gSetGeneralCounterClass;
-}
-
-const ClassDescriptor* SetIsAttackMotion::classDescriptor() const {
-    initializeClassDescriptor(gSetIsAttackMotionClassGuard, [] { gSetIsAttackMotionClass.methods = gSetIsAttackMotionClassMethods + 2; });
-    return &gSetIsAttackMotionClass;
-}
-
-const ClassDescriptor* WmClearHountedWastelandOutAreaTimeRatio::classDescriptor() const {
-    initializeClassDescriptor(gWmClearHountedWastelandOutAreaTimeRatioClassGuard, [] { gWmClearHountedWastelandOutAreaTimeRatioClass.methods = gWmClearHountedWastelandOutAreaTimeRatioClassMethods + 2; });
-    return &gWmClearHountedWastelandOutAreaTimeRatioClass;
-}
-
-const ClassDescriptor* CommonIsReturnFromExternalDamageModule::classDescriptor() const {
-    initializeClassDescriptor(gCommonIsReturnFromExternalDamageModuleClassGuard, [] { gCommonIsReturnFromExternalDamageModuleClass.methods = gCommonIsReturnFromExternalDamageModuleClassMethods + 2; });
-    return &gCommonIsReturnFromExternalDamageModuleClass;
-}
-
-const ClassDescriptor* CommonPhysicsCheckWallHitModule::classDescriptor() const {
-    initializeClassDescriptor(gCommonPhysicsCheckWallHitModuleClassGuard, [] { gCommonPhysicsCheckWallHitModuleClass.methods = gCommonPhysicsCheckWallHitModuleClassMethods + 2; });
-    return &gCommonPhysicsCheckWallHitModuleClass;
-}
-
-const ClassDescriptor* EnemyCommonCommonChecktargetsuspiciousindividualModule::classDescriptor() const {
-    initializeClassDescriptor(gEnemyCommonCommonChecktargetsuspiciousindividualModuleClassGuard, [] { gEnemyCommonCommonChecktargetsuspiciousindividualModuleClass.methods = gEnemyCommonCommonChecktargetsuspiciousindividualModuleClassMethods + 2; });
-    return &gEnemyCommonCommonChecktargetsuspiciousindividualModuleClass;
-}
-
-const ClassDescriptor* ExecuteGetMessageDataForReturnFromDamage::classDescriptor() const {
-    initializeClassDescriptor(gExecuteGetMessageDataForReturnFromDamageClassGuard, [] { gExecuteGetMessageDataForReturnFromDamageClass.methods = gExecuteGetMessageDataForReturnFromDamageClassMethods + 2; });
-    return &gExecuteGetMessageDataForReturnFromDamageClass;
-}
-
-const ClassDescriptor* GetIsMaxNumZero::classDescriptor() const {
-    initializeClassDescriptor(gGetIsMaxNumZeroClassGuard, [] { gGetIsMaxNumZeroClass.methods = gGetIsMaxNumZeroClassMethods + 2; });
-    return &gGetIsMaxNumZeroClass;
-}
-
-const ClassDescriptor* GetNextLinearVelocity::classDescriptor() const {
-    initializeClassDescriptor(gGetNextLinearVelocityClassGuard, [] { gGetNextLinearVelocityClass.methods = gGetNextLinearVelocityClassMethods + 2; });
-    return &gGetNextLinearVelocityClass;
-}
-
-const ClassDescriptor* IsQueryCctJumpRequested::classDescriptor() const {
-    initializeClassDescriptor(gIsQueryCctJumpRequestedClassGuard, [] { gIsQueryCctJumpRequestedClass.methods = gIsQueryCctJumpRequestedClassMethods + 2; });
-    return &gIsQueryCctJumpRequestedClass;
-}
-
-const ClassDescriptor* OneShotPhysicsGetWaterSinkRate::classDescriptor() const {
-    initializeClassDescriptor(gOneShotPhysicsGetWaterSinkRateClassGuard, [] { gOneShotPhysicsGetWaterSinkRateClass.methods = gOneShotPhysicsGetWaterSinkRateClassMethods + 2; });
-    return &gOneShotPhysicsGetWaterSinkRateClass;
-}
-
-const ClassDescriptor* QUeryMathInterpolationCubicBezierCurve::classDescriptor() const {
-    initializeClassDescriptor(gQUeryMathInterpolationCubicBezierCurveClassGuard, [] { gQUeryMathInterpolationCubicBezierCurveClass.methods = gQUeryMathInterpolationCubicBezierCurveClassMethods + 2; });
-    return &gQUeryMathInterpolationCubicBezierCurveClass;
-}
-
-const ClassDescriptor* QieryAIScheduleIsIgnoreAnimDrivenTurn::classDescriptor() const {
-    initializeClassDescriptor(gQieryAIScheduleIsIgnoreAnimDrivenTurnClassGuard, [] { gQieryAIScheduleIsIgnoreAnimDrivenTurnClass.methods = gQieryAIScheduleIsIgnoreAnimDrivenTurnClassMethods + 2; });
-    return &gQieryAIScheduleIsIgnoreAnimDrivenTurnClass;
-}
-
-const ClassDescriptor* QieryAIScheduleIsRailMoveReverse::classDescriptor() const {
-    initializeClassDescriptor(gQieryAIScheduleIsRailMoveReverseClassGuard, [] { gQieryAIScheduleIsRailMoveReverseClass.methods = gQieryAIScheduleIsRailMoveReverseClassMethods + 2; });
-    return &gQieryAIScheduleIsRailMoveReverseClass;
-}
-
-const ClassDescriptor* QueryAABBInScreen::classDescriptor() const {
-    initializeClassDescriptor(gQueryAABBInScreenClassGuard, [] { gQueryAABBInScreenClass.methods = gQueryAABBInScreenClassMethods + 2; });
-    return &gQueryAABBInScreenClass;
-}
-
-const ClassDescriptor* QueryAIScheduleCalcChaseTargetPos::classDescriptor() const {
-    initializeClassDescriptor(gQueryAIScheduleCalcChaseTargetPosClassGuard, [] { gQueryAIScheduleCalcChaseTargetPosClass.methods = gQueryAIScheduleCalcChaseTargetPosClassMethods + 2; });
-    return &gQueryAIScheduleCalcChaseTargetPosClass;
-}
-
-const ClassDescriptor* QueryAIScheduleCalcFlyMoveReachHeight::classDescriptor() const {
-    initializeClassDescriptor(gQueryAIScheduleCalcFlyMoveReachHeightClassGuard, [] { gQueryAIScheduleCalcFlyMoveReachHeightClass.methods = gQueryAIScheduleCalcFlyMoveReachHeightClassMethods + 2; });
-    return &gQueryAIScheduleCalcFlyMoveReachHeightClass;
-}
-
-const ClassDescriptor* QueryAIScheduleExistNavMeshCutArea::classDescriptor() const {
-    initializeClassDescriptor(gQueryAIScheduleExistNavMeshCutAreaClassGuard, [] { gQueryAIScheduleExistNavMeshCutAreaClass.methods = gQueryAIScheduleExistNavMeshCutAreaClassMethods + 2; });
-    return &gQueryAIScheduleExistNavMeshCutAreaClass;
-}
-
-const ClassDescriptor* QueryAIScheduleExistNextRailPointWaitAS::classDescriptor() const {
-    initializeClassDescriptor(gQueryAIScheduleExistNextRailPointWaitASClassGuard, [] { gQueryAIScheduleExistNextRailPointWaitASClass.methods = gQueryAIScheduleExistNextRailPointWaitASClassMethods + 2; });
-    return &gQueryAIScheduleExistNextRailPointWaitASClass;
-}
-
-const ClassDescriptor* QueryAIScheduleGetAnchor::classDescriptor() const {
-    initializeClassDescriptor(gQueryAIScheduleGetAnchorClassGuard, [] { gQueryAIScheduleGetAnchorClass.methods = gQueryAIScheduleGetAnchorClassMethods + 2; });
-    return &gQueryAIScheduleGetAnchorClass;
-}
-
-const ClassDescriptor* QueryAIScheduleGetAnchorByActionType::classDescriptor() const {
-    initializeClassDescriptor(gQueryAIScheduleGetAnchorByActionTypeClassGuard, [] { gQueryAIScheduleGetAnchorByActionTypeClass.methods = gQueryAIScheduleGetAnchorByActionTypeClassMethods + 2; });
-    return &gQueryAIScheduleGetAnchorByActionTypeClass;
-}
-
-const ClassDescriptor* QueryAIScheduleGetArrivalASName::classDescriptor() const {
-    initializeClassDescriptor(gQueryAIScheduleGetArrivalASNameClassGuard, [] { gQueryAIScheduleGetArrivalASNameClass.methods = gQueryAIScheduleGetArrivalASNameClassMethods + 2; });
-    return &gQueryAIScheduleGetArrivalASNameClass;
-}
-
-const ClassDescriptor* QueryAIScheduleGetBalloonMessageDisplayRestrictionInfo::classDescriptor() const {
-    initializeClassDescriptor(gQueryAIScheduleGetBalloonMessageDisplayRestrictionInfoClassGuard, [] { gQueryAIScheduleGetBalloonMessageDisplayRestrictionInfoClass.methods = gQueryAIScheduleGetBalloonMessageDisplayRestrictionInfoClassMethods + 2; });
-    return &gQueryAIScheduleGetBalloonMessageDisplayRestrictionInfoClass;
-}
-
-const ClassDescriptor* QueryAIScheduleGetCanAwake::classDescriptor() const {
-    initializeClassDescriptor(gQueryAIScheduleGetCanAwakeClassGuard, [] { gQueryAIScheduleGetCanAwakeClass.methods = gQueryAIScheduleGetCanAwakeClassMethods + 2; });
-    return &gQueryAIScheduleGetCanAwakeClass;
-}
-
-const ClassDescriptor* QueryAIScheduleGetChaseReachAS::classDescriptor() const {
-    initializeClassDescriptor(gQueryAIScheduleGetChaseReachASClassGuard, [] { gQueryAIScheduleGetChaseReachASClass.methods = gQueryAIScheduleGetChaseReachASClassMethods + 2; });
-    return &gQueryAIScheduleGetChaseReachASClass;
-}
-
-const ClassDescriptor* QueryAIScheduleGetChaseState::classDescriptor() const {
-    initializeClassDescriptor(gQueryAIScheduleGetChaseStateClassGuard, [] { gQueryAIScheduleGetChaseStateClass.methods = gQueryAIScheduleGetChaseStateClassMethods + 2; });
-    return &gQueryAIScheduleGetChaseStateClass;
-}
-
-const ClassDescriptor* QueryAIScheduleGetCurRailIndexRelatedToChallengeProgress::classDescriptor() const {
-    initializeClassDescriptor(gQueryAIScheduleGetCurRailIndexRelatedToChallengeProgressClassGuard, [] { gQueryAIScheduleGetCurRailIndexRelatedToChallengeProgressClass.methods = gQueryAIScheduleGetCurRailIndexRelatedToChallengeProgressClassMethods + 2; });
-    return &gQueryAIScheduleGetCurRailIndexRelatedToChallengeProgressClass;
-}
-
-const ClassDescriptor* QueryAIScheduleGetDesiredGear::classDescriptor() const {
-    initializeClassDescriptor(gQueryAIScheduleGetDesiredGearClassGuard, [] { gQueryAIScheduleGetDesiredGearClass.methods = gQueryAIScheduleGetDesiredGearClassMethods + 2; });
-    return &gQueryAIScheduleGetDesiredGearClass;
-}
-
-const ClassDescriptor* QueryAIScheduleGetDistanceConsideredAsArrival::classDescriptor() const {
-    initializeClassDescriptor(gQueryAIScheduleGetDistanceConsideredAsArrivalClassGuard, [] { gQueryAIScheduleGetDistanceConsideredAsArrivalClass.methods = gQueryAIScheduleGetDistanceConsideredAsArrivalClassMethods + 2; });
-    return &gQueryAIScheduleGetDistanceConsideredAsArrivalClass;
-}
-
-const ClassDescriptor* QueryAIScheduleGetEmotion::classDescriptor() const {
-    initializeClassDescriptor(gQueryAIScheduleGetEmotionClassGuard, [] { gQueryAIScheduleGetEmotionClass.methods = gQueryAIScheduleGetEmotionClassMethods + 2; });
-    return &gQueryAIScheduleGetEmotionClass;
-}
-
-const ClassDescriptor* QueryAIScheduleGetEquipmentState::classDescriptor() const {
-    initializeClassDescriptor(gQueryAIScheduleGetEquipmentStateClassGuard, [] { gQueryAIScheduleGetEquipmentStateClass.methods = gQueryAIScheduleGetEquipmentStateClassMethods + 2; });
-    return &gQueryAIScheduleGetEquipmentStateClass;
-}
-
-const ClassDescriptor* QueryAIScheduleGetEquipmentStateNoOverWrite::classDescriptor() const {
-    initializeClassDescriptor(gQueryAIScheduleGetEquipmentStateNoOverWriteClassGuard, [] { gQueryAIScheduleGetEquipmentStateNoOverWriteClass.methods = gQueryAIScheduleGetEquipmentStateNoOverWriteClassMethods + 2; });
-    return &gQueryAIScheduleGetEquipmentStateNoOverWriteClass;
-}
-
-const ClassDescriptor* QueryAIScheduleGetEventTurnTargetPos::classDescriptor() const {
-    initializeClassDescriptor(gQueryAIScheduleGetEventTurnTargetPosClassGuard, [] { gQueryAIScheduleGetEventTurnTargetPosClass.methods = gQueryAIScheduleGetEventTurnTargetPosClassMethods + 2; });
-    return &gQueryAIScheduleGetEventTurnTargetPosClass;
-}
-
-const ClassDescriptor* QueryAIScheduleGetEventTurnType::classDescriptor() const {
-    initializeClassDescriptor(gQueryAIScheduleGetEventTurnTypeClassGuard, [] { gQueryAIScheduleGetEventTurnTypeClass.methods = gQueryAIScheduleGetEventTurnTypeClassMethods + 2; });
-    return &gQueryAIScheduleGetEventTurnTypeClass;
-}
-
-const ClassDescriptor* QueryAIScheduleGetFlyMoveClampVerticalImpulse::classDescriptor() const {
-    initializeClassDescriptor(gQueryAIScheduleGetFlyMoveClampVerticalImpulseClassGuard, [] { gQueryAIScheduleGetFlyMoveClampVerticalImpulseClass.methods = gQueryAIScheduleGetFlyMoveClampVerticalImpulseClassMethods + 2; });
-    return &gQueryAIScheduleGetFlyMoveClampVerticalImpulseClass;
-}
-
-const ClassDescriptor* QueryAIScheduleGetFlyMoveSpeedApproachRate::classDescriptor() const {
-    initializeClassDescriptor(gQueryAIScheduleGetFlyMoveSpeedApproachRateClassGuard, [] { gQueryAIScheduleGetFlyMoveSpeedApproachRateClass.methods = gQueryAIScheduleGetFlyMoveSpeedApproachRateClassMethods + 2; });
-    return &gQueryAIScheduleGetFlyMoveSpeedApproachRateClass;
-}
-
-const ClassDescriptor* QueryAIScheduleGetFlyWaitDistance::classDescriptor() const {
-    initializeClassDescriptor(gQueryAIScheduleGetFlyWaitDistanceClassGuard, [] { gQueryAIScheduleGetFlyWaitDistanceClass.methods = gQueryAIScheduleGetFlyWaitDistanceClassMethods + 2; });
-    return &gQueryAIScheduleGetFlyWaitDistanceClass;
-}
-
-const ClassDescriptor* QueryAIScheduleGetGatherLookTargetPos::classDescriptor() const {
-    initializeClassDescriptor(gQueryAIScheduleGetGatherLookTargetPosClassGuard, [] { gQueryAIScheduleGetGatherLookTargetPosClass.methods = gQueryAIScheduleGetGatherLookTargetPosClassMethods + 2; });
-    return &gQueryAIScheduleGetGatherLookTargetPosClass;
-}
-
-const ClassDescriptor* QueryAIScheduleGetGatheringASName::classDescriptor() const {
-    initializeClassDescriptor(gQueryAIScheduleGetGatheringASNameClassGuard, [] { gQueryAIScheduleGetGatheringASNameClass.methods = gQueryAIScheduleGetGatheringASNameClassMethods + 2; });
-    return &gQueryAIScheduleGetGatheringASNameClass;
-}
-
-const ClassDescriptor* QueryAIScheduleGetGatheringStateType::classDescriptor() const {
-    initializeClassDescriptor(gQueryAIScheduleGetGatheringStateTypeClassGuard, [] { gQueryAIScheduleGetGatheringStateTypeClass.methods = gQueryAIScheduleGetGatheringStateTypeClassMethods + 2; });
-    return &gQueryAIScheduleGetGatheringStateTypeClass;
-}
-
-const ClassDescriptor* QueryAIScheduleGetGreetType::classDescriptor() const {
-    initializeClassDescriptor(gQueryAIScheduleGetGreetTypeClassGuard, [] { gQueryAIScheduleGetGreetTypeClass.methods = gQueryAIScheduleGetGreetTypeClassMethods + 2; });
-    return &gQueryAIScheduleGetGreetTypeClass;
-}
-
-const ClassDescriptor* QueryAIScheduleGetGuestGatherAndMoveInfo::classDescriptor() const {
-    initializeClassDescriptor(gQueryAIScheduleGetGuestGatherAndMoveInfoClassGuard, [] { gQueryAIScheduleGetGuestGatherAndMoveInfoClass.methods = gQueryAIScheduleGetGuestGatherAndMoveInfoClassMethods + 2; });
-    return &gQueryAIScheduleGetGuestGatherAndMoveInfoClass;
-}
-
-const ClassDescriptor* QueryAIScheduleGetHostGatherAndMoveInfo::classDescriptor() const {
-    initializeClassDescriptor(gQueryAIScheduleGetHostGatherAndMoveInfoClassGuard, [] { gQueryAIScheduleGetHostGatherAndMoveInfoClass.methods = gQueryAIScheduleGetHostGatherAndMoveInfoClassMethods + 2; });
-    return &gQueryAIScheduleGetHostGatherAndMoveInfoClass;
-}
-
-const ClassDescriptor* QueryAIScheduleGetIsAIScheduleBSA::classDescriptor() const {
-    initializeClassDescriptor(gQueryAIScheduleGetIsAIScheduleBSAClassGuard, [] { gQueryAIScheduleGetIsAIScheduleBSAClass.methods = gQueryAIScheduleGetIsAIScheduleBSAClassMethods + 2; });
-    return &gQueryAIScheduleGetIsAIScheduleBSAClass;
-}
-
-const ClassDescriptor* QueryAIScheduleGetIsAlignmentWaitPosition::classDescriptor() const {
-    initializeClassDescriptor(gQueryAIScheduleGetIsAlignmentWaitPositionClassGuard, [] { gQueryAIScheduleGetIsAlignmentWaitPositionClass.methods = gQueryAIScheduleGetIsAlignmentWaitPositionClassMethods + 2; });
-    return &gQueryAIScheduleGetIsAlignmentWaitPositionClass;
-}
-
-const ClassDescriptor* QueryAIScheduleGetIsChase::classDescriptor() const {
-    initializeClassDescriptor(gQueryAIScheduleGetIsChaseClassGuard, [] { gQueryAIScheduleGetIsChaseClass.methods = gQueryAIScheduleGetIsChaseClassMethods + 2; });
-    return &gQueryAIScheduleGetIsChaseClass;
-}
-
-const ClassDescriptor* QueryAIScheduleGetIsTargetInChaseArea::classDescriptor() const {
-    initializeClassDescriptor(gQueryAIScheduleGetIsTargetInChaseAreaClassGuard, [] { gQueryAIScheduleGetIsTargetInChaseAreaClass.methods = gQueryAIScheduleGetIsTargetInChaseAreaClassMethods + 2; });
-    return &gQueryAIScheduleGetIsTargetInChaseAreaClass;
-}
-
-const ClassDescriptor* QueryAIScheduleGetIsThreatEndAnim::classDescriptor() const {
-    initializeClassDescriptor(gQueryAIScheduleGetIsThreatEndAnimClassGuard, [] { gQueryAIScheduleGetIsThreatEndAnimClass.methods = gQueryAIScheduleGetIsThreatEndAnimClassMethods + 2; });
-    return &gQueryAIScheduleGetIsThreatEndAnimClass;
-}
-
-const ClassDescriptor* QueryAIScheduleGetIsWarpTriggeredByOcarinaSunSong::classDescriptor() const {
-    initializeClassDescriptor(gQueryAIScheduleGetIsWarpTriggeredByOcarinaSunSongClassGuard, [] { gQueryAIScheduleGetIsWarpTriggeredByOcarinaSunSongClass.methods = gQueryAIScheduleGetIsWarpTriggeredByOcarinaSunSongClassMethods + 2; });
-    return &gQueryAIScheduleGetIsWarpTriggeredByOcarinaSunSongClass;
-}
-
-const ClassDescriptor* QueryAIScheduleGetLastArrivedPosition::classDescriptor() const {
-    initializeClassDescriptor(gQueryAIScheduleGetLastArrivedPositionClassGuard, [] { gQueryAIScheduleGetLastArrivedPositionClass.methods = gQueryAIScheduleGetLastArrivedPositionClassMethods + 2; });
-    return &gQueryAIScheduleGetLastArrivedPositionClass;
-}
-
-const ClassDescriptor* QueryAIScheduleGetLastRailPointIndex::classDescriptor() const {
-    initializeClassDescriptor(gQueryAIScheduleGetLastRailPointIndexClassGuard, [] { gQueryAIScheduleGetLastRailPointIndexClass.methods = gQueryAIScheduleGetLastRailPointIndexClassMethods + 2; });
-    return &gQueryAIScheduleGetLastRailPointIndexClass;
-}
-
-const ClassDescriptor* QueryAIScheduleGetLastTerrorLevel::classDescriptor() const {
-    initializeClassDescriptor(gQueryAIScheduleGetLastTerrorLevelClassGuard, [] { gQueryAIScheduleGetLastTerrorLevelClass.methods = gQueryAIScheduleGetLastTerrorLevelClassMethods + 2; });
-    return &gQueryAIScheduleGetLastTerrorLevelClass;
-}
-
-const ClassDescriptor* QueryAIScheduleGetLastTerrorType::classDescriptor() const {
-    initializeClassDescriptor(gQueryAIScheduleGetLastTerrorTypeClassGuard, [] { gQueryAIScheduleGetLastTerrorTypeClass.methods = gQueryAIScheduleGetLastTerrorTypeClassMethods + 2; });
-    return &gQueryAIScheduleGetLastTerrorTypeClass;
-}
-
-const ClassDescriptor* QueryAIScheduleGetLogCategory::classDescriptor() const {
-    initializeClassDescriptor(gQueryAIScheduleGetLogCategoryClassGuard, [] { gQueryAIScheduleGetLogCategoryClass.methods = gQueryAIScheduleGetLogCategoryClassMethods + 2; });
-    return &gQueryAIScheduleGetLogCategoryClass;
-}
-
-const ClassDescriptor* QueryAIScheduleGetMoveTargetPos::classDescriptor() const {
-    initializeClassDescriptor(gQueryAIScheduleGetMoveTargetPosClassGuard, [] { gQueryAIScheduleGetMoveTargetPosClass.methods = gQueryAIScheduleGetMoveTargetPosClassMethods + 2; });
-    return &gQueryAIScheduleGetMoveTargetPosClass;
-}
-
-const ClassDescriptor* QueryAIScheduleGetMovingASName::classDescriptor() const {
-    initializeClassDescriptor(gQueryAIScheduleGetMovingASNameClassGuard, [] { gQueryAIScheduleGetMovingASNameClass.methods = gQueryAIScheduleGetMovingASNameClassMethods + 2; });
-    return &gQueryAIScheduleGetMovingASNameClass;
-}
-
-const ClassDescriptor* QueryAIScheduleGetMovingUpperASName::classDescriptor() const {
-    initializeClassDescriptor(gQueryAIScheduleGetMovingUpperASNameClassGuard, [] { gQueryAIScheduleGetMovingUpperASNameClass.methods = gQueryAIScheduleGetMovingUpperASNameClassMethods + 2; });
-    return &gQueryAIScheduleGetMovingUpperASNameClass;
-}
-
-const ClassDescriptor* QueryAIScheduleGetNotArrivalHeight::classDescriptor() const {
-    initializeClassDescriptor(gQueryAIScheduleGetNotArrivalHeightClassGuard, [] { gQueryAIScheduleGetNotArrivalHeightClass.methods = gQueryAIScheduleGetNotArrivalHeightClassMethods + 2; });
-    return &gQueryAIScheduleGetNotArrivalHeightClass;
-}
-
-const ClassDescriptor* QueryAIScheduleGetPosture::classDescriptor() const {
-    initializeClassDescriptor(gQueryAIScheduleGetPostureClassGuard, [] { gQueryAIScheduleGetPostureClass.methods = gQueryAIScheduleGetPostureClassMethods + 2; });
-    return &gQueryAIScheduleGetPostureClass;
-}
-
-const ClassDescriptor* QueryAIScheduleGetPreTargetAnchor::classDescriptor() const {
-    initializeClassDescriptor(gQueryAIScheduleGetPreTargetAnchorClassGuard, [] { gQueryAIScheduleGetPreTargetAnchorClass.methods = gQueryAIScheduleGetPreTargetAnchorClassMethods + 2; });
-    return &gQueryAIScheduleGetPreTargetAnchorClass;
-}
-
-const ClassDescriptor* QueryAIScheduleGetRailCurrentIndex::classDescriptor() const {
-    initializeClassDescriptor(gQueryAIScheduleGetRailCurrentIndexClassGuard, [] { gQueryAIScheduleGetRailCurrentIndexClass.methods = gQueryAIScheduleGetRailCurrentIndexClassMethods + 2; });
-    return &gQueryAIScheduleGetRailCurrentIndexClass;
-}
-
-const ClassDescriptor* QueryAIScheduleGetRailDirectionAngle::classDescriptor() const {
-    initializeClassDescriptor(gQueryAIScheduleGetRailDirectionAngleClassGuard, [] { gQueryAIScheduleGetRailDirectionAngleClass.methods = gQueryAIScheduleGetRailDirectionAngleClassMethods + 2; });
-    return &gQueryAIScheduleGetRailDirectionAngleClass;
-}
-
-const ClassDescriptor* QueryAIScheduleGetRailIndex::classDescriptor() const {
-    initializeClassDescriptor(gQueryAIScheduleGetRailIndexClassGuard, [] { gQueryAIScheduleGetRailIndexClass.methods = gQueryAIScheduleGetRailIndexClassMethods + 2; });
-    return &gQueryAIScheduleGetRailIndexClass;
-}
-
-const ClassDescriptor* QueryAIScheduleGetRailPoint::classDescriptor() const {
-    initializeClassDescriptor(gQueryAIScheduleGetRailPointClassGuard, [] { gQueryAIScheduleGetRailPointClass.methods = gQueryAIScheduleGetRailPointClassMethods + 2; });
-    return &gQueryAIScheduleGetRailPointClass;
-}
-
-const ClassDescriptor* QueryAIScheduleGetRailTraceTargetPos::classDescriptor() const {
-    initializeClassDescriptor(gQueryAIScheduleGetRailTraceTargetPosClassGuard, [] { gQueryAIScheduleGetRailTraceTargetPosClass.methods = gQueryAIScheduleGetRailTraceTargetPosClassMethods + 2; });
-    return &gQueryAIScheduleGetRailTraceTargetPosClass;
-}
-
-const ClassDescriptor* QueryAIScheduleGetRailWaitAS::classDescriptor() const {
-    initializeClassDescriptor(gQueryAIScheduleGetRailWaitASClassGuard, [] { gQueryAIScheduleGetRailWaitASClass.methods = gQueryAIScheduleGetRailWaitASClassMethods + 2; });
-    return &gQueryAIScheduleGetRailWaitASClass;
-}
-
-const ClassDescriptor* QueryAIScheduleGetRescueWarpAnchor::classDescriptor() const {
-    initializeClassDescriptor(gQueryAIScheduleGetRescueWarpAnchorClassGuard, [] { gQueryAIScheduleGetRescueWarpAnchorClass.methods = gQueryAIScheduleGetRescueWarpAnchorClassMethods + 2; });
-    return &gQueryAIScheduleGetRescueWarpAnchorClass;
-}
-
-const ClassDescriptor* QueryAIScheduleGetRoamWaitTime::classDescriptor() const {
-    initializeClassDescriptor(gQueryAIScheduleGetRoamWaitTimeClassGuard, [] { gQueryAIScheduleGetRoamWaitTimeClass.methods = gQueryAIScheduleGetRoamWaitTimeClassMethods + 2; });
-    return &gQueryAIScheduleGetRoamWaitTimeClass;
-}
-
-const ClassDescriptor* QueryAIScheduleGetTakeOffHeightAndFrame::classDescriptor() const {
-    initializeClassDescriptor(gQueryAIScheduleGetTakeOffHeightAndFrameClassGuard, [] { gQueryAIScheduleGetTakeOffHeightAndFrameClass.methods = gQueryAIScheduleGetTakeOffHeightAndFrameClassMethods + 2; });
-    return &gQueryAIScheduleGetTakeOffHeightAndFrameClass;
-}
-
-const ClassDescriptor* QueryAIScheduleGetTargetAnchor::classDescriptor() const {
-    initializeClassDescriptor(gQueryAIScheduleGetTargetAnchorClassGuard, [] { gQueryAIScheduleGetTargetAnchorClass.methods = gQueryAIScheduleGetTargetAnchorClassMethods + 2; });
-    return &gQueryAIScheduleGetTargetAnchorClass;
-}
-
-const ClassDescriptor* QueryAIScheduleGetTerrorAffiliation::classDescriptor() const {
-    initializeClassDescriptor(gQueryAIScheduleGetTerrorAffiliationClassGuard, [] { gQueryAIScheduleGetTerrorAffiliationClass.methods = gQueryAIScheduleGetTerrorAffiliationClassMethods + 2; });
-    return &gQueryAIScheduleGetTerrorAffiliationClass;
-}
-
-const ClassDescriptor* QueryAIScheduleGetTerrorLevel::classDescriptor() const {
-    initializeClassDescriptor(gQueryAIScheduleGetTerrorLevelClassGuard, [] { gQueryAIScheduleGetTerrorLevelClass.methods = gQueryAIScheduleGetTerrorLevelClassMethods + 2; });
-    return &gQueryAIScheduleGetTerrorLevelClass;
-}
-
-const ClassDescriptor* QueryAIScheduleGetTerrorTargetPos::classDescriptor() const {
-    initializeClassDescriptor(gQueryAIScheduleGetTerrorTargetPosClassGuard, [] { gQueryAIScheduleGetTerrorTargetPosClass.methods = gQueryAIScheduleGetTerrorTargetPosClassMethods + 2; });
-    return &gQueryAIScheduleGetTerrorTargetPosClass;
-}
-
-const ClassDescriptor* QueryAIScheduleGetTerrorType::classDescriptor() const {
-    initializeClassDescriptor(gQueryAIScheduleGetTerrorTypeClassGuard, [] { gQueryAIScheduleGetTerrorTypeClass.methods = gQueryAIScheduleGetTerrorTypeClassMethods + 2; });
-    return &gQueryAIScheduleGetTerrorTypeClass;
-}
-
-const ClassDescriptor* QueryAIScheduleGetTimer::classDescriptor() const {
-    initializeClassDescriptor(gQueryAIScheduleGetTimerClassGuard, [] { gQueryAIScheduleGetTimerClass.methods = gQueryAIScheduleGetTimerClassMethods + 2; });
-    return &gQueryAIScheduleGetTimerClass;
-}
-
-const ClassDescriptor* QueryAIScheduleGetTurnASName::classDescriptor() const {
-    initializeClassDescriptor(gQueryAIScheduleGetTurnASNameClassGuard, [] { gQueryAIScheduleGetTurnASNameClass.methods = gQueryAIScheduleGetTurnASNameClassMethods + 2; });
-    return &gQueryAIScheduleGetTurnASNameClass;
-}
-
-const ClassDescriptor* QueryAIScheduleGetVectorDegree180::classDescriptor() const {
-    initializeClassDescriptor(gQueryAIScheduleGetVectorDegree180ClassGuard, [] { gQueryAIScheduleGetVectorDegree180Class.methods = gQueryAIScheduleGetVectorDegree180ClassMethods + 2; });
-    return &gQueryAIScheduleGetVectorDegree180Class;
-}
-
-const ClassDescriptor* QueryAIScheduleGetWaitASByCurrentPosture::classDescriptor() const {
-    initializeClassDescriptor(gQueryAIScheduleGetWaitASByCurrentPostureClassGuard, [] { gQueryAIScheduleGetWaitASByCurrentPostureClass.methods = gQueryAIScheduleGetWaitASByCurrentPostureClassMethods + 2; });
-    return &gQueryAIScheduleGetWaitASByCurrentPostureClass;
-}
-
-const ClassDescriptor* QueryAIScheduleGetWaitASNameWhenVeryClose::classDescriptor() const {
-    initializeClassDescriptor(gQueryAIScheduleGetWaitASNameWhenVeryCloseClassGuard, [] { gQueryAIScheduleGetWaitASNameWhenVeryCloseClass.methods = gQueryAIScheduleGetWaitASNameWhenVeryCloseClassMethods + 2; });
-    return &gQueryAIScheduleGetWaitASNameWhenVeryCloseClass;
-}
-
-const ClassDescriptor* QueryAIScheduleGetWaitASPostThreatend::classDescriptor() const {
-    initializeClassDescriptor(gQueryAIScheduleGetWaitASPostThreatendClassGuard, [] { gQueryAIScheduleGetWaitASPostThreatendClass.methods = gQueryAIScheduleGetWaitASPostThreatendClassMethods + 2; });
-    return &gQueryAIScheduleGetWaitASPostThreatendClass;
-}
-
-const ClassDescriptor* QueryAIScheduleGetWaitArrivalASName::classDescriptor() const {
-    initializeClassDescriptor(gQueryAIScheduleGetWaitArrivalASNameClassGuard, [] { gQueryAIScheduleGetWaitArrivalASNameClass.methods = gQueryAIScheduleGetWaitArrivalASNameClassMethods + 2; });
-    return &gQueryAIScheduleGetWaitArrivalASNameClass;
-}
-
-const ClassDescriptor* QueryAIScheduleHaveTalkEventRelated::classDescriptor() const {
-    initializeClassDescriptor(gQueryAIScheduleHaveTalkEventRelatedClassGuard, [] { gQueryAIScheduleHaveTalkEventRelatedClass.methods = gQueryAIScheduleHaveTalkEventRelatedClassMethods + 2; });
-    return &gQueryAIScheduleHaveTalkEventRelatedClass;
-}
-
-const ClassDescriptor* QueryAIScheduleIsAIScheduleFlag::classDescriptor() const {
-    initializeClassDescriptor(gQueryAIScheduleIsAIScheduleFlagClassGuard, [] { gQueryAIScheduleIsAIScheduleFlagClass.methods = gQueryAIScheduleIsAIScheduleFlagClassMethods + 2; });
-    return &gQueryAIScheduleIsAIScheduleFlagClass;
-}
-
-const ClassDescriptor* QueryAIScheduleIsArriveTransformFixed::classDescriptor() const {
-    initializeClassDescriptor(gQueryAIScheduleIsArriveTransformFixedClassGuard, [] { gQueryAIScheduleIsArriveTransformFixedClass.methods = gQueryAIScheduleIsArriveTransformFixedClassMethods + 2; });
-    return &gQueryAIScheduleIsArriveTransformFixedClass;
-}
-
-const ClassDescriptor* QueryAIScheduleIsArrived::classDescriptor() const {
-    initializeClassDescriptor(gQueryAIScheduleIsArrivedClassGuard, [] { gQueryAIScheduleIsArrivedClass.methods = gQueryAIScheduleIsArrivedClassMethods + 2; });
-    return &gQueryAIScheduleIsArrivedClass;
-}
-
-const ClassDescriptor* QueryAIScheduleIsBalloonMessageDisplayRestrictionSpecialEntry::classDescriptor() const {
-    initializeClassDescriptor(gQueryAIScheduleIsBalloonMessageDisplayRestrictionSpecialEntryClassGuard, [] { gQueryAIScheduleIsBalloonMessageDisplayRestrictionSpecialEntryClass.methods = gQueryAIScheduleIsBalloonMessageDisplayRestrictionSpecialEntryClassMethods + 2; });
-    return &gQueryAIScheduleIsBalloonMessageDisplayRestrictionSpecialEntryClass;
-}
-
-const ClassDescriptor* QueryAIScheduleIsDisplayTerrorMessageOnly::classDescriptor() const {
-    initializeClassDescriptor(gQueryAIScheduleIsDisplayTerrorMessageOnlyClassGuard, [] { gQueryAIScheduleIsDisplayTerrorMessageOnlyClass.methods = gQueryAIScheduleIsDisplayTerrorMessageOnlyClassMethods + 2; });
-    return &gQueryAIScheduleIsDisplayTerrorMessageOnlyClass;
-}
-
-const ClassDescriptor* QueryAIScheduleIsEventContinueArrivalAS::classDescriptor() const {
-    initializeClassDescriptor(gQueryAIScheduleIsEventContinueArrivalASClassGuard, [] { gQueryAIScheduleIsEventContinueArrivalASClass.methods = gQueryAIScheduleIsEventContinueArrivalASClassMethods + 2; });
-    return &gQueryAIScheduleIsEventContinueArrivalASClass;
-}
-
-const ClassDescriptor* QueryAIScheduleIsFloatingWater::classDescriptor() const {
-    initializeClassDescriptor(gQueryAIScheduleIsFloatingWaterClassGuard, [] { gQueryAIScheduleIsFloatingWaterClass.methods = gQueryAIScheduleIsFloatingWaterClassMethods + 2; });
-    return &gQueryAIScheduleIsFloatingWaterClass;
-}
-
-const ClassDescriptor* QueryAIScheduleIsFlyMove::classDescriptor() const {
-    initializeClassDescriptor(gQueryAIScheduleIsFlyMoveClassGuard, [] { gQueryAIScheduleIsFlyMoveClass.methods = gQueryAIScheduleIsFlyMoveClassMethods + 2; });
-    return &gQueryAIScheduleIsFlyMoveClass;
-}
-
-const ClassDescriptor* QueryAIScheduleIsFlying::classDescriptor() const {
-    initializeClassDescriptor(gQueryAIScheduleIsFlyingClassGuard, [] { gQueryAIScheduleIsFlyingClass.methods = gQueryAIScheduleIsFlyingClassMethods + 2; });
-    return &gQueryAIScheduleIsFlyingClass;
-}
-
-const ClassDescriptor* QueryAIScheduleIsForceArrived::classDescriptor() const {
-    initializeClassDescriptor(gQueryAIScheduleIsForceArrivedClassGuard, [] { gQueryAIScheduleIsForceArrivedClass.methods = gQueryAIScheduleIsForceArrivedClassMethods + 2; });
-    return &gQueryAIScheduleIsForceArrivedClass;
-}
-
-const ClassDescriptor* QueryAIScheduleIsGetUpWhenTalk::classDescriptor() const {
-    initializeClassDescriptor(gQueryAIScheduleIsGetUpWhenTalkClassGuard, [] { gQueryAIScheduleIsGetUpWhenTalkClass.methods = gQueryAIScheduleIsGetUpWhenTalkClassMethods + 2; });
-    return &gQueryAIScheduleIsGetUpWhenTalkClass;
-}
-
-const ClassDescriptor* QueryAIScheduleIsGreet::classDescriptor() const {
-    initializeClassDescriptor(gQueryAIScheduleIsGreetClassGuard, [] { gQueryAIScheduleIsGreetClass.methods = gQueryAIScheduleIsGreetClassMethods + 2; });
-    return &gQueryAIScheduleIsGreetClass;
-}
-
-const ClassDescriptor* QueryAIScheduleIsInRailTraceRatePos::classDescriptor() const {
-    initializeClassDescriptor(gQueryAIScheduleIsInRailTraceRatePosClassGuard, [] { gQueryAIScheduleIsInRailTraceRatePosClass.methods = gQueryAIScheduleIsInRailTraceRatePosClassMethods + 2; });
-    return &gQueryAIScheduleIsInRailTraceRatePosClass;
-}
-
-const ClassDescriptor* QueryAIScheduleIsKeepPostureWhenGetUp::classDescriptor() const {
-    initializeClassDescriptor(gQueryAIScheduleIsKeepPostureWhenGetUpClassGuard, [] { gQueryAIScheduleIsKeepPostureWhenGetUpClass.methods = gQueryAIScheduleIsKeepPostureWhenGetUpClassMethods + 2; });
-    return &gQueryAIScheduleIsKeepPostureWhenGetUpClass;
-}
-
-const ClassDescriptor* QueryAIScheduleIsNeedCalcInLOD::classDescriptor() const {
-    initializeClassDescriptor(gQueryAIScheduleIsNeedCalcInLODClassGuard, [] { gQueryAIScheduleIsNeedCalcInLODClass.methods = gQueryAIScheduleIsNeedCalcInLODClassMethods + 2; });
-    return &gQueryAIScheduleIsNeedCalcInLODClass;
-}
-
-const ClassDescriptor* QueryAIScheduleIsOverCurrentPointWaitFrame::classDescriptor() const {
-    initializeClassDescriptor(gQueryAIScheduleIsOverCurrentPointWaitFrameClassGuard, [] { gQueryAIScheduleIsOverCurrentPointWaitFrameClass.methods = gQueryAIScheduleIsOverCurrentPointWaitFrameClassMethods + 2; });
-    return &gQueryAIScheduleIsOverCurrentPointWaitFrameClass;
-}
-
-const ClassDescriptor* QueryAIScheduleIsOwnerSleepInBed::classDescriptor() const {
-    initializeClassDescriptor(gQueryAIScheduleIsOwnerSleepInBedClassGuard, [] { gQueryAIScheduleIsOwnerSleepInBedClass.methods = gQueryAIScheduleIsOwnerSleepInBedClassMethods + 2; });
-    return &gQueryAIScheduleIsOwnerSleepInBedClass;
-}
-
-const ClassDescriptor* QueryAIScheduleIsOwnerSleeping::classDescriptor() const {
-    initializeClassDescriptor(gQueryAIScheduleIsOwnerSleepingClassGuard, [] { gQueryAIScheduleIsOwnerSleepingClass.methods = gQueryAIScheduleIsOwnerSleepingClassMethods + 2; });
-    return &gQueryAIScheduleIsOwnerSleepingClass;
-}
-
-const ClassDescriptor* QueryAIScheduleIsRailMove::classDescriptor() const {
-    initializeClassDescriptor(gQueryAIScheduleIsRailMoveClassGuard, [] { gQueryAIScheduleIsRailMoveClass.methods = gQueryAIScheduleIsRailMoveClassMethods + 2; });
-    return &gQueryAIScheduleIsRailMoveClass;
-}
-
-const ClassDescriptor* QueryAIScheduleIsSleepBedAndGround::classDescriptor() const {
-    initializeClassDescriptor(gQueryAIScheduleIsSleepBedAndGroundClassGuard, [] { gQueryAIScheduleIsSleepBedAndGroundClass.methods = gQueryAIScheduleIsSleepBedAndGroundClassMethods + 2; });
-    return &gQueryAIScheduleIsSleepBedAndGroundClass;
-}
-
-const ClassDescriptor* QueryAIScheduleIsSwimming::classDescriptor() const {
-    initializeClassDescriptor(gQueryAIScheduleIsSwimmingClassGuard, [] { gQueryAIScheduleIsSwimmingClass.methods = gQueryAIScheduleIsSwimmingClassMethods + 2; });
-    return &gQueryAIScheduleIsSwimmingClass;
-}
-
-const ClassDescriptor* QueryAIScheduleIsThroughGround::classDescriptor() const {
-    initializeClassDescriptor(gQueryAIScheduleIsThroughGroundClassGuard, [] { gQueryAIScheduleIsThroughGroundClass.methods = gQueryAIScheduleIsThroughGroundClassMethods + 2; });
-    return &gQueryAIScheduleIsThroughGroundClass;
-}
-
-const ClassDescriptor* QueryAIScheduleIsTurnToTargetFromVeryClose::classDescriptor() const {
-    initializeClassDescriptor(gQueryAIScheduleIsTurnToTargetFromVeryCloseClassGuard, [] { gQueryAIScheduleIsTurnToTargetFromVeryCloseClass.methods = gQueryAIScheduleIsTurnToTargetFromVeryCloseClassMethods + 2; });
-    return &gQueryAIScheduleIsTurnToTargetFromVeryCloseClass;
-}
-
-const ClassDescriptor* QueryAIScheduleIsTurnToTerror::classDescriptor() const {
-    initializeClassDescriptor(gQueryAIScheduleIsTurnToTerrorClassGuard, [] { gQueryAIScheduleIsTurnToTerrorClass.methods = gQueryAIScheduleIsTurnToTerrorClassMethods + 2; });
-    return &gQueryAIScheduleIsTurnToTerrorClass;
-}
-
-const ClassDescriptor* QueryAIScheduleIsWaitingAtRailPoint::classDescriptor() const {
-    initializeClassDescriptor(gQueryAIScheduleIsWaitingAtRailPointClassGuard, [] { gQueryAIScheduleIsWaitingAtRailPointClass.methods = gQueryAIScheduleIsWaitingAtRailPointClassMethods + 2; });
-    return &gQueryAIScheduleIsWaitingAtRailPointClass;
-}
-
-const ClassDescriptor* QueryAIScheduleJudgeEndTurn::classDescriptor() const {
-    initializeClassDescriptor(gQueryAIScheduleJudgeEndTurnClassGuard, [] { gQueryAIScheduleJudgeEndTurnClass.methods = gQueryAIScheduleJudgeEndTurnClassMethods + 2; });
-    return &gQueryAIScheduleJudgeEndTurnClass;
-}
-
-const ClassDescriptor* QueryAIScheduleRailIsAdjustAndRotate::classDescriptor() const {
-    initializeClassDescriptor(gQueryAIScheduleRailIsAdjustAndRotateClassGuard, [] { gQueryAIScheduleRailIsAdjustAndRotateClass.methods = gQueryAIScheduleRailIsAdjustAndRotateClassMethods + 2; });
-    return &gQueryAIScheduleRailIsAdjustAndRotateClass;
-}
-
-const ClassDescriptor* QueryAIScheduleTryGetGatherActorLink::classDescriptor() const {
-    initializeClassDescriptor(gQueryAIScheduleTryGetGatherActorLinkClassGuard, [] { gQueryAIScheduleTryGetGatherActorLinkClass.methods = gQueryAIScheduleTryGetGatherActorLinkClassMethods + 2; });
-    return &gQueryAIScheduleTryGetGatherActorLinkClass;
-}
-
-const ClassDescriptor* QueryAIScheduleTryGetRailTraceRatePos::classDescriptor() const {
-    initializeClassDescriptor(gQueryAIScheduleTryGetRailTraceRatePosClassGuard, [] { gQueryAIScheduleTryGetRailTraceRatePosClass.methods = gQueryAIScheduleTryGetRailTraceRatePosClassMethods + 2; });
-    return &gQueryAIScheduleTryGetRailTraceRatePosClass;
-}
-
-const ClassDescriptor* QueryAIScheduleTurnToFriendlyActor::classDescriptor() const {
-    initializeClassDescriptor(gQueryAIScheduleTurnToFriendlyActorClassGuard, [] { gQueryAIScheduleTurnToFriendlyActorClass.methods = gQueryAIScheduleTurnToFriendlyActorClassMethods + 2; });
-    return &gQueryAIScheduleTurnToFriendlyActorClass;
-}
-
-const ClassDescriptor* QueryAIScheduleUseCustomTerrorMessage::classDescriptor() const {
-    initializeClassDescriptor(gQueryAIScheduleUseCustomTerrorMessageClassGuard, [] { gQueryAIScheduleUseCustomTerrorMessageClass.methods = gQueryAIScheduleUseCustomTerrorMessageClassMethods + 2; });
-    return &gQueryAIScheduleUseCustomTerrorMessageClass;
-}
-
-const ClassDescriptor* QueryAIScheduleUseDefaultInterruptDamageAction::classDescriptor() const {
-    initializeClassDescriptor(gQueryAIScheduleUseDefaultInterruptDamageActionClassGuard, [] { gQueryAIScheduleUseDefaultInterruptDamageActionClass.methods = gQueryAIScheduleUseDefaultInterruptDamageActionClassMethods + 2; });
-    return &gQueryAIScheduleUseDefaultInterruptDamageActionClass;
-}
-
-const ClassDescriptor* QueryAISchedulergetCurrentAISchedule::classDescriptor() const {
-    initializeClassDescriptor(gQueryAISchedulergetCurrentAIScheduleClassGuard, [] { gQueryAISchedulergetCurrentAIScheduleClass.methods = gQueryAISchedulergetCurrentAIScheduleClassMethods + 2; });
-    return &gQueryAISchedulergetCurrentAIScheduleClass;
-}
-
-const ClassDescriptor* QueryASCalcAnimeDrivenDeltaPosAndRot::classDescriptor() const {
-    initializeClassDescriptor(gQueryASCalcAnimeDrivenDeltaPosAndRotClassGuard, [] { gQueryASCalcAnimeDrivenDeltaPosAndRotClass.methods = gQueryASCalcAnimeDrivenDeltaPosAndRotClassMethods + 2; });
-    return &gQueryASCalcAnimeDrivenDeltaPosAndRotClass;
-}
-
-const ClassDescriptor* QueryASCheckEnableAndSearchPartialSlot::classDescriptor() const {
-    initializeClassDescriptor(gQueryASCheckEnableAndSearchPartialSlotClassGuard, [] { gQueryASCheckEnableAndSearchPartialSlotClass.methods = gQueryASCheckEnableAndSearchPartialSlotClassMethods + 2; });
-    return &gQueryASCheckEnableAndSearchPartialSlotClass;
-}
-
-const ClassDescriptor* QueryASGetCurrentCommand::classDescriptor() const {
-    initializeClassDescriptor(gQueryASGetCurrentCommandClassGuard, [] { gQueryASGetCurrentCommandClass.methods = gQueryASGetCurrentCommandClassMethods + 2; });
-    return &gQueryASGetCurrentCommandClass;
-}
-
-const ClassDescriptor* QueryASGetCurrentCommandFromActorLink::classDescriptor() const {
-    initializeClassDescriptor(gQueryASGetCurrentCommandFromActorLinkClassGuard, [] { gQueryASGetCurrentCommandFromActorLinkClass.methods = gQueryASGetCurrentCommandFromActorLinkClassMethods + 2; });
-    return &gQueryASGetCurrentCommandFromActorLinkClass;
-}
-
-const ClassDescriptor* QueryASGetCurrentFrame::classDescriptor() const {
-    initializeClassDescriptor(gQueryASGetCurrentFrameClassGuard, [] { gQueryASGetCurrentFrameClass.methods = gQueryASGetCurrentFrameClassMethods + 2; });
-    return &gQueryASGetCurrentFrameClass;
-}
-
-const ClassDescriptor* QueryASGetCurrentModelMorphType::classDescriptor() const {
-    initializeClassDescriptor(gQueryASGetCurrentModelMorphTypeClassGuard, [] { gQueryASGetCurrentModelMorphTypeClass.methods = gQueryASGetCurrentModelMorphTypeClassMethods + 2; });
-    return &gQueryASGetCurrentModelMorphTypeClass;
-}
-
-const ClassDescriptor* QueryASGetEndFrame::classDescriptor() const {
-    initializeClassDescriptor(gQueryASGetEndFrameClassGuard, [] { gQueryASGetEndFrameClass.methods = gQueryASGetEndFrameClassMethods + 2; });
-    return &gQueryASGetEndFrameClass;
-}
-
-const ClassDescriptor* QueryASGetHoldEvent::classDescriptor() const {
-    initializeClassDescriptor(gQueryASGetHoldEventClassGuard, [] { gQueryASGetHoldEventClass.methods = gQueryASGetHoldEventClassMethods + 2; });
-    return &gQueryASGetHoldEventClass;
-}
-
-const ClassDescriptor* QueryASGetHoldEventAcceleration::classDescriptor() const {
-    initializeClassDescriptor(gQueryASGetHoldEventAccelerationClassGuard, [] { gQueryASGetHoldEventAccelerationClass.methods = gQueryASGetHoldEventAccelerationClassMethods + 2; });
-    return &gQueryASGetHoldEventAccelerationClass;
-}
-
-const ClassDescriptor* QueryASGetHoldEventAcceptInput::classDescriptor() const {
-    initializeClassDescriptor(gQueryASGetHoldEventAcceptInputClassGuard, [] { gQueryASGetHoldEventAcceptInputClass.methods = gQueryASGetHoldEventAcceptInputClassMethods + 2; });
-    return &gQueryASGetHoldEventAcceptInputClass;
-}
-
-const ClassDescriptor* QueryASGetHoldEventAnmGroup::classDescriptor() const {
-    initializeClassDescriptor(gQueryASGetHoldEventAnmGroupClassGuard, [] { gQueryASGetHoldEventAnmGroupClass.methods = gQueryASGetHoldEventAnmGroupClassMethods + 2; });
-    return &gQueryASGetHoldEventAnmGroupClass;
-}
-
-const ClassDescriptor* QueryASGetHoldEventAnmSeqCancel::classDescriptor() const {
-    initializeClassDescriptor(gQueryASGetHoldEventAnmSeqCancelClassGuard, [] { gQueryASGetHoldEventAnmSeqCancelClass.methods = gQueryASGetHoldEventAnmSeqCancelClassMethods + 2; });
-    return &gQueryASGetHoldEventAnmSeqCancelClass;
-}
-
-const ClassDescriptor* QueryASGetHoldEventAtCollision::classDescriptor() const {
-    initializeClassDescriptor(gQueryASGetHoldEventAtCollisionClassGuard, [] { gQueryASGetHoldEventAtCollisionClass.methods = gQueryASGetHoldEventAtCollisionClassMethods + 2; });
-    return &gQueryASGetHoldEventAtCollisionClass;
-}
-
-const ClassDescriptor* QueryASGetHoldEventAttachmentVisibleOn::classDescriptor() const {
-    initializeClassDescriptor(gQueryASGetHoldEventAttachmentVisibleOnClassGuard, [] { gQueryASGetHoldEventAttachmentVisibleOnClass.methods = gQueryASGetHoldEventAttachmentVisibleOnClassMethods + 2; });
-    return &gQueryASGetHoldEventAttachmentVisibleOnClass;
-}
-
-const ClassDescriptor* QueryASGetHoldEventAwarenessScale::classDescriptor() const {
-    initializeClassDescriptor(gQueryASGetHoldEventAwarenessScaleClassGuard, [] { gQueryASGetHoldEventAwarenessScaleClass.methods = gQueryASGetHoldEventAwarenessScaleClassMethods + 2; });
-    return &gQueryASGetHoldEventAwarenessScaleClass;
-}
-
-const ClassDescriptor* QueryASGetHoldEventBindFairy::classDescriptor() const {
-    initializeClassDescriptor(gQueryASGetHoldEventBindFairyClassGuard, [] { gQueryASGetHoldEventBindFairyClass.methods = gQueryASGetHoldEventBindFairyClassMethods + 2; });
-    return &gQueryASGetHoldEventBindFairyClass;
-}
-
-const ClassDescriptor* QueryASGetHoldEventBounceSuppressor::classDescriptor() const {
-    initializeClassDescriptor(gQueryASGetHoldEventBounceSuppressorClassGuard, [] { gQueryASGetHoldEventBounceSuppressorClass.methods = gQueryASGetHoldEventBounceSuppressorClassMethods + 2; });
-    return &gQueryASGetHoldEventBounceSuppressorClass;
-}
-
-const ClassDescriptor* QueryASGetHoldEventBowCharge::classDescriptor() const {
-    initializeClassDescriptor(gQueryASGetHoldEventBowChargeClassGuard, [] { gQueryASGetHoldEventBowChargeClass.methods = gQueryASGetHoldEventBowChargeClassMethods + 2; });
-    return &gQueryASGetHoldEventBowChargeClass;
-}
-
-const ClassDescriptor* QueryASGetHoldEventBurstPeriod::classDescriptor() const {
-    initializeClassDescriptor(gQueryASGetHoldEventBurstPeriodClassGuard, [] { gQueryASGetHoldEventBurstPeriodClass.methods = gQueryASGetHoldEventBurstPeriodClassMethods + 2; });
-    return &gQueryASGetHoldEventBurstPeriodClass;
-}
-
-const ClassDescriptor* QueryASGetHoldEventChanceAttackAfter::classDescriptor() const {
-    initializeClassDescriptor(gQueryASGetHoldEventChanceAttackAfterClassGuard, [] { gQueryASGetHoldEventChanceAttackAfterClass.methods = gQueryASGetHoldEventChanceAttackAfterClassMethods + 2; });
-    return &gQueryASGetHoldEventChanceAttackAfterClass;
-}
-
-const ClassDescriptor* QueryASGetHoldEventChangeForm::classDescriptor() const {
-    initializeClassDescriptor(gQueryASGetHoldEventChangeFormClassGuard, [] { gQueryASGetHoldEventChangeFormClass.methods = gQueryASGetHoldEventChangeFormClassMethods + 2; });
-    return &gQueryASGetHoldEventChangeFormClass;
-}
-
-const ClassDescriptor* QueryASGetHoldEventChangeSeFloorContact::classDescriptor() const {
-    initializeClassDescriptor(gQueryASGetHoldEventChangeSeFloorContactClassGuard, [] { gQueryASGetHoldEventChangeSeFloorContactClass.methods = gQueryASGetHoldEventChangeSeFloorContactClassMethods + 2; });
-    return &gQueryASGetHoldEventChangeSeFloorContactClass;
-}
-
-const ClassDescriptor* QueryASGetHoldEventDeceleration::classDescriptor() const {
-    initializeClassDescriptor(gQueryASGetHoldEventDecelerationClassGuard, [] { gQueryASGetHoldEventDecelerationClass.methods = gQueryASGetHoldEventDecelerationClassMethods + 2; });
-    return &gQueryASGetHoldEventDecelerationClass;
-}
-
-const ClassDescriptor* QueryASGetHoldEventDisableAIScheduleLOD::classDescriptor() const {
-    initializeClassDescriptor(gQueryASGetHoldEventDisableAIScheduleLODClassGuard, [] { gQueryASGetHoldEventDisableAIScheduleLODClass.methods = gQueryASGetHoldEventDisableAIScheduleLODClassMethods + 2; });
-    return &gQueryASGetHoldEventDisableAIScheduleLODClass;
-}
-
-const ClassDescriptor* QueryASGetHoldEventDisableArmFaceEvent::classDescriptor() const {
-    initializeClassDescriptor(gQueryASGetHoldEventDisableArmFaceEventClassGuard, [] { gQueryASGetHoldEventDisableArmFaceEventClass.methods = gQueryASGetHoldEventDisableArmFaceEventClassMethods + 2; });
-    return &gQueryASGetHoldEventDisableArmFaceEventClass;
-}
-
-const ClassDescriptor* QueryASGetHoldEventDisableBoneModifier::classDescriptor() const {
-    initializeClassDescriptor(gQueryASGetHoldEventDisableBoneModifierClassGuard, [] { gQueryASGetHoldEventDisableBoneModifierClass.methods = gQueryASGetHoldEventDisableBoneModifierClassMethods + 2; });
-    return &gQueryASGetHoldEventDisableBoneModifierClass;
-}
-
-const ClassDescriptor* QueryASGetHoldEventDisableGuard::classDescriptor() const {
-    initializeClassDescriptor(gQueryASGetHoldEventDisableGuardClassGuard, [] { gQueryASGetHoldEventDisableGuardClass.methods = gQueryASGetHoldEventDisableGuardClassMethods + 2; });
-    return &gQueryASGetHoldEventDisableGuardClass;
-}
-
-const ClassDescriptor* QueryASGetHoldEventDive::classDescriptor() const {
-    initializeClassDescriptor(gQueryASGetHoldEventDiveClassGuard, [] { gQueryASGetHoldEventDiveClass.methods = gQueryASGetHoldEventDiveClassMethods + 2; });
-    return &gQueryASGetHoldEventDiveClass;
-}
-
-const ClassDescriptor* QueryASGetHoldEventDodge::classDescriptor() const {
-    initializeClassDescriptor(gQueryASGetHoldEventDodgeClassGuard, [] { gQueryASGetHoldEventDodgeClass.methods = gQueryASGetHoldEventDodgeClassMethods + 2; });
-    return &gQueryASGetHoldEventDodgeClass;
-}
-
-const ClassDescriptor* QueryASGetHoldEventEffectOn::classDescriptor() const {
-    initializeClassDescriptor(gQueryASGetHoldEventEffectOnClassGuard, [] { gQueryASGetHoldEventEffectOnClass.methods = gQueryASGetHoldEventEffectOnClassMethods + 2; });
-    return &gQueryASGetHoldEventEffectOnClass;
-}
-
-const ClassDescriptor* QueryASGetHoldEventFailedCancel::classDescriptor() const {
-    initializeClassDescriptor(gQueryASGetHoldEventFailedCancelClassGuard, [] { gQueryASGetHoldEventFailedCancelClass.methods = gQueryASGetHoldEventFailedCancelClassMethods + 2; });
-    return &gQueryASGetHoldEventFailedCancelClass;
-}
-
-const ClassDescriptor* QueryASGetHoldEventFixedMoveDirection::classDescriptor() const {
-    initializeClassDescriptor(gQueryASGetHoldEventFixedMoveDirectionClassGuard, [] { gQueryASGetHoldEventFixedMoveDirectionClass.methods = gQueryASGetHoldEventFixedMoveDirectionClassMethods + 2; });
-    return &gQueryASGetHoldEventFixedMoveDirectionClass;
-}
-
-const ClassDescriptor* QueryASGetHoldEventFloorContact::classDescriptor() const {
-    initializeClassDescriptor(gQueryASGetHoldEventFloorContactClassGuard, [] { gQueryASGetHoldEventFloorContactClass.methods = gQueryASGetHoldEventFloorContactClassMethods + 2; });
-    return &gQueryASGetHoldEventFloorContactClass;
-}
-
-const ClassDescriptor* QueryASGetHoldEventFootIK::classDescriptor() const {
-    initializeClassDescriptor(gQueryASGetHoldEventFootIKClassGuard, [] { gQueryASGetHoldEventFootIKClass.methods = gQueryASGetHoldEventFootIKClassMethods + 2; });
-    return &gQueryASGetHoldEventFootIKClass;
-}
-
-const ClassDescriptor* QueryASGetHoldEventFreeMoving::classDescriptor() const {
-    initializeClassDescriptor(gQueryASGetHoldEventFreeMovingClassGuard, [] { gQueryASGetHoldEventFreeMovingClass.methods = gQueryASGetHoldEventFreeMovingClassMethods + 2; });
-    return &gQueryASGetHoldEventFreeMovingClass;
-}
-
-const ClassDescriptor* QueryASGetHoldEventGanonGanonSweepOut::classDescriptor() const {
-    initializeClassDescriptor(gQueryASGetHoldEventGanonGanonSweepOutClassGuard, [] { gQueryASGetHoldEventGanonGanonSweepOutClass.methods = gQueryASGetHoldEventGanonGanonSweepOutClassMethods + 2; });
-    return &gQueryASGetHoldEventGanonGanonSweepOutClass;
-}
-
-const ClassDescriptor* QueryASGetHoldEventGetOffBack::classDescriptor() const {
-    initializeClassDescriptor(gQueryASGetHoldEventGetOffBackClassGuard, [] { gQueryASGetHoldEventGetOffBackClass.methods = gQueryASGetHoldEventGetOffBackClassMethods + 2; });
-    return &gQueryASGetHoldEventGetOffBackClass;
-}
-
-const ClassDescriptor* QueryASGetHoldEventGohmaPointLightType::classDescriptor() const {
-    initializeClassDescriptor(gQueryASGetHoldEventGohmaPointLightTypeClassGuard, [] { gQueryASGetHoldEventGohmaPointLightTypeClass.methods = gQueryASGetHoldEventGohmaPointLightTypeClassMethods + 2; });
-    return &gQueryASGetHoldEventGohmaPointLightTypeClass;
-}
-
-const ClassDescriptor* QueryASGetHoldEventGuard::classDescriptor() const {
-    initializeClassDescriptor(gQueryASGetHoldEventGuardClassGuard, [] { gQueryASGetHoldEventGuardClass.methods = gQueryASGetHoldEventGuardClassMethods + 2; });
-    return &gQueryASGetHoldEventGuardClass;
-}
-
-const ClassDescriptor* QueryASGetHoldEventGuardBreak::classDescriptor() const {
-    initializeClassDescriptor(gQueryASGetHoldEventGuardBreakClassGuard, [] { gQueryASGetHoldEventGuardBreakClass.methods = gQueryASGetHoldEventGuardBreakClassMethods + 2; });
-    return &gQueryASGetHoldEventGuardBreakClass;
-}
-
-const ClassDescriptor* QueryASGetHoldEventHandIK::classDescriptor() const {
-    initializeClassDescriptor(gQueryASGetHoldEventHandIKClassGuard, [] { gQueryASGetHoldEventHandIKClass.methods = gQueryASGetHoldEventHandIKClassMethods + 2; });
-    return &gQueryASGetHoldEventHandIKClass;
-}
-
-const ClassDescriptor* QueryASGetHoldEventHasToSyncRiderAnm::classDescriptor() const {
-    initializeClassDescriptor(gQueryASGetHoldEventHasToSyncRiderAnmClassGuard, [] { gQueryASGetHoldEventHasToSyncRiderAnmClass.methods = gQueryASGetHoldEventHasToSyncRiderAnmClassMethods + 2; });
-    return &gQueryASGetHoldEventHasToSyncRiderAnmClass;
-}
-
-const ClassDescriptor* QueryASGetHoldEventHoldingEyeBoneVariation::classDescriptor() const {
-    initializeClassDescriptor(gQueryASGetHoldEventHoldingEyeBoneVariationClassGuard, [] { gQueryASGetHoldEventHoldingEyeBoneVariationClass.methods = gQueryASGetHoldEventHoldingEyeBoneVariationClassMethods + 2; });
-    return &gQueryASGetHoldEventHoldingEyeBoneVariationClass;
-}
-
-const ClassDescriptor* QueryASGetHoldEventHoldingEyeTextureVariation::classDescriptor() const {
-    initializeClassDescriptor(gQueryASGetHoldEventHoldingEyeTextureVariationClassGuard, [] { gQueryASGetHoldEventHoldingEyeTextureVariationClass.methods = gQueryASGetHoldEventHoldingEyeTextureVariationClassMethods + 2; });
-    return &gQueryASGetHoldEventHoldingEyeTextureVariationClass;
-}
-
-const ClassDescriptor* QueryASGetHoldEventInfoBindFairyFromActorLink::classDescriptor() const {
-    initializeClassDescriptor(gQueryASGetHoldEventInfoBindFairyFromActorLinkClassGuard, [] { gQueryASGetHoldEventInfoBindFairyFromActorLinkClass.methods = gQueryASGetHoldEventInfoBindFairyFromActorLinkClassMethods + 2; });
-    return &gQueryASGetHoldEventInfoBindFairyFromActorLinkClass;
-}
-
-const ClassDescriptor* QueryASGetHoldEventInvalidAutoHeadLookIK::classDescriptor() const {
-    initializeClassDescriptor(gQueryASGetHoldEventInvalidAutoHeadLookIKClassGuard, [] { gQueryASGetHoldEventInvalidAutoHeadLookIKClass.methods = gQueryASGetHoldEventInvalidAutoHeadLookIKClassMethods + 2; });
-    return &gQueryASGetHoldEventInvalidAutoHeadLookIKClass;
-}
-
-const ClassDescriptor* QueryASGetHoldEventJstAvdRec::classDescriptor() const {
-    initializeClassDescriptor(gQueryASGetHoldEventJstAvdRecClassGuard, [] { gQueryASGetHoldEventJstAvdRecClass.methods = gQueryASGetHoldEventJstAvdRecClassMethods + 2; });
-    return &gQueryASGetHoldEventJstAvdRecClass;
-}
-
-const ClassDescriptor* QueryASGetHoldEventJumpCancel::classDescriptor() const {
-    initializeClassDescriptor(gQueryASGetHoldEventJumpCancelClassGuard, [] { gQueryASGetHoldEventJumpCancelClass.methods = gQueryASGetHoldEventJumpCancelClassMethods + 2; });
-    return &gQueryASGetHoldEventJumpCancelClass;
-}
-
-const ClassDescriptor* QueryASGetHoldEventKeepBoneControlAngle::classDescriptor() const {
-    initializeClassDescriptor(gQueryASGetHoldEventKeepBoneControlAngleClassGuard, [] { gQueryASGetHoldEventKeepBoneControlAngleClass.methods = gQueryASGetHoldEventKeepBoneControlAngleClassMethods + 2; });
-    return &gQueryASGetHoldEventKeepBoneControlAngleClass;
-}
-
-const ClassDescriptor* QueryASGetHoldEventLadderStepSync::classDescriptor() const {
-    initializeClassDescriptor(gQueryASGetHoldEventLadderStepSyncClassGuard, [] { gQueryASGetHoldEventLadderStepSyncClass.methods = gQueryASGetHoldEventLadderStepSyncClassMethods + 2; });
-    return &gQueryASGetHoldEventLadderStepSyncClass;
-}
-
-const ClassDescriptor* QueryASGetHoldEventLie::classDescriptor() const {
-    initializeClassDescriptor(gQueryASGetHoldEventLieClassGuard, [] { gQueryASGetHoldEventLieClass.methods = gQueryASGetHoldEventLieClassMethods + 2; });
-    return &gQueryASGetHoldEventLieClass;
-}
-
-const ClassDescriptor* QueryASGetHoldEventLimitLookIK::classDescriptor() const {
-    initializeClassDescriptor(gQueryASGetHoldEventLimitLookIKClassGuard, [] { gQueryASGetHoldEventLimitLookIKClass.methods = gQueryASGetHoldEventLimitLookIKClassMethods + 2; });
-    return &gQueryASGetHoldEventLimitLookIKClass;
-}
-
-const ClassDescriptor* QueryASGetHoldEventLookIK::classDescriptor() const {
-    initializeClassDescriptor(gQueryASGetHoldEventLookIKClassGuard, [] { gQueryASGetHoldEventLookIKClass.methods = gQueryASGetHoldEventLookIKClassMethods + 2; });
-    return &gQueryASGetHoldEventLookIKClass;
-}
-
-const ClassDescriptor* QueryASGetHoldEventModelInvisible::classDescriptor() const {
-    initializeClassDescriptor(gQueryASGetHoldEventModelInvisibleClassGuard, [] { gQueryASGetHoldEventModelInvisibleClass.methods = gQueryASGetHoldEventModelInvisibleClassMethods + 2; });
-    return &gQueryASGetHoldEventModelInvisibleClass;
-}
-
-const ClassDescriptor* QueryASGetHoldEventMogurudoWaitEating::classDescriptor() const {
-    initializeClassDescriptor(gQueryASGetHoldEventMogurudoWaitEatingClassGuard, [] { gQueryASGetHoldEventMogurudoWaitEatingClass.methods = gQueryASGetHoldEventMogurudoWaitEatingClassMethods + 2; });
-    return &gQueryASGetHoldEventMogurudoWaitEatingClass;
-}
-
-const ClassDescriptor* QueryASGetHoldEventNaviRotateRate::classDescriptor() const {
-    initializeClassDescriptor(gQueryASGetHoldEventNaviRotateRateClassGuard, [] { gQueryASGetHoldEventNaviRotateRateClass.methods = gQueryASGetHoldEventNaviRotateRateClassMethods + 2; });
-    return &gQueryASGetHoldEventNaviRotateRateClass;
-}
-
-const ClassDescriptor* QueryASGetHoldEventNoAutoAim::classDescriptor() const {
-    initializeClassDescriptor(gQueryASGetHoldEventNoAutoAimClassGuard, [] { gQueryASGetHoldEventNoAutoAimClass.methods = gQueryASGetHoldEventNoAutoAimClassMethods + 2; });
-    return &gQueryASGetHoldEventNoAutoAimClass;
-}
-
-const ClassDescriptor* QueryASGetHoldEventNoBlinkChangeFaceEmotion::classDescriptor() const {
-    initializeClassDescriptor(gQueryASGetHoldEventNoBlinkChangeFaceEmotionClassGuard, [] { gQueryASGetHoldEventNoBlinkChangeFaceEmotionClass.methods = gQueryASGetHoldEventNoBlinkChangeFaceEmotionClassMethods + 2; });
-    return &gQueryASGetHoldEventNoBlinkChangeFaceEmotionClass;
-}
-
-const ClassDescriptor* QueryASGetHoldEventNoChangeAS::classDescriptor() const {
-    initializeClassDescriptor(gQueryASGetHoldEventNoChangeASClassGuard, [] { gQueryASGetHoldEventNoChangeASClass.methods = gQueryASGetHoldEventNoChangeASClassMethods + 2; });
-    return &gQueryASGetHoldEventNoChangeASClass;
-}
-
-const ClassDescriptor* QueryASGetHoldEventNoChangeFaceAS::classDescriptor() const {
-    initializeClassDescriptor(gQueryASGetHoldEventNoChangeFaceASClassGuard, [] { gQueryASGetHoldEventNoChangeFaceASClass.methods = gQueryASGetHoldEventNoChangeFaceASClassMethods + 2; });
-    return &gQueryASGetHoldEventNoChangeFaceASClass;
-}
-
-const ClassDescriptor* QueryASGetHoldEventNoCurveInputAS::classDescriptor() const {
-    initializeClassDescriptor(gQueryASGetHoldEventNoCurveInputASClassGuard, [] { gQueryASGetHoldEventNoCurveInputASClass.methods = gQueryASGetHoldEventNoCurveInputASClassMethods + 2; });
-    return &gQueryASGetHoldEventNoCurveInputASClass;
-}
-
-const ClassDescriptor* QueryASGetHoldEventNoFaceControll::classDescriptor() const {
-    initializeClassDescriptor(gQueryASGetHoldEventNoFaceControllClassGuard, [] { gQueryASGetHoldEventNoFaceControllClass.methods = gQueryASGetHoldEventNoFaceControllClassMethods + 2; });
-    return &gQueryASGetHoldEventNoFaceControllClass;
-}
-
-const ClassDescriptor* QueryASGetHoldEventNoFeedbackControl::classDescriptor() const {
-    initializeClassDescriptor(gQueryASGetHoldEventNoFeedbackControlClassGuard, [] { gQueryASGetHoldEventNoFeedbackControlClass.methods = gQueryASGetHoldEventNoFeedbackControlClassMethods + 2; });
-    return &gQueryASGetHoldEventNoFeedbackControlClass;
-}
-
-const ClassDescriptor* QueryASGetHoldEventNoSeFloorContact::classDescriptor() const {
-    initializeClassDescriptor(gQueryASGetHoldEventNoSeFloorContactClassGuard, [] { gQueryASGetHoldEventNoSeFloorContactClass.methods = gQueryASGetHoldEventNoSeFloorContactClassMethods + 2; });
-    return &gQueryASGetHoldEventNoSeFloorContactClass;
-}
-
-const ClassDescriptor* QueryASGetHoldEventNoSpurs::classDescriptor() const {
-    initializeClassDescriptor(gQueryASGetHoldEventNoSpursClassGuard, [] { gQueryASGetHoldEventNoSpursClass.methods = gQueryASGetHoldEventNoSpursClassMethods + 2; });
-    return &gQueryASGetHoldEventNoSpursClass;
-}
-
-const ClassDescriptor* QueryASGetHoldEventNoise::classDescriptor() const {
-    initializeClassDescriptor(gQueryASGetHoldEventNoiseClassGuard, [] { gQueryASGetHoldEventNoiseClass.methods = gQueryASGetHoldEventNoiseClassMethods + 2; });
-    return &gQueryASGetHoldEventNoiseClass;
-}
-
-const ClassDescriptor* QueryASGetHoldEventOffCloth::classDescriptor() const {
-    initializeClassDescriptor(gQueryASGetHoldEventOffClothClassGuard, [] { gQueryASGetHoldEventOffClothClass.methods = gQueryASGetHoldEventOffClothClassMethods + 2; });
-    return &gQueryASGetHoldEventOffClothClass;
-}
-
-const ClassDescriptor* QueryASGetHoldEventOffHelperBone::classDescriptor() const {
-    initializeClassDescriptor(gQueryASGetHoldEventOffHelperBoneClassGuard, [] { gQueryASGetHoldEventOffHelperBoneClass.methods = gQueryASGetHoldEventOffHelperBoneClassMethods + 2; });
-    return &gQueryASGetHoldEventOffHelperBoneClass;
-}
-
-const ClassDescriptor* QueryASGetHoldEventOffTgSensorFilter::classDescriptor() const {
-    initializeClassDescriptor(gQueryASGetHoldEventOffTgSensorFilterClassGuard, [] { gQueryASGetHoldEventOffTgSensorFilterClass.methods = gQueryASGetHoldEventOffTgSensorFilterClassMethods + 2; });
-    return &gQueryASGetHoldEventOffTgSensorFilterClass;
-}
-
-}  // namespace game::cls
+extern long long ggame_ai__OneshotDeleteTargetFromMemoryClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneshotDeleteTargetFromMemoryClass;
+extern const void* const* const ggame_ai__OneshotDeleteTargetFromMemoryClassMethods;
+extern long long ggame_ai__OneshotDisableAmiiboMaskTalkFlagClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneshotDisableAmiiboMaskTalkFlagClass;
+extern const void* const* const ggame_ai__OneshotDisableAmiiboMaskTalkFlagClassMethods;
+extern long long ggame_ai__OneshotDisableMaskTalkFlagClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneshotDisableMaskTalkFlagClass;
+extern const void* const* const ggame_ai__OneshotDisableMaskTalkFlagClassMethods;
+extern long long ggame_ai__OneshotDisableRecentTalkFlagClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneshotDisableRecentTalkFlagClass;
+extern const void* const* const ggame_ai__OneshotDisableRecentTalkFlagClassMethods;
+extern long long ggame__ai_84a66400ClassGuard;
+extern ::game::cls::ClassDescriptor ggame__ai_84a66400Class;
+extern const void* const* const ggame__ai_84a66400ClassMethods;
+extern long long ggame_ai__OneshotDynamicEquipmentChangeChemicalTemporaryFlagClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneshotDynamicEquipmentChangeChemicalTemporaryFlagClass;
+extern const void* const* const ggame_ai__OneshotDynamicEquipmentChangeChemicalTemporaryFlagClassMethods;
+extern long long ggame_ai__OneshotEditLocationalLightClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneshotEditLocationalLightClass;
+extern const void* const* const ggame_ai__OneshotEditLocationalLightClassMethods;
+extern long long ggame_ai__OneshotEditLocationalLightAmplifierClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneshotEditLocationalLightAmplifierClass;
+extern const void* const* const ggame_ai__OneshotEditLocationalLightAmplifierClassMethods;
+extern long long ggame_ai__OneshotEnterGameSafetySectionClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneshotEnterGameSafetySectionClass;
+extern const void* const* const ggame_ai__OneshotEnterGameSafetySectionClassMethods;
+extern long long ggame_ai__OneshotEventPlayerClimbOffClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneshotEventPlayerClimbOffClass;
+extern const void* const* const ggame_ai__OneshotEventPlayerClimbOffClassMethods;
+extern long long ggame_ai__OneshotEventPlayerGetOffClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneshotEventPlayerGetOffClass;
+extern const void* const* const ggame_ai__OneshotEventPlayerGetOffClassMethods;
+extern long long ggame_ai__OneshotEventPlayerLookAtObjectClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneshotEventPlayerLookAtObjectClass;
+extern const void* const* const ggame_ai__OneshotEventPlayerLookAtObjectClassMethods;
+extern long long ggame_ai__OneshotEventPlayerRequestUpdateFallDistancePosClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneshotEventPlayerRequestUpdateFallDistancePosClass;
+extern const void* const* const ggame_ai__OneshotEventPlayerRequestUpdateFallDistancePosClassMethods;
+extern long long ggame_ai__OneshotEventPlayerResetBoneControlClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneshotEventPlayerResetBoneControlClass;
+extern const void* const* const ggame_ai__OneshotEventPlayerResetBoneControlClassMethods;
+extern long long ggame_ai__OneshotGameBalanceReleaseMeleeBattlePermissionClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneshotGameBalanceReleaseMeleeBattlePermissionClass;
+extern const void* const* const ggame_ai__OneshotGameBalanceReleaseMeleeBattlePermissionClassMethods;
+extern long long ggame_ai__OneshotGenericClearSpeakerClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneshotGenericClearSpeakerClass;
+extern const void* const* const ggame_ai__OneshotGenericClearSpeakerClassMethods;
+extern long long ggame_ai__OneshotHandIKSetExternalTargetClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneshotHandIKSetExternalTargetClass;
+extern const void* const* const ggame_ai__OneshotHandIKSetExternalTargetClassMethods;
+extern long long ggame_ai__OneshotHorseCancelJumpClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneshotHorseCancelJumpClass;
+extern const void* const* const ggame_ai__OneshotHorseCancelJumpClassMethods;
+extern long long ggame_ai__OneshotIncreaseRupeeClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneshotIncreaseRupeeClass;
+extern const void* const* const ggame_ai__OneshotIncreaseRupeeClassMethods;
+extern long long ggame_ai__OneshotLeaveGameSafetySectionClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneshotLeaveGameSafetySectionClass;
+extern const void* const* const ggame_ai__OneshotLeaveGameSafetySectionClassMethods;
+extern long long ggame_ai__OneshotLookIKArbiterActivateByTargetSlotClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneshotLookIKArbiterActivateByTargetSlotClass;
+extern const void* const* const ggame_ai__OneshotLookIKArbiterActivateByTargetSlotClassMethods;
+extern long long ggame_ai__OneshotLookIKArbiterDeactivateClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneshotLookIKArbiterDeactivateClass;
+extern const void* const* const ggame_ai__OneshotLookIKArbiterDeactivateClassMethods;
+extern long long ggame_ai__OneshotLookIKArbiterForbidFromEventClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneshotLookIKArbiterForbidFromEventClass;
+extern const void* const* const ggame_ai__OneshotLookIKArbiterForbidFromEventClassMethods;
+extern long long ggame_ai__OneshotLookIKArbiterResetForbidFromEventClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneshotLookIKArbiterResetForbidFromEventClass;
+extern const void* const* const ggame_ai__OneshotLookIKArbiterResetForbidFromEventClassMethods;
+extern long long ggame_ai__OneshotModelSetMaterialVisibleClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneshotModelSetMaterialVisibleClass;
+extern const void* const* const ggame_ai__OneshotModelSetMaterialVisibleClassMethods;
+extern long long ggame_ai__OneshotNavMeshObjectRequestChangeSilhouetteModeByIndexClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneshotNavMeshObjectRequestChangeSilhouetteModeByIndexClass;
+extern const void* const* const ggame_ai__OneshotNavMeshObjectRequestChangeSilhouetteModeByIndexClassMethods;
+extern long long ggame_ai__OneshotNorifyCutChangeForGraphicsClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneshotNorifyCutChangeForGraphicsClass;
+extern const void* const* const ggame_ai__OneshotNorifyCutChangeForGraphicsClassMethods;
+extern long long ggame_ai__OneshotOverwriteSceneShadingParamsClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneshotOverwriteSceneShadingParamsClass;
+extern const void* const* const ggame_ai__OneshotOverwriteSceneShadingParamsClassMethods;
+extern long long ggame_ai__OneshotOwnedHorseRequestParticipateInPlayingMainEventClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneshotOwnedHorseRequestParticipateInPlayingMainEventClass;
+extern const void* const* const ggame_ai__OneshotOwnedHorseRequestParticipateInPlayingMainEventClassMethods;
+extern long long ggame_ai__OneshotPhysicsChangeNoClamberClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneshotPhysicsChangeNoClamberClass;
+extern const void* const* const ggame_ai__OneshotPhysicsChangeNoClamberClassMethods;
+extern long long ggame_ai__OneshotPlayerCameraNotifyCameraSwitchAlphaControllerClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneshotPlayerCameraNotifyCameraSwitchAlphaControllerClass;
+extern const void* const* const ggame_ai__OneshotPlayerCameraNotifyCameraSwitchAlphaControllerClassMethods;
+extern long long ggame_ai__OneshotPlayerResetVirtualKeyTrigAttackWithPreInputClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneshotPlayerResetVirtualKeyTrigAttackWithPreInputClass;
+extern const void* const* const ggame_ai__OneshotPlayerResetVirtualKeyTrigAttackWithPreInputClassMethods;
+extern long long ggame_ai__OneshotPlayerResetVirtualKeyTrigUseItemWithPreInputClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneshotPlayerResetVirtualKeyTrigUseItemWithPreInputClass;
+extern const void* const* const ggame_ai__OneshotPlayerResetVirtualKeyTrigUseItemWithPreInputClassMethods;
+extern long long ggame_ai__OneshotQuadRupedSetGearPauseClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneshotQuadRupedSetGearPauseClass;
+extern const void* const* const ggame_ai__OneshotQuadRupedSetGearPauseClassMethods;
+extern long long ggame_ai__OneshotRagdollReactionControllerChangeCollisionModeClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneshotRagdollReactionControllerChangeCollisionModeClass;
+extern const void* const* const ggame_ai__OneshotRagdollReactionControllerChangeCollisionModeClassMethods;
+extern long long ggame_ai__OneshotRefindRangeGameSafetySectionClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneshotRefindRangeGameSafetySectionClass;
+extern const void* const* const ggame_ai__OneshotRefindRangeGameSafetySectionClassMethods;
+extern long long ggame_ai__OneshotRequestPathQueryClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneshotRequestPathQueryClass;
+extern const void* const* const ggame_ai__OneshotRequestPathQueryClassMethods;
+extern long long ggame_ai__OneshotRequestUpdateBrainShiledWasteClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneshotRequestUpdateBrainShiledWasteClass;
+extern const void* const* const ggame_ai__OneshotRequestUpdateBrainShiledWasteClassMethods;
+extern long long ggame_ai__OneshotResetMassScaleClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneshotResetMassScaleClass;
+extern const void* const* const ggame_ai__OneshotResetMassScaleClassMethods;
+extern long long ggame_ai__OneshotResetOneShotActionSeqContainerKeyClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneshotResetOneShotActionSeqContainerKeyClass;
+extern const void* const* const ggame_ai__OneshotResetOneShotActionSeqContainerKeyClassMethods;
+extern long long ggame_ai__OneshotResetPerceptionParamClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneshotResetPerceptionParamClass;
+extern const void* const* const ggame_ai__OneshotResetPerceptionParamClassMethods;
+extern long long ggame_ai__OneshotResetStopGeneralCounterClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneshotResetStopGeneralCounterClass;
+extern const void* const* const ggame_ai__OneshotResetStopGeneralCounterClassMethods;
+extern long long ggame_ai__OneshotSelectChallengeClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneshotSelectChallengeClass;
+extern const void* const* const ggame_ai__OneshotSelectChallengeClassMethods;
+extern long long ggame_ai__OneshotSetCutChangeCopyFrameNumClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneshotSetCutChangeCopyFrameNumClass;
+extern const void* const* const ggame_ai__OneshotSetCutChangeCopyFrameNumClassMethods;
+extern long long ggame_ai__OneshotSetDynamicResolutionLoadThresholdClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneshotSetDynamicResolutionLoadThresholdClass;
+extern const void* const* const ggame_ai__OneshotSetDynamicResolutionLoadThresholdClassMethods;
+extern long long ggame_ai__OneshotSetEnableHandIKExternalTargetClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneshotSetEnableHandIKExternalTargetClass;
+extern const void* const* const ggame_ai__OneshotSetEnableHandIKExternalTargetClassMethods;
+extern long long ggame_ai__OneshotSetFadeTypeToEventFadeClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneshotSetFadeTypeToEventFadeClass;
+extern const void* const* const ggame_ai__OneshotSetFadeTypeToEventFadeClassMethods;
+extern long long ggame_ai__OneshotSetLODDisableCounterClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneshotSetLODDisableCounterClass;
+extern const void* const* const ggame_ai__OneshotSetLODDisableCounterClassMethods;
+extern long long ggame_ai__OneshotSetLookIKPauseEnableClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneshotSetLookIKPauseEnableClass;
+extern const void* const* const ggame_ai__OneshotSetLookIKPauseEnableClassMethods;
+extern long long ggame_ai__OneshotSetMassScaleClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneshotSetMassScaleClass;
+extern const void* const* const ggame_ai__OneshotSetMassScaleClassMethods;
+extern long long ggame_ai__OneshotSetMessageAdditionalChoiceClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneshotSetMessageAdditionalChoiceClass;
+extern const void* const* const ggame_ai__OneshotSetMessageAdditionalChoiceClassMethods;
+extern long long ggame_ai__OneshotSetOverwriteMaxWindSpeedClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneshotSetOverwriteMaxWindSpeedClass;
+extern const void* const* const ggame_ai__OneshotSetOverwriteMaxWindSpeedClassMethods;
+extern long long ggame_ai__OneshotSetPixelScaleForModelLodClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneshotSetPixelScaleForModelLodClass;
+extern const void* const* const ggame_ai__OneshotSetPixelScaleForModelLodClassMethods;
+extern long long ggame_ai__OneshotSetTargetToMemoryClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneshotSetTargetToMemoryClass;
+extern const void* const* const ggame_ai__OneshotSetTargetToMemoryClassMethods;
+extern long long ggame_ai__OneshotStopGeneralCounterClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneshotStopGeneralCounterClass;
+extern const void* const* const ggame_ai__OneshotStopGeneralCounterClassMethods;
+extern long long ggame_ai__OneshotTryCutFoliageClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneshotTryCutFoliageClass;
+extern const void* const* const ggame_ai__OneshotTryCutFoliageClassMethods;
+extern long long ggame_ai__OneshotTrySetBoolToASBlackboardClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneshotTrySetBoolToASBlackboardClass;
+extern const void* const* const ggame_ai__OneshotTrySetBoolToASBlackboardClassMethods;
+extern long long ggame_ai__OneshotTrySetF32ToASBlackboardClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneshotTrySetF32ToASBlackboardClass;
+extern const void* const* const ggame_ai__OneshotTrySetF32ToASBlackboardClassMethods;
+extern long long ggame_ai__OneshotWarpRidableAnimalToTargetPosAndRotClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneshotWarpRidableAnimalToTargetPosAndRotClass;
+extern const void* const* const ggame_ai__OneshotWarpRidableAnimalToTargetPosAndRotClassMethods;
+extern long long ggame_ai__OneshotWarpToNearAnchorClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneshotWarpToNearAnchorClass;
+extern const void* const* const ggame_ai__OneshotWarpToNearAnchorClassMethods;
+extern long long ggame_ai__OneshotWarpToStarterLinkAnchorClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneshotWarpToStarterLinkAnchorClass;
+extern const void* const* const ggame_ai__OneshotWarpToStarterLinkAnchorClassMethods;
+extern long long ggame__ai_84a6b028ClassGuard;
+extern ::game::cls::ClassDescriptor ggame__ai_84a6b028Class;
+extern const void* const* const ggame__ai_84a6b028ClassMethods;
+extern long long ggame_ai__OneshotWarpToTargetPosAndYRotClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneshotWarpToTargetPosAndYRotClass;
+extern const void* const* const ggame_ai__OneshotWarpToTargetPosAndYRotClassMethods;
+extern long long ggame_ai__OneshotXLinkSetPropertyF32ClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneshotXLinkSetPropertyF32Class;
+extern const void* const* const ggame_ai__OneshotXLinkSetPropertyF32ClassMethods;
+extern long long ggame__ai_84a6b418ClassGuard;
+extern ::game::cls::ClassDescriptor ggame__ai_84a6b418Class;
+extern const void* const* const ggame__ai_84a6b418ClassMethods;
+extern long long ggame_ai__PathFindingRequestPathWithTargetSlotModuleClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__PathFindingRequestPathWithTargetSlotModuleClass;
+extern const void* const* const ggame_ai__PathFindingRequestPathWithTargetSlotModuleClassMethods;
+extern long long ggame_ai__SetGeneralCounterClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__SetGeneralCounterClass;
+extern const void* const* const ggame_ai__SetGeneralCounterClassMethods;
+extern long long ggame_ai__SetIsAttackMotionClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__SetIsAttackMotionClass;
+extern const void* const* const ggame_ai__SetIsAttackMotionClassMethods;
+extern long long ggame_ai__WmClearHountedWastelandOutAreaTimeRatioClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__WmClearHountedWastelandOutAreaTimeRatioClass;
+extern const void* const* const ggame_ai__WmClearHountedWastelandOutAreaTimeRatioClassMethods;
+extern long long ggame_ai__CommonIsReturnFromExternalDamageModuleClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__CommonIsReturnFromExternalDamageModuleClass;
+extern const void* const* const ggame_ai__CommonIsReturnFromExternalDamageModuleClassMethods;
+extern long long ggame_ai__CommonPhysicsCheckWallHitModuleClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__CommonPhysicsCheckWallHitModuleClass;
+extern const void* const* const ggame_ai__CommonPhysicsCheckWallHitModuleClassMethods;
+extern long long ggame_ai__EnemyCommonCommonChecktargetsuspiciousindividualModuleClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__EnemyCommonCommonChecktargetsuspiciousindividualModuleClass;
+extern const void* const* const ggame_ai__EnemyCommonCommonChecktargetsuspiciousindividualModuleClassMethods;
+extern long long ggame_ai__ExecuteGetMessageDataForReturnFromDamageClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__ExecuteGetMessageDataForReturnFromDamageClass;
+extern const void* const* const ggame_ai__ExecuteGetMessageDataForReturnFromDamageClassMethods;
+extern long long ggame_ai__GetIsMaxNumZeroClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__GetIsMaxNumZeroClass;
+extern const void* const* const ggame_ai__GetIsMaxNumZeroClassMethods;
+extern long long ggame_ai__GetNextLinearVelocityClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__GetNextLinearVelocityClass;
+extern const void* const* const ggame_ai__GetNextLinearVelocityClassMethods;
+extern long long ggame_ai__IsQueryCctJumpRequestedClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__IsQueryCctJumpRequestedClass;
+extern const void* const* const ggame_ai__IsQueryCctJumpRequestedClassMethods;
+extern long long ggame_ai__OneShotPhysicsGetWaterSinkRateClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotPhysicsGetWaterSinkRateClass;
+extern const void* const* const ggame_ai__OneShotPhysicsGetWaterSinkRateClassMethods;
+extern long long ggame_ai__QUeryMathInterpolationCubicBezierCurveClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QUeryMathInterpolationCubicBezierCurveClass;
+extern const void* const* const ggame_ai__QUeryMathInterpolationCubicBezierCurveClassMethods;
+extern long long ggame_ai__QieryAIScheduleIsIgnoreAnimDrivenTurnClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QieryAIScheduleIsIgnoreAnimDrivenTurnClass;
+extern const void* const* const ggame_ai__QieryAIScheduleIsIgnoreAnimDrivenTurnClassMethods;
+extern long long ggame_ai__QieryAIScheduleIsRailMoveReverseClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QieryAIScheduleIsRailMoveReverseClass;
+extern const void* const* const ggame_ai__QieryAIScheduleIsRailMoveReverseClassMethods;
+extern long long ggame_ai__QueryAABBInScreenClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryAABBInScreenClass;
+extern const void* const* const ggame_ai__QueryAABBInScreenClassMethods;
+extern long long ggame_ai__QueryAIScheduleCalcChaseTargetPosClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryAIScheduleCalcChaseTargetPosClass;
+extern const void* const* const ggame_ai__QueryAIScheduleCalcChaseTargetPosClassMethods;
+extern long long ggame_ai__QueryAIScheduleCalcFlyMoveReachHeightClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryAIScheduleCalcFlyMoveReachHeightClass;
+extern const void* const* const ggame_ai__QueryAIScheduleCalcFlyMoveReachHeightClassMethods;
+extern long long ggame_ai__QueryAIScheduleExistNavMeshCutAreaClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryAIScheduleExistNavMeshCutAreaClass;
+extern const void* const* const ggame_ai__QueryAIScheduleExistNavMeshCutAreaClassMethods;
+extern long long ggame_ai__QueryAIScheduleExistNextRailPointWaitASClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryAIScheduleExistNextRailPointWaitASClass;
+extern const void* const* const ggame_ai__QueryAIScheduleExistNextRailPointWaitASClassMethods;
+extern long long ggame_ai__QueryAIScheduleGetAnchorClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryAIScheduleGetAnchorClass;
+extern const void* const* const ggame_ai__QueryAIScheduleGetAnchorClassMethods;
+extern long long ggame_ai__QueryAIScheduleGetAnchorByActionTypeClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryAIScheduleGetAnchorByActionTypeClass;
+extern const void* const* const ggame_ai__QueryAIScheduleGetAnchorByActionTypeClassMethods;
+extern long long ggame_ai__QueryAIScheduleGetArrivalASNameClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryAIScheduleGetArrivalASNameClass;
+extern const void* const* const ggame_ai__QueryAIScheduleGetArrivalASNameClassMethods;
+extern long long ggame_ai__QueryAIScheduleGetBalloonMessageDisplayRestrictionInfoClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryAIScheduleGetBalloonMessageDisplayRestrictionInfoClass;
+extern const void* const* const ggame_ai__QueryAIScheduleGetBalloonMessageDisplayRestrictionInfoClassMethods;
+extern long long ggame_ai__QueryAIScheduleGetCanAwakeClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryAIScheduleGetCanAwakeClass;
+extern const void* const* const ggame_ai__QueryAIScheduleGetCanAwakeClassMethods;
+extern long long ggame_ai__QueryAIScheduleGetChaseReachASClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryAIScheduleGetChaseReachASClass;
+extern const void* const* const ggame_ai__QueryAIScheduleGetChaseReachASClassMethods;
+extern long long ggame_ai__QueryAIScheduleGetChaseStateClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryAIScheduleGetChaseStateClass;
+extern const void* const* const ggame_ai__QueryAIScheduleGetChaseStateClassMethods;
+extern long long ggame_ai__QueryAIScheduleGetCurRailIndexRelatedToChallengeProgressClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryAIScheduleGetCurRailIndexRelatedToChallengeProgressClass;
+extern const void* const* const ggame_ai__QueryAIScheduleGetCurRailIndexRelatedToChallengeProgressClassMethods;
+extern long long ggame_ai__QueryAIScheduleGetDesiredGearClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryAIScheduleGetDesiredGearClass;
+extern const void* const* const ggame_ai__QueryAIScheduleGetDesiredGearClassMethods;
+extern long long ggame_ai__QueryAIScheduleGetDistanceConsideredAsArrivalClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryAIScheduleGetDistanceConsideredAsArrivalClass;
+extern const void* const* const ggame_ai__QueryAIScheduleGetDistanceConsideredAsArrivalClassMethods;
+extern long long ggame_ai__QueryAIScheduleGetEmotionClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryAIScheduleGetEmotionClass;
+extern const void* const* const ggame_ai__QueryAIScheduleGetEmotionClassMethods;
+extern long long ggame_ai__QueryAIScheduleGetEquipmentStateClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryAIScheduleGetEquipmentStateClass;
+extern const void* const* const ggame_ai__QueryAIScheduleGetEquipmentStateClassMethods;
+extern long long ggame_ai__QueryAIScheduleGetEquipmentStateNoOverWriteClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryAIScheduleGetEquipmentStateNoOverWriteClass;
+extern const void* const* const ggame_ai__QueryAIScheduleGetEquipmentStateNoOverWriteClassMethods;
+extern long long ggame_ai__QueryAIScheduleGetEventTurnTargetPosClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryAIScheduleGetEventTurnTargetPosClass;
+extern const void* const* const ggame_ai__QueryAIScheduleGetEventTurnTargetPosClassMethods;
+extern long long ggame_ai__QueryAIScheduleGetEventTurnTypeClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryAIScheduleGetEventTurnTypeClass;
+extern const void* const* const ggame_ai__QueryAIScheduleGetEventTurnTypeClassMethods;
+extern long long ggame_ai__QueryAIScheduleGetFlyMoveClampVerticalImpulseClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryAIScheduleGetFlyMoveClampVerticalImpulseClass;
+extern const void* const* const ggame_ai__QueryAIScheduleGetFlyMoveClampVerticalImpulseClassMethods;
+extern long long ggame_ai__QueryAIScheduleGetFlyMoveSpeedApproachRateClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryAIScheduleGetFlyMoveSpeedApproachRateClass;
+extern const void* const* const ggame_ai__QueryAIScheduleGetFlyMoveSpeedApproachRateClassMethods;
+extern long long ggame_ai__QueryAIScheduleGetFlyWaitDistanceClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryAIScheduleGetFlyWaitDistanceClass;
+extern const void* const* const ggame_ai__QueryAIScheduleGetFlyWaitDistanceClassMethods;
+extern long long ggame_ai__QueryAIScheduleGetGatherLookTargetPosClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryAIScheduleGetGatherLookTargetPosClass;
+extern const void* const* const ggame_ai__QueryAIScheduleGetGatherLookTargetPosClassMethods;
+extern long long ggame_ai__QueryAIScheduleGetGatheringASNameClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryAIScheduleGetGatheringASNameClass;
+extern const void* const* const ggame_ai__QueryAIScheduleGetGatheringASNameClassMethods;
+extern long long ggame_ai__QueryAIScheduleGetGatheringStateTypeClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryAIScheduleGetGatheringStateTypeClass;
+extern const void* const* const ggame_ai__QueryAIScheduleGetGatheringStateTypeClassMethods;
+extern long long ggame_ai__QueryAIScheduleGetGreetTypeClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryAIScheduleGetGreetTypeClass;
+extern const void* const* const ggame_ai__QueryAIScheduleGetGreetTypeClassMethods;
+extern long long ggame_ai__QueryAIScheduleGetGuestGatherAndMoveInfoClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryAIScheduleGetGuestGatherAndMoveInfoClass;
+extern const void* const* const ggame_ai__QueryAIScheduleGetGuestGatherAndMoveInfoClassMethods;
+extern long long ggame_ai__QueryAIScheduleGetHostGatherAndMoveInfoClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryAIScheduleGetHostGatherAndMoveInfoClass;
+extern const void* const* const ggame_ai__QueryAIScheduleGetHostGatherAndMoveInfoClassMethods;
+extern long long ggame_ai__QueryAIScheduleGetIsAIScheduleBSAClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryAIScheduleGetIsAIScheduleBSAClass;
+extern const void* const* const ggame_ai__QueryAIScheduleGetIsAIScheduleBSAClassMethods;
+extern long long ggame_ai__QueryAIScheduleGetIsAlignmentWaitPositionClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryAIScheduleGetIsAlignmentWaitPositionClass;
+extern const void* const* const ggame_ai__QueryAIScheduleGetIsAlignmentWaitPositionClassMethods;
+extern long long ggame_ai__QueryAIScheduleGetIsChaseClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryAIScheduleGetIsChaseClass;
+extern const void* const* const ggame_ai__QueryAIScheduleGetIsChaseClassMethods;
+extern long long ggame_ai__QueryAIScheduleGetIsTargetInChaseAreaClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryAIScheduleGetIsTargetInChaseAreaClass;
+extern const void* const* const ggame_ai__QueryAIScheduleGetIsTargetInChaseAreaClassMethods;
+extern long long ggame_ai__QueryAIScheduleGetIsThreatEndAnimClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryAIScheduleGetIsThreatEndAnimClass;
+extern const void* const* const ggame_ai__QueryAIScheduleGetIsThreatEndAnimClassMethods;
+extern long long ggame_ai__QueryAIScheduleGetIsWarpTriggeredByOcarinaSunSongClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryAIScheduleGetIsWarpTriggeredByOcarinaSunSongClass;
+extern const void* const* const ggame_ai__QueryAIScheduleGetIsWarpTriggeredByOcarinaSunSongClassMethods;
+extern long long ggame_ai__QueryAIScheduleGetLastArrivedPositionClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryAIScheduleGetLastArrivedPositionClass;
+extern const void* const* const ggame_ai__QueryAIScheduleGetLastArrivedPositionClassMethods;
+extern long long ggame_ai__QueryAIScheduleGetLastRailPointIndexClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryAIScheduleGetLastRailPointIndexClass;
+extern const void* const* const ggame_ai__QueryAIScheduleGetLastRailPointIndexClassMethods;
+extern long long ggame_ai__QueryAIScheduleGetLastTerrorLevelClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryAIScheduleGetLastTerrorLevelClass;
+extern const void* const* const ggame_ai__QueryAIScheduleGetLastTerrorLevelClassMethods;
+extern long long ggame_ai__QueryAIScheduleGetLastTerrorTypeClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryAIScheduleGetLastTerrorTypeClass;
+extern const void* const* const ggame_ai__QueryAIScheduleGetLastTerrorTypeClassMethods;
+extern long long ggame_ai__QueryAIScheduleGetLogCategoryClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryAIScheduleGetLogCategoryClass;
+extern const void* const* const ggame_ai__QueryAIScheduleGetLogCategoryClassMethods;
+extern long long ggame_ai__QueryAIScheduleGetMoveTargetPosClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryAIScheduleGetMoveTargetPosClass;
+extern const void* const* const ggame_ai__QueryAIScheduleGetMoveTargetPosClassMethods;
+extern long long ggame_ai__QueryAIScheduleGetMovingASNameClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryAIScheduleGetMovingASNameClass;
+extern const void* const* const ggame_ai__QueryAIScheduleGetMovingASNameClassMethods;
+extern long long ggame_ai__QueryAIScheduleGetMovingUpperASNameClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryAIScheduleGetMovingUpperASNameClass;
+extern const void* const* const ggame_ai__QueryAIScheduleGetMovingUpperASNameClassMethods;
+extern long long ggame_ai__QueryAIScheduleGetNotArrivalHeightClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryAIScheduleGetNotArrivalHeightClass;
+extern const void* const* const ggame_ai__QueryAIScheduleGetNotArrivalHeightClassMethods;
+extern long long ggame_ai__QueryAIScheduleGetPostureClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryAIScheduleGetPostureClass;
+extern const void* const* const ggame_ai__QueryAIScheduleGetPostureClassMethods;
+extern long long ggame_ai__QueryAIScheduleGetPreTargetAnchorClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryAIScheduleGetPreTargetAnchorClass;
+extern const void* const* const ggame_ai__QueryAIScheduleGetPreTargetAnchorClassMethods;
+extern long long ggame_ai__QueryAIScheduleGetRailCurrentIndexClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryAIScheduleGetRailCurrentIndexClass;
+extern const void* const* const ggame_ai__QueryAIScheduleGetRailCurrentIndexClassMethods;
+extern long long ggame_ai__QueryAIScheduleGetRailDirectionAngleClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryAIScheduleGetRailDirectionAngleClass;
+extern const void* const* const ggame_ai__QueryAIScheduleGetRailDirectionAngleClassMethods;
+extern long long ggame_ai__QueryAIScheduleGetRailIndexClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryAIScheduleGetRailIndexClass;
+extern const void* const* const ggame_ai__QueryAIScheduleGetRailIndexClassMethods;
+extern long long ggame_ai__QueryAIScheduleGetRailPointClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryAIScheduleGetRailPointClass;
+extern const void* const* const ggame_ai__QueryAIScheduleGetRailPointClassMethods;
+extern long long ggame_ai__QueryAIScheduleGetRailTraceTargetPosClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryAIScheduleGetRailTraceTargetPosClass;
+extern const void* const* const ggame_ai__QueryAIScheduleGetRailTraceTargetPosClassMethods;
+extern long long ggame_ai__QueryAIScheduleGetRailWaitASClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryAIScheduleGetRailWaitASClass;
+extern const void* const* const ggame_ai__QueryAIScheduleGetRailWaitASClassMethods;
+extern long long ggame_ai__QueryAIScheduleGetRescueWarpAnchorClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryAIScheduleGetRescueWarpAnchorClass;
+extern const void* const* const ggame_ai__QueryAIScheduleGetRescueWarpAnchorClassMethods;
+extern long long ggame_ai__QueryAIScheduleGetRoamWaitTimeClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryAIScheduleGetRoamWaitTimeClass;
+extern const void* const* const ggame_ai__QueryAIScheduleGetRoamWaitTimeClassMethods;
+extern long long ggame_ai__QueryAIScheduleGetTakeOffHeightAndFrameClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryAIScheduleGetTakeOffHeightAndFrameClass;
+extern const void* const* const ggame_ai__QueryAIScheduleGetTakeOffHeightAndFrameClassMethods;
+extern long long ggame_ai__QueryAIScheduleGetTargetAnchorClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryAIScheduleGetTargetAnchorClass;
+extern const void* const* const ggame_ai__QueryAIScheduleGetTargetAnchorClassMethods;
+extern long long ggame_ai__QueryAIScheduleGetTerrorAffiliationClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryAIScheduleGetTerrorAffiliationClass;
+extern const void* const* const ggame_ai__QueryAIScheduleGetTerrorAffiliationClassMethods;
+extern long long ggame_ai__QueryAIScheduleGetTerrorLevelClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryAIScheduleGetTerrorLevelClass;
+extern const void* const* const ggame_ai__QueryAIScheduleGetTerrorLevelClassMethods;
+extern long long ggame_ai__QueryAIScheduleGetTerrorTargetPosClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryAIScheduleGetTerrorTargetPosClass;
+extern const void* const* const ggame_ai__QueryAIScheduleGetTerrorTargetPosClassMethods;
+extern long long ggame_ai__QueryAIScheduleGetTerrorTypeClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryAIScheduleGetTerrorTypeClass;
+extern const void* const* const ggame_ai__QueryAIScheduleGetTerrorTypeClassMethods;
+extern long long ggame_ai__QueryAIScheduleGetTimerClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryAIScheduleGetTimerClass;
+extern const void* const* const ggame_ai__QueryAIScheduleGetTimerClassMethods;
+extern long long ggame_ai__QueryAIScheduleGetTurnASNameClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryAIScheduleGetTurnASNameClass;
+extern const void* const* const ggame_ai__QueryAIScheduleGetTurnASNameClassMethods;
+extern long long ggame_ai__QueryAIScheduleGetVectorDegree180ClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryAIScheduleGetVectorDegree180Class;
+extern const void* const* const ggame_ai__QueryAIScheduleGetVectorDegree180ClassMethods;
+extern long long ggame_ai__QueryAIScheduleGetWaitASByCurrentPostureClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryAIScheduleGetWaitASByCurrentPostureClass;
+extern const void* const* const ggame_ai__QueryAIScheduleGetWaitASByCurrentPostureClassMethods;
+extern long long ggame_ai__QueryAIScheduleGetWaitASNameWhenVeryCloseClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryAIScheduleGetWaitASNameWhenVeryCloseClass;
+extern const void* const* const ggame_ai__QueryAIScheduleGetWaitASNameWhenVeryCloseClassMethods;
+extern long long ggame_ai__QueryAIScheduleGetWaitASPostThreatendClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryAIScheduleGetWaitASPostThreatendClass;
+extern const void* const* const ggame_ai__QueryAIScheduleGetWaitASPostThreatendClassMethods;
+extern long long ggame_ai__QueryAIScheduleGetWaitArrivalASNameClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryAIScheduleGetWaitArrivalASNameClass;
+extern const void* const* const ggame_ai__QueryAIScheduleGetWaitArrivalASNameClassMethods;
+extern long long ggame_ai__QueryAIScheduleHaveTalkEventRelatedClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryAIScheduleHaveTalkEventRelatedClass;
+extern const void* const* const ggame_ai__QueryAIScheduleHaveTalkEventRelatedClassMethods;
+extern long long ggame_ai__QueryAIScheduleIsAIScheduleFlagClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryAIScheduleIsAIScheduleFlagClass;
+extern const void* const* const ggame_ai__QueryAIScheduleIsAIScheduleFlagClassMethods;
+extern long long ggame_ai__QueryAIScheduleIsArriveTransformFixedClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryAIScheduleIsArriveTransformFixedClass;
+extern const void* const* const ggame_ai__QueryAIScheduleIsArriveTransformFixedClassMethods;
+extern long long ggame_ai__QueryAIScheduleIsArrivedClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryAIScheduleIsArrivedClass;
+extern const void* const* const ggame_ai__QueryAIScheduleIsArrivedClassMethods;
+extern long long ggame_ai__QueryAIScheduleIsBalloonMessageDisplayRestrictionSpecialEntryClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryAIScheduleIsBalloonMessageDisplayRestrictionSpecialEntryClass;
+extern const void* const* const ggame_ai__QueryAIScheduleIsBalloonMessageDisplayRestrictionSpecialEntryClassMethods;
+extern long long ggame_ai__QueryAIScheduleIsDisplayTerrorMessageOnlyClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryAIScheduleIsDisplayTerrorMessageOnlyClass;
+extern const void* const* const ggame_ai__QueryAIScheduleIsDisplayTerrorMessageOnlyClassMethods;
+extern long long ggame_ai__QueryAIScheduleIsEventContinueArrivalASClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryAIScheduleIsEventContinueArrivalASClass;
+extern const void* const* const ggame_ai__QueryAIScheduleIsEventContinueArrivalASClassMethods;
+extern long long ggame_ai__QueryAIScheduleIsFloatingWaterClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryAIScheduleIsFloatingWaterClass;
+extern const void* const* const ggame_ai__QueryAIScheduleIsFloatingWaterClassMethods;
+extern long long ggame_ai__QueryAIScheduleIsFlyMoveClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryAIScheduleIsFlyMoveClass;
+extern const void* const* const ggame_ai__QueryAIScheduleIsFlyMoveClassMethods;
+extern long long ggame_ai__QueryAIScheduleIsFlyingClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryAIScheduleIsFlyingClass;
+extern const void* const* const ggame_ai__QueryAIScheduleIsFlyingClassMethods;
+extern long long ggame_ai__QueryAIScheduleIsForceArrivedClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryAIScheduleIsForceArrivedClass;
+extern const void* const* const ggame_ai__QueryAIScheduleIsForceArrivedClassMethods;
+extern long long ggame_ai__QueryAIScheduleIsGetUpWhenTalkClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryAIScheduleIsGetUpWhenTalkClass;
+extern const void* const* const ggame_ai__QueryAIScheduleIsGetUpWhenTalkClassMethods;
+extern long long ggame_ai__QueryAIScheduleIsGreetClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryAIScheduleIsGreetClass;
+extern const void* const* const ggame_ai__QueryAIScheduleIsGreetClassMethods;
+extern long long ggame_ai__QueryAIScheduleIsInRailTraceRatePosClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryAIScheduleIsInRailTraceRatePosClass;
+extern const void* const* const ggame_ai__QueryAIScheduleIsInRailTraceRatePosClassMethods;
+extern long long ggame_ai__QueryAIScheduleIsKeepPostureWhenGetUpClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryAIScheduleIsKeepPostureWhenGetUpClass;
+extern const void* const* const ggame_ai__QueryAIScheduleIsKeepPostureWhenGetUpClassMethods;
+extern long long ggame_ai__QueryAIScheduleIsNeedCalcInLODClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryAIScheduleIsNeedCalcInLODClass;
+extern const void* const* const ggame_ai__QueryAIScheduleIsNeedCalcInLODClassMethods;
+extern long long ggame_ai__QueryAIScheduleIsOverCurrentPointWaitFrameClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryAIScheduleIsOverCurrentPointWaitFrameClass;
+extern const void* const* const ggame_ai__QueryAIScheduleIsOverCurrentPointWaitFrameClassMethods;
+extern long long ggame_ai__QueryAIScheduleIsOwnerSleepInBedClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryAIScheduleIsOwnerSleepInBedClass;
+extern const void* const* const ggame_ai__QueryAIScheduleIsOwnerSleepInBedClassMethods;
+extern long long ggame_ai__QueryAIScheduleIsOwnerSleepingClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryAIScheduleIsOwnerSleepingClass;
+extern const void* const* const ggame_ai__QueryAIScheduleIsOwnerSleepingClassMethods;
+extern long long ggame_ai__QueryAIScheduleIsRailMoveClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryAIScheduleIsRailMoveClass;
+extern const void* const* const ggame_ai__QueryAIScheduleIsRailMoveClassMethods;
+extern long long ggame_ai__QueryAIScheduleIsSleepBedAndGroundClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryAIScheduleIsSleepBedAndGroundClass;
+extern const void* const* const ggame_ai__QueryAIScheduleIsSleepBedAndGroundClassMethods;
+extern long long ggame_ai__QueryAIScheduleIsSwimmingClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryAIScheduleIsSwimmingClass;
+extern const void* const* const ggame_ai__QueryAIScheduleIsSwimmingClassMethods;
+extern long long ggame_ai__QueryAIScheduleIsThroughGroundClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryAIScheduleIsThroughGroundClass;
+extern const void* const* const ggame_ai__QueryAIScheduleIsThroughGroundClassMethods;
+extern long long ggame_ai__QueryAIScheduleIsTurnToTargetFromVeryCloseClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryAIScheduleIsTurnToTargetFromVeryCloseClass;
+extern const void* const* const ggame_ai__QueryAIScheduleIsTurnToTargetFromVeryCloseClassMethods;
+extern long long ggame_ai__QueryAIScheduleIsTurnToTerrorClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryAIScheduleIsTurnToTerrorClass;
+extern const void* const* const ggame_ai__QueryAIScheduleIsTurnToTerrorClassMethods;
+extern long long ggame_ai__QueryAIScheduleIsWaitingAtRailPointClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryAIScheduleIsWaitingAtRailPointClass;
+extern const void* const* const ggame_ai__QueryAIScheduleIsWaitingAtRailPointClassMethods;
+extern long long ggame_ai__QueryAIScheduleJudgeEndTurnClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryAIScheduleJudgeEndTurnClass;
+extern const void* const* const ggame_ai__QueryAIScheduleJudgeEndTurnClassMethods;
+extern long long ggame_ai__QueryAIScheduleRailIsAdjustAndRotateClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryAIScheduleRailIsAdjustAndRotateClass;
+extern const void* const* const ggame_ai__QueryAIScheduleRailIsAdjustAndRotateClassMethods;
+extern long long ggame_ai__QueryAIScheduleTryGetGatherActorLinkClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryAIScheduleTryGetGatherActorLinkClass;
+extern const void* const* const ggame_ai__QueryAIScheduleTryGetGatherActorLinkClassMethods;
+extern long long ggame_ai__QueryAIScheduleTryGetRailTraceRatePosClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryAIScheduleTryGetRailTraceRatePosClass;
+extern const void* const* const ggame_ai__QueryAIScheduleTryGetRailTraceRatePosClassMethods;
+extern long long ggame_ai__QueryAIScheduleTurnToFriendlyActorClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryAIScheduleTurnToFriendlyActorClass;
+extern const void* const* const ggame_ai__QueryAIScheduleTurnToFriendlyActorClassMethods;
+extern long long ggame_ai__QueryAIScheduleUseCustomTerrorMessageClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryAIScheduleUseCustomTerrorMessageClass;
+extern const void* const* const ggame_ai__QueryAIScheduleUseCustomTerrorMessageClassMethods;
+extern long long ggame_ai__QueryAIScheduleUseDefaultInterruptDamageActionClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryAIScheduleUseDefaultInterruptDamageActionClass;
+extern const void* const* const ggame_ai__QueryAIScheduleUseDefaultInterruptDamageActionClassMethods;
+extern long long ggame_ai__QueryAISchedulergetCurrentAIScheduleClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryAISchedulergetCurrentAIScheduleClass;
+extern const void* const* const ggame_ai__QueryAISchedulergetCurrentAIScheduleClassMethods;
+extern long long ggame_ai__QueryASCalcAnimeDrivenDeltaPosAndRotClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryASCalcAnimeDrivenDeltaPosAndRotClass;
+extern const void* const* const ggame_ai__QueryASCalcAnimeDrivenDeltaPosAndRotClassMethods;
+extern long long ggame_ai__QueryASCheckEnableAndSearchPartialSlotClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryASCheckEnableAndSearchPartialSlotClass;
+extern const void* const* const ggame_ai__QueryASCheckEnableAndSearchPartialSlotClassMethods;
+extern long long ggame_ai__QueryASGetCurrentCommandClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryASGetCurrentCommandClass;
+extern const void* const* const ggame_ai__QueryASGetCurrentCommandClassMethods;
+extern long long ggame_ai__QueryASGetCurrentCommandFromActorLinkClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryASGetCurrentCommandFromActorLinkClass;
+extern const void* const* const ggame_ai__QueryASGetCurrentCommandFromActorLinkClassMethods;
+extern long long ggame_ai__QueryASGetCurrentFrameClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryASGetCurrentFrameClass;
+extern const void* const* const ggame_ai__QueryASGetCurrentFrameClassMethods;
+extern long long ggame_ai__QueryASGetCurrentModelMorphTypeClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryASGetCurrentModelMorphTypeClass;
+extern const void* const* const ggame_ai__QueryASGetCurrentModelMorphTypeClassMethods;
+extern long long ggame_ai__QueryASGetEndFrameClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryASGetEndFrameClass;
+extern const void* const* const ggame_ai__QueryASGetEndFrameClassMethods;
+extern long long ggame_ai__QueryASGetHoldEventClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryASGetHoldEventClass;
+extern const void* const* const ggame_ai__QueryASGetHoldEventClassMethods;
+extern long long ggame_ai__QueryASGetHoldEventAccelerationClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryASGetHoldEventAccelerationClass;
+extern const void* const* const ggame_ai__QueryASGetHoldEventAccelerationClassMethods;
+extern long long ggame_ai__QueryASGetHoldEventAcceptInputClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryASGetHoldEventAcceptInputClass;
+extern const void* const* const ggame_ai__QueryASGetHoldEventAcceptInputClassMethods;
+extern long long ggame_ai__QueryASGetHoldEventAnmGroupClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryASGetHoldEventAnmGroupClass;
+extern const void* const* const ggame_ai__QueryASGetHoldEventAnmGroupClassMethods;
+extern long long ggame_ai__QueryASGetHoldEventAnmSeqCancelClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryASGetHoldEventAnmSeqCancelClass;
+extern const void* const* const ggame_ai__QueryASGetHoldEventAnmSeqCancelClassMethods;
+extern long long ggame_ai__QueryASGetHoldEventAtCollisionClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryASGetHoldEventAtCollisionClass;
+extern const void* const* const ggame_ai__QueryASGetHoldEventAtCollisionClassMethods;
+extern long long ggame_ai__QueryASGetHoldEventAttachmentVisibleOnClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryASGetHoldEventAttachmentVisibleOnClass;
+extern const void* const* const ggame_ai__QueryASGetHoldEventAttachmentVisibleOnClassMethods;
+extern long long ggame_ai__QueryASGetHoldEventAwarenessScaleClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryASGetHoldEventAwarenessScaleClass;
+extern const void* const* const ggame_ai__QueryASGetHoldEventAwarenessScaleClassMethods;
+extern long long ggame_ai__QueryASGetHoldEventBindFairyClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryASGetHoldEventBindFairyClass;
+extern const void* const* const ggame_ai__QueryASGetHoldEventBindFairyClassMethods;
+extern long long ggame_ai__QueryASGetHoldEventBounceSuppressorClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryASGetHoldEventBounceSuppressorClass;
+extern const void* const* const ggame_ai__QueryASGetHoldEventBounceSuppressorClassMethods;
+extern long long ggame_ai__QueryASGetHoldEventBowChargeClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryASGetHoldEventBowChargeClass;
+extern const void* const* const ggame_ai__QueryASGetHoldEventBowChargeClassMethods;
+extern long long ggame_ai__QueryASGetHoldEventBurstPeriodClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryASGetHoldEventBurstPeriodClass;
+extern const void* const* const ggame_ai__QueryASGetHoldEventBurstPeriodClassMethods;
+extern long long ggame_ai__QueryASGetHoldEventChanceAttackAfterClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryASGetHoldEventChanceAttackAfterClass;
+extern const void* const* const ggame_ai__QueryASGetHoldEventChanceAttackAfterClassMethods;
+extern long long ggame_ai__QueryASGetHoldEventChangeFormClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryASGetHoldEventChangeFormClass;
+extern const void* const* const ggame_ai__QueryASGetHoldEventChangeFormClassMethods;
+extern long long ggame_ai__QueryASGetHoldEventChangeSeFloorContactClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryASGetHoldEventChangeSeFloorContactClass;
+extern const void* const* const ggame_ai__QueryASGetHoldEventChangeSeFloorContactClassMethods;
+extern long long ggame_ai__QueryASGetHoldEventDecelerationClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryASGetHoldEventDecelerationClass;
+extern const void* const* const ggame_ai__QueryASGetHoldEventDecelerationClassMethods;
+extern long long ggame_ai__QueryASGetHoldEventDisableAIScheduleLODClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryASGetHoldEventDisableAIScheduleLODClass;
+extern const void* const* const ggame_ai__QueryASGetHoldEventDisableAIScheduleLODClassMethods;
+extern long long ggame_ai__QueryASGetHoldEventDisableArmFaceEventClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryASGetHoldEventDisableArmFaceEventClass;
+extern const void* const* const ggame_ai__QueryASGetHoldEventDisableArmFaceEventClassMethods;
+extern long long ggame_ai__QueryASGetHoldEventDisableBoneModifierClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryASGetHoldEventDisableBoneModifierClass;
+extern const void* const* const ggame_ai__QueryASGetHoldEventDisableBoneModifierClassMethods;
+extern long long ggame_ai__QueryASGetHoldEventDisableGuardClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryASGetHoldEventDisableGuardClass;
+extern const void* const* const ggame_ai__QueryASGetHoldEventDisableGuardClassMethods;
+extern long long ggame_ai__QueryASGetHoldEventDiveClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryASGetHoldEventDiveClass;
+extern const void* const* const ggame_ai__QueryASGetHoldEventDiveClassMethods;
+extern long long ggame_ai__QueryASGetHoldEventDodgeClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryASGetHoldEventDodgeClass;
+extern const void* const* const ggame_ai__QueryASGetHoldEventDodgeClassMethods;
+extern long long ggame_ai__QueryASGetHoldEventEffectOnClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryASGetHoldEventEffectOnClass;
+extern const void* const* const ggame_ai__QueryASGetHoldEventEffectOnClassMethods;
+extern long long ggame_ai__QueryASGetHoldEventFailedCancelClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryASGetHoldEventFailedCancelClass;
+extern const void* const* const ggame_ai__QueryASGetHoldEventFailedCancelClassMethods;
+extern long long ggame_ai__QueryASGetHoldEventFixedMoveDirectionClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryASGetHoldEventFixedMoveDirectionClass;
+extern const void* const* const ggame_ai__QueryASGetHoldEventFixedMoveDirectionClassMethods;
+extern long long ggame_ai__QueryASGetHoldEventFloorContactClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryASGetHoldEventFloorContactClass;
+extern const void* const* const ggame_ai__QueryASGetHoldEventFloorContactClassMethods;
+extern long long ggame_ai__QueryASGetHoldEventFootIKClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryASGetHoldEventFootIKClass;
+extern const void* const* const ggame_ai__QueryASGetHoldEventFootIKClassMethods;
+extern long long ggame_ai__QueryASGetHoldEventFreeMovingClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryASGetHoldEventFreeMovingClass;
+extern const void* const* const ggame_ai__QueryASGetHoldEventFreeMovingClassMethods;
+extern long long ggame_ai__QueryASGetHoldEventGanonGanonSweepOut_829a44a0ClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryASGetHoldEventGanonGanonSweepOut_829a44a0Class;
+extern const void* const* const ggame_ai__QueryASGetHoldEventGanonGanonSweepOut_829a44a0ClassMethods;
+extern long long ggame_ai__QueryASGetHoldEventGetOffBackClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryASGetHoldEventGetOffBackClass;
+extern const void* const* const ggame_ai__QueryASGetHoldEventGetOffBackClassMethods;
+extern long long ggame_ai__QueryASGetHoldEventGohmaPointLightType_80e699b0ClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryASGetHoldEventGohmaPointLightType_80e699b0Class;
+extern const void* const* const ggame_ai__QueryASGetHoldEventGohmaPointLightType_80e699b0ClassMethods;
+extern long long ggame_ai__QueryASGetHoldEventGuard_829a5350ClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryASGetHoldEventGuard_829a5350Class;
+extern const void* const* const ggame_ai__QueryASGetHoldEventGuard_829a5350ClassMethods;
+extern long long ggame_ai__QueryASGetHoldEventGuardBreakClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryASGetHoldEventGuardBreakClass;
+extern const void* const* const ggame_ai__QueryASGetHoldEventGuardBreakClassMethods;
+extern long long ggame_ai__QueryASGetHoldEventHandIKClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryASGetHoldEventHandIKClass;
+extern const void* const* const ggame_ai__QueryASGetHoldEventHandIKClassMethods;
+extern long long ggame_ai__QueryASGetHoldEventHasToSyncRiderAnmClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryASGetHoldEventHasToSyncRiderAnmClass;
+extern const void* const* const ggame_ai__QueryASGetHoldEventHasToSyncRiderAnmClassMethods;
+extern long long ggame_ai__QueryASGetHoldEventHoldingEyeBoneVariationClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryASGetHoldEventHoldingEyeBoneVariationClass;
+extern const void* const* const ggame_ai__QueryASGetHoldEventHoldingEyeBoneVariationClassMethods;
+extern long long ggame_ai__QueryASGetHoldEventHoldingEyeTextureVariationClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryASGetHoldEventHoldingEyeTextureVariationClass;
+extern const void* const* const ggame_ai__QueryASGetHoldEventHoldingEyeTextureVariationClassMethods;
+extern long long ggame_ai__QueryASGetHoldEventInfoBindFairyFromActorLinkClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryASGetHoldEventInfoBindFairyFromActorLinkClass;
+extern const void* const* const ggame_ai__QueryASGetHoldEventInfoBindFairyFromActorLinkClassMethods;
+extern long long ggame_ai__QueryASGetHoldEventInvalidAutoHeadLookIKClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryASGetHoldEventInvalidAutoHeadLookIKClass;
+extern const void* const* const ggame_ai__QueryASGetHoldEventInvalidAutoHeadLookIKClassMethods;
+extern long long ggame_ai__QueryASGetHoldEventJstAvdRec_829a8680ClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryASGetHoldEventJstAvdRec_829a8680Class;
+extern const void* const* const ggame_ai__QueryASGetHoldEventJstAvdRec_829a8680ClassMethods;
+extern long long ggame_ai__QueryASGetHoldEventJumpCancelClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryASGetHoldEventJumpCancelClass;
+extern const void* const* const ggame_ai__QueryASGetHoldEventJumpCancelClassMethods;
+extern long long ggame_ai__QueryASGetHoldEventKeepBoneControlAngleClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryASGetHoldEventKeepBoneControlAngleClass;
+extern const void* const* const ggame_ai__QueryASGetHoldEventKeepBoneControlAngleClassMethods;
+extern long long ggame_ai__QueryASGetHoldEventLadderStepSyncClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryASGetHoldEventLadderStepSyncClass;
+extern const void* const* const ggame_ai__QueryASGetHoldEventLadderStepSyncClassMethods;
+extern long long ggame_ai__QueryASGetHoldEventLieClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryASGetHoldEventLieClass;
+extern const void* const* const ggame_ai__QueryASGetHoldEventLieClassMethods;
+extern long long ggame_ai__QueryASGetHoldEventLimitLookIKClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryASGetHoldEventLimitLookIKClass;
+extern const void* const* const ggame_ai__QueryASGetHoldEventLimitLookIKClassMethods;
+extern long long ggame_ai__QueryASGetHoldEventLookIKClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryASGetHoldEventLookIKClass;
+extern const void* const* const ggame_ai__QueryASGetHoldEventLookIKClassMethods;
+extern long long ggame_ai__QueryASGetHoldEventModelInvisibleClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryASGetHoldEventModelInvisibleClass;
+extern const void* const* const ggame_ai__QueryASGetHoldEventModelInvisibleClassMethods;
+extern long long ggame_ai__QueryASGetHoldEventMogurudoWaitEatingClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryASGetHoldEventMogurudoWaitEatingClass;
+extern const void* const* const ggame_ai__QueryASGetHoldEventMogurudoWaitEatingClassMethods;
+extern long long ggame_ai__QueryASGetHoldEventNaviRotateRate_80ccaa20ClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryASGetHoldEventNaviRotateRate_80ccaa20Class;
+extern const void* const* const ggame_ai__QueryASGetHoldEventNaviRotateRate_80ccaa20ClassMethods;
+extern long long ggame_ai__QueryASGetHoldEventNoAutoAimClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryASGetHoldEventNoAutoAimClass;
+extern const void* const* const ggame_ai__QueryASGetHoldEventNoAutoAimClassMethods;
+extern long long ggame_ai__QueryASGetHoldEventNoBlinkChangeFaceEmotionClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryASGetHoldEventNoBlinkChangeFaceEmotionClass;
+extern const void* const* const ggame_ai__QueryASGetHoldEventNoBlinkChangeFaceEmotionClassMethods;
+extern long long ggame_ai__QueryASGetHoldEventNoChangeASClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryASGetHoldEventNoChangeASClass;
+extern const void* const* const ggame_ai__QueryASGetHoldEventNoChangeASClassMethods;
+extern long long ggame_ai__QueryASGetHoldEventNoChangeFaceASClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryASGetHoldEventNoChangeFaceASClass;
+extern const void* const* const ggame_ai__QueryASGetHoldEventNoChangeFaceASClassMethods;
+extern long long ggame_ai__QueryASGetHoldEventNoCurveInputASClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryASGetHoldEventNoCurveInputASClass;
+extern const void* const* const ggame_ai__QueryASGetHoldEventNoCurveInputASClassMethods;
+extern long long ggame_ai__QueryASGetHoldEventNoFaceControllClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryASGetHoldEventNoFaceControllClass;
+extern const void* const* const ggame_ai__QueryASGetHoldEventNoFaceControllClassMethods;
+extern long long ggame_ai__QueryASGetHoldEventNoFeedbackControlClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryASGetHoldEventNoFeedbackControlClass;
+extern const void* const* const ggame_ai__QueryASGetHoldEventNoFeedbackControlClassMethods;
+extern long long ggame_ai__QueryASGetHoldEventNoSeFloorContactClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryASGetHoldEventNoSeFloorContactClass;
+extern const void* const* const ggame_ai__QueryASGetHoldEventNoSeFloorContactClassMethods;
+extern long long ggame_ai__QueryASGetHoldEventNoSpursClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryASGetHoldEventNoSpursClass;
+extern const void* const* const ggame_ai__QueryASGetHoldEventNoSpursClassMethods;
+extern long long ggame_ai__QueryASGetHoldEventNoiseClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryASGetHoldEventNoiseClass;
+extern const void* const* const ggame_ai__QueryASGetHoldEventNoiseClassMethods;
+extern long long ggame_ai__QueryASGetHoldEventOffClothClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryASGetHoldEventOffClothClass;
+extern const void* const* const ggame_ai__QueryASGetHoldEventOffClothClassMethods;
+extern long long ggame_ai__QueryASGetHoldEventOffHelperBoneClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryASGetHoldEventOffHelperBoneClass;
+extern const void* const* const ggame_ai__QueryASGetHoldEventOffHelperBoneClassMethods;
+extern long long ggame_ai__QueryASGetHoldEventOffTgSensorFilterClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryASGetHoldEventOffTgSensorFilterClass;
+extern const void* const* const ggame_ai__QueryASGetHoldEventOffTgSensorFilterClassMethods;
+}
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* OneshotDeleteTargetFromMemory::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__OneshotDeleteTargetFromMemoryClassGuard, [] { ggame_ai__OneshotDeleteTargetFromMemoryClass.methods = ggame_ai__OneshotDeleteTargetFromMemoryClassMethods + 2; });
+    return &ggame_ai__OneshotDeleteTargetFromMemoryClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* OneshotDisableAmiiboMaskTalkFlag::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__OneshotDisableAmiiboMaskTalkFlagClassGuard, [] { ggame_ai__OneshotDisableAmiiboMaskTalkFlagClass.methods = ggame_ai__OneshotDisableAmiiboMaskTalkFlagClassMethods + 2; });
+    return &ggame_ai__OneshotDisableAmiiboMaskTalkFlagClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* OneshotDisableMaskTalkFlag::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__OneshotDisableMaskTalkFlagClassGuard, [] { ggame_ai__OneshotDisableMaskTalkFlagClass.methods = ggame_ai__OneshotDisableMaskTalkFlagClassMethods + 2; });
+    return &ggame_ai__OneshotDisableMaskTalkFlagClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* OneshotDisableRecentTalkFlag::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__OneshotDisableRecentTalkFlagClassGuard, [] { ggame_ai__OneshotDisableRecentTalkFlagClass.methods = ggame_ai__OneshotDisableRecentTalkFlagClassMethods + 2; });
+    return &ggame_ai__OneshotDisableRecentTalkFlagClass;
+}
+}  // namespace game::ai
+
+namespace game {
+const ::game::cls::ClassDescriptor* ai_84a66400::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame__ai_84a66400ClassGuard, [] { ggame__ai_84a66400Class.methods = ggame__ai_84a66400ClassMethods + 2; });
+    return &ggame__ai_84a66400Class;
+}
+}  // namespace game
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* OneshotDynamicEquipmentChangeChemicalTemporaryFlag::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__OneshotDynamicEquipmentChangeChemicalTemporaryFlagClassGuard, [] { ggame_ai__OneshotDynamicEquipmentChangeChemicalTemporaryFlagClass.methods = ggame_ai__OneshotDynamicEquipmentChangeChemicalTemporaryFlagClassMethods + 2; });
+    return &ggame_ai__OneshotDynamicEquipmentChangeChemicalTemporaryFlagClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* OneshotEditLocationalLight::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__OneshotEditLocationalLightClassGuard, [] { ggame_ai__OneshotEditLocationalLightClass.methods = ggame_ai__OneshotEditLocationalLightClassMethods + 2; });
+    return &ggame_ai__OneshotEditLocationalLightClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* OneshotEditLocationalLightAmplifier::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__OneshotEditLocationalLightAmplifierClassGuard, [] { ggame_ai__OneshotEditLocationalLightAmplifierClass.methods = ggame_ai__OneshotEditLocationalLightAmplifierClassMethods + 2; });
+    return &ggame_ai__OneshotEditLocationalLightAmplifierClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* OneshotEnterGameSafetySection::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__OneshotEnterGameSafetySectionClassGuard, [] { ggame_ai__OneshotEnterGameSafetySectionClass.methods = ggame_ai__OneshotEnterGameSafetySectionClassMethods + 2; });
+    return &ggame_ai__OneshotEnterGameSafetySectionClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* OneshotEventPlayerClimbOff::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__OneshotEventPlayerClimbOffClassGuard, [] { ggame_ai__OneshotEventPlayerClimbOffClass.methods = ggame_ai__OneshotEventPlayerClimbOffClassMethods + 2; });
+    return &ggame_ai__OneshotEventPlayerClimbOffClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* OneshotEventPlayerGetOff::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__OneshotEventPlayerGetOffClassGuard, [] { ggame_ai__OneshotEventPlayerGetOffClass.methods = ggame_ai__OneshotEventPlayerGetOffClassMethods + 2; });
+    return &ggame_ai__OneshotEventPlayerGetOffClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* OneshotEventPlayerLookAtObject::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__OneshotEventPlayerLookAtObjectClassGuard, [] { ggame_ai__OneshotEventPlayerLookAtObjectClass.methods = ggame_ai__OneshotEventPlayerLookAtObjectClassMethods + 2; });
+    return &ggame_ai__OneshotEventPlayerLookAtObjectClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* OneshotEventPlayerRequestUpdateFallDistancePos::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__OneshotEventPlayerRequestUpdateFallDistancePosClassGuard, [] { ggame_ai__OneshotEventPlayerRequestUpdateFallDistancePosClass.methods = ggame_ai__OneshotEventPlayerRequestUpdateFallDistancePosClassMethods + 2; });
+    return &ggame_ai__OneshotEventPlayerRequestUpdateFallDistancePosClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* OneshotEventPlayerResetBoneControl::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__OneshotEventPlayerResetBoneControlClassGuard, [] { ggame_ai__OneshotEventPlayerResetBoneControlClass.methods = ggame_ai__OneshotEventPlayerResetBoneControlClassMethods + 2; });
+    return &ggame_ai__OneshotEventPlayerResetBoneControlClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* OneshotGameBalanceReleaseMeleeBattlePermission::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__OneshotGameBalanceReleaseMeleeBattlePermissionClassGuard, [] { ggame_ai__OneshotGameBalanceReleaseMeleeBattlePermissionClass.methods = ggame_ai__OneshotGameBalanceReleaseMeleeBattlePermissionClassMethods + 2; });
+    return &ggame_ai__OneshotGameBalanceReleaseMeleeBattlePermissionClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* OneshotGenericClearSpeaker::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__OneshotGenericClearSpeakerClassGuard, [] { ggame_ai__OneshotGenericClearSpeakerClass.methods = ggame_ai__OneshotGenericClearSpeakerClassMethods + 2; });
+    return &ggame_ai__OneshotGenericClearSpeakerClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* OneshotHandIKSetExternalTarget::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__OneshotHandIKSetExternalTargetClassGuard, [] { ggame_ai__OneshotHandIKSetExternalTargetClass.methods = ggame_ai__OneshotHandIKSetExternalTargetClassMethods + 2; });
+    return &ggame_ai__OneshotHandIKSetExternalTargetClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* OneshotHorseCancelJump::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__OneshotHorseCancelJumpClassGuard, [] { ggame_ai__OneshotHorseCancelJumpClass.methods = ggame_ai__OneshotHorseCancelJumpClassMethods + 2; });
+    return &ggame_ai__OneshotHorseCancelJumpClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* OneshotIncreaseRupee::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__OneshotIncreaseRupeeClassGuard, [] { ggame_ai__OneshotIncreaseRupeeClass.methods = ggame_ai__OneshotIncreaseRupeeClassMethods + 2; });
+    return &ggame_ai__OneshotIncreaseRupeeClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* OneshotLeaveGameSafetySection::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__OneshotLeaveGameSafetySectionClassGuard, [] { ggame_ai__OneshotLeaveGameSafetySectionClass.methods = ggame_ai__OneshotLeaveGameSafetySectionClassMethods + 2; });
+    return &ggame_ai__OneshotLeaveGameSafetySectionClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* OneshotLookIKArbiterActivateByTargetSlot::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__OneshotLookIKArbiterActivateByTargetSlotClassGuard, [] { ggame_ai__OneshotLookIKArbiterActivateByTargetSlotClass.methods = ggame_ai__OneshotLookIKArbiterActivateByTargetSlotClassMethods + 2; });
+    return &ggame_ai__OneshotLookIKArbiterActivateByTargetSlotClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* OneshotLookIKArbiterDeactivate::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__OneshotLookIKArbiterDeactivateClassGuard, [] { ggame_ai__OneshotLookIKArbiterDeactivateClass.methods = ggame_ai__OneshotLookIKArbiterDeactivateClassMethods + 2; });
+    return &ggame_ai__OneshotLookIKArbiterDeactivateClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* OneshotLookIKArbiterForbidFromEvent::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__OneshotLookIKArbiterForbidFromEventClassGuard, [] { ggame_ai__OneshotLookIKArbiterForbidFromEventClass.methods = ggame_ai__OneshotLookIKArbiterForbidFromEventClassMethods + 2; });
+    return &ggame_ai__OneshotLookIKArbiterForbidFromEventClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* OneshotLookIKArbiterResetForbidFromEvent::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__OneshotLookIKArbiterResetForbidFromEventClassGuard, [] { ggame_ai__OneshotLookIKArbiterResetForbidFromEventClass.methods = ggame_ai__OneshotLookIKArbiterResetForbidFromEventClassMethods + 2; });
+    return &ggame_ai__OneshotLookIKArbiterResetForbidFromEventClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* OneshotModelSetMaterialVisible::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__OneshotModelSetMaterialVisibleClassGuard, [] { ggame_ai__OneshotModelSetMaterialVisibleClass.methods = ggame_ai__OneshotModelSetMaterialVisibleClassMethods + 2; });
+    return &ggame_ai__OneshotModelSetMaterialVisibleClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* OneshotNavMeshObjectRequestChangeSilhouetteModeByIndex::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__OneshotNavMeshObjectRequestChangeSilhouetteModeByIndexClassGuard, [] { ggame_ai__OneshotNavMeshObjectRequestChangeSilhouetteModeByIndexClass.methods = ggame_ai__OneshotNavMeshObjectRequestChangeSilhouetteModeByIndexClassMethods + 2; });
+    return &ggame_ai__OneshotNavMeshObjectRequestChangeSilhouetteModeByIndexClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* OneshotNorifyCutChangeForGraphics::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__OneshotNorifyCutChangeForGraphicsClassGuard, [] { ggame_ai__OneshotNorifyCutChangeForGraphicsClass.methods = ggame_ai__OneshotNorifyCutChangeForGraphicsClassMethods + 2; });
+    return &ggame_ai__OneshotNorifyCutChangeForGraphicsClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* OneshotOverwriteSceneShadingParams::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__OneshotOverwriteSceneShadingParamsClassGuard, [] { ggame_ai__OneshotOverwriteSceneShadingParamsClass.methods = ggame_ai__OneshotOverwriteSceneShadingParamsClassMethods + 2; });
+    return &ggame_ai__OneshotOverwriteSceneShadingParamsClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* OneshotOwnedHorseRequestParticipateInPlayingMainEvent::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__OneshotOwnedHorseRequestParticipateInPlayingMainEventClassGuard, [] { ggame_ai__OneshotOwnedHorseRequestParticipateInPlayingMainEventClass.methods = ggame_ai__OneshotOwnedHorseRequestParticipateInPlayingMainEventClassMethods + 2; });
+    return &ggame_ai__OneshotOwnedHorseRequestParticipateInPlayingMainEventClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* OneshotPhysicsChangeNoClamber::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__OneshotPhysicsChangeNoClamberClassGuard, [] { ggame_ai__OneshotPhysicsChangeNoClamberClass.methods = ggame_ai__OneshotPhysicsChangeNoClamberClassMethods + 2; });
+    return &ggame_ai__OneshotPhysicsChangeNoClamberClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* OneshotPlayerCameraNotifyCameraSwitchAlphaController::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__OneshotPlayerCameraNotifyCameraSwitchAlphaControllerClassGuard, [] { ggame_ai__OneshotPlayerCameraNotifyCameraSwitchAlphaControllerClass.methods = ggame_ai__OneshotPlayerCameraNotifyCameraSwitchAlphaControllerClassMethods + 2; });
+    return &ggame_ai__OneshotPlayerCameraNotifyCameraSwitchAlphaControllerClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* OneshotPlayerResetVirtualKeyTrigAttackWithPreInput::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__OneshotPlayerResetVirtualKeyTrigAttackWithPreInputClassGuard, [] { ggame_ai__OneshotPlayerResetVirtualKeyTrigAttackWithPreInputClass.methods = ggame_ai__OneshotPlayerResetVirtualKeyTrigAttackWithPreInputClassMethods + 2; });
+    return &ggame_ai__OneshotPlayerResetVirtualKeyTrigAttackWithPreInputClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* OneshotPlayerResetVirtualKeyTrigUseItemWithPreInput::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__OneshotPlayerResetVirtualKeyTrigUseItemWithPreInputClassGuard, [] { ggame_ai__OneshotPlayerResetVirtualKeyTrigUseItemWithPreInputClass.methods = ggame_ai__OneshotPlayerResetVirtualKeyTrigUseItemWithPreInputClassMethods + 2; });
+    return &ggame_ai__OneshotPlayerResetVirtualKeyTrigUseItemWithPreInputClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* OneshotQuadRupedSetGearPause::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__OneshotQuadRupedSetGearPauseClassGuard, [] { ggame_ai__OneshotQuadRupedSetGearPauseClass.methods = ggame_ai__OneshotQuadRupedSetGearPauseClassMethods + 2; });
+    return &ggame_ai__OneshotQuadRupedSetGearPauseClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* OneshotRagdollReactionControllerChangeCollisionMode::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__OneshotRagdollReactionControllerChangeCollisionModeClassGuard, [] { ggame_ai__OneshotRagdollReactionControllerChangeCollisionModeClass.methods = ggame_ai__OneshotRagdollReactionControllerChangeCollisionModeClassMethods + 2; });
+    return &ggame_ai__OneshotRagdollReactionControllerChangeCollisionModeClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* OneshotRefindRangeGameSafetySection::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__OneshotRefindRangeGameSafetySectionClassGuard, [] { ggame_ai__OneshotRefindRangeGameSafetySectionClass.methods = ggame_ai__OneshotRefindRangeGameSafetySectionClassMethods + 2; });
+    return &ggame_ai__OneshotRefindRangeGameSafetySectionClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* OneshotRequestPathQuery::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__OneshotRequestPathQueryClassGuard, [] { ggame_ai__OneshotRequestPathQueryClass.methods = ggame_ai__OneshotRequestPathQueryClassMethods + 2; });
+    return &ggame_ai__OneshotRequestPathQueryClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* OneshotRequestUpdateBrainShiledWaste::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__OneshotRequestUpdateBrainShiledWasteClassGuard, [] { ggame_ai__OneshotRequestUpdateBrainShiledWasteClass.methods = ggame_ai__OneshotRequestUpdateBrainShiledWasteClassMethods + 2; });
+    return &ggame_ai__OneshotRequestUpdateBrainShiledWasteClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* OneshotResetMassScale::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__OneshotResetMassScaleClassGuard, [] { ggame_ai__OneshotResetMassScaleClass.methods = ggame_ai__OneshotResetMassScaleClassMethods + 2; });
+    return &ggame_ai__OneshotResetMassScaleClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* OneshotResetOneShotActionSeqContainerKey::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__OneshotResetOneShotActionSeqContainerKeyClassGuard, [] { ggame_ai__OneshotResetOneShotActionSeqContainerKeyClass.methods = ggame_ai__OneshotResetOneShotActionSeqContainerKeyClassMethods + 2; });
+    return &ggame_ai__OneshotResetOneShotActionSeqContainerKeyClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* OneshotResetPerceptionParam::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__OneshotResetPerceptionParamClassGuard, [] { ggame_ai__OneshotResetPerceptionParamClass.methods = ggame_ai__OneshotResetPerceptionParamClassMethods + 2; });
+    return &ggame_ai__OneshotResetPerceptionParamClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* OneshotResetStopGeneralCounter::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__OneshotResetStopGeneralCounterClassGuard, [] { ggame_ai__OneshotResetStopGeneralCounterClass.methods = ggame_ai__OneshotResetStopGeneralCounterClassMethods + 2; });
+    return &ggame_ai__OneshotResetStopGeneralCounterClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* OneshotSelectChallenge::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__OneshotSelectChallengeClassGuard, [] { ggame_ai__OneshotSelectChallengeClass.methods = ggame_ai__OneshotSelectChallengeClassMethods + 2; });
+    return &ggame_ai__OneshotSelectChallengeClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* OneshotSetCutChangeCopyFrameNum::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__OneshotSetCutChangeCopyFrameNumClassGuard, [] { ggame_ai__OneshotSetCutChangeCopyFrameNumClass.methods = ggame_ai__OneshotSetCutChangeCopyFrameNumClassMethods + 2; });
+    return &ggame_ai__OneshotSetCutChangeCopyFrameNumClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* OneshotSetDynamicResolutionLoadThreshold::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__OneshotSetDynamicResolutionLoadThresholdClassGuard, [] { ggame_ai__OneshotSetDynamicResolutionLoadThresholdClass.methods = ggame_ai__OneshotSetDynamicResolutionLoadThresholdClassMethods + 2; });
+    return &ggame_ai__OneshotSetDynamicResolutionLoadThresholdClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* OneshotSetEnableHandIKExternalTarget::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__OneshotSetEnableHandIKExternalTargetClassGuard, [] { ggame_ai__OneshotSetEnableHandIKExternalTargetClass.methods = ggame_ai__OneshotSetEnableHandIKExternalTargetClassMethods + 2; });
+    return &ggame_ai__OneshotSetEnableHandIKExternalTargetClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* OneshotSetFadeTypeToEventFade::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__OneshotSetFadeTypeToEventFadeClassGuard, [] { ggame_ai__OneshotSetFadeTypeToEventFadeClass.methods = ggame_ai__OneshotSetFadeTypeToEventFadeClassMethods + 2; });
+    return &ggame_ai__OneshotSetFadeTypeToEventFadeClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* OneshotSetLODDisableCounter::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__OneshotSetLODDisableCounterClassGuard, [] { ggame_ai__OneshotSetLODDisableCounterClass.methods = ggame_ai__OneshotSetLODDisableCounterClassMethods + 2; });
+    return &ggame_ai__OneshotSetLODDisableCounterClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* OneshotSetLookIKPauseEnable::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__OneshotSetLookIKPauseEnableClassGuard, [] { ggame_ai__OneshotSetLookIKPauseEnableClass.methods = ggame_ai__OneshotSetLookIKPauseEnableClassMethods + 2; });
+    return &ggame_ai__OneshotSetLookIKPauseEnableClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* OneshotSetMassScale::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__OneshotSetMassScaleClassGuard, [] { ggame_ai__OneshotSetMassScaleClass.methods = ggame_ai__OneshotSetMassScaleClassMethods + 2; });
+    return &ggame_ai__OneshotSetMassScaleClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* OneshotSetMessageAdditionalChoice::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__OneshotSetMessageAdditionalChoiceClassGuard, [] { ggame_ai__OneshotSetMessageAdditionalChoiceClass.methods = ggame_ai__OneshotSetMessageAdditionalChoiceClassMethods + 2; });
+    return &ggame_ai__OneshotSetMessageAdditionalChoiceClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* OneshotSetOverwriteMaxWindSpeed::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__OneshotSetOverwriteMaxWindSpeedClassGuard, [] { ggame_ai__OneshotSetOverwriteMaxWindSpeedClass.methods = ggame_ai__OneshotSetOverwriteMaxWindSpeedClassMethods + 2; });
+    return &ggame_ai__OneshotSetOverwriteMaxWindSpeedClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* OneshotSetPixelScaleForModelLod::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__OneshotSetPixelScaleForModelLodClassGuard, [] { ggame_ai__OneshotSetPixelScaleForModelLodClass.methods = ggame_ai__OneshotSetPixelScaleForModelLodClassMethods + 2; });
+    return &ggame_ai__OneshotSetPixelScaleForModelLodClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* OneshotSetTargetToMemory::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__OneshotSetTargetToMemoryClassGuard, [] { ggame_ai__OneshotSetTargetToMemoryClass.methods = ggame_ai__OneshotSetTargetToMemoryClassMethods + 2; });
+    return &ggame_ai__OneshotSetTargetToMemoryClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* OneshotStopGeneralCounter::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__OneshotStopGeneralCounterClassGuard, [] { ggame_ai__OneshotStopGeneralCounterClass.methods = ggame_ai__OneshotStopGeneralCounterClassMethods + 2; });
+    return &ggame_ai__OneshotStopGeneralCounterClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* OneshotTryCutFoliage::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__OneshotTryCutFoliageClassGuard, [] { ggame_ai__OneshotTryCutFoliageClass.methods = ggame_ai__OneshotTryCutFoliageClassMethods + 2; });
+    return &ggame_ai__OneshotTryCutFoliageClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* OneshotTrySetBoolToASBlackboard::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__OneshotTrySetBoolToASBlackboardClassGuard, [] { ggame_ai__OneshotTrySetBoolToASBlackboardClass.methods = ggame_ai__OneshotTrySetBoolToASBlackboardClassMethods + 2; });
+    return &ggame_ai__OneshotTrySetBoolToASBlackboardClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* OneshotTrySetF32ToASBlackboard::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__OneshotTrySetF32ToASBlackboardClassGuard, [] { ggame_ai__OneshotTrySetF32ToASBlackboardClass.methods = ggame_ai__OneshotTrySetF32ToASBlackboardClassMethods + 2; });
+    return &ggame_ai__OneshotTrySetF32ToASBlackboardClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* OneshotWarpRidableAnimalToTargetPosAndRot::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__OneshotWarpRidableAnimalToTargetPosAndRotClassGuard, [] { ggame_ai__OneshotWarpRidableAnimalToTargetPosAndRotClass.methods = ggame_ai__OneshotWarpRidableAnimalToTargetPosAndRotClassMethods + 2; });
+    return &ggame_ai__OneshotWarpRidableAnimalToTargetPosAndRotClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* OneshotWarpToNearAnchor::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__OneshotWarpToNearAnchorClassGuard, [] { ggame_ai__OneshotWarpToNearAnchorClass.methods = ggame_ai__OneshotWarpToNearAnchorClassMethods + 2; });
+    return &ggame_ai__OneshotWarpToNearAnchorClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* OneshotWarpToStarterLinkAnchor::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__OneshotWarpToStarterLinkAnchorClassGuard, [] { ggame_ai__OneshotWarpToStarterLinkAnchorClass.methods = ggame_ai__OneshotWarpToStarterLinkAnchorClassMethods + 2; });
+    return &ggame_ai__OneshotWarpToStarterLinkAnchorClass;
+}
+}  // namespace game::ai
+
+namespace game {
+const ::game::cls::ClassDescriptor* ai_84a6b028::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame__ai_84a6b028ClassGuard, [] { ggame__ai_84a6b028Class.methods = ggame__ai_84a6b028ClassMethods + 2; });
+    return &ggame__ai_84a6b028Class;
+}
+}  // namespace game
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* OneshotWarpToTargetPosAndYRot::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__OneshotWarpToTargetPosAndYRotClassGuard, [] { ggame_ai__OneshotWarpToTargetPosAndYRotClass.methods = ggame_ai__OneshotWarpToTargetPosAndYRotClassMethods + 2; });
+    return &ggame_ai__OneshotWarpToTargetPosAndYRotClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* OneshotXLinkSetPropertyF32::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__OneshotXLinkSetPropertyF32ClassGuard, [] { ggame_ai__OneshotXLinkSetPropertyF32Class.methods = ggame_ai__OneshotXLinkSetPropertyF32ClassMethods + 2; });
+    return &ggame_ai__OneshotXLinkSetPropertyF32Class;
+}
+}  // namespace game::ai
+
+namespace game {
+const ::game::cls::ClassDescriptor* ai_84a6b418::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame__ai_84a6b418ClassGuard, [] { ggame__ai_84a6b418Class.methods = ggame__ai_84a6b418ClassMethods + 2; });
+    return &ggame__ai_84a6b418Class;
+}
+}  // namespace game
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* PathFindingRequestPathWithTargetSlotModule::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__PathFindingRequestPathWithTargetSlotModuleClassGuard, [] { ggame_ai__PathFindingRequestPathWithTargetSlotModuleClass.methods = ggame_ai__PathFindingRequestPathWithTargetSlotModuleClassMethods + 2; });
+    return &ggame_ai__PathFindingRequestPathWithTargetSlotModuleClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* SetGeneralCounter::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__SetGeneralCounterClassGuard, [] { ggame_ai__SetGeneralCounterClass.methods = ggame_ai__SetGeneralCounterClassMethods + 2; });
+    return &ggame_ai__SetGeneralCounterClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* SetIsAttackMotion::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__SetIsAttackMotionClassGuard, [] { ggame_ai__SetIsAttackMotionClass.methods = ggame_ai__SetIsAttackMotionClassMethods + 2; });
+    return &ggame_ai__SetIsAttackMotionClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* WmClearHountedWastelandOutAreaTimeRatio::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__WmClearHountedWastelandOutAreaTimeRatioClassGuard, [] { ggame_ai__WmClearHountedWastelandOutAreaTimeRatioClass.methods = ggame_ai__WmClearHountedWastelandOutAreaTimeRatioClassMethods + 2; });
+    return &ggame_ai__WmClearHountedWastelandOutAreaTimeRatioClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* CommonIsReturnFromExternalDamageModule::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__CommonIsReturnFromExternalDamageModuleClassGuard, [] { ggame_ai__CommonIsReturnFromExternalDamageModuleClass.methods = ggame_ai__CommonIsReturnFromExternalDamageModuleClassMethods + 2; });
+    return &ggame_ai__CommonIsReturnFromExternalDamageModuleClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* CommonPhysicsCheckWallHitModule::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__CommonPhysicsCheckWallHitModuleClassGuard, [] { ggame_ai__CommonPhysicsCheckWallHitModuleClass.methods = ggame_ai__CommonPhysicsCheckWallHitModuleClassMethods + 2; });
+    return &ggame_ai__CommonPhysicsCheckWallHitModuleClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* EnemyCommonCommonChecktargetsuspiciousindividualModule::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__EnemyCommonCommonChecktargetsuspiciousindividualModuleClassGuard, [] { ggame_ai__EnemyCommonCommonChecktargetsuspiciousindividualModuleClass.methods = ggame_ai__EnemyCommonCommonChecktargetsuspiciousindividualModuleClassMethods + 2; });
+    return &ggame_ai__EnemyCommonCommonChecktargetsuspiciousindividualModuleClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* ExecuteGetMessageDataForReturnFromDamage::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__ExecuteGetMessageDataForReturnFromDamageClassGuard, [] { ggame_ai__ExecuteGetMessageDataForReturnFromDamageClass.methods = ggame_ai__ExecuteGetMessageDataForReturnFromDamageClassMethods + 2; });
+    return &ggame_ai__ExecuteGetMessageDataForReturnFromDamageClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* GetIsMaxNumZero::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__GetIsMaxNumZeroClassGuard, [] { ggame_ai__GetIsMaxNumZeroClass.methods = ggame_ai__GetIsMaxNumZeroClassMethods + 2; });
+    return &ggame_ai__GetIsMaxNumZeroClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* GetNextLinearVelocity::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__GetNextLinearVelocityClassGuard, [] { ggame_ai__GetNextLinearVelocityClass.methods = ggame_ai__GetNextLinearVelocityClassMethods + 2; });
+    return &ggame_ai__GetNextLinearVelocityClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* IsQueryCctJumpRequested::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__IsQueryCctJumpRequestedClassGuard, [] { ggame_ai__IsQueryCctJumpRequestedClass.methods = ggame_ai__IsQueryCctJumpRequestedClassMethods + 2; });
+    return &ggame_ai__IsQueryCctJumpRequestedClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* OneShotPhysicsGetWaterSinkRate::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__OneShotPhysicsGetWaterSinkRateClassGuard, [] { ggame_ai__OneShotPhysicsGetWaterSinkRateClass.methods = ggame_ai__OneShotPhysicsGetWaterSinkRateClassMethods + 2; });
+    return &ggame_ai__OneShotPhysicsGetWaterSinkRateClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QUeryMathInterpolationCubicBezierCurve::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QUeryMathInterpolationCubicBezierCurveClassGuard, [] { ggame_ai__QUeryMathInterpolationCubicBezierCurveClass.methods = ggame_ai__QUeryMathInterpolationCubicBezierCurveClassMethods + 2; });
+    return &ggame_ai__QUeryMathInterpolationCubicBezierCurveClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QieryAIScheduleIsIgnoreAnimDrivenTurn::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QieryAIScheduleIsIgnoreAnimDrivenTurnClassGuard, [] { ggame_ai__QieryAIScheduleIsIgnoreAnimDrivenTurnClass.methods = ggame_ai__QieryAIScheduleIsIgnoreAnimDrivenTurnClassMethods + 2; });
+    return &ggame_ai__QieryAIScheduleIsIgnoreAnimDrivenTurnClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QieryAIScheduleIsRailMoveReverse::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QieryAIScheduleIsRailMoveReverseClassGuard, [] { ggame_ai__QieryAIScheduleIsRailMoveReverseClass.methods = ggame_ai__QieryAIScheduleIsRailMoveReverseClassMethods + 2; });
+    return &ggame_ai__QieryAIScheduleIsRailMoveReverseClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryAABBInScreen::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryAABBInScreenClassGuard, [] { ggame_ai__QueryAABBInScreenClass.methods = ggame_ai__QueryAABBInScreenClassMethods + 2; });
+    return &ggame_ai__QueryAABBInScreenClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryAIScheduleCalcChaseTargetPos::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryAIScheduleCalcChaseTargetPosClassGuard, [] { ggame_ai__QueryAIScheduleCalcChaseTargetPosClass.methods = ggame_ai__QueryAIScheduleCalcChaseTargetPosClassMethods + 2; });
+    return &ggame_ai__QueryAIScheduleCalcChaseTargetPosClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryAIScheduleCalcFlyMoveReachHeight::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryAIScheduleCalcFlyMoveReachHeightClassGuard, [] { ggame_ai__QueryAIScheduleCalcFlyMoveReachHeightClass.methods = ggame_ai__QueryAIScheduleCalcFlyMoveReachHeightClassMethods + 2; });
+    return &ggame_ai__QueryAIScheduleCalcFlyMoveReachHeightClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryAIScheduleExistNavMeshCutArea::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryAIScheduleExistNavMeshCutAreaClassGuard, [] { ggame_ai__QueryAIScheduleExistNavMeshCutAreaClass.methods = ggame_ai__QueryAIScheduleExistNavMeshCutAreaClassMethods + 2; });
+    return &ggame_ai__QueryAIScheduleExistNavMeshCutAreaClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryAIScheduleExistNextRailPointWaitAS::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryAIScheduleExistNextRailPointWaitASClassGuard, [] { ggame_ai__QueryAIScheduleExistNextRailPointWaitASClass.methods = ggame_ai__QueryAIScheduleExistNextRailPointWaitASClassMethods + 2; });
+    return &ggame_ai__QueryAIScheduleExistNextRailPointWaitASClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryAIScheduleGetAnchor::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryAIScheduleGetAnchorClassGuard, [] { ggame_ai__QueryAIScheduleGetAnchorClass.methods = ggame_ai__QueryAIScheduleGetAnchorClassMethods + 2; });
+    return &ggame_ai__QueryAIScheduleGetAnchorClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryAIScheduleGetAnchorByActionType::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryAIScheduleGetAnchorByActionTypeClassGuard, [] { ggame_ai__QueryAIScheduleGetAnchorByActionTypeClass.methods = ggame_ai__QueryAIScheduleGetAnchorByActionTypeClassMethods + 2; });
+    return &ggame_ai__QueryAIScheduleGetAnchorByActionTypeClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryAIScheduleGetArrivalASName::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryAIScheduleGetArrivalASNameClassGuard, [] { ggame_ai__QueryAIScheduleGetArrivalASNameClass.methods = ggame_ai__QueryAIScheduleGetArrivalASNameClassMethods + 2; });
+    return &ggame_ai__QueryAIScheduleGetArrivalASNameClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryAIScheduleGetBalloonMessageDisplayRestrictionInfo::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryAIScheduleGetBalloonMessageDisplayRestrictionInfoClassGuard, [] { ggame_ai__QueryAIScheduleGetBalloonMessageDisplayRestrictionInfoClass.methods = ggame_ai__QueryAIScheduleGetBalloonMessageDisplayRestrictionInfoClassMethods + 2; });
+    return &ggame_ai__QueryAIScheduleGetBalloonMessageDisplayRestrictionInfoClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryAIScheduleGetCanAwake::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryAIScheduleGetCanAwakeClassGuard, [] { ggame_ai__QueryAIScheduleGetCanAwakeClass.methods = ggame_ai__QueryAIScheduleGetCanAwakeClassMethods + 2; });
+    return &ggame_ai__QueryAIScheduleGetCanAwakeClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryAIScheduleGetChaseReachAS::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryAIScheduleGetChaseReachASClassGuard, [] { ggame_ai__QueryAIScheduleGetChaseReachASClass.methods = ggame_ai__QueryAIScheduleGetChaseReachASClassMethods + 2; });
+    return &ggame_ai__QueryAIScheduleGetChaseReachASClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryAIScheduleGetChaseState::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryAIScheduleGetChaseStateClassGuard, [] { ggame_ai__QueryAIScheduleGetChaseStateClass.methods = ggame_ai__QueryAIScheduleGetChaseStateClassMethods + 2; });
+    return &ggame_ai__QueryAIScheduleGetChaseStateClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryAIScheduleGetCurRailIndexRelatedToChallengeProgress::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryAIScheduleGetCurRailIndexRelatedToChallengeProgressClassGuard, [] { ggame_ai__QueryAIScheduleGetCurRailIndexRelatedToChallengeProgressClass.methods = ggame_ai__QueryAIScheduleGetCurRailIndexRelatedToChallengeProgressClassMethods + 2; });
+    return &ggame_ai__QueryAIScheduleGetCurRailIndexRelatedToChallengeProgressClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryAIScheduleGetDesiredGear::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryAIScheduleGetDesiredGearClassGuard, [] { ggame_ai__QueryAIScheduleGetDesiredGearClass.methods = ggame_ai__QueryAIScheduleGetDesiredGearClassMethods + 2; });
+    return &ggame_ai__QueryAIScheduleGetDesiredGearClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryAIScheduleGetDistanceConsideredAsArrival::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryAIScheduleGetDistanceConsideredAsArrivalClassGuard, [] { ggame_ai__QueryAIScheduleGetDistanceConsideredAsArrivalClass.methods = ggame_ai__QueryAIScheduleGetDistanceConsideredAsArrivalClassMethods + 2; });
+    return &ggame_ai__QueryAIScheduleGetDistanceConsideredAsArrivalClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryAIScheduleGetEmotion::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryAIScheduleGetEmotionClassGuard, [] { ggame_ai__QueryAIScheduleGetEmotionClass.methods = ggame_ai__QueryAIScheduleGetEmotionClassMethods + 2; });
+    return &ggame_ai__QueryAIScheduleGetEmotionClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryAIScheduleGetEquipmentState::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryAIScheduleGetEquipmentStateClassGuard, [] { ggame_ai__QueryAIScheduleGetEquipmentStateClass.methods = ggame_ai__QueryAIScheduleGetEquipmentStateClassMethods + 2; });
+    return &ggame_ai__QueryAIScheduleGetEquipmentStateClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryAIScheduleGetEquipmentStateNoOverWrite::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryAIScheduleGetEquipmentStateNoOverWriteClassGuard, [] { ggame_ai__QueryAIScheduleGetEquipmentStateNoOverWriteClass.methods = ggame_ai__QueryAIScheduleGetEquipmentStateNoOverWriteClassMethods + 2; });
+    return &ggame_ai__QueryAIScheduleGetEquipmentStateNoOverWriteClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryAIScheduleGetEventTurnTargetPos::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryAIScheduleGetEventTurnTargetPosClassGuard, [] { ggame_ai__QueryAIScheduleGetEventTurnTargetPosClass.methods = ggame_ai__QueryAIScheduleGetEventTurnTargetPosClassMethods + 2; });
+    return &ggame_ai__QueryAIScheduleGetEventTurnTargetPosClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryAIScheduleGetEventTurnType::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryAIScheduleGetEventTurnTypeClassGuard, [] { ggame_ai__QueryAIScheduleGetEventTurnTypeClass.methods = ggame_ai__QueryAIScheduleGetEventTurnTypeClassMethods + 2; });
+    return &ggame_ai__QueryAIScheduleGetEventTurnTypeClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryAIScheduleGetFlyMoveClampVerticalImpulse::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryAIScheduleGetFlyMoveClampVerticalImpulseClassGuard, [] { ggame_ai__QueryAIScheduleGetFlyMoveClampVerticalImpulseClass.methods = ggame_ai__QueryAIScheduleGetFlyMoveClampVerticalImpulseClassMethods + 2; });
+    return &ggame_ai__QueryAIScheduleGetFlyMoveClampVerticalImpulseClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryAIScheduleGetFlyMoveSpeedApproachRate::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryAIScheduleGetFlyMoveSpeedApproachRateClassGuard, [] { ggame_ai__QueryAIScheduleGetFlyMoveSpeedApproachRateClass.methods = ggame_ai__QueryAIScheduleGetFlyMoveSpeedApproachRateClassMethods + 2; });
+    return &ggame_ai__QueryAIScheduleGetFlyMoveSpeedApproachRateClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryAIScheduleGetFlyWaitDistance::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryAIScheduleGetFlyWaitDistanceClassGuard, [] { ggame_ai__QueryAIScheduleGetFlyWaitDistanceClass.methods = ggame_ai__QueryAIScheduleGetFlyWaitDistanceClassMethods + 2; });
+    return &ggame_ai__QueryAIScheduleGetFlyWaitDistanceClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryAIScheduleGetGatherLookTargetPos::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryAIScheduleGetGatherLookTargetPosClassGuard, [] { ggame_ai__QueryAIScheduleGetGatherLookTargetPosClass.methods = ggame_ai__QueryAIScheduleGetGatherLookTargetPosClassMethods + 2; });
+    return &ggame_ai__QueryAIScheduleGetGatherLookTargetPosClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryAIScheduleGetGatheringASName::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryAIScheduleGetGatheringASNameClassGuard, [] { ggame_ai__QueryAIScheduleGetGatheringASNameClass.methods = ggame_ai__QueryAIScheduleGetGatheringASNameClassMethods + 2; });
+    return &ggame_ai__QueryAIScheduleGetGatheringASNameClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryAIScheduleGetGatheringStateType::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryAIScheduleGetGatheringStateTypeClassGuard, [] { ggame_ai__QueryAIScheduleGetGatheringStateTypeClass.methods = ggame_ai__QueryAIScheduleGetGatheringStateTypeClassMethods + 2; });
+    return &ggame_ai__QueryAIScheduleGetGatheringStateTypeClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryAIScheduleGetGreetType::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryAIScheduleGetGreetTypeClassGuard, [] { ggame_ai__QueryAIScheduleGetGreetTypeClass.methods = ggame_ai__QueryAIScheduleGetGreetTypeClassMethods + 2; });
+    return &ggame_ai__QueryAIScheduleGetGreetTypeClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryAIScheduleGetGuestGatherAndMoveInfo::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryAIScheduleGetGuestGatherAndMoveInfoClassGuard, [] { ggame_ai__QueryAIScheduleGetGuestGatherAndMoveInfoClass.methods = ggame_ai__QueryAIScheduleGetGuestGatherAndMoveInfoClassMethods + 2; });
+    return &ggame_ai__QueryAIScheduleGetGuestGatherAndMoveInfoClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryAIScheduleGetHostGatherAndMoveInfo::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryAIScheduleGetHostGatherAndMoveInfoClassGuard, [] { ggame_ai__QueryAIScheduleGetHostGatherAndMoveInfoClass.methods = ggame_ai__QueryAIScheduleGetHostGatherAndMoveInfoClassMethods + 2; });
+    return &ggame_ai__QueryAIScheduleGetHostGatherAndMoveInfoClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryAIScheduleGetIsAIScheduleBSA::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryAIScheduleGetIsAIScheduleBSAClassGuard, [] { ggame_ai__QueryAIScheduleGetIsAIScheduleBSAClass.methods = ggame_ai__QueryAIScheduleGetIsAIScheduleBSAClassMethods + 2; });
+    return &ggame_ai__QueryAIScheduleGetIsAIScheduleBSAClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryAIScheduleGetIsAlignmentWaitPosition::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryAIScheduleGetIsAlignmentWaitPositionClassGuard, [] { ggame_ai__QueryAIScheduleGetIsAlignmentWaitPositionClass.methods = ggame_ai__QueryAIScheduleGetIsAlignmentWaitPositionClassMethods + 2; });
+    return &ggame_ai__QueryAIScheduleGetIsAlignmentWaitPositionClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryAIScheduleGetIsChase::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryAIScheduleGetIsChaseClassGuard, [] { ggame_ai__QueryAIScheduleGetIsChaseClass.methods = ggame_ai__QueryAIScheduleGetIsChaseClassMethods + 2; });
+    return &ggame_ai__QueryAIScheduleGetIsChaseClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryAIScheduleGetIsTargetInChaseArea::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryAIScheduleGetIsTargetInChaseAreaClassGuard, [] { ggame_ai__QueryAIScheduleGetIsTargetInChaseAreaClass.methods = ggame_ai__QueryAIScheduleGetIsTargetInChaseAreaClassMethods + 2; });
+    return &ggame_ai__QueryAIScheduleGetIsTargetInChaseAreaClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryAIScheduleGetIsThreatEndAnim::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryAIScheduleGetIsThreatEndAnimClassGuard, [] { ggame_ai__QueryAIScheduleGetIsThreatEndAnimClass.methods = ggame_ai__QueryAIScheduleGetIsThreatEndAnimClassMethods + 2; });
+    return &ggame_ai__QueryAIScheduleGetIsThreatEndAnimClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryAIScheduleGetIsWarpTriggeredByOcarinaSunSong::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryAIScheduleGetIsWarpTriggeredByOcarinaSunSongClassGuard, [] { ggame_ai__QueryAIScheduleGetIsWarpTriggeredByOcarinaSunSongClass.methods = ggame_ai__QueryAIScheduleGetIsWarpTriggeredByOcarinaSunSongClassMethods + 2; });
+    return &ggame_ai__QueryAIScheduleGetIsWarpTriggeredByOcarinaSunSongClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryAIScheduleGetLastArrivedPosition::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryAIScheduleGetLastArrivedPositionClassGuard, [] { ggame_ai__QueryAIScheduleGetLastArrivedPositionClass.methods = ggame_ai__QueryAIScheduleGetLastArrivedPositionClassMethods + 2; });
+    return &ggame_ai__QueryAIScheduleGetLastArrivedPositionClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryAIScheduleGetLastRailPointIndex::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryAIScheduleGetLastRailPointIndexClassGuard, [] { ggame_ai__QueryAIScheduleGetLastRailPointIndexClass.methods = ggame_ai__QueryAIScheduleGetLastRailPointIndexClassMethods + 2; });
+    return &ggame_ai__QueryAIScheduleGetLastRailPointIndexClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryAIScheduleGetLastTerrorLevel::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryAIScheduleGetLastTerrorLevelClassGuard, [] { ggame_ai__QueryAIScheduleGetLastTerrorLevelClass.methods = ggame_ai__QueryAIScheduleGetLastTerrorLevelClassMethods + 2; });
+    return &ggame_ai__QueryAIScheduleGetLastTerrorLevelClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryAIScheduleGetLastTerrorType::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryAIScheduleGetLastTerrorTypeClassGuard, [] { ggame_ai__QueryAIScheduleGetLastTerrorTypeClass.methods = ggame_ai__QueryAIScheduleGetLastTerrorTypeClassMethods + 2; });
+    return &ggame_ai__QueryAIScheduleGetLastTerrorTypeClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryAIScheduleGetLogCategory::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryAIScheduleGetLogCategoryClassGuard, [] { ggame_ai__QueryAIScheduleGetLogCategoryClass.methods = ggame_ai__QueryAIScheduleGetLogCategoryClassMethods + 2; });
+    return &ggame_ai__QueryAIScheduleGetLogCategoryClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryAIScheduleGetMoveTargetPos::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryAIScheduleGetMoveTargetPosClassGuard, [] { ggame_ai__QueryAIScheduleGetMoveTargetPosClass.methods = ggame_ai__QueryAIScheduleGetMoveTargetPosClassMethods + 2; });
+    return &ggame_ai__QueryAIScheduleGetMoveTargetPosClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryAIScheduleGetMovingASName::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryAIScheduleGetMovingASNameClassGuard, [] { ggame_ai__QueryAIScheduleGetMovingASNameClass.methods = ggame_ai__QueryAIScheduleGetMovingASNameClassMethods + 2; });
+    return &ggame_ai__QueryAIScheduleGetMovingASNameClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryAIScheduleGetMovingUpperASName::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryAIScheduleGetMovingUpperASNameClassGuard, [] { ggame_ai__QueryAIScheduleGetMovingUpperASNameClass.methods = ggame_ai__QueryAIScheduleGetMovingUpperASNameClassMethods + 2; });
+    return &ggame_ai__QueryAIScheduleGetMovingUpperASNameClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryAIScheduleGetNotArrivalHeight::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryAIScheduleGetNotArrivalHeightClassGuard, [] { ggame_ai__QueryAIScheduleGetNotArrivalHeightClass.methods = ggame_ai__QueryAIScheduleGetNotArrivalHeightClassMethods + 2; });
+    return &ggame_ai__QueryAIScheduleGetNotArrivalHeightClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryAIScheduleGetPosture::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryAIScheduleGetPostureClassGuard, [] { ggame_ai__QueryAIScheduleGetPostureClass.methods = ggame_ai__QueryAIScheduleGetPostureClassMethods + 2; });
+    return &ggame_ai__QueryAIScheduleGetPostureClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryAIScheduleGetPreTargetAnchor::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryAIScheduleGetPreTargetAnchorClassGuard, [] { ggame_ai__QueryAIScheduleGetPreTargetAnchorClass.methods = ggame_ai__QueryAIScheduleGetPreTargetAnchorClassMethods + 2; });
+    return &ggame_ai__QueryAIScheduleGetPreTargetAnchorClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryAIScheduleGetRailCurrentIndex::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryAIScheduleGetRailCurrentIndexClassGuard, [] { ggame_ai__QueryAIScheduleGetRailCurrentIndexClass.methods = ggame_ai__QueryAIScheduleGetRailCurrentIndexClassMethods + 2; });
+    return &ggame_ai__QueryAIScheduleGetRailCurrentIndexClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryAIScheduleGetRailDirectionAngle::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryAIScheduleGetRailDirectionAngleClassGuard, [] { ggame_ai__QueryAIScheduleGetRailDirectionAngleClass.methods = ggame_ai__QueryAIScheduleGetRailDirectionAngleClassMethods + 2; });
+    return &ggame_ai__QueryAIScheduleGetRailDirectionAngleClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryAIScheduleGetRailIndex::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryAIScheduleGetRailIndexClassGuard, [] { ggame_ai__QueryAIScheduleGetRailIndexClass.methods = ggame_ai__QueryAIScheduleGetRailIndexClassMethods + 2; });
+    return &ggame_ai__QueryAIScheduleGetRailIndexClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryAIScheduleGetRailPoint::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryAIScheduleGetRailPointClassGuard, [] { ggame_ai__QueryAIScheduleGetRailPointClass.methods = ggame_ai__QueryAIScheduleGetRailPointClassMethods + 2; });
+    return &ggame_ai__QueryAIScheduleGetRailPointClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryAIScheduleGetRailTraceTargetPos::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryAIScheduleGetRailTraceTargetPosClassGuard, [] { ggame_ai__QueryAIScheduleGetRailTraceTargetPosClass.methods = ggame_ai__QueryAIScheduleGetRailTraceTargetPosClassMethods + 2; });
+    return &ggame_ai__QueryAIScheduleGetRailTraceTargetPosClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryAIScheduleGetRailWaitAS::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryAIScheduleGetRailWaitASClassGuard, [] { ggame_ai__QueryAIScheduleGetRailWaitASClass.methods = ggame_ai__QueryAIScheduleGetRailWaitASClassMethods + 2; });
+    return &ggame_ai__QueryAIScheduleGetRailWaitASClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryAIScheduleGetRescueWarpAnchor::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryAIScheduleGetRescueWarpAnchorClassGuard, [] { ggame_ai__QueryAIScheduleGetRescueWarpAnchorClass.methods = ggame_ai__QueryAIScheduleGetRescueWarpAnchorClassMethods + 2; });
+    return &ggame_ai__QueryAIScheduleGetRescueWarpAnchorClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryAIScheduleGetRoamWaitTime::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryAIScheduleGetRoamWaitTimeClassGuard, [] { ggame_ai__QueryAIScheduleGetRoamWaitTimeClass.methods = ggame_ai__QueryAIScheduleGetRoamWaitTimeClassMethods + 2; });
+    return &ggame_ai__QueryAIScheduleGetRoamWaitTimeClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryAIScheduleGetTakeOffHeightAndFrame::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryAIScheduleGetTakeOffHeightAndFrameClassGuard, [] { ggame_ai__QueryAIScheduleGetTakeOffHeightAndFrameClass.methods = ggame_ai__QueryAIScheduleGetTakeOffHeightAndFrameClassMethods + 2; });
+    return &ggame_ai__QueryAIScheduleGetTakeOffHeightAndFrameClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryAIScheduleGetTargetAnchor::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryAIScheduleGetTargetAnchorClassGuard, [] { ggame_ai__QueryAIScheduleGetTargetAnchorClass.methods = ggame_ai__QueryAIScheduleGetTargetAnchorClassMethods + 2; });
+    return &ggame_ai__QueryAIScheduleGetTargetAnchorClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryAIScheduleGetTerrorAffiliation::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryAIScheduleGetTerrorAffiliationClassGuard, [] { ggame_ai__QueryAIScheduleGetTerrorAffiliationClass.methods = ggame_ai__QueryAIScheduleGetTerrorAffiliationClassMethods + 2; });
+    return &ggame_ai__QueryAIScheduleGetTerrorAffiliationClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryAIScheduleGetTerrorLevel::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryAIScheduleGetTerrorLevelClassGuard, [] { ggame_ai__QueryAIScheduleGetTerrorLevelClass.methods = ggame_ai__QueryAIScheduleGetTerrorLevelClassMethods + 2; });
+    return &ggame_ai__QueryAIScheduleGetTerrorLevelClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryAIScheduleGetTerrorTargetPos::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryAIScheduleGetTerrorTargetPosClassGuard, [] { ggame_ai__QueryAIScheduleGetTerrorTargetPosClass.methods = ggame_ai__QueryAIScheduleGetTerrorTargetPosClassMethods + 2; });
+    return &ggame_ai__QueryAIScheduleGetTerrorTargetPosClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryAIScheduleGetTerrorType::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryAIScheduleGetTerrorTypeClassGuard, [] { ggame_ai__QueryAIScheduleGetTerrorTypeClass.methods = ggame_ai__QueryAIScheduleGetTerrorTypeClassMethods + 2; });
+    return &ggame_ai__QueryAIScheduleGetTerrorTypeClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryAIScheduleGetTimer::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryAIScheduleGetTimerClassGuard, [] { ggame_ai__QueryAIScheduleGetTimerClass.methods = ggame_ai__QueryAIScheduleGetTimerClassMethods + 2; });
+    return &ggame_ai__QueryAIScheduleGetTimerClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryAIScheduleGetTurnASName::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryAIScheduleGetTurnASNameClassGuard, [] { ggame_ai__QueryAIScheduleGetTurnASNameClass.methods = ggame_ai__QueryAIScheduleGetTurnASNameClassMethods + 2; });
+    return &ggame_ai__QueryAIScheduleGetTurnASNameClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryAIScheduleGetVectorDegree180::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryAIScheduleGetVectorDegree180ClassGuard, [] { ggame_ai__QueryAIScheduleGetVectorDegree180Class.methods = ggame_ai__QueryAIScheduleGetVectorDegree180ClassMethods + 2; });
+    return &ggame_ai__QueryAIScheduleGetVectorDegree180Class;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryAIScheduleGetWaitASByCurrentPosture::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryAIScheduleGetWaitASByCurrentPostureClassGuard, [] { ggame_ai__QueryAIScheduleGetWaitASByCurrentPostureClass.methods = ggame_ai__QueryAIScheduleGetWaitASByCurrentPostureClassMethods + 2; });
+    return &ggame_ai__QueryAIScheduleGetWaitASByCurrentPostureClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryAIScheduleGetWaitASNameWhenVeryClose::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryAIScheduleGetWaitASNameWhenVeryCloseClassGuard, [] { ggame_ai__QueryAIScheduleGetWaitASNameWhenVeryCloseClass.methods = ggame_ai__QueryAIScheduleGetWaitASNameWhenVeryCloseClassMethods + 2; });
+    return &ggame_ai__QueryAIScheduleGetWaitASNameWhenVeryCloseClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryAIScheduleGetWaitASPostThreatend::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryAIScheduleGetWaitASPostThreatendClassGuard, [] { ggame_ai__QueryAIScheduleGetWaitASPostThreatendClass.methods = ggame_ai__QueryAIScheduleGetWaitASPostThreatendClassMethods + 2; });
+    return &ggame_ai__QueryAIScheduleGetWaitASPostThreatendClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryAIScheduleGetWaitArrivalASName::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryAIScheduleGetWaitArrivalASNameClassGuard, [] { ggame_ai__QueryAIScheduleGetWaitArrivalASNameClass.methods = ggame_ai__QueryAIScheduleGetWaitArrivalASNameClassMethods + 2; });
+    return &ggame_ai__QueryAIScheduleGetWaitArrivalASNameClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryAIScheduleHaveTalkEventRelated::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryAIScheduleHaveTalkEventRelatedClassGuard, [] { ggame_ai__QueryAIScheduleHaveTalkEventRelatedClass.methods = ggame_ai__QueryAIScheduleHaveTalkEventRelatedClassMethods + 2; });
+    return &ggame_ai__QueryAIScheduleHaveTalkEventRelatedClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryAIScheduleIsAIScheduleFlag::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryAIScheduleIsAIScheduleFlagClassGuard, [] { ggame_ai__QueryAIScheduleIsAIScheduleFlagClass.methods = ggame_ai__QueryAIScheduleIsAIScheduleFlagClassMethods + 2; });
+    return &ggame_ai__QueryAIScheduleIsAIScheduleFlagClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryAIScheduleIsArriveTransformFixed::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryAIScheduleIsArriveTransformFixedClassGuard, [] { ggame_ai__QueryAIScheduleIsArriveTransformFixedClass.methods = ggame_ai__QueryAIScheduleIsArriveTransformFixedClassMethods + 2; });
+    return &ggame_ai__QueryAIScheduleIsArriveTransformFixedClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryAIScheduleIsArrived::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryAIScheduleIsArrivedClassGuard, [] { ggame_ai__QueryAIScheduleIsArrivedClass.methods = ggame_ai__QueryAIScheduleIsArrivedClassMethods + 2; });
+    return &ggame_ai__QueryAIScheduleIsArrivedClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryAIScheduleIsBalloonMessageDisplayRestrictionSpecialEntry::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryAIScheduleIsBalloonMessageDisplayRestrictionSpecialEntryClassGuard, [] { ggame_ai__QueryAIScheduleIsBalloonMessageDisplayRestrictionSpecialEntryClass.methods = ggame_ai__QueryAIScheduleIsBalloonMessageDisplayRestrictionSpecialEntryClassMethods + 2; });
+    return &ggame_ai__QueryAIScheduleIsBalloonMessageDisplayRestrictionSpecialEntryClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryAIScheduleIsDisplayTerrorMessageOnly::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryAIScheduleIsDisplayTerrorMessageOnlyClassGuard, [] { ggame_ai__QueryAIScheduleIsDisplayTerrorMessageOnlyClass.methods = ggame_ai__QueryAIScheduleIsDisplayTerrorMessageOnlyClassMethods + 2; });
+    return &ggame_ai__QueryAIScheduleIsDisplayTerrorMessageOnlyClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryAIScheduleIsEventContinueArrivalAS::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryAIScheduleIsEventContinueArrivalASClassGuard, [] { ggame_ai__QueryAIScheduleIsEventContinueArrivalASClass.methods = ggame_ai__QueryAIScheduleIsEventContinueArrivalASClassMethods + 2; });
+    return &ggame_ai__QueryAIScheduleIsEventContinueArrivalASClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryAIScheduleIsFloatingWater::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryAIScheduleIsFloatingWaterClassGuard, [] { ggame_ai__QueryAIScheduleIsFloatingWaterClass.methods = ggame_ai__QueryAIScheduleIsFloatingWaterClassMethods + 2; });
+    return &ggame_ai__QueryAIScheduleIsFloatingWaterClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryAIScheduleIsFlyMove::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryAIScheduleIsFlyMoveClassGuard, [] { ggame_ai__QueryAIScheduleIsFlyMoveClass.methods = ggame_ai__QueryAIScheduleIsFlyMoveClassMethods + 2; });
+    return &ggame_ai__QueryAIScheduleIsFlyMoveClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryAIScheduleIsFlying::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryAIScheduleIsFlyingClassGuard, [] { ggame_ai__QueryAIScheduleIsFlyingClass.methods = ggame_ai__QueryAIScheduleIsFlyingClassMethods + 2; });
+    return &ggame_ai__QueryAIScheduleIsFlyingClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryAIScheduleIsForceArrived::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryAIScheduleIsForceArrivedClassGuard, [] { ggame_ai__QueryAIScheduleIsForceArrivedClass.methods = ggame_ai__QueryAIScheduleIsForceArrivedClassMethods + 2; });
+    return &ggame_ai__QueryAIScheduleIsForceArrivedClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryAIScheduleIsGetUpWhenTalk::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryAIScheduleIsGetUpWhenTalkClassGuard, [] { ggame_ai__QueryAIScheduleIsGetUpWhenTalkClass.methods = ggame_ai__QueryAIScheduleIsGetUpWhenTalkClassMethods + 2; });
+    return &ggame_ai__QueryAIScheduleIsGetUpWhenTalkClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryAIScheduleIsGreet::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryAIScheduleIsGreetClassGuard, [] { ggame_ai__QueryAIScheduleIsGreetClass.methods = ggame_ai__QueryAIScheduleIsGreetClassMethods + 2; });
+    return &ggame_ai__QueryAIScheduleIsGreetClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryAIScheduleIsInRailTraceRatePos::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryAIScheduleIsInRailTraceRatePosClassGuard, [] { ggame_ai__QueryAIScheduleIsInRailTraceRatePosClass.methods = ggame_ai__QueryAIScheduleIsInRailTraceRatePosClassMethods + 2; });
+    return &ggame_ai__QueryAIScheduleIsInRailTraceRatePosClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryAIScheduleIsKeepPostureWhenGetUp::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryAIScheduleIsKeepPostureWhenGetUpClassGuard, [] { ggame_ai__QueryAIScheduleIsKeepPostureWhenGetUpClass.methods = ggame_ai__QueryAIScheduleIsKeepPostureWhenGetUpClassMethods + 2; });
+    return &ggame_ai__QueryAIScheduleIsKeepPostureWhenGetUpClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryAIScheduleIsNeedCalcInLOD::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryAIScheduleIsNeedCalcInLODClassGuard, [] { ggame_ai__QueryAIScheduleIsNeedCalcInLODClass.methods = ggame_ai__QueryAIScheduleIsNeedCalcInLODClassMethods + 2; });
+    return &ggame_ai__QueryAIScheduleIsNeedCalcInLODClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryAIScheduleIsOverCurrentPointWaitFrame::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryAIScheduleIsOverCurrentPointWaitFrameClassGuard, [] { ggame_ai__QueryAIScheduleIsOverCurrentPointWaitFrameClass.methods = ggame_ai__QueryAIScheduleIsOverCurrentPointWaitFrameClassMethods + 2; });
+    return &ggame_ai__QueryAIScheduleIsOverCurrentPointWaitFrameClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryAIScheduleIsOwnerSleepInBed::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryAIScheduleIsOwnerSleepInBedClassGuard, [] { ggame_ai__QueryAIScheduleIsOwnerSleepInBedClass.methods = ggame_ai__QueryAIScheduleIsOwnerSleepInBedClassMethods + 2; });
+    return &ggame_ai__QueryAIScheduleIsOwnerSleepInBedClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryAIScheduleIsOwnerSleeping::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryAIScheduleIsOwnerSleepingClassGuard, [] { ggame_ai__QueryAIScheduleIsOwnerSleepingClass.methods = ggame_ai__QueryAIScheduleIsOwnerSleepingClassMethods + 2; });
+    return &ggame_ai__QueryAIScheduleIsOwnerSleepingClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryAIScheduleIsRailMove::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryAIScheduleIsRailMoveClassGuard, [] { ggame_ai__QueryAIScheduleIsRailMoveClass.methods = ggame_ai__QueryAIScheduleIsRailMoveClassMethods + 2; });
+    return &ggame_ai__QueryAIScheduleIsRailMoveClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryAIScheduleIsSleepBedAndGround::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryAIScheduleIsSleepBedAndGroundClassGuard, [] { ggame_ai__QueryAIScheduleIsSleepBedAndGroundClass.methods = ggame_ai__QueryAIScheduleIsSleepBedAndGroundClassMethods + 2; });
+    return &ggame_ai__QueryAIScheduleIsSleepBedAndGroundClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryAIScheduleIsSwimming::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryAIScheduleIsSwimmingClassGuard, [] { ggame_ai__QueryAIScheduleIsSwimmingClass.methods = ggame_ai__QueryAIScheduleIsSwimmingClassMethods + 2; });
+    return &ggame_ai__QueryAIScheduleIsSwimmingClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryAIScheduleIsThroughGround::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryAIScheduleIsThroughGroundClassGuard, [] { ggame_ai__QueryAIScheduleIsThroughGroundClass.methods = ggame_ai__QueryAIScheduleIsThroughGroundClassMethods + 2; });
+    return &ggame_ai__QueryAIScheduleIsThroughGroundClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryAIScheduleIsTurnToTargetFromVeryClose::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryAIScheduleIsTurnToTargetFromVeryCloseClassGuard, [] { ggame_ai__QueryAIScheduleIsTurnToTargetFromVeryCloseClass.methods = ggame_ai__QueryAIScheduleIsTurnToTargetFromVeryCloseClassMethods + 2; });
+    return &ggame_ai__QueryAIScheduleIsTurnToTargetFromVeryCloseClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryAIScheduleIsTurnToTerror::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryAIScheduleIsTurnToTerrorClassGuard, [] { ggame_ai__QueryAIScheduleIsTurnToTerrorClass.methods = ggame_ai__QueryAIScheduleIsTurnToTerrorClassMethods + 2; });
+    return &ggame_ai__QueryAIScheduleIsTurnToTerrorClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryAIScheduleIsWaitingAtRailPoint::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryAIScheduleIsWaitingAtRailPointClassGuard, [] { ggame_ai__QueryAIScheduleIsWaitingAtRailPointClass.methods = ggame_ai__QueryAIScheduleIsWaitingAtRailPointClassMethods + 2; });
+    return &ggame_ai__QueryAIScheduleIsWaitingAtRailPointClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryAIScheduleJudgeEndTurn::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryAIScheduleJudgeEndTurnClassGuard, [] { ggame_ai__QueryAIScheduleJudgeEndTurnClass.methods = ggame_ai__QueryAIScheduleJudgeEndTurnClassMethods + 2; });
+    return &ggame_ai__QueryAIScheduleJudgeEndTurnClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryAIScheduleRailIsAdjustAndRotate::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryAIScheduleRailIsAdjustAndRotateClassGuard, [] { ggame_ai__QueryAIScheduleRailIsAdjustAndRotateClass.methods = ggame_ai__QueryAIScheduleRailIsAdjustAndRotateClassMethods + 2; });
+    return &ggame_ai__QueryAIScheduleRailIsAdjustAndRotateClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryAIScheduleTryGetGatherActorLink::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryAIScheduleTryGetGatherActorLinkClassGuard, [] { ggame_ai__QueryAIScheduleTryGetGatherActorLinkClass.methods = ggame_ai__QueryAIScheduleTryGetGatherActorLinkClassMethods + 2; });
+    return &ggame_ai__QueryAIScheduleTryGetGatherActorLinkClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryAIScheduleTryGetRailTraceRatePos::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryAIScheduleTryGetRailTraceRatePosClassGuard, [] { ggame_ai__QueryAIScheduleTryGetRailTraceRatePosClass.methods = ggame_ai__QueryAIScheduleTryGetRailTraceRatePosClassMethods + 2; });
+    return &ggame_ai__QueryAIScheduleTryGetRailTraceRatePosClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryAIScheduleTurnToFriendlyActor::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryAIScheduleTurnToFriendlyActorClassGuard, [] { ggame_ai__QueryAIScheduleTurnToFriendlyActorClass.methods = ggame_ai__QueryAIScheduleTurnToFriendlyActorClassMethods + 2; });
+    return &ggame_ai__QueryAIScheduleTurnToFriendlyActorClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryAIScheduleUseCustomTerrorMessage::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryAIScheduleUseCustomTerrorMessageClassGuard, [] { ggame_ai__QueryAIScheduleUseCustomTerrorMessageClass.methods = ggame_ai__QueryAIScheduleUseCustomTerrorMessageClassMethods + 2; });
+    return &ggame_ai__QueryAIScheduleUseCustomTerrorMessageClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryAIScheduleUseDefaultInterruptDamageAction::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryAIScheduleUseDefaultInterruptDamageActionClassGuard, [] { ggame_ai__QueryAIScheduleUseDefaultInterruptDamageActionClass.methods = ggame_ai__QueryAIScheduleUseDefaultInterruptDamageActionClassMethods + 2; });
+    return &ggame_ai__QueryAIScheduleUseDefaultInterruptDamageActionClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryAISchedulergetCurrentAISchedule::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryAISchedulergetCurrentAIScheduleClassGuard, [] { ggame_ai__QueryAISchedulergetCurrentAIScheduleClass.methods = ggame_ai__QueryAISchedulergetCurrentAIScheduleClassMethods + 2; });
+    return &ggame_ai__QueryAISchedulergetCurrentAIScheduleClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryASCalcAnimeDrivenDeltaPosAndRot::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryASCalcAnimeDrivenDeltaPosAndRotClassGuard, [] { ggame_ai__QueryASCalcAnimeDrivenDeltaPosAndRotClass.methods = ggame_ai__QueryASCalcAnimeDrivenDeltaPosAndRotClassMethods + 2; });
+    return &ggame_ai__QueryASCalcAnimeDrivenDeltaPosAndRotClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryASCheckEnableAndSearchPartialSlot::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryASCheckEnableAndSearchPartialSlotClassGuard, [] { ggame_ai__QueryASCheckEnableAndSearchPartialSlotClass.methods = ggame_ai__QueryASCheckEnableAndSearchPartialSlotClassMethods + 2; });
+    return &ggame_ai__QueryASCheckEnableAndSearchPartialSlotClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryASGetCurrentCommand::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryASGetCurrentCommandClassGuard, [] { ggame_ai__QueryASGetCurrentCommandClass.methods = ggame_ai__QueryASGetCurrentCommandClassMethods + 2; });
+    return &ggame_ai__QueryASGetCurrentCommandClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryASGetCurrentCommandFromActorLink::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryASGetCurrentCommandFromActorLinkClassGuard, [] { ggame_ai__QueryASGetCurrentCommandFromActorLinkClass.methods = ggame_ai__QueryASGetCurrentCommandFromActorLinkClassMethods + 2; });
+    return &ggame_ai__QueryASGetCurrentCommandFromActorLinkClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryASGetCurrentFrame::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryASGetCurrentFrameClassGuard, [] { ggame_ai__QueryASGetCurrentFrameClass.methods = ggame_ai__QueryASGetCurrentFrameClassMethods + 2; });
+    return &ggame_ai__QueryASGetCurrentFrameClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryASGetCurrentModelMorphType::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryASGetCurrentModelMorphTypeClassGuard, [] { ggame_ai__QueryASGetCurrentModelMorphTypeClass.methods = ggame_ai__QueryASGetCurrentModelMorphTypeClassMethods + 2; });
+    return &ggame_ai__QueryASGetCurrentModelMorphTypeClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryASGetEndFrame::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryASGetEndFrameClassGuard, [] { ggame_ai__QueryASGetEndFrameClass.methods = ggame_ai__QueryASGetEndFrameClassMethods + 2; });
+    return &ggame_ai__QueryASGetEndFrameClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryASGetHoldEvent::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryASGetHoldEventClassGuard, [] { ggame_ai__QueryASGetHoldEventClass.methods = ggame_ai__QueryASGetHoldEventClassMethods + 2; });
+    return &ggame_ai__QueryASGetHoldEventClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryASGetHoldEventAcceleration::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryASGetHoldEventAccelerationClassGuard, [] { ggame_ai__QueryASGetHoldEventAccelerationClass.methods = ggame_ai__QueryASGetHoldEventAccelerationClassMethods + 2; });
+    return &ggame_ai__QueryASGetHoldEventAccelerationClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryASGetHoldEventAcceptInput::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryASGetHoldEventAcceptInputClassGuard, [] { ggame_ai__QueryASGetHoldEventAcceptInputClass.methods = ggame_ai__QueryASGetHoldEventAcceptInputClassMethods + 2; });
+    return &ggame_ai__QueryASGetHoldEventAcceptInputClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryASGetHoldEventAnmGroup::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryASGetHoldEventAnmGroupClassGuard, [] { ggame_ai__QueryASGetHoldEventAnmGroupClass.methods = ggame_ai__QueryASGetHoldEventAnmGroupClassMethods + 2; });
+    return &ggame_ai__QueryASGetHoldEventAnmGroupClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryASGetHoldEventAnmSeqCancel::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryASGetHoldEventAnmSeqCancelClassGuard, [] { ggame_ai__QueryASGetHoldEventAnmSeqCancelClass.methods = ggame_ai__QueryASGetHoldEventAnmSeqCancelClassMethods + 2; });
+    return &ggame_ai__QueryASGetHoldEventAnmSeqCancelClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryASGetHoldEventAtCollision::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryASGetHoldEventAtCollisionClassGuard, [] { ggame_ai__QueryASGetHoldEventAtCollisionClass.methods = ggame_ai__QueryASGetHoldEventAtCollisionClassMethods + 2; });
+    return &ggame_ai__QueryASGetHoldEventAtCollisionClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryASGetHoldEventAttachmentVisibleOn::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryASGetHoldEventAttachmentVisibleOnClassGuard, [] { ggame_ai__QueryASGetHoldEventAttachmentVisibleOnClass.methods = ggame_ai__QueryASGetHoldEventAttachmentVisibleOnClassMethods + 2; });
+    return &ggame_ai__QueryASGetHoldEventAttachmentVisibleOnClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryASGetHoldEventAwarenessScale::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryASGetHoldEventAwarenessScaleClassGuard, [] { ggame_ai__QueryASGetHoldEventAwarenessScaleClass.methods = ggame_ai__QueryASGetHoldEventAwarenessScaleClassMethods + 2; });
+    return &ggame_ai__QueryASGetHoldEventAwarenessScaleClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryASGetHoldEventBindFairy::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryASGetHoldEventBindFairyClassGuard, [] { ggame_ai__QueryASGetHoldEventBindFairyClass.methods = ggame_ai__QueryASGetHoldEventBindFairyClassMethods + 2; });
+    return &ggame_ai__QueryASGetHoldEventBindFairyClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryASGetHoldEventBounceSuppressor::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryASGetHoldEventBounceSuppressorClassGuard, [] { ggame_ai__QueryASGetHoldEventBounceSuppressorClass.methods = ggame_ai__QueryASGetHoldEventBounceSuppressorClassMethods + 2; });
+    return &ggame_ai__QueryASGetHoldEventBounceSuppressorClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryASGetHoldEventBowCharge::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryASGetHoldEventBowChargeClassGuard, [] { ggame_ai__QueryASGetHoldEventBowChargeClass.methods = ggame_ai__QueryASGetHoldEventBowChargeClassMethods + 2; });
+    return &ggame_ai__QueryASGetHoldEventBowChargeClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryASGetHoldEventBurstPeriod::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryASGetHoldEventBurstPeriodClassGuard, [] { ggame_ai__QueryASGetHoldEventBurstPeriodClass.methods = ggame_ai__QueryASGetHoldEventBurstPeriodClassMethods + 2; });
+    return &ggame_ai__QueryASGetHoldEventBurstPeriodClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryASGetHoldEventChanceAttackAfter::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryASGetHoldEventChanceAttackAfterClassGuard, [] { ggame_ai__QueryASGetHoldEventChanceAttackAfterClass.methods = ggame_ai__QueryASGetHoldEventChanceAttackAfterClassMethods + 2; });
+    return &ggame_ai__QueryASGetHoldEventChanceAttackAfterClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryASGetHoldEventChangeForm::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryASGetHoldEventChangeFormClassGuard, [] { ggame_ai__QueryASGetHoldEventChangeFormClass.methods = ggame_ai__QueryASGetHoldEventChangeFormClassMethods + 2; });
+    return &ggame_ai__QueryASGetHoldEventChangeFormClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryASGetHoldEventChangeSeFloorContact::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryASGetHoldEventChangeSeFloorContactClassGuard, [] { ggame_ai__QueryASGetHoldEventChangeSeFloorContactClass.methods = ggame_ai__QueryASGetHoldEventChangeSeFloorContactClassMethods + 2; });
+    return &ggame_ai__QueryASGetHoldEventChangeSeFloorContactClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryASGetHoldEventDeceleration::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryASGetHoldEventDecelerationClassGuard, [] { ggame_ai__QueryASGetHoldEventDecelerationClass.methods = ggame_ai__QueryASGetHoldEventDecelerationClassMethods + 2; });
+    return &ggame_ai__QueryASGetHoldEventDecelerationClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryASGetHoldEventDisableAIScheduleLOD::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryASGetHoldEventDisableAIScheduleLODClassGuard, [] { ggame_ai__QueryASGetHoldEventDisableAIScheduleLODClass.methods = ggame_ai__QueryASGetHoldEventDisableAIScheduleLODClassMethods + 2; });
+    return &ggame_ai__QueryASGetHoldEventDisableAIScheduleLODClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryASGetHoldEventDisableArmFaceEvent::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryASGetHoldEventDisableArmFaceEventClassGuard, [] { ggame_ai__QueryASGetHoldEventDisableArmFaceEventClass.methods = ggame_ai__QueryASGetHoldEventDisableArmFaceEventClassMethods + 2; });
+    return &ggame_ai__QueryASGetHoldEventDisableArmFaceEventClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryASGetHoldEventDisableBoneModifier::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryASGetHoldEventDisableBoneModifierClassGuard, [] { ggame_ai__QueryASGetHoldEventDisableBoneModifierClass.methods = ggame_ai__QueryASGetHoldEventDisableBoneModifierClassMethods + 2; });
+    return &ggame_ai__QueryASGetHoldEventDisableBoneModifierClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryASGetHoldEventDisableGuard::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryASGetHoldEventDisableGuardClassGuard, [] { ggame_ai__QueryASGetHoldEventDisableGuardClass.methods = ggame_ai__QueryASGetHoldEventDisableGuardClassMethods + 2; });
+    return &ggame_ai__QueryASGetHoldEventDisableGuardClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryASGetHoldEventDive::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryASGetHoldEventDiveClassGuard, [] { ggame_ai__QueryASGetHoldEventDiveClass.methods = ggame_ai__QueryASGetHoldEventDiveClassMethods + 2; });
+    return &ggame_ai__QueryASGetHoldEventDiveClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryASGetHoldEventDodge::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryASGetHoldEventDodgeClassGuard, [] { ggame_ai__QueryASGetHoldEventDodgeClass.methods = ggame_ai__QueryASGetHoldEventDodgeClassMethods + 2; });
+    return &ggame_ai__QueryASGetHoldEventDodgeClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryASGetHoldEventEffectOn::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryASGetHoldEventEffectOnClassGuard, [] { ggame_ai__QueryASGetHoldEventEffectOnClass.methods = ggame_ai__QueryASGetHoldEventEffectOnClassMethods + 2; });
+    return &ggame_ai__QueryASGetHoldEventEffectOnClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryASGetHoldEventFailedCancel::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryASGetHoldEventFailedCancelClassGuard, [] { ggame_ai__QueryASGetHoldEventFailedCancelClass.methods = ggame_ai__QueryASGetHoldEventFailedCancelClassMethods + 2; });
+    return &ggame_ai__QueryASGetHoldEventFailedCancelClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryASGetHoldEventFixedMoveDirection::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryASGetHoldEventFixedMoveDirectionClassGuard, [] { ggame_ai__QueryASGetHoldEventFixedMoveDirectionClass.methods = ggame_ai__QueryASGetHoldEventFixedMoveDirectionClassMethods + 2; });
+    return &ggame_ai__QueryASGetHoldEventFixedMoveDirectionClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryASGetHoldEventFloorContact::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryASGetHoldEventFloorContactClassGuard, [] { ggame_ai__QueryASGetHoldEventFloorContactClass.methods = ggame_ai__QueryASGetHoldEventFloorContactClassMethods + 2; });
+    return &ggame_ai__QueryASGetHoldEventFloorContactClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryASGetHoldEventFootIK::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryASGetHoldEventFootIKClassGuard, [] { ggame_ai__QueryASGetHoldEventFootIKClass.methods = ggame_ai__QueryASGetHoldEventFootIKClassMethods + 2; });
+    return &ggame_ai__QueryASGetHoldEventFootIKClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryASGetHoldEventFreeMoving::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryASGetHoldEventFreeMovingClassGuard, [] { ggame_ai__QueryASGetHoldEventFreeMovingClass.methods = ggame_ai__QueryASGetHoldEventFreeMovingClassMethods + 2; });
+    return &ggame_ai__QueryASGetHoldEventFreeMovingClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryASGetHoldEventGanonGanonSweepOut_829a44a0::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryASGetHoldEventGanonGanonSweepOut_829a44a0ClassGuard, [] { ggame_ai__QueryASGetHoldEventGanonGanonSweepOut_829a44a0Class.methods = ggame_ai__QueryASGetHoldEventGanonGanonSweepOut_829a44a0ClassMethods + 2; });
+    return &ggame_ai__QueryASGetHoldEventGanonGanonSweepOut_829a44a0Class;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryASGetHoldEventGetOffBack::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryASGetHoldEventGetOffBackClassGuard, [] { ggame_ai__QueryASGetHoldEventGetOffBackClass.methods = ggame_ai__QueryASGetHoldEventGetOffBackClassMethods + 2; });
+    return &ggame_ai__QueryASGetHoldEventGetOffBackClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryASGetHoldEventGohmaPointLightType_80e699b0::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryASGetHoldEventGohmaPointLightType_80e699b0ClassGuard, [] { ggame_ai__QueryASGetHoldEventGohmaPointLightType_80e699b0Class.methods = ggame_ai__QueryASGetHoldEventGohmaPointLightType_80e699b0ClassMethods + 2; });
+    return &ggame_ai__QueryASGetHoldEventGohmaPointLightType_80e699b0Class;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryASGetHoldEventGuard_829a5350::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryASGetHoldEventGuard_829a5350ClassGuard, [] { ggame_ai__QueryASGetHoldEventGuard_829a5350Class.methods = ggame_ai__QueryASGetHoldEventGuard_829a5350ClassMethods + 2; });
+    return &ggame_ai__QueryASGetHoldEventGuard_829a5350Class;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryASGetHoldEventGuardBreak::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryASGetHoldEventGuardBreakClassGuard, [] { ggame_ai__QueryASGetHoldEventGuardBreakClass.methods = ggame_ai__QueryASGetHoldEventGuardBreakClassMethods + 2; });
+    return &ggame_ai__QueryASGetHoldEventGuardBreakClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryASGetHoldEventHandIK::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryASGetHoldEventHandIKClassGuard, [] { ggame_ai__QueryASGetHoldEventHandIKClass.methods = ggame_ai__QueryASGetHoldEventHandIKClassMethods + 2; });
+    return &ggame_ai__QueryASGetHoldEventHandIKClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryASGetHoldEventHasToSyncRiderAnm::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryASGetHoldEventHasToSyncRiderAnmClassGuard, [] { ggame_ai__QueryASGetHoldEventHasToSyncRiderAnmClass.methods = ggame_ai__QueryASGetHoldEventHasToSyncRiderAnmClassMethods + 2; });
+    return &ggame_ai__QueryASGetHoldEventHasToSyncRiderAnmClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryASGetHoldEventHoldingEyeBoneVariation::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryASGetHoldEventHoldingEyeBoneVariationClassGuard, [] { ggame_ai__QueryASGetHoldEventHoldingEyeBoneVariationClass.methods = ggame_ai__QueryASGetHoldEventHoldingEyeBoneVariationClassMethods + 2; });
+    return &ggame_ai__QueryASGetHoldEventHoldingEyeBoneVariationClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryASGetHoldEventHoldingEyeTextureVariation::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryASGetHoldEventHoldingEyeTextureVariationClassGuard, [] { ggame_ai__QueryASGetHoldEventHoldingEyeTextureVariationClass.methods = ggame_ai__QueryASGetHoldEventHoldingEyeTextureVariationClassMethods + 2; });
+    return &ggame_ai__QueryASGetHoldEventHoldingEyeTextureVariationClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryASGetHoldEventInfoBindFairyFromActorLink::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryASGetHoldEventInfoBindFairyFromActorLinkClassGuard, [] { ggame_ai__QueryASGetHoldEventInfoBindFairyFromActorLinkClass.methods = ggame_ai__QueryASGetHoldEventInfoBindFairyFromActorLinkClassMethods + 2; });
+    return &ggame_ai__QueryASGetHoldEventInfoBindFairyFromActorLinkClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryASGetHoldEventInvalidAutoHeadLookIK::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryASGetHoldEventInvalidAutoHeadLookIKClassGuard, [] { ggame_ai__QueryASGetHoldEventInvalidAutoHeadLookIKClass.methods = ggame_ai__QueryASGetHoldEventInvalidAutoHeadLookIKClassMethods + 2; });
+    return &ggame_ai__QueryASGetHoldEventInvalidAutoHeadLookIKClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryASGetHoldEventJstAvdRec_829a8680::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryASGetHoldEventJstAvdRec_829a8680ClassGuard, [] { ggame_ai__QueryASGetHoldEventJstAvdRec_829a8680Class.methods = ggame_ai__QueryASGetHoldEventJstAvdRec_829a8680ClassMethods + 2; });
+    return &ggame_ai__QueryASGetHoldEventJstAvdRec_829a8680Class;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryASGetHoldEventJumpCancel::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryASGetHoldEventJumpCancelClassGuard, [] { ggame_ai__QueryASGetHoldEventJumpCancelClass.methods = ggame_ai__QueryASGetHoldEventJumpCancelClassMethods + 2; });
+    return &ggame_ai__QueryASGetHoldEventJumpCancelClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryASGetHoldEventKeepBoneControlAngle::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryASGetHoldEventKeepBoneControlAngleClassGuard, [] { ggame_ai__QueryASGetHoldEventKeepBoneControlAngleClass.methods = ggame_ai__QueryASGetHoldEventKeepBoneControlAngleClassMethods + 2; });
+    return &ggame_ai__QueryASGetHoldEventKeepBoneControlAngleClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryASGetHoldEventLadderStepSync::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryASGetHoldEventLadderStepSyncClassGuard, [] { ggame_ai__QueryASGetHoldEventLadderStepSyncClass.methods = ggame_ai__QueryASGetHoldEventLadderStepSyncClassMethods + 2; });
+    return &ggame_ai__QueryASGetHoldEventLadderStepSyncClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryASGetHoldEventLie::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryASGetHoldEventLieClassGuard, [] { ggame_ai__QueryASGetHoldEventLieClass.methods = ggame_ai__QueryASGetHoldEventLieClassMethods + 2; });
+    return &ggame_ai__QueryASGetHoldEventLieClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryASGetHoldEventLimitLookIK::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryASGetHoldEventLimitLookIKClassGuard, [] { ggame_ai__QueryASGetHoldEventLimitLookIKClass.methods = ggame_ai__QueryASGetHoldEventLimitLookIKClassMethods + 2; });
+    return &ggame_ai__QueryASGetHoldEventLimitLookIKClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryASGetHoldEventLookIK::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryASGetHoldEventLookIKClassGuard, [] { ggame_ai__QueryASGetHoldEventLookIKClass.methods = ggame_ai__QueryASGetHoldEventLookIKClassMethods + 2; });
+    return &ggame_ai__QueryASGetHoldEventLookIKClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryASGetHoldEventModelInvisible::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryASGetHoldEventModelInvisibleClassGuard, [] { ggame_ai__QueryASGetHoldEventModelInvisibleClass.methods = ggame_ai__QueryASGetHoldEventModelInvisibleClassMethods + 2; });
+    return &ggame_ai__QueryASGetHoldEventModelInvisibleClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryASGetHoldEventMogurudoWaitEating::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryASGetHoldEventMogurudoWaitEatingClassGuard, [] { ggame_ai__QueryASGetHoldEventMogurudoWaitEatingClass.methods = ggame_ai__QueryASGetHoldEventMogurudoWaitEatingClassMethods + 2; });
+    return &ggame_ai__QueryASGetHoldEventMogurudoWaitEatingClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryASGetHoldEventNaviRotateRate_80ccaa20::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryASGetHoldEventNaviRotateRate_80ccaa20ClassGuard, [] { ggame_ai__QueryASGetHoldEventNaviRotateRate_80ccaa20Class.methods = ggame_ai__QueryASGetHoldEventNaviRotateRate_80ccaa20ClassMethods + 2; });
+    return &ggame_ai__QueryASGetHoldEventNaviRotateRate_80ccaa20Class;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryASGetHoldEventNoAutoAim::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryASGetHoldEventNoAutoAimClassGuard, [] { ggame_ai__QueryASGetHoldEventNoAutoAimClass.methods = ggame_ai__QueryASGetHoldEventNoAutoAimClassMethods + 2; });
+    return &ggame_ai__QueryASGetHoldEventNoAutoAimClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryASGetHoldEventNoBlinkChangeFaceEmotion::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryASGetHoldEventNoBlinkChangeFaceEmotionClassGuard, [] { ggame_ai__QueryASGetHoldEventNoBlinkChangeFaceEmotionClass.methods = ggame_ai__QueryASGetHoldEventNoBlinkChangeFaceEmotionClassMethods + 2; });
+    return &ggame_ai__QueryASGetHoldEventNoBlinkChangeFaceEmotionClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryASGetHoldEventNoChangeAS::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryASGetHoldEventNoChangeASClassGuard, [] { ggame_ai__QueryASGetHoldEventNoChangeASClass.methods = ggame_ai__QueryASGetHoldEventNoChangeASClassMethods + 2; });
+    return &ggame_ai__QueryASGetHoldEventNoChangeASClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryASGetHoldEventNoChangeFaceAS::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryASGetHoldEventNoChangeFaceASClassGuard, [] { ggame_ai__QueryASGetHoldEventNoChangeFaceASClass.methods = ggame_ai__QueryASGetHoldEventNoChangeFaceASClassMethods + 2; });
+    return &ggame_ai__QueryASGetHoldEventNoChangeFaceASClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryASGetHoldEventNoCurveInputAS::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryASGetHoldEventNoCurveInputASClassGuard, [] { ggame_ai__QueryASGetHoldEventNoCurveInputASClass.methods = ggame_ai__QueryASGetHoldEventNoCurveInputASClassMethods + 2; });
+    return &ggame_ai__QueryASGetHoldEventNoCurveInputASClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryASGetHoldEventNoFaceControll::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryASGetHoldEventNoFaceControllClassGuard, [] { ggame_ai__QueryASGetHoldEventNoFaceControllClass.methods = ggame_ai__QueryASGetHoldEventNoFaceControllClassMethods + 2; });
+    return &ggame_ai__QueryASGetHoldEventNoFaceControllClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryASGetHoldEventNoFeedbackControl::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryASGetHoldEventNoFeedbackControlClassGuard, [] { ggame_ai__QueryASGetHoldEventNoFeedbackControlClass.methods = ggame_ai__QueryASGetHoldEventNoFeedbackControlClassMethods + 2; });
+    return &ggame_ai__QueryASGetHoldEventNoFeedbackControlClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryASGetHoldEventNoSeFloorContact::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryASGetHoldEventNoSeFloorContactClassGuard, [] { ggame_ai__QueryASGetHoldEventNoSeFloorContactClass.methods = ggame_ai__QueryASGetHoldEventNoSeFloorContactClassMethods + 2; });
+    return &ggame_ai__QueryASGetHoldEventNoSeFloorContactClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryASGetHoldEventNoSpurs::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryASGetHoldEventNoSpursClassGuard, [] { ggame_ai__QueryASGetHoldEventNoSpursClass.methods = ggame_ai__QueryASGetHoldEventNoSpursClassMethods + 2; });
+    return &ggame_ai__QueryASGetHoldEventNoSpursClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryASGetHoldEventNoise::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryASGetHoldEventNoiseClassGuard, [] { ggame_ai__QueryASGetHoldEventNoiseClass.methods = ggame_ai__QueryASGetHoldEventNoiseClassMethods + 2; });
+    return &ggame_ai__QueryASGetHoldEventNoiseClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryASGetHoldEventOffCloth::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryASGetHoldEventOffClothClassGuard, [] { ggame_ai__QueryASGetHoldEventOffClothClass.methods = ggame_ai__QueryASGetHoldEventOffClothClassMethods + 2; });
+    return &ggame_ai__QueryASGetHoldEventOffClothClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryASGetHoldEventOffHelperBone::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryASGetHoldEventOffHelperBoneClassGuard, [] { ggame_ai__QueryASGetHoldEventOffHelperBoneClass.methods = ggame_ai__QueryASGetHoldEventOffHelperBoneClassMethods + 2; });
+    return &ggame_ai__QueryASGetHoldEventOffHelperBoneClass;
+}
+}  // namespace game::ai
+
+namespace game::ai {
+const ::game::cls::ClassDescriptor* QueryASGetHoldEventOffTgSensorFilter::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_ai__QueryASGetHoldEventOffTgSensorFilterClassGuard, [] { ggame_ai__QueryASGetHoldEventOffTgSensorFilterClass.methods = ggame_ai__QueryASGetHoldEventOffTgSensorFilterClassMethods + 2; });
+    return &ggame_ai__QueryASGetHoldEventOffTgSensorFilterClass;
+}
+}  // namespace game::ai

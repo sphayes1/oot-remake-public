@@ -1,1508 +1,2004 @@
 #include "game/cls/autoNodeDestroy17.h"
 
 extern "C" {
-void finalizeResShapeParamExtra(void* node);
-void finalizeResShapeParamExtra_ShootBranch(void* node);
-void finalizeResShapeParamExtra_ShootLeaf(void* node);
-void finalizeResShootBranch(void* node);
-void finalizeResShootLeaf(void* node);
-void finalizeResShootLeafUndergrowth(void* node);
-void finalizeResStone(void* node);
-void finalizeResTexName(void* node);
-void finalizeResTurf(void* node);
-void finalizeResTurfTex(void* node);
-void finalizeNode_82c20570(void* node);
-void finalizeNode_82c22270(void* node);
-void finalizegame_82c22c80(void* node);
-void finalizeNode_82c23170(void* node);
-void finalizeNode_82c232d0(void* node);
-void finalizeNode_82c23870(void* node);
-void finalizeNode_82c322b0(void* node);
-void finalizeNode_82c32d70(void* node);
-void finalizeNode_82c32e10(void* node);
-void finalizeNode_82c33060(void* node);
-void finalizeExtraAttackObstructCheckBasePosition(void* node);
-void finalizeLookAtPosForLookIKWaist(void* node);
-void finalizeNode_82c38110(void* node);
-void finalizeMoveSpeedCurveParam(void* node);
-void finalizeNode_82c3bb80(void* node);
-void finalizeNode_82c49f40(void* node);
-void finalizeNode_82c49fe0(void* node);
-void finalizeNode_82c4a600(void* node);
-void finalizeNode_82c4a6c0(void* node);
-void finalizeNode_82c4acb0(void* node);
-void finalizeAffiliationParamElement(void* node);
-void finalizeDomesticGameParam_82c56150(void* node);
-void finalizeMaskParam(void* node);
-void finalizeCheckOverrideParam(void* node);
-void finalizeNode_82c71e50(void* node);
-void finalizeNode_82c79b50(void* node);
-void finalizeNode_82c79c80(void* node);
-void finalizeNode_82c79d50(void* node);
-void finalizeMoveToEdgeWithTurn_82c7b2c0(void* node);
-void finalizeNode_82c7bfc0(void* node);
-void finalizeActionSeqGanonLandBattle_82c7ee50(void* node);
-void finalizeActionSeqPoeLandBattle_82c7fa30(void* node);
-void finalizeActionSeqProcAIScheduleOverwritePostureToStandIfNotSitOnObject(void* node);
-void finalizeActionSeqProcAIScheduleOverwritePostureToWaitingPosture_82c80150(void* node);
-void finalizeActionSeqProcBase(void* node);
-void finalizeActionSeqProcChangeAttackInterval(void* node);
-void finalizeActionSeqProcChangeToOverrideAffiliationParameter(void* node);
-void finalizeActionSeqProcClearIsExistDiedMemory(void* node);
-void finalizeActionSeqProcClearMemory(void* node);
-void finalizeActionSeqProcClearTargetSlot(void* node);
-void finalizeActionSeqProcEquipmentUserChangeState(void* node);
-void finalizeActionSeqProcOverwriteBrainVerbAttribute(void* node);
-void finalizeActionSeqProcPerceptionReceiverKeepSenseParam(void* node);
-void finalizeActionSeqProcRerollRandoms_82c85530(void* node);
-void finalizeActionSeqProcResetAttackInterval_82c857e0(void* node);
-void finalizeActionSeqProcResetForbiddenCounters_82c85a90(void* node);
-void finalizeActionSeqProcResetTempActionVerbContainerKey_82c85d40(void* node);
-void finalizeActionSeqProcSetGeneralCounter(void* node);
-void finalizeActionSeqProcSetInstantAttackInterval(void* node);
-void finalizeActionSeqProcSetLogicBool(void* node);
-void finalizeActionSeqProcSetPauseUpdateSightMtx(void* node);
-void finalizeActionSeqProcShootableActorCreate(void* node);
-void finalizeActionSeqProcTargetInMemory(void* node);
-void finalizeActionSeq_Alerted_82c8a780(void* node);
-void finalizeActionSeq_AmosMoveToTarget_82c8b200(void* node);
-void finalizeActionSeq_BassWander(void* node);
-void finalizeActionSeq_BattleBase(void* node);
-void finalizeActionSeq_DodongoMoveToBomb_82c8c350(void* node);
-void finalizeActionSeq_DungeonBossTwinRova_LandBattle_82c8c8e0(void* node);
-void finalizeActionSeq_Escape_82c8de00(void* node);
-void finalizeActionSeq_FishMoveToAndAction_82c8eb70(void* node);
-void finalizeActionSeq_GanondorfCommonFlyingBattle_82c8f4e0(void* node);
-void finalizeActionSeq_GeneralCounter_82c8ff90(void* node);
-void finalizeActionSeq_GuayWander_82c90c80(void* node);
-void finalizeActionSeq_LoachWander(void* node);
-void finalizeActionSeq_MoveFromExitOnlyFace_82c919c0(void* node);
-void finalizeActionSeq_MoveToAndAction(void* node);
-void finalizeActionSeq_MoveToDefaultWithTimeOut(void* node);
-void finalizeActionSeq_MoveToDefaultWithTimeOutAndDistanceLimit(void* node);
-void finalizeActionSeq_NearCreatePopup_82c93e20(void* node);
-void finalizeActionSeq_NoNaveMeshBattle(void* node);
-void finalizeActionSeq_Npc_RideHorse_82c957b0(void* node);
-void finalizeActionSeq_ObstacleAvoidTurn(void* node);
-void finalizeActionSeq_PickUp(void* node);
-void finalizeActionSeq_PickUpForEat(void* node);
-void finalizeActionSeq_QuadrupedWander_82c98540(void* node);
-void finalizeActionSeq_RangeKeepMoveAndSimpleAction(void* node);
-void finalizeActionSeq_RangeKeepMoveWithInaccessibleTarget_82c9a2e0(void* node);
-void finalizeActionSeq_RangeKeepMoveWithNearSpAttack(void* node);
-void finalizeActionSeq_RangedAttackOrNearAttack(void* node);
-void finalizeNode_82c9dc00(void* node);
-void finalizeActionSeq_Shout(void* node);
-void finalizeActionSeq_SimpleReturnFromDamage_82c9ef90(void* node);
-void finalizeActionSeq_SimpleWithTurn(void* node);
-void finalizeActionSeq_SimpleWithTurnForTarget(void* node);
-void finalizeActionSeq_SpecifiedDistanceForwardMove_82ca0bd0(void* node);
-void finalizeActionSeq_Timer_82ca18f0(void* node);
-void finalizeActionSeq_UseEquippedTool_82ca2f00(void* node);
-void finalizeActionSeq_ViewWait(void* node);
-void finalizeActionSeq_ViewWaitWithPeriodicAction(void* node);
-void finalizeActionVerbPickConditionBB(void* node);
-void finalizeActionVerbPickConditionBBBool(void* node);
-void finalizeActionVerbPickConditionBBEnum(void* node);
-void finalizeActionVerbPickConditionBBS32(void* node);
-void finalizeActionVerbPickConditionBase(void* node);
-void finalizeActionVerbPickConditionCoopAllyStandbyPos(void* node);
-void finalizeActionVerbPickConditionDistance(void* node);
-void finalizeActionVerbPickConditionGameDataBool(void* node);
-void finalizeActionVerbPickConditionGameDataInt(void* node);
-void finalizeActionVerbPickConditionGeneralCounter(void* node);
-void finalizeActionVerbPickConditionHeight(void* node);
-void finalizeActionVerbPickConditionIsInsideUserPerception_82caee20(void* node);
-void finalizeActionVerbPickConditionLOS(void* node);
-void finalizeActionVerbPickConditionLife(void* node);
-void finalizeActionVerbPickConditionMeleeBattlePermission(void* node);
-void finalizeActionVerbPickConditionRayCast(void* node);
-void finalizeActionVerbPickConditionShapeCast(void* node);
-void finalizeActionVerbPickConditionShootableRest(void* node);
-void finalizeActionVerbPickConditionSysPercep(void* node);
-void finalizeActionVerbPickConditionTarget(void* node);
-void finalizeActionVerbPickConditionTargetIsBehind(void* node);
-void finalizeActionVerbPickConditionTargetLOS(void* node);
-void finalizeActionVerbPickConditionUnreachableButMeleeable(void* node);
-void finalizeActionVerbPickConditionVAngle(void* node);
-void finalizeActionVerbPickConditionWeaponSubType_82cb72f0(void* node);
-void finalizeActonSeqProcResetTempIgnoreReactionNoiseAffiliationAll_82cb7960(void* node);
-void finalizeActonSeqProcSetTempIgnoreReactionNoiseAffiliation(void* node);
-void finalizeAttackVerbContainerBase_82cbe300(void* node);
-void finalizeBBKeyValueBase(void* node);
-void finalizeBBKeyValueBool(void* node);
-void finalizeConditionAIScheduleActionType(void* node);
-void finalizeConditionAIScheduleAwakenFlag(void* node);
-void finalizeConditionAIScheduleChaseState(void* node);
-void finalizeConditionAIScheduleEquipmentStateOfCurrentActionScheduleInfo(void* node);
-void finalizeConditionAIScheduleIsAlignmentPos(void* node);
-void finalizeConditionAIScheduleIsBattleEnemy(void* node);
-void finalizeConditionAIScheduleMoveTargetDistance(void* node);
-void finalizeConditionAIScheduleMoveToSleep(void* node);
-void finalizeConditionAIScheduleMovingWaypoint_82cc4230(void* node);
-void finalizeConditionAISchedulePostureType(void* node);
-void finalizeConditionASHoldEvent(void* node);
-void finalizeConditionActionSeqRandom(void* node);
-void finalizeConditionActionSeqStatus(void* node);
-void finalizeConditionActionVerb(void* node);
-void finalizeConditionActionVerbAttr(void* node);
-void finalizeConditionBase(void* node);
-void finalizeConditionBlackboardS32(void* node);
-void finalizeConditionBlackboardString(void* node);
-void finalizeConditionBrainVerb(void* node);
-void finalizeConditionCheckActionSeqExecutedSuccessfullyByIndex(void* node);
-void finalizeConditionDoActionTargetActionType(void* node);
-void finalizeConditionDynamicActorContainerHave_82ccbcc0(void* node);
-void finalizeConditionEquipmentIsEquipWeapon(void* node);
-void finalizeConditionEquipmentSlotEquipmentState(void* node);
-void finalizeConditionEquipmentSlotEquipped(void* node);
-void finalizeConditionGeneralCounterUnderZero(void* node);
-void finalizeConditionHasActorHolderActor(void* node);
-void finalizeConditionHasBattleLODMgrRequest_82cce440(void* node);
-void finalizeConditionHasLOSToTarget(void* node);
-void finalizeConditionHasShield_82ccee00(void* node);
-void finalizeConditionHomeMtxDist(void* node);
-void finalizeConditionInNest(void* node);
-void finalizeConditionIsBurning_82ccfcb0(void* node);
-void finalizeConditionIsConditionConfusion_82ccff70(void* node);
-void finalizeConditionIsExistAliveMemoryData(void* node);
-void finalizeConditionIsExistDiedMemory(void* node);
-void finalizeConditionIsFirstLoopOfSequentialLoopMode_82cd1330(void* node);
-void finalizeConditionIsGameDataBool(void* node);
-void finalizeConditionIsInsideUserPerception_82cd1c40(void* node);
-void finalizeConditionIsLifted_82cd1f00(void* node);
-void finalizeConditionIsNewBrainVerbThisFrame_82cd21c0(void* node);
-void finalizeConditionIsPhysicsPaused_82cd2480(void* node);
-void finalizeConditionIsReceiveTerror(void* node);
-void finalizeConditionIsSelfInTerritory_82cd3210(void* node);
-void finalizeConditionIsVibrate_82cd34d0(void* node);
-void finalizeConditionLastFrameActionVerb(void* node);
-void finalizeConditionLifePercent(void* node);
-void finalizeConditionLifterIsStateBindWithLiftable_82cd45c0(void* node);
-void finalizeConditionLifterIsStateNothing_82cd4880(void* node);
-void finalizeConditionLogicInputBool(void* node);
-void finalizeConditionNaviWaitType(void* node);
-void finalizeConditionPlayerDebugImmediateGetFish_82cd7580(void* node);
-void finalizeConditionReferenceLink(void* node);
-void finalizeConditionRequestingPath_82cd7e00(void* node);
-void finalizeConditionRidableIsRidden(void* node);
-void finalizeConditionRidableLastRiderType(void* node);
-void finalizeConditionRidableRiderType(void* node);
-void finalizeConditionRiderIsRiding_82cd9ba0(void* node);
-void finalizeConditionSelfPosIsValidNavMesh_82cd9f00(void* node);
-void finalizeConditionShootableHasPrepareableActors(void* node);
-void finalizeConditionShootablePrepared(void* node);
-void finalizeConditionTargetActionVerbAttr(void* node);
-void finalizeConditionTargetBrainVerbAttr(void* node);
-void finalizeConditionTargetDiffHeight(void* node);
-void finalizeConditionTargetInfoIsValid(void* node);
-void finalizeConditionTargetIsBuffFlagOn_82cde020(void* node);
-void finalizeConditionTargetIsDefinedTagOn(void* node);
-void finalizeConditionTargetIsFrozen(void* node);
-void finalizeConditionTargetIsInMemory(void* node);
-void finalizeConditionTargetIsOutsideOfTerritory(void* node);
-void finalizeConditionTargetIsRideOnAny(void* node);
-void finalizeConditionTargetLiftableIsBindState(void* node);
-void finalizeConditionTargetLifterIsLifted(void* node);
-void finalizeConditionTargetPosIsValidNavMesh(void* node);
-void finalizeConditionTargetVelocity(void* node);
-void finalizeConditionTransitionAIScheduleBehavior(void* node);
-void finalizeConditionYUpAngle(void* node);
-void finalizeEachWeaponTypeMeleeAttackRanges(void* node);
-void finalizeEyeLidControllerParam(void* node);
-void finalizeEyeLidParamElement(void* node);
-void finalizeNode_82ce8510(void* node);
-void finalizeInterruptPreventReReactionSetting(void* node);
-void finalizeWeaponSubTypeSelectParam(void* node);
-void finalizeConditionCheckActionSeqFlagByIndexBase(void* node);
-void finalizeActionSeq_RangeKeepMoveWithNearAndCloseSpAttack(void* node);
-void finalizeNode_82cf4810(void* node);
-void finalizeSceneExtraSubareaInfo(void* node);
-void finalizeNode_82d034e0(void* node);
-void finalizeOptimizeChangeBancParam_82d03ab0(void* node);
-void finalizeOptimizeChangeBancUnitArray(void* node);
-void finalizeProductListForDebug_82d05f90(void* node);
-void finalizeNode_82d06230(void* node);
-void finalizeCaptureASSetting(void* node);
-void finalizeCaptureActorASSetting(void* node);
-void finalizeCaptureDynamicEquipment(void* node);
-void finalizeCaptureExpand_82d0c100(void* node);
-void finalizeCaptureExpandParam(void* node);
-void finalizeCaptureStaticEquipment(void* node);
-void finalizeNode_82d10ae0(void* node);
-void finalizeNode_82d10e80(void* node);
-void finalizeNode_82d13780(void* node);
-void finalizeNode_82d138c0(void* node);
-void finalizeNode_82d15c10(void* node);
-void finalizeMrgChmElm_82d1f460(void* node);
-void finalizeNode_82d266b0(void* node);
-void finalizeNode_82d286d0(void* node);
-void finalizeActorMergeParam(void* node);
-void finalizeActorPositionAndRotationData(void* node);
-void finalizeActorPositionAndRotationDataWithName(void* node);
-void finalizeActorPositionData(void* node);
-void finalizeActorPositionDataBase(void* node);
-void finalizeArmorParam(void* node);
-void finalizeChemicalEmitterParam(void* node);
-void finalizeCustomDebugObjectParam(void* node);
-void finalizeDynamicEquipmentParam(void* node);
-void finalizeDynamicNavMeshParam(void* node);
-void finalizeEquipmentBaseParam(void* node);
-void finalizeEventColorVariationParam(void* node);
-void finalizeFishParam(void* node);
-void finalizeHelmetParam_82d73780(void* node);
+void finalize_game_foliage__ResShapeParamExtra(void* node);
+void finalize_game_cls__ResShapeParamExtra_ShootBranch__vfn_0(void* node);
+void finalize_game_cls__ResShapeParamExtra_ShootLeaf__vfn_0(void* node);
+void finalize_game_foliage__ResShootBranch(void* node);
+void finalize_game_foliage__ResShootLeaf(void* node);
+void finalize_game_foliage__ResShootLeafUndergrowth(void* node);
+void finalize_game_foliage__ResStone(void* node);
+void finalize_game_foliage__ResTexNameObjectMembers(void* node);
+void finalize_game_cls__ResTurf__vfn_0(void* node);
+void finalize_game_foliage__ResTurfTex(void* node);
+void finalize_game_cls__Class_84b447e0(void* node);
+void finalize_game_cls__Class_84b44a70(void* node);
+void finalize_game_foliage_Scene__ModelCallback(void* node);
+void finalize_game_cls__Class_84b44db0(void* node);
+void finalize_game_cls__Class_84b44dd0(void* node);
+void finalize_game_cls__Class_84b44e90(void* node);
+void finalize_game_cls__Class_84e42598(void* node);
+void finalize_game_cls__Class_84b44f08(void* node);
+void finalize_game_cls__Class_84e42588(void* node);
+void finalize_game_cls__Class_84e425b8(void* node);
+void finalize_game_apc__ExtraAttackObstructCheckBasePosition(void* node);
+void finalize_game_cls__LookAtPosForLookIKWaist__vfn_3(void* node);
+void finalize_game_cls__Class_84e42878(void* node);
+void finalize_game_actor__MoveSpeedCurveParam(void* node);
+void finalize_game_cls__Class_84df2ab0(void* node);
+void finalize_game_cls__Class_84b46650(void* node);
+void finalize_game_cls__Class_84b46630(void* node);
+void finalize_game_cls__Class_84b466f0(void* node);
+void finalize_game_cls__Class_84b46738(void* node);
+void finalize_game_cls__Class_84b467d8(void* node);
+void finalize_game_affiliation__AffiliationParamElementObjectMembers(void* node);
+void finalize_game_animal__DomesticGameParam(void* node);
+void finalize_game_armor__MaskParam(void* node);
+void finalize_game_attention__CheckOverrideParam(void* node);
+void finalize_game_cls__Class_84e449d0(void* node);
+void finalize_game_cls__Class_84b4a720(void* node);
+void finalize_game_cls__Class_84b4a860(void* node);
+void finalize_game_cls__Class_84b4a888(void* node);
+void finalize_game_bsa_ActionSeq__MoveToEdgeWithTurn(void* node);
+void finalize_game_bsa__ActionSeqBase(void* node);
+void finalize_game_bsa__ActionSeqGanonLandBattle(void* node);
+void finalize_game_bsa__ActionSeqPoeLandBattle(void* node);
+void finalize_game_cls__ActionSeqProcAIScheduleOverwritePostureToStandIfNotSitOnObject__vfn_0(void* node);
+void finalize_game__ActionSeqProcAIScheduleOverwritePostureToWaitingPosture__vfn_0(void* node);
+void finalize_game__bsa_84b4b598(void* node);
+void finalize_game_bsa__ActionSeqProcChangeAttackIntervalRegistration(void* node);
+void finalize_game_bsa__ActionSeqProcChangeToOverrideAffiliationParameterRegistration(void* node);
+void finalize_game_bsa__ActionSeqProcClearIsExistDiedMemory(void* node);
+void finalize_game_bsa__ActionSeqProcClearMemory(void* node);
+void finalize_game_bsa__ActionSeqProcClearTargetSlot(void* node);
+void finalize_game_bsa__ActionSeqProcEquipmentUserChangeState(void* node);
+void finalize_game_bsa__ActionSeqProcOverwriteBrainVerbAttribute(void* node);
+void finalize_game_bsa__ActionSeqProcPerceptionReceiverKeepSenseParam(void* node);
+void finalize_game__ActionSeqProcRerollRandoms__vfn_0(void* node);
+void finalize_game__ActionSeqProcResetAttackInterval__vfn_0(void* node);
+void finalize_game__ActionSeqProcResetForbiddenCounters__vfn_0(void* node);
+void finalize_game__ActionSeqProcResetTempActionVerbContainerKey__vfn_0(void* node);
+void finalize_game_bsa__ActionSeqProcSetGeneralCounter(void* node);
+void finalize_game_bsa__ActionSeqProcSetInstantAttackInterval(void* node);
+void finalize_game_bsa__ActionSeqProcSetLogicBool(void* node);
+void finalize_game_bsa__ActionSeqProcSetPauseUpdateSightMtx(void* node);
+void finalize_game_bsa__ActionSeqProcShootableActorCreate(void* node);
+void finalize_game_bsa__ActionSeqProcTargetInMemory(void* node);
+void finalize_game_bsa__ActionSeq_AlertedRegistration(void* node);
+void finalize_game_bsa__ActionSeq_AmosMoveToTarget(void* node);
+void finalize_game_ai__ActionSeq_BassWander__vfn_0(void* node);
+void finalize_game_bsa__BattleSequenceFields(void* node);
+void finalize_game_bsa__ActionSeq_DodongoMoveToBomb(void* node);
+void finalize_game_bsa__ActionSeq_DungeonBossTwinRova_LandBattle(void* node);
+void finalize_game_bsa__ActionSeq_Escape(void* node);
+void finalize_game_bsa__ActionSeq_FishMoveToAndAction(void* node);
+void finalize_game_bsa__ActionSeq_GanondorfCommonFlyingBattle(void* node);
+void finalize_game_bsa__ActionSeq_GeneralCounter(void* node);
+void finalize_game_bsa__ActionSeq_GuayWander(void* node);
+void finalize_game_bsa__ActionSeq_LoachWander(void* node);
+void finalize_game_ai__ActionSeq_MoveFromExitOnlyFace__vfn_0(void* node);
+void finalize_game_bsa__MoveToActionFields(void* node);
+void finalize_game_bsa__ActionSeq_MoveToDefaultWithTimeOut(void* node);
+void finalize_game_bsa__ActionSeq_MoveToDefaultWithTimeOutAndDistanceLimit(void* node);
+void finalize_game_bsa__ActionSeq_NearCreatePopup(void* node);
+void finalize_game_bsa__ActionSeq_NoNaveMeshBattle(void* node);
+void finalize_game_bsa__ActionSeq_Npc_RideHorse(void* node);
+void finalize_game_bsa__ActionSeq_ObstacleAvoidTurn(void* node);
+void finalize_game_bsa__ActionSeq_PickUp(void* node);
+void finalize_game_bsa__ActionSeq_PickUpForEat(void* node);
+void finalize_game_bsa__ActionSeq_QuadrupedWander(void* node);
+void finalize_game_bsa__ActionSeq_RangeKeepMoveAndSimpleAction(void* node);
+void finalize_game_bsa__ActionSeq_RangeKeepMoveWithInaccessibleTarget(void* node);
+void finalize_game_bsa__ActionSeq_RangeKeepMoveWithNearSpAttack(void* node);
+void finalize_game_bsa__ActionSeq_RangedAttackOrNearAttack(void* node);
+void finalize_game_cls__ActionSeq_RangedAttack__getName(void* node);
+void finalize_game_cls__ActionSeq_Shout__vfn_0(void* node);
+void finalize_game_bsa__ActionSeq_SimpleReturnFromDamage(void* node);
+void finalize_game_bsa__ActionSeq_SimpleWithTurnRegistration(void* node);
+void finalize_game_bsa__ActionSeq_SimpleWithTurnForTarget(void* node);
+void finalize_game_bsa__ActionSeq_SpecifiedDistanceForwardMove(void* node);
+void finalize_game_bsa__ActionSeq_Timer(void* node);
+void finalize_game_bsa__EquippedToolFields(void* node);
+void finalize_game_bsa__ActionSeq_ViewWait(void* node);
+void finalize_game_bsa__ActionSeq_ViewWaitWithPeriodicAction(void* node);
+void finalize_game__bsa_84b4fe00(void* node);
+void finalize_game_bsa__ActionVerbPickConditionBBBool(void* node);
+void finalize_game_bsa__ActionVerbPickConditionBBEnum(void* node);
+void finalize_game_bsa__ActionVerbPickConditionBBS32(void* node);
+void finalize_game__bsa_84b501e0(void* node);
+void finalize_game_bsa__ActionVerbPickConditionCoopAllyStandbyPosRegistration(void* node);
+void finalize_game_bsa__ActionVerbPickConditionDistanceRegistration(void* node);
+void finalize_game_bsa__ActionVerbPickConditionGameDataBool(void* node);
+void finalize_game_bsa__ActionVerbPickConditionGameDataInt(void* node);
+void finalize_game_bsa__ActionVerbPickConditionGeneralCounterRegistration(void* node);
+void finalize_game_bsa__ActionVerbPickConditionHeight(void* node);
+void finalize_game__ActionVerbPickConditionIsInsideUserPerception__vfn_0(void* node);
+void finalize_game_bsa__ActionVerbPickConditionLOS(void* node);
+void finalize_game_bsa__ActionVerbPickConditionLife(void* node);
+void finalize_game_bsa__ActionVerbPickConditionMeleeBattlePermission(void* node);
+void finalize_game_bsa__ActionVerbPickConditionRayCast(void* node);
+void finalize_game_bsa__ActionVerbPickConditionShapeCast(void* node);
+void finalize_game_bsa__ActionVerbPickConditionShootableRest(void* node);
+void finalize_game_bsa__ActionVerbPickConditionSysPercep(void* node);
+void finalize_game_bsa__ActionVerbPickConditionTarget(void* node);
+void finalize_game_bsa__ActionVerbPickConditionTargetIsBehind(void* node);
+void finalize_game_bsa__ActionVerbPickConditionTargetLOS(void* node);
+void finalize_game_bsa__ActionVerbPickConditionUnreachableButMeleeable(void* node);
+void finalize_game_bsa__ActionVerbPickConditionVAngle(void* node);
+void finalize_game__ActionVerbPickConditionWeaponSubType__vfn_0(void* node);
+void finalize_game__ActonSeqProcResetTempIgnoreReactionNoiseAffiliationAll__vfn_0(void* node);
+void finalize_game_bsa__ActonSeqProcSetTempIgnoreReactionNoiseAffiliation(void* node);
+void finalize_game_param__AttackVerbContainerBase__vfn_0(void* node);
+void finalize_game_param__BBKeyValueBase__vfn_0(void* node);
+void finalize_game_bsa__BBKeyValueBool(void* node);
+void finalize_game_bsa__ConditionAIScheduleActionType(void* node);
+void finalize_game_bsa__ConditionAIScheduleAwakenFlag(void* node);
+void finalize_game_bsa__ConditionAIScheduleChaseState(void* node);
+void finalize_game_bsa__ConditionAIScheduleEquipmentStateOfCurrentActionScheduleInfo(void* node);
+void finalize_game_bsa__ConditionAIScheduleIsAlignmentPos(void* node);
+void finalize_game_bsa__ConditionAIScheduleIsBattleEnemy(void* node);
+void finalize_game_bsa__ConditionAIScheduleMoveTargetDistance(void* node);
+void finalize_game_bsa__ConditionAIScheduleMoveToSleep(void* node);
+void finalize_game_bsa__ConditionAIScheduleMovingWaypoint(void* node);
+void finalize_game_bsa__ConditionAISchedulePostureType(void* node);
+void finalize_game_bsa__ConditionASHoldEvent(void* node);
+void finalize_game_bsa__ConditionActionSeqRandom(void* node);
+void finalize_game_bsa__ConditionActionSeqStatus(void* node);
+void finalize_game_bsa__ConditionActionVerb(void* node);
+void finalize_game_bsa__ConditionActionVerbAttr(void* node);
+void finalize_game_bsa__ConditionBase(void* node);
+void finalize_game_bsa__ConditionBlackboardS32Registration(void* node);
+void finalize_game_bsa__ConditionBlackboardString(void* node);
+void finalize_game_bsa__ConditionBrainVerb(void* node);
+void finalize_game_bsa__ConditionCheckActionSeqExecutedSuccessfullyByIndex(void* node);
+void finalize_game_bsa__ConditionDoActionTargetActionType(void* node);
+void finalize_game_bsa__ConditionDynamicActorContainerHave(void* node);
+void finalize_game_bsa__ConditionEquipmentIsEquipWeapon(void* node);
+void finalize_game_bsa__ConditionEquipmentSlotEquipmentState(void* node);
+void finalize_game_bsa__ConditionEquipmentSlotEquipped(void* node);
+void finalize_game_bsa__ConditionGeneralCounterUnderZero(void* node);
+void finalize_game_bsa__ConditionHasActorHolderActor(void* node);
+void finalize_game_bsa__ConditionHasBattleLODMgrRequest(void* node);
+void finalize_game_bsa__ConditionHasLOSToTarget(void* node);
+void finalize_game_bsa__ConditionHasShield(void* node);
+void finalize_game_bsa__ConditionHomeMtxDist(void* node);
+void finalize_game_bsa__ConditionInNest(void* node);
+void finalize_game_bsa__ConditionIsBurning(void* node);
+void finalize_game_bsa__ConditionIsConditionConfusion(void* node);
+void finalize_game_bsa__ConditionIsExistAliveMemoryData(void* node);
+void finalize_game_bsa__ConditionIsExistDiedMemory(void* node);
+void finalize_game_bsa__ConditionIsFirstLoopOfSequentialLoopMode(void* node);
+void finalize_game_bsa__ConditionIsGameDataBool(void* node);
+void finalize_game_bsa__ConditionIsInsideUserPerception(void* node);
+void finalize_game_bsa__ConditionIsLifted(void* node);
+void finalize_game_bsa__ConditionIsNewBrainVerbThisFrame(void* node);
+void finalize_game_bsa__ConditionIsPhysicsPaused(void* node);
+void finalize_game_bsa__ConditionIsReceiveTerror(void* node);
+void finalize_game_bsa__ConditionIsSelfInTerritory(void* node);
+void finalize_game_bsa__ConditionIsVibrate(void* node);
+void finalize_game_bsa__ConditionLastFrameActionVerb(void* node);
+void finalize_game_bsa__ConditionLifePercent(void* node);
+void finalize_game_bsa__ConditionLifterIsStateBindWithLiftable(void* node);
+void finalize_game_bsa__ConditionLifterIsStateNothing(void* node);
+void finalize_game_bsa__ConditionLogicInputBoolRegistration(void* node);
+void finalize_game_bsa__ConditionNaviWaitType(void* node);
+void finalize_game_bsa__ConditionPlayerDebugImmediateGetFish(void* node);
+void finalize_game_bsa__ConditionReferenceLink(void* node);
+void finalize_game_bsa__ConditionRequestingPath(void* node);
+void finalize_game_bsa__ConditionRidableIsRidden(void* node);
+void finalize_game_bsa__ConditionRidableLastRiderType(void* node);
+void finalize_game_bsa__ConditionRidableRiderType(void* node);
+void finalize_game_bsa__ConditionRiderIsRiding(void* node);
+void finalize_game_bsa__ConditionSelfPosIsValidNavMesh(void* node);
+void finalize_game_bsa__ConditionShootableHasPrepareableActors(void* node);
+void finalize_game_bsa__ConditionShootablePrepared(void* node);
+void finalize_game_bsa__ConditionTargetActionVerbAttr(void* node);
+void finalize_game_bsa__ConditionTargetBrainVerbAttr(void* node);
+void finalize_game_bsa__ConditionTargetDiffHeight(void* node);
+void finalize_game_bsa__ConditionTargetInfoIsValid(void* node);
+void finalize_game_bsa__ConditionTargetIsBuffFlagOn(void* node);
+void finalize_game_bsa__ConditionTargetIsDefinedTagOn(void* node);
+void finalize_game_bsa__ConditionTargetIsFrozen(void* node);
+void finalize_game_bsa__ConditionTargetIsInMemory(void* node);
+void finalize_game_bsa__ConditionTargetIsOutsideOfTerritory(void* node);
+void finalize_game_bsa__ConditionTargetIsRideOnAny(void* node);
+void finalize_game_bsa__ConditionTargetLiftableIsBindState(void* node);
+void finalize_game_bsa__ConditionTargetLifterIsLifted(void* node);
+void finalize_game_bsa__ConditionTargetPosIsValidNavMesh(void* node);
+void finalize_game_bsa__ConditionTargetVelocity(void* node);
+void finalize_game_bsa__ConditionTransitionAIScheduleBehavior(void* node);
+void finalize_game_bsa__ConditionYUpAngle(void* node);
+void finalize_game_param__EachWeaponTypeMeleeAttackRanges__vfn_0(void* node);
+void finalize_game_bsa__EyeLidControllerParam(void* node);
+void finalize_game_bsa__EyeLidParamElement(void* node);
+void finalize_game_bsa__EyeLidParamGroup(void* node);
+void finalize_game_bsa__InterruptPreventReReactionSetting(void* node);
+void finalize_game_bsa__WeaponSubTypeSelectParam(void* node);
+void finalize_game_bsa__ConditionCheckActionSeqFlagByIndexBase(void* node);
+void finalize_game_bsa__ActionSeq_RangeKeepMoveWithNearAndCloseSpAttack(void* node);
+void finalize_game_cls__Class_84b58ab8(void* node);
+void finalize_game_bake__SceneExtraSubareaInfo(void* node);
+void finalize_game_cls__Class_84b59068(void* node);
+void finalize_game_param__OptimizeChangeBancParam__vfn_0(void* node);
+void finalize_game_param__OptimizeChangeBancUnitArray__vfn_0(void* node);
+void finalize_game_param__ProductListForDebug__vfn_0(void* node);
+void finalize_game_cls__Class_84b59530(void* node);
+void finalize_game_capture__CaptureASSetting(void* node);
+void finalize_game_capture__CaptureActorASSetting(void* node);
+void finalize_game_capture__CaptureDynamicEquipment(void* node);
+void finalize_game_param__CaptureExpand__vfn_0(void* node);
+void finalize_game_capture__CaptureExpandParam(void* node);
+void finalize_game_capture__CaptureStaticEquipment(void* node);
+void finalize_game_capture__ModelUnitOverrideInfo(void* node);
+void finalize_game_cls__Class_84b5a408(void* node);
+void finalize_game_cls__Class_84b5a448(void* node);
+void finalize_game_cls__Class_84b5a468(void* node);
+void finalize_game_cls__Class_84b5a588(void* node);
+void finalize_game_cls__MrgChmElm(void* node);
+void finalize_game_cls__Class_84b5ae98(void* node);
+void finalize_game_cls__Class_84b5af50(void* node);
+void finalize_game_component__ActorMergeParam(void* node);
+void finalize_game_apc__ActorPositionAndRotationData(void* node);
+void finalize_game_apc__ActorPositionAndRotationDataWithName(void* node);
+void finalize_game_apc__ActorPositionData(void* node);
+void finalize_game_cls__ActorPositionDataBase__vfn_0(void* node);
+void finalize_game_component__ArmorParam(void* node);
+void finalize_game_component__ChemicalEmitterParam(void* node);
+void finalize_game_component__CustomDebugObjectParam(void* node);
+void finalize_game_component__DynamicEquipmentParam(void* node);
+void finalize_game_component__DynamicNavMeshParam(void* node);
+void finalize_game_component__EquipmentBaseParamObjectMembers(void* node);
+void finalize_game_param__EventColorVariationParam__vfn_0(void* node);
+void finalize_game_component__FishParam(void* node);
+void finalize_game_cls__HelmetParam__vfn_0(void* node);
 }
+
+namespace game::foliage {
+void ResShapeParamExtra::destroy() {
+    finalize_game_foliage__ResShapeParamExtra(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::foliage
 
 namespace game::cls {
-
-void ResShapeParamExtra::destroy() {
-    finalizeResShapeParamExtra(this);
+void ResShapeParamExtra_ShootBranch__vfn_0::destroy() {
+    finalize_game_cls__ResShapeParamExtra_ShootBranch__vfn_0(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void ResShapeParamExtra_ShootBranch::destroy() {
-    finalizeResShapeParamExtra_ShootBranch(this);
+namespace game::cls {
+void ResShapeParamExtra_ShootLeaf__vfn_0::destroy() {
+    finalize_game_cls__ResShapeParamExtra_ShootLeaf__vfn_0(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void ResShapeParamExtra_ShootLeaf::destroy() {
-    finalizeResShapeParamExtra_ShootLeaf(this);
-    ::operator delete(this, sizeof(*this));
-}
-
+namespace game::foliage {
 void ResShootBranch::destroy() {
-    finalizeResShootBranch(this);
+    finalize_game_foliage__ResShootBranch(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::foliage
 
+namespace game::foliage {
 void ResShootLeaf::destroy() {
-    finalizeResShootLeaf(this);
+    finalize_game_foliage__ResShootLeaf(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::foliage
 
+namespace game::foliage {
 void ResShootLeafUndergrowth::destroy() {
-    finalizeResShootLeafUndergrowth(this);
+    finalize_game_foliage__ResShootLeafUndergrowth(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::foliage
 
+namespace game::foliage {
 void ResStone::destroy() {
-    finalizeResStone(this);
+    finalize_game_foliage__ResStone(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::foliage
 
-void ResTexName::destroy() {
-    finalizeResTexName(this);
+namespace game::foliage {
+void ResTexNameObjectMembers::destroy() {
+    finalize_game_foliage__ResTexNameObjectMembers(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::foliage
 
-void ResTurf::destroy() {
-    finalizeResTurf(this);
+namespace game::cls {
+void ResTurf__vfn_0::destroy() {
+    finalize_game_cls__ResTurf__vfn_0(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
+namespace game::foliage {
 void ResTurfTex::destroy() {
-    finalizeResTurfTex(this);
+    finalize_game_foliage__ResTurfTex(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::foliage
 
-void Node_82c20570::destroy() {
-    finalizeNode_82c20570(this);
+namespace game::cls {
+void Class_84b447e0::destroy() {
+    finalize_game_cls__Class_84b447e0(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_82c22270::destroy() {
-    finalizeNode_82c22270(this);
+namespace game::cls {
+void Class_84b44a70::destroy() {
+    finalize_game_cls__Class_84b44a70(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void game_82c22c80::destroy() {
-    finalizegame_82c22c80(this);
+namespace game::foliage::Scene {
+void ModelCallback::destroy() {
+    finalize_game_foliage_Scene__ModelCallback(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::foliage::Scene
 
-void Node_82c23170::destroy() {
-    finalizeNode_82c23170(this);
+namespace game::cls {
+void Class_84b44db0::destroy() {
+    finalize_game_cls__Class_84b44db0(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_82c232d0::destroy() {
-    finalizeNode_82c232d0(this);
+namespace game::cls {
+void Class_84b44dd0::destroy() {
+    finalize_game_cls__Class_84b44dd0(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_82c23870::destroy() {
-    finalizeNode_82c23870(this);
+namespace game::cls {
+void Class_84b44e90::destroy() {
+    finalize_game_cls__Class_84b44e90(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_82c322b0::destroy() {
-    finalizeNode_82c322b0(this);
+namespace game::cls {
+void Class_84e42598::destroy() {
+    finalize_game_cls__Class_84e42598(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_82c32d70::destroy() {
-    finalizeNode_82c32d70(this);
+namespace game::cls {
+void Class_84b44f08::destroy() {
+    finalize_game_cls__Class_84b44f08(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_82c32e10::destroy() {
-    finalizeNode_82c32e10(this);
+namespace game::cls {
+void Class_84e42588::destroy() {
+    finalize_game_cls__Class_84e42588(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_82c33060::destroy() {
-    finalizeNode_82c33060(this);
+namespace game::cls {
+void Class_84e425b8::destroy() {
+    finalize_game_cls__Class_84e425b8(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
+namespace game::apc {
 void ExtraAttackObstructCheckBasePosition::destroy() {
-    finalizeExtraAttackObstructCheckBasePosition(this);
+    finalize_game_apc__ExtraAttackObstructCheckBasePosition(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::apc
 
-void LookAtPosForLookIKWaist::destroy() {
-    finalizeLookAtPosForLookIKWaist(this);
+namespace game::cls {
+void LookAtPosForLookIKWaist__vfn_3::destroy() {
+    finalize_game_cls__LookAtPosForLookIKWaist__vfn_3(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_82c38110::destroy() {
-    finalizeNode_82c38110(this);
+namespace game::cls {
+void Class_84e42878::destroy() {
+    finalize_game_cls__Class_84e42878(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
+namespace game::actor {
 void MoveSpeedCurveParam::destroy() {
-    finalizeMoveSpeedCurveParam(this);
+    finalize_game_actor__MoveSpeedCurveParam(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::actor
 
-void Node_82c3bb80::destroy() {
-    finalizeNode_82c3bb80(this);
+namespace game::cls {
+void Class_84df2ab0::destroy() {
+    finalize_game_cls__Class_84df2ab0(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_82c49f40::destroy() {
-    finalizeNode_82c49f40(this);
+namespace game::cls {
+void Class_84b46650::destroy() {
+    finalize_game_cls__Class_84b46650(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_82c49fe0::destroy() {
-    finalizeNode_82c49fe0(this);
+namespace game::cls {
+void Class_84b46630::destroy() {
+    finalize_game_cls__Class_84b46630(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_82c4a600::destroy() {
-    finalizeNode_82c4a600(this);
+namespace game::cls {
+void Class_84b466f0::destroy() {
+    finalize_game_cls__Class_84b466f0(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_82c4a6c0::destroy() {
-    finalizeNode_82c4a6c0(this);
+namespace game::cls {
+void Class_84b46738::destroy() {
+    finalize_game_cls__Class_84b46738(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_82c4acb0::destroy() {
-    finalizeNode_82c4acb0(this);
+namespace game::cls {
+void Class_84b467d8::destroy() {
+    finalize_game_cls__Class_84b467d8(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void AffiliationParamElement::destroy() {
-    finalizeAffiliationParamElement(this);
+namespace game::affiliation {
+void AffiliationParamElementObjectMembers::destroy() {
+    finalize_game_affiliation__AffiliationParamElementObjectMembers(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::affiliation
 
-void DomesticGameParam_82c56150::destroy() {
-    finalizeDomesticGameParam_82c56150(this);
+namespace game::animal {
+void DomesticGameParam::destroy() {
+    finalize_game_animal__DomesticGameParam(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::animal
 
+namespace game::armor {
 void MaskParam::destroy() {
-    finalizeMaskParam(this);
+    finalize_game_armor__MaskParam(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::armor
 
+namespace game::attention {
 void CheckOverrideParam::destroy() {
-    finalizeCheckOverrideParam(this);
+    finalize_game_attention__CheckOverrideParam(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::attention
 
-void Node_82c71e50::destroy() {
-    finalizeNode_82c71e50(this);
+namespace game::cls {
+void Class_84e449d0::destroy() {
+    finalize_game_cls__Class_84e449d0(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_82c79b50::destroy() {
-    finalizeNode_82c79b50(this);
+namespace game::cls {
+void Class_84b4a720::destroy() {
+    finalize_game_cls__Class_84b4a720(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_82c79c80::destroy() {
-    finalizeNode_82c79c80(this);
+namespace game::cls {
+void Class_84b4a860::destroy() {
+    finalize_game_cls__Class_84b4a860(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_82c79d50::destroy() {
-    finalizeNode_82c79d50(this);
+namespace game::cls {
+void Class_84b4a888::destroy() {
+    finalize_game_cls__Class_84b4a888(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void MoveToEdgeWithTurn_82c7b2c0::destroy() {
-    finalizeMoveToEdgeWithTurn_82c7b2c0(this);
+namespace game::bsa::ActionSeq {
+void MoveToEdgeWithTurn::destroy() {
+    finalize_game_bsa_ActionSeq__MoveToEdgeWithTurn(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa::ActionSeq
 
-void Node_82c7bfc0::destroy() {
-    finalizeNode_82c7bfc0(this);
+namespace game::bsa {
+void ActionSeqBase::destroy() {
+    finalize_game_bsa__ActionSeqBase(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
-void ActionSeqGanonLandBattle_82c7ee50::destroy() {
-    finalizeActionSeqGanonLandBattle_82c7ee50(this);
+namespace game::bsa {
+void ActionSeqGanonLandBattle::destroy() {
+    finalize_game_bsa__ActionSeqGanonLandBattle(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
-void ActionSeqPoeLandBattle_82c7fa30::destroy() {
-    finalizeActionSeqPoeLandBattle_82c7fa30(this);
+namespace game::bsa {
+void ActionSeqPoeLandBattle::destroy() {
+    finalize_game_bsa__ActionSeqPoeLandBattle(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
-void ActionSeqProcAIScheduleOverwritePostureToStandIfNotSitOnObject::destroy() {
-    finalizeActionSeqProcAIScheduleOverwritePostureToStandIfNotSitOnObject(this);
+namespace game::cls {
+void ActionSeqProcAIScheduleOverwritePostureToStandIfNotSitOnObject__vfn_0::destroy() {
+    finalize_game_cls__ActionSeqProcAIScheduleOverwritePostureToStandIfNotSitOnObject__vfn_0(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void ActionSeqProcAIScheduleOverwritePostureToWaitingPosture_82c80150::destroy() {
-    finalizeActionSeqProcAIScheduleOverwritePostureToWaitingPosture_82c80150(this);
+namespace game {
+void ActionSeqProcAIScheduleOverwritePostureToWaitingPosture__vfn_0::destroy() {
+    finalize_game__ActionSeqProcAIScheduleOverwritePostureToWaitingPosture__vfn_0(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game
 
-void ActionSeqProcBase::destroy() {
-    finalizeActionSeqProcBase(this);
+namespace game {
+void bsa_84b4b598::destroy() {
+    finalize_game__bsa_84b4b598(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game
 
-void ActionSeqProcChangeAttackInterval::destroy() {
-    finalizeActionSeqProcChangeAttackInterval(this);
+namespace game::bsa {
+void ActionSeqProcChangeAttackIntervalRegistration::destroy() {
+    finalize_game_bsa__ActionSeqProcChangeAttackIntervalRegistration(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
-void ActionSeqProcChangeToOverrideAffiliationParameter::destroy() {
-    finalizeActionSeqProcChangeToOverrideAffiliationParameter(this);
+namespace game::bsa {
+void ActionSeqProcChangeToOverrideAffiliationParameterRegistration::destroy() {
+    finalize_game_bsa__ActionSeqProcChangeToOverrideAffiliationParameterRegistration(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
+namespace game::bsa {
 void ActionSeqProcClearIsExistDiedMemory::destroy() {
-    finalizeActionSeqProcClearIsExistDiedMemory(this);
+    finalize_game_bsa__ActionSeqProcClearIsExistDiedMemory(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
+namespace game::bsa {
 void ActionSeqProcClearMemory::destroy() {
-    finalizeActionSeqProcClearMemory(this);
+    finalize_game_bsa__ActionSeqProcClearMemory(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
+namespace game::bsa {
 void ActionSeqProcClearTargetSlot::destroy() {
-    finalizeActionSeqProcClearTargetSlot(this);
+    finalize_game_bsa__ActionSeqProcClearTargetSlot(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
+namespace game::bsa {
 void ActionSeqProcEquipmentUserChangeState::destroy() {
-    finalizeActionSeqProcEquipmentUserChangeState(this);
+    finalize_game_bsa__ActionSeqProcEquipmentUserChangeState(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
+namespace game::bsa {
 void ActionSeqProcOverwriteBrainVerbAttribute::destroy() {
-    finalizeActionSeqProcOverwriteBrainVerbAttribute(this);
+    finalize_game_bsa__ActionSeqProcOverwriteBrainVerbAttribute(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
+namespace game::bsa {
 void ActionSeqProcPerceptionReceiverKeepSenseParam::destroy() {
-    finalizeActionSeqProcPerceptionReceiverKeepSenseParam(this);
+    finalize_game_bsa__ActionSeqProcPerceptionReceiverKeepSenseParam(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
-void ActionSeqProcRerollRandoms_82c85530::destroy() {
-    finalizeActionSeqProcRerollRandoms_82c85530(this);
+namespace game {
+void ActionSeqProcRerollRandoms__vfn_0::destroy() {
+    finalize_game__ActionSeqProcRerollRandoms__vfn_0(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game
 
-void ActionSeqProcResetAttackInterval_82c857e0::destroy() {
-    finalizeActionSeqProcResetAttackInterval_82c857e0(this);
+namespace game {
+void ActionSeqProcResetAttackInterval__vfn_0::destroy() {
+    finalize_game__ActionSeqProcResetAttackInterval__vfn_0(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game
 
-void ActionSeqProcResetForbiddenCounters_82c85a90::destroy() {
-    finalizeActionSeqProcResetForbiddenCounters_82c85a90(this);
+namespace game {
+void ActionSeqProcResetForbiddenCounters__vfn_0::destroy() {
+    finalize_game__ActionSeqProcResetForbiddenCounters__vfn_0(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game
 
-void ActionSeqProcResetTempActionVerbContainerKey_82c85d40::destroy() {
-    finalizeActionSeqProcResetTempActionVerbContainerKey_82c85d40(this);
+namespace game {
+void ActionSeqProcResetTempActionVerbContainerKey__vfn_0::destroy() {
+    finalize_game__ActionSeqProcResetTempActionVerbContainerKey__vfn_0(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game
 
+namespace game::bsa {
 void ActionSeqProcSetGeneralCounter::destroy() {
-    finalizeActionSeqProcSetGeneralCounter(this);
+    finalize_game_bsa__ActionSeqProcSetGeneralCounter(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
+namespace game::bsa {
 void ActionSeqProcSetInstantAttackInterval::destroy() {
-    finalizeActionSeqProcSetInstantAttackInterval(this);
+    finalize_game_bsa__ActionSeqProcSetInstantAttackInterval(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
+namespace game::bsa {
 void ActionSeqProcSetLogicBool::destroy() {
-    finalizeActionSeqProcSetLogicBool(this);
+    finalize_game_bsa__ActionSeqProcSetLogicBool(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
+namespace game::bsa {
 void ActionSeqProcSetPauseUpdateSightMtx::destroy() {
-    finalizeActionSeqProcSetPauseUpdateSightMtx(this);
+    finalize_game_bsa__ActionSeqProcSetPauseUpdateSightMtx(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
+namespace game::bsa {
 void ActionSeqProcShootableActorCreate::destroy() {
-    finalizeActionSeqProcShootableActorCreate(this);
+    finalize_game_bsa__ActionSeqProcShootableActorCreate(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
+namespace game::bsa {
 void ActionSeqProcTargetInMemory::destroy() {
-    finalizeActionSeqProcTargetInMemory(this);
+    finalize_game_bsa__ActionSeqProcTargetInMemory(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
-void ActionSeq_Alerted_82c8a780::destroy() {
-    finalizeActionSeq_Alerted_82c8a780(this);
+namespace game::bsa {
+void ActionSeq_AlertedRegistration::destroy() {
+    finalize_game_bsa__ActionSeq_AlertedRegistration(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
-void ActionSeq_AmosMoveToTarget_82c8b200::destroy() {
-    finalizeActionSeq_AmosMoveToTarget_82c8b200(this);
+namespace game::bsa {
+void ActionSeq_AmosMoveToTarget::destroy() {
+    finalize_game_bsa__ActionSeq_AmosMoveToTarget(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
-void ActionSeq_BassWander::destroy() {
-    finalizeActionSeq_BassWander(this);
+namespace game::ai {
+void ActionSeq_BassWander__vfn_0::destroy() {
+    finalize_game_ai__ActionSeq_BassWander__vfn_0(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::ai
 
-void ActionSeq_BattleBase::destroy() {
-    finalizeActionSeq_BattleBase(this);
+namespace game::bsa {
+void BattleSequenceFields::destroy() {
+    finalize_game_bsa__BattleSequenceFields(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
-void ActionSeq_DodongoMoveToBomb_82c8c350::destroy() {
-    finalizeActionSeq_DodongoMoveToBomb_82c8c350(this);
+namespace game::bsa {
+void ActionSeq_DodongoMoveToBomb::destroy() {
+    finalize_game_bsa__ActionSeq_DodongoMoveToBomb(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
-void ActionSeq_DungeonBossTwinRova_LandBattle_82c8c8e0::destroy() {
-    finalizeActionSeq_DungeonBossTwinRova_LandBattle_82c8c8e0(this);
+namespace game::bsa {
+void ActionSeq_DungeonBossTwinRova_LandBattle::destroy() {
+    finalize_game_bsa__ActionSeq_DungeonBossTwinRova_LandBattle(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
-void ActionSeq_Escape_82c8de00::destroy() {
-    finalizeActionSeq_Escape_82c8de00(this);
+namespace game::bsa {
+void ActionSeq_Escape::destroy() {
+    finalize_game_bsa__ActionSeq_Escape(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
-void ActionSeq_FishMoveToAndAction_82c8eb70::destroy() {
-    finalizeActionSeq_FishMoveToAndAction_82c8eb70(this);
+namespace game::bsa {
+void ActionSeq_FishMoveToAndAction::destroy() {
+    finalize_game_bsa__ActionSeq_FishMoveToAndAction(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
-void ActionSeq_GanondorfCommonFlyingBattle_82c8f4e0::destroy() {
-    finalizeActionSeq_GanondorfCommonFlyingBattle_82c8f4e0(this);
+namespace game::bsa {
+void ActionSeq_GanondorfCommonFlyingBattle::destroy() {
+    finalize_game_bsa__ActionSeq_GanondorfCommonFlyingBattle(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
-void ActionSeq_GeneralCounter_82c8ff90::destroy() {
-    finalizeActionSeq_GeneralCounter_82c8ff90(this);
+namespace game::bsa {
+void ActionSeq_GeneralCounter::destroy() {
+    finalize_game_bsa__ActionSeq_GeneralCounter(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
-void ActionSeq_GuayWander_82c90c80::destroy() {
-    finalizeActionSeq_GuayWander_82c90c80(this);
+namespace game::bsa {
+void ActionSeq_GuayWander::destroy() {
+    finalize_game_bsa__ActionSeq_GuayWander(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
+namespace game::bsa {
 void ActionSeq_LoachWander::destroy() {
-    finalizeActionSeq_LoachWander(this);
+    finalize_game_bsa__ActionSeq_LoachWander(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
-void ActionSeq_MoveFromExitOnlyFace_82c919c0::destroy() {
-    finalizeActionSeq_MoveFromExitOnlyFace_82c919c0(this);
+namespace game::ai {
+void ActionSeq_MoveFromExitOnlyFace__vfn_0::destroy() {
+    finalize_game_ai__ActionSeq_MoveFromExitOnlyFace__vfn_0(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::ai
 
-void ActionSeq_MoveToAndAction::destroy() {
-    finalizeActionSeq_MoveToAndAction(this);
+namespace game::bsa {
+void MoveToActionFields::destroy() {
+    finalize_game_bsa__MoveToActionFields(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
+namespace game::bsa {
 void ActionSeq_MoveToDefaultWithTimeOut::destroy() {
-    finalizeActionSeq_MoveToDefaultWithTimeOut(this);
+    finalize_game_bsa__ActionSeq_MoveToDefaultWithTimeOut(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
+namespace game::bsa {
 void ActionSeq_MoveToDefaultWithTimeOutAndDistanceLimit::destroy() {
-    finalizeActionSeq_MoveToDefaultWithTimeOutAndDistanceLimit(this);
+    finalize_game_bsa__ActionSeq_MoveToDefaultWithTimeOutAndDistanceLimit(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
-void ActionSeq_NearCreatePopup_82c93e20::destroy() {
-    finalizeActionSeq_NearCreatePopup_82c93e20(this);
+namespace game::bsa {
+void ActionSeq_NearCreatePopup::destroy() {
+    finalize_game_bsa__ActionSeq_NearCreatePopup(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
+namespace game::bsa {
 void ActionSeq_NoNaveMeshBattle::destroy() {
-    finalizeActionSeq_NoNaveMeshBattle(this);
+    finalize_game_bsa__ActionSeq_NoNaveMeshBattle(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
-void ActionSeq_Npc_RideHorse_82c957b0::destroy() {
-    finalizeActionSeq_Npc_RideHorse_82c957b0(this);
+namespace game::bsa {
+void ActionSeq_Npc_RideHorse::destroy() {
+    finalize_game_bsa__ActionSeq_Npc_RideHorse(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
+namespace game::bsa {
 void ActionSeq_ObstacleAvoidTurn::destroy() {
-    finalizeActionSeq_ObstacleAvoidTurn(this);
+    finalize_game_bsa__ActionSeq_ObstacleAvoidTurn(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
+namespace game::bsa {
 void ActionSeq_PickUp::destroy() {
-    finalizeActionSeq_PickUp(this);
+    finalize_game_bsa__ActionSeq_PickUp(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
+namespace game::bsa {
 void ActionSeq_PickUpForEat::destroy() {
-    finalizeActionSeq_PickUpForEat(this);
+    finalize_game_bsa__ActionSeq_PickUpForEat(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
-void ActionSeq_QuadrupedWander_82c98540::destroy() {
-    finalizeActionSeq_QuadrupedWander_82c98540(this);
+namespace game::bsa {
+void ActionSeq_QuadrupedWander::destroy() {
+    finalize_game_bsa__ActionSeq_QuadrupedWander(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
+namespace game::bsa {
 void ActionSeq_RangeKeepMoveAndSimpleAction::destroy() {
-    finalizeActionSeq_RangeKeepMoveAndSimpleAction(this);
+    finalize_game_bsa__ActionSeq_RangeKeepMoveAndSimpleAction(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
-void ActionSeq_RangeKeepMoveWithInaccessibleTarget_82c9a2e0::destroy() {
-    finalizeActionSeq_RangeKeepMoveWithInaccessibleTarget_82c9a2e0(this);
+namespace game::bsa {
+void ActionSeq_RangeKeepMoveWithInaccessibleTarget::destroy() {
+    finalize_game_bsa__ActionSeq_RangeKeepMoveWithInaccessibleTarget(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
+namespace game::bsa {
 void ActionSeq_RangeKeepMoveWithNearSpAttack::destroy() {
-    finalizeActionSeq_RangeKeepMoveWithNearSpAttack(this);
+    finalize_game_bsa__ActionSeq_RangeKeepMoveWithNearSpAttack(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
+namespace game::bsa {
 void ActionSeq_RangedAttackOrNearAttack::destroy() {
-    finalizeActionSeq_RangedAttackOrNearAttack(this);
+    finalize_game_bsa__ActionSeq_RangedAttackOrNearAttack(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
-void Node_82c9dc00::destroy() {
-    finalizeNode_82c9dc00(this);
+namespace game::cls {
+void ActionSeq_RangedAttack__getName::destroy() {
+    finalize_game_cls__ActionSeq_RangedAttack__getName(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void ActionSeq_Shout::destroy() {
-    finalizeActionSeq_Shout(this);
+namespace game::cls {
+void ActionSeq_Shout__vfn_0::destroy() {
+    finalize_game_cls__ActionSeq_Shout__vfn_0(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void ActionSeq_SimpleReturnFromDamage_82c9ef90::destroy() {
-    finalizeActionSeq_SimpleReturnFromDamage_82c9ef90(this);
+namespace game::bsa {
+void ActionSeq_SimpleReturnFromDamage::destroy() {
+    finalize_game_bsa__ActionSeq_SimpleReturnFromDamage(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
-void ActionSeq_SimpleWithTurn::destroy() {
-    finalizeActionSeq_SimpleWithTurn(this);
+namespace game::bsa {
+void ActionSeq_SimpleWithTurnRegistration::destroy() {
+    finalize_game_bsa__ActionSeq_SimpleWithTurnRegistration(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
+namespace game::bsa {
 void ActionSeq_SimpleWithTurnForTarget::destroy() {
-    finalizeActionSeq_SimpleWithTurnForTarget(this);
+    finalize_game_bsa__ActionSeq_SimpleWithTurnForTarget(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
-void ActionSeq_SpecifiedDistanceForwardMove_82ca0bd0::destroy() {
-    finalizeActionSeq_SpecifiedDistanceForwardMove_82ca0bd0(this);
+namespace game::bsa {
+void ActionSeq_SpecifiedDistanceForwardMove::destroy() {
+    finalize_game_bsa__ActionSeq_SpecifiedDistanceForwardMove(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
-void ActionSeq_Timer_82ca18f0::destroy() {
-    finalizeActionSeq_Timer_82ca18f0(this);
+namespace game::bsa {
+void ActionSeq_Timer::destroy() {
+    finalize_game_bsa__ActionSeq_Timer(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
-void ActionSeq_UseEquippedTool_82ca2f00::destroy() {
-    finalizeActionSeq_UseEquippedTool_82ca2f00(this);
+namespace game::bsa {
+void EquippedToolFields::destroy() {
+    finalize_game_bsa__EquippedToolFields(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
+namespace game::bsa {
 void ActionSeq_ViewWait::destroy() {
-    finalizeActionSeq_ViewWait(this);
+    finalize_game_bsa__ActionSeq_ViewWait(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
+namespace game::bsa {
 void ActionSeq_ViewWaitWithPeriodicAction::destroy() {
-    finalizeActionSeq_ViewWaitWithPeriodicAction(this);
+    finalize_game_bsa__ActionSeq_ViewWaitWithPeriodicAction(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
-void ActionVerbPickConditionBB::destroy() {
-    finalizeActionVerbPickConditionBB(this);
+namespace game {
+void bsa_84b4fe00::destroy() {
+    finalize_game__bsa_84b4fe00(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game
 
+namespace game::bsa {
 void ActionVerbPickConditionBBBool::destroy() {
-    finalizeActionVerbPickConditionBBBool(this);
+    finalize_game_bsa__ActionVerbPickConditionBBBool(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
+namespace game::bsa {
 void ActionVerbPickConditionBBEnum::destroy() {
-    finalizeActionVerbPickConditionBBEnum(this);
+    finalize_game_bsa__ActionVerbPickConditionBBEnum(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
+namespace game::bsa {
 void ActionVerbPickConditionBBS32::destroy() {
-    finalizeActionVerbPickConditionBBS32(this);
+    finalize_game_bsa__ActionVerbPickConditionBBS32(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
-void ActionVerbPickConditionBase::destroy() {
-    finalizeActionVerbPickConditionBase(this);
+namespace game {
+void bsa_84b501e0::destroy() {
+    finalize_game__bsa_84b501e0(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game
 
-void ActionVerbPickConditionCoopAllyStandbyPos::destroy() {
-    finalizeActionVerbPickConditionCoopAllyStandbyPos(this);
+namespace game::bsa {
+void ActionVerbPickConditionCoopAllyStandbyPosRegistration::destroy() {
+    finalize_game_bsa__ActionVerbPickConditionCoopAllyStandbyPosRegistration(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
-void ActionVerbPickConditionDistance::destroy() {
-    finalizeActionVerbPickConditionDistance(this);
+namespace game::bsa {
+void ActionVerbPickConditionDistanceRegistration::destroy() {
+    finalize_game_bsa__ActionVerbPickConditionDistanceRegistration(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
+namespace game::bsa {
 void ActionVerbPickConditionGameDataBool::destroy() {
-    finalizeActionVerbPickConditionGameDataBool(this);
+    finalize_game_bsa__ActionVerbPickConditionGameDataBool(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
+namespace game::bsa {
 void ActionVerbPickConditionGameDataInt::destroy() {
-    finalizeActionVerbPickConditionGameDataInt(this);
+    finalize_game_bsa__ActionVerbPickConditionGameDataInt(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
-void ActionVerbPickConditionGeneralCounter::destroy() {
-    finalizeActionVerbPickConditionGeneralCounter(this);
+namespace game::bsa {
+void ActionVerbPickConditionGeneralCounterRegistration::destroy() {
+    finalize_game_bsa__ActionVerbPickConditionGeneralCounterRegistration(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
+namespace game::bsa {
 void ActionVerbPickConditionHeight::destroy() {
-    finalizeActionVerbPickConditionHeight(this);
+    finalize_game_bsa__ActionVerbPickConditionHeight(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
-void ActionVerbPickConditionIsInsideUserPerception_82caee20::destroy() {
-    finalizeActionVerbPickConditionIsInsideUserPerception_82caee20(this);
+namespace game {
+void ActionVerbPickConditionIsInsideUserPerception__vfn_0::destroy() {
+    finalize_game__ActionVerbPickConditionIsInsideUserPerception__vfn_0(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game
 
+namespace game::bsa {
 void ActionVerbPickConditionLOS::destroy() {
-    finalizeActionVerbPickConditionLOS(this);
+    finalize_game_bsa__ActionVerbPickConditionLOS(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
+namespace game::bsa {
 void ActionVerbPickConditionLife::destroy() {
-    finalizeActionVerbPickConditionLife(this);
+    finalize_game_bsa__ActionVerbPickConditionLife(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
+namespace game::bsa {
 void ActionVerbPickConditionMeleeBattlePermission::destroy() {
-    finalizeActionVerbPickConditionMeleeBattlePermission(this);
+    finalize_game_bsa__ActionVerbPickConditionMeleeBattlePermission(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
+namespace game::bsa {
 void ActionVerbPickConditionRayCast::destroy() {
-    finalizeActionVerbPickConditionRayCast(this);
+    finalize_game_bsa__ActionVerbPickConditionRayCast(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
+namespace game::bsa {
 void ActionVerbPickConditionShapeCast::destroy() {
-    finalizeActionVerbPickConditionShapeCast(this);
+    finalize_game_bsa__ActionVerbPickConditionShapeCast(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
+namespace game::bsa {
 void ActionVerbPickConditionShootableRest::destroy() {
-    finalizeActionVerbPickConditionShootableRest(this);
+    finalize_game_bsa__ActionVerbPickConditionShootableRest(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
+namespace game::bsa {
 void ActionVerbPickConditionSysPercep::destroy() {
-    finalizeActionVerbPickConditionSysPercep(this);
+    finalize_game_bsa__ActionVerbPickConditionSysPercep(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
+namespace game::bsa {
 void ActionVerbPickConditionTarget::destroy() {
-    finalizeActionVerbPickConditionTarget(this);
+    finalize_game_bsa__ActionVerbPickConditionTarget(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
+namespace game::bsa {
 void ActionVerbPickConditionTargetIsBehind::destroy() {
-    finalizeActionVerbPickConditionTargetIsBehind(this);
+    finalize_game_bsa__ActionVerbPickConditionTargetIsBehind(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
+namespace game::bsa {
 void ActionVerbPickConditionTargetLOS::destroy() {
-    finalizeActionVerbPickConditionTargetLOS(this);
+    finalize_game_bsa__ActionVerbPickConditionTargetLOS(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
+namespace game::bsa {
 void ActionVerbPickConditionUnreachableButMeleeable::destroy() {
-    finalizeActionVerbPickConditionUnreachableButMeleeable(this);
+    finalize_game_bsa__ActionVerbPickConditionUnreachableButMeleeable(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
+namespace game::bsa {
 void ActionVerbPickConditionVAngle::destroy() {
-    finalizeActionVerbPickConditionVAngle(this);
+    finalize_game_bsa__ActionVerbPickConditionVAngle(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
-void ActionVerbPickConditionWeaponSubType_82cb72f0::destroy() {
-    finalizeActionVerbPickConditionWeaponSubType_82cb72f0(this);
+namespace game {
+void ActionVerbPickConditionWeaponSubType__vfn_0::destroy() {
+    finalize_game__ActionVerbPickConditionWeaponSubType__vfn_0(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game
 
-void ActonSeqProcResetTempIgnoreReactionNoiseAffiliationAll_82cb7960::destroy() {
-    finalizeActonSeqProcResetTempIgnoreReactionNoiseAffiliationAll_82cb7960(this);
+namespace game {
+void ActonSeqProcResetTempIgnoreReactionNoiseAffiliationAll__vfn_0::destroy() {
+    finalize_game__ActonSeqProcResetTempIgnoreReactionNoiseAffiliationAll__vfn_0(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game
 
+namespace game::bsa {
 void ActonSeqProcSetTempIgnoreReactionNoiseAffiliation::destroy() {
-    finalizeActonSeqProcSetTempIgnoreReactionNoiseAffiliation(this);
+    finalize_game_bsa__ActonSeqProcSetTempIgnoreReactionNoiseAffiliation(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
-void AttackVerbContainerBase_82cbe300::destroy() {
-    finalizeAttackVerbContainerBase_82cbe300(this);
+namespace game::param {
+void AttackVerbContainerBase__vfn_0::destroy() {
+    finalize_game_param__AttackVerbContainerBase__vfn_0(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::param
 
-void BBKeyValueBase::destroy() {
-    finalizeBBKeyValueBase(this);
+namespace game::param {
+void BBKeyValueBase__vfn_0::destroy() {
+    finalize_game_param__BBKeyValueBase__vfn_0(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::param
 
+namespace game::bsa {
 void BBKeyValueBool::destroy() {
-    finalizeBBKeyValueBool(this);
+    finalize_game_bsa__BBKeyValueBool(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
+namespace game::bsa {
 void ConditionAIScheduleActionType::destroy() {
-    finalizeConditionAIScheduleActionType(this);
+    finalize_game_bsa__ConditionAIScheduleActionType(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
+namespace game::bsa {
 void ConditionAIScheduleAwakenFlag::destroy() {
-    finalizeConditionAIScheduleAwakenFlag(this);
+    finalize_game_bsa__ConditionAIScheduleAwakenFlag(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
+namespace game::bsa {
 void ConditionAIScheduleChaseState::destroy() {
-    finalizeConditionAIScheduleChaseState(this);
+    finalize_game_bsa__ConditionAIScheduleChaseState(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
+namespace game::bsa {
 void ConditionAIScheduleEquipmentStateOfCurrentActionScheduleInfo::destroy() {
-    finalizeConditionAIScheduleEquipmentStateOfCurrentActionScheduleInfo(this);
+    finalize_game_bsa__ConditionAIScheduleEquipmentStateOfCurrentActionScheduleInfo(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
+namespace game::bsa {
 void ConditionAIScheduleIsAlignmentPos::destroy() {
-    finalizeConditionAIScheduleIsAlignmentPos(this);
+    finalize_game_bsa__ConditionAIScheduleIsAlignmentPos(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
+namespace game::bsa {
 void ConditionAIScheduleIsBattleEnemy::destroy() {
-    finalizeConditionAIScheduleIsBattleEnemy(this);
+    finalize_game_bsa__ConditionAIScheduleIsBattleEnemy(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
+namespace game::bsa {
 void ConditionAIScheduleMoveTargetDistance::destroy() {
-    finalizeConditionAIScheduleMoveTargetDistance(this);
+    finalize_game_bsa__ConditionAIScheduleMoveTargetDistance(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
+namespace game::bsa {
 void ConditionAIScheduleMoveToSleep::destroy() {
-    finalizeConditionAIScheduleMoveToSleep(this);
+    finalize_game_bsa__ConditionAIScheduleMoveToSleep(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
-void ConditionAIScheduleMovingWaypoint_82cc4230::destroy() {
-    finalizeConditionAIScheduleMovingWaypoint_82cc4230(this);
+namespace game::bsa {
+void ConditionAIScheduleMovingWaypoint::destroy() {
+    finalize_game_bsa__ConditionAIScheduleMovingWaypoint(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
+namespace game::bsa {
 void ConditionAISchedulePostureType::destroy() {
-    finalizeConditionAISchedulePostureType(this);
+    finalize_game_bsa__ConditionAISchedulePostureType(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
+namespace game::bsa {
 void ConditionASHoldEvent::destroy() {
-    finalizeConditionASHoldEvent(this);
+    finalize_game_bsa__ConditionASHoldEvent(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
+namespace game::bsa {
 void ConditionActionSeqRandom::destroy() {
-    finalizeConditionActionSeqRandom(this);
+    finalize_game_bsa__ConditionActionSeqRandom(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
+namespace game::bsa {
 void ConditionActionSeqStatus::destroy() {
-    finalizeConditionActionSeqStatus(this);
+    finalize_game_bsa__ConditionActionSeqStatus(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
+namespace game::bsa {
 void ConditionActionVerb::destroy() {
-    finalizeConditionActionVerb(this);
+    finalize_game_bsa__ConditionActionVerb(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
+namespace game::bsa {
 void ConditionActionVerbAttr::destroy() {
-    finalizeConditionActionVerbAttr(this);
+    finalize_game_bsa__ConditionActionVerbAttr(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
+namespace game::bsa {
 void ConditionBase::destroy() {
-    finalizeConditionBase(this);
+    finalize_game_bsa__ConditionBase(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
-void ConditionBlackboardS32::destroy() {
-    finalizeConditionBlackboardS32(this);
+namespace game::bsa {
+void ConditionBlackboardS32Registration::destroy() {
+    finalize_game_bsa__ConditionBlackboardS32Registration(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
+namespace game::bsa {
 void ConditionBlackboardString::destroy() {
-    finalizeConditionBlackboardString(this);
+    finalize_game_bsa__ConditionBlackboardString(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
+namespace game::bsa {
 void ConditionBrainVerb::destroy() {
-    finalizeConditionBrainVerb(this);
+    finalize_game_bsa__ConditionBrainVerb(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
+namespace game::bsa {
 void ConditionCheckActionSeqExecutedSuccessfullyByIndex::destroy() {
-    finalizeConditionCheckActionSeqExecutedSuccessfullyByIndex(this);
+    finalize_game_bsa__ConditionCheckActionSeqExecutedSuccessfullyByIndex(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
+namespace game::bsa {
 void ConditionDoActionTargetActionType::destroy() {
-    finalizeConditionDoActionTargetActionType(this);
+    finalize_game_bsa__ConditionDoActionTargetActionType(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
-void ConditionDynamicActorContainerHave_82ccbcc0::destroy() {
-    finalizeConditionDynamicActorContainerHave_82ccbcc0(this);
+namespace game::bsa {
+void ConditionDynamicActorContainerHave::destroy() {
+    finalize_game_bsa__ConditionDynamicActorContainerHave(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
+namespace game::bsa {
 void ConditionEquipmentIsEquipWeapon::destroy() {
-    finalizeConditionEquipmentIsEquipWeapon(this);
+    finalize_game_bsa__ConditionEquipmentIsEquipWeapon(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
+namespace game::bsa {
 void ConditionEquipmentSlotEquipmentState::destroy() {
-    finalizeConditionEquipmentSlotEquipmentState(this);
+    finalize_game_bsa__ConditionEquipmentSlotEquipmentState(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
+namespace game::bsa {
 void ConditionEquipmentSlotEquipped::destroy() {
-    finalizeConditionEquipmentSlotEquipped(this);
+    finalize_game_bsa__ConditionEquipmentSlotEquipped(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
+namespace game::bsa {
 void ConditionGeneralCounterUnderZero::destroy() {
-    finalizeConditionGeneralCounterUnderZero(this);
+    finalize_game_bsa__ConditionGeneralCounterUnderZero(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
+namespace game::bsa {
 void ConditionHasActorHolderActor::destroy() {
-    finalizeConditionHasActorHolderActor(this);
+    finalize_game_bsa__ConditionHasActorHolderActor(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
-void ConditionHasBattleLODMgrRequest_82cce440::destroy() {
-    finalizeConditionHasBattleLODMgrRequest_82cce440(this);
+namespace game::bsa {
+void ConditionHasBattleLODMgrRequest::destroy() {
+    finalize_game_bsa__ConditionHasBattleLODMgrRequest(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
+namespace game::bsa {
 void ConditionHasLOSToTarget::destroy() {
-    finalizeConditionHasLOSToTarget(this);
+    finalize_game_bsa__ConditionHasLOSToTarget(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
-void ConditionHasShield_82ccee00::destroy() {
-    finalizeConditionHasShield_82ccee00(this);
+namespace game::bsa {
+void ConditionHasShield::destroy() {
+    finalize_game_bsa__ConditionHasShield(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
+namespace game::bsa {
 void ConditionHomeMtxDist::destroy() {
-    finalizeConditionHomeMtxDist(this);
+    finalize_game_bsa__ConditionHomeMtxDist(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
+namespace game::bsa {
 void ConditionInNest::destroy() {
-    finalizeConditionInNest(this);
+    finalize_game_bsa__ConditionInNest(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
-void ConditionIsBurning_82ccfcb0::destroy() {
-    finalizeConditionIsBurning_82ccfcb0(this);
+namespace game::bsa {
+void ConditionIsBurning::destroy() {
+    finalize_game_bsa__ConditionIsBurning(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
-void ConditionIsConditionConfusion_82ccff70::destroy() {
-    finalizeConditionIsConditionConfusion_82ccff70(this);
+namespace game::bsa {
+void ConditionIsConditionConfusion::destroy() {
+    finalize_game_bsa__ConditionIsConditionConfusion(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
+namespace game::bsa {
 void ConditionIsExistAliveMemoryData::destroy() {
-    finalizeConditionIsExistAliveMemoryData(this);
+    finalize_game_bsa__ConditionIsExistAliveMemoryData(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
+namespace game::bsa {
 void ConditionIsExistDiedMemory::destroy() {
-    finalizeConditionIsExistDiedMemory(this);
+    finalize_game_bsa__ConditionIsExistDiedMemory(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
-void ConditionIsFirstLoopOfSequentialLoopMode_82cd1330::destroy() {
-    finalizeConditionIsFirstLoopOfSequentialLoopMode_82cd1330(this);
+namespace game::bsa {
+void ConditionIsFirstLoopOfSequentialLoopMode::destroy() {
+    finalize_game_bsa__ConditionIsFirstLoopOfSequentialLoopMode(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
+namespace game::bsa {
 void ConditionIsGameDataBool::destroy() {
-    finalizeConditionIsGameDataBool(this);
+    finalize_game_bsa__ConditionIsGameDataBool(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
-void ConditionIsInsideUserPerception_82cd1c40::destroy() {
-    finalizeConditionIsInsideUserPerception_82cd1c40(this);
+namespace game::bsa {
+void ConditionIsInsideUserPerception::destroy() {
+    finalize_game_bsa__ConditionIsInsideUserPerception(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
-void ConditionIsLifted_82cd1f00::destroy() {
-    finalizeConditionIsLifted_82cd1f00(this);
+namespace game::bsa {
+void ConditionIsLifted::destroy() {
+    finalize_game_bsa__ConditionIsLifted(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
-void ConditionIsNewBrainVerbThisFrame_82cd21c0::destroy() {
-    finalizeConditionIsNewBrainVerbThisFrame_82cd21c0(this);
+namespace game::bsa {
+void ConditionIsNewBrainVerbThisFrame::destroy() {
+    finalize_game_bsa__ConditionIsNewBrainVerbThisFrame(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
-void ConditionIsPhysicsPaused_82cd2480::destroy() {
-    finalizeConditionIsPhysicsPaused_82cd2480(this);
+namespace game::bsa {
+void ConditionIsPhysicsPaused::destroy() {
+    finalize_game_bsa__ConditionIsPhysicsPaused(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
+namespace game::bsa {
 void ConditionIsReceiveTerror::destroy() {
-    finalizeConditionIsReceiveTerror(this);
+    finalize_game_bsa__ConditionIsReceiveTerror(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
-void ConditionIsSelfInTerritory_82cd3210::destroy() {
-    finalizeConditionIsSelfInTerritory_82cd3210(this);
+namespace game::bsa {
+void ConditionIsSelfInTerritory::destroy() {
+    finalize_game_bsa__ConditionIsSelfInTerritory(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
-void ConditionIsVibrate_82cd34d0::destroy() {
-    finalizeConditionIsVibrate_82cd34d0(this);
+namespace game::bsa {
+void ConditionIsVibrate::destroy() {
+    finalize_game_bsa__ConditionIsVibrate(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
+namespace game::bsa {
 void ConditionLastFrameActionVerb::destroy() {
-    finalizeConditionLastFrameActionVerb(this);
+    finalize_game_bsa__ConditionLastFrameActionVerb(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
+namespace game::bsa {
 void ConditionLifePercent::destroy() {
-    finalizeConditionLifePercent(this);
+    finalize_game_bsa__ConditionLifePercent(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
-void ConditionLifterIsStateBindWithLiftable_82cd45c0::destroy() {
-    finalizeConditionLifterIsStateBindWithLiftable_82cd45c0(this);
+namespace game::bsa {
+void ConditionLifterIsStateBindWithLiftable::destroy() {
+    finalize_game_bsa__ConditionLifterIsStateBindWithLiftable(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
-void ConditionLifterIsStateNothing_82cd4880::destroy() {
-    finalizeConditionLifterIsStateNothing_82cd4880(this);
+namespace game::bsa {
+void ConditionLifterIsStateNothing::destroy() {
+    finalize_game_bsa__ConditionLifterIsStateNothing(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
-void ConditionLogicInputBool::destroy() {
-    finalizeConditionLogicInputBool(this);
+namespace game::bsa {
+void ConditionLogicInputBoolRegistration::destroy() {
+    finalize_game_bsa__ConditionLogicInputBoolRegistration(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
+namespace game::bsa {
 void ConditionNaviWaitType::destroy() {
-    finalizeConditionNaviWaitType(this);
+    finalize_game_bsa__ConditionNaviWaitType(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
-void ConditionPlayerDebugImmediateGetFish_82cd7580::destroy() {
-    finalizeConditionPlayerDebugImmediateGetFish_82cd7580(this);
+namespace game::bsa {
+void ConditionPlayerDebugImmediateGetFish::destroy() {
+    finalize_game_bsa__ConditionPlayerDebugImmediateGetFish(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
+namespace game::bsa {
 void ConditionReferenceLink::destroy() {
-    finalizeConditionReferenceLink(this);
+    finalize_game_bsa__ConditionReferenceLink(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
-void ConditionRequestingPath_82cd7e00::destroy() {
-    finalizeConditionRequestingPath_82cd7e00(this);
+namespace game::bsa {
+void ConditionRequestingPath::destroy() {
+    finalize_game_bsa__ConditionRequestingPath(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
+namespace game::bsa {
 void ConditionRidableIsRidden::destroy() {
-    finalizeConditionRidableIsRidden(this);
+    finalize_game_bsa__ConditionRidableIsRidden(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
+namespace game::bsa {
 void ConditionRidableLastRiderType::destroy() {
-    finalizeConditionRidableLastRiderType(this);
+    finalize_game_bsa__ConditionRidableLastRiderType(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
+namespace game::bsa {
 void ConditionRidableRiderType::destroy() {
-    finalizeConditionRidableRiderType(this);
+    finalize_game_bsa__ConditionRidableRiderType(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
-void ConditionRiderIsRiding_82cd9ba0::destroy() {
-    finalizeConditionRiderIsRiding_82cd9ba0(this);
+namespace game::bsa {
+void ConditionRiderIsRiding::destroy() {
+    finalize_game_bsa__ConditionRiderIsRiding(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
-void ConditionSelfPosIsValidNavMesh_82cd9f00::destroy() {
-    finalizeConditionSelfPosIsValidNavMesh_82cd9f00(this);
+namespace game::bsa {
+void ConditionSelfPosIsValidNavMesh::destroy() {
+    finalize_game_bsa__ConditionSelfPosIsValidNavMesh(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
+namespace game::bsa {
 void ConditionShootableHasPrepareableActors::destroy() {
-    finalizeConditionShootableHasPrepareableActors(this);
+    finalize_game_bsa__ConditionShootableHasPrepareableActors(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
+namespace game::bsa {
 void ConditionShootablePrepared::destroy() {
-    finalizeConditionShootablePrepared(this);
+    finalize_game_bsa__ConditionShootablePrepared(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
+namespace game::bsa {
 void ConditionTargetActionVerbAttr::destroy() {
-    finalizeConditionTargetActionVerbAttr(this);
+    finalize_game_bsa__ConditionTargetActionVerbAttr(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
+namespace game::bsa {
 void ConditionTargetBrainVerbAttr::destroy() {
-    finalizeConditionTargetBrainVerbAttr(this);
+    finalize_game_bsa__ConditionTargetBrainVerbAttr(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
+namespace game::bsa {
 void ConditionTargetDiffHeight::destroy() {
-    finalizeConditionTargetDiffHeight(this);
+    finalize_game_bsa__ConditionTargetDiffHeight(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
+namespace game::bsa {
 void ConditionTargetInfoIsValid::destroy() {
-    finalizeConditionTargetInfoIsValid(this);
+    finalize_game_bsa__ConditionTargetInfoIsValid(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
-void ConditionTargetIsBuffFlagOn_82cde020::destroy() {
-    finalizeConditionTargetIsBuffFlagOn_82cde020(this);
+namespace game::bsa {
+void ConditionTargetIsBuffFlagOn::destroy() {
+    finalize_game_bsa__ConditionTargetIsBuffFlagOn(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
+namespace game::bsa {
 void ConditionTargetIsDefinedTagOn::destroy() {
-    finalizeConditionTargetIsDefinedTagOn(this);
+    finalize_game_bsa__ConditionTargetIsDefinedTagOn(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
+namespace game::bsa {
 void ConditionTargetIsFrozen::destroy() {
-    finalizeConditionTargetIsFrozen(this);
+    finalize_game_bsa__ConditionTargetIsFrozen(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
+namespace game::bsa {
 void ConditionTargetIsInMemory::destroy() {
-    finalizeConditionTargetIsInMemory(this);
+    finalize_game_bsa__ConditionTargetIsInMemory(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
+namespace game::bsa {
 void ConditionTargetIsOutsideOfTerritory::destroy() {
-    finalizeConditionTargetIsOutsideOfTerritory(this);
+    finalize_game_bsa__ConditionTargetIsOutsideOfTerritory(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
+namespace game::bsa {
 void ConditionTargetIsRideOnAny::destroy() {
-    finalizeConditionTargetIsRideOnAny(this);
+    finalize_game_bsa__ConditionTargetIsRideOnAny(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
+namespace game::bsa {
 void ConditionTargetLiftableIsBindState::destroy() {
-    finalizeConditionTargetLiftableIsBindState(this);
+    finalize_game_bsa__ConditionTargetLiftableIsBindState(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
+namespace game::bsa {
 void ConditionTargetLifterIsLifted::destroy() {
-    finalizeConditionTargetLifterIsLifted(this);
+    finalize_game_bsa__ConditionTargetLifterIsLifted(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
+namespace game::bsa {
 void ConditionTargetPosIsValidNavMesh::destroy() {
-    finalizeConditionTargetPosIsValidNavMesh(this);
+    finalize_game_bsa__ConditionTargetPosIsValidNavMesh(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
+namespace game::bsa {
 void ConditionTargetVelocity::destroy() {
-    finalizeConditionTargetVelocity(this);
+    finalize_game_bsa__ConditionTargetVelocity(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
+namespace game::bsa {
 void ConditionTransitionAIScheduleBehavior::destroy() {
-    finalizeConditionTransitionAIScheduleBehavior(this);
+    finalize_game_bsa__ConditionTransitionAIScheduleBehavior(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
+namespace game::bsa {
 void ConditionYUpAngle::destroy() {
-    finalizeConditionYUpAngle(this);
+    finalize_game_bsa__ConditionYUpAngle(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
-void EachWeaponTypeMeleeAttackRanges::destroy() {
-    finalizeEachWeaponTypeMeleeAttackRanges(this);
+namespace game::param {
+void EachWeaponTypeMeleeAttackRanges__vfn_0::destroy() {
+    finalize_game_param__EachWeaponTypeMeleeAttackRanges__vfn_0(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::param
 
+namespace game::bsa {
 void EyeLidControllerParam::destroy() {
-    finalizeEyeLidControllerParam(this);
+    finalize_game_bsa__EyeLidControllerParam(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
+namespace game::bsa {
 void EyeLidParamElement::destroy() {
-    finalizeEyeLidParamElement(this);
+    finalize_game_bsa__EyeLidParamElement(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
-void Node_82ce8510::destroy() {
-    finalizeNode_82ce8510(this);
+namespace game::bsa {
+void EyeLidParamGroup::destroy() {
+    finalize_game_bsa__EyeLidParamGroup(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
+namespace game::bsa {
 void InterruptPreventReReactionSetting::destroy() {
-    finalizeInterruptPreventReReactionSetting(this);
+    finalize_game_bsa__InterruptPreventReReactionSetting(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
+namespace game::bsa {
 void WeaponSubTypeSelectParam::destroy() {
-    finalizeWeaponSubTypeSelectParam(this);
+    finalize_game_bsa__WeaponSubTypeSelectParam(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
+namespace game::bsa {
 void ConditionCheckActionSeqFlagByIndexBase::destroy() {
-    finalizeConditionCheckActionSeqFlagByIndexBase(this);
+    finalize_game_bsa__ConditionCheckActionSeqFlagByIndexBase(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
+namespace game::bsa {
 void ActionSeq_RangeKeepMoveWithNearAndCloseSpAttack::destroy() {
-    finalizeActionSeq_RangeKeepMoveWithNearAndCloseSpAttack(this);
+    finalize_game_bsa__ActionSeq_RangeKeepMoveWithNearAndCloseSpAttack(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bsa
 
-void Node_82cf4810::destroy() {
-    finalizeNode_82cf4810(this);
+namespace game::cls {
+void Class_84b58ab8::destroy() {
+    finalize_game_cls__Class_84b58ab8(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
+namespace game::bake {
 void SceneExtraSubareaInfo::destroy() {
-    finalizeSceneExtraSubareaInfo(this);
+    finalize_game_bake__SceneExtraSubareaInfo(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::bake
 
-void Node_82d034e0::destroy() {
-    finalizeNode_82d034e0(this);
+namespace game::cls {
+void Class_84b59068::destroy() {
+    finalize_game_cls__Class_84b59068(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void OptimizeChangeBancParam_82d03ab0::destroy() {
-    finalizeOptimizeChangeBancParam_82d03ab0(this);
+namespace game::param {
+void OptimizeChangeBancParam__vfn_0::destroy() {
+    finalize_game_param__OptimizeChangeBancParam__vfn_0(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::param
 
-void OptimizeChangeBancUnitArray::destroy() {
-    finalizeOptimizeChangeBancUnitArray(this);
+namespace game::param {
+void OptimizeChangeBancUnitArray__vfn_0::destroy() {
+    finalize_game_param__OptimizeChangeBancUnitArray__vfn_0(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::param
 
-void ProductListForDebug_82d05f90::destroy() {
-    finalizeProductListForDebug_82d05f90(this);
+namespace game::param {
+void ProductListForDebug__vfn_0::destroy() {
+    finalize_game_param__ProductListForDebug__vfn_0(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::param
 
-void Node_82d06230::destroy() {
-    finalizeNode_82d06230(this);
+namespace game::cls {
+void Class_84b59530::destroy() {
+    finalize_game_cls__Class_84b59530(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
+namespace game::capture {
 void CaptureASSetting::destroy() {
-    finalizeCaptureASSetting(this);
+    finalize_game_capture__CaptureASSetting(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::capture
 
+namespace game::capture {
 void CaptureActorASSetting::destroy() {
-    finalizeCaptureActorASSetting(this);
+    finalize_game_capture__CaptureActorASSetting(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::capture
 
+namespace game::capture {
 void CaptureDynamicEquipment::destroy() {
-    finalizeCaptureDynamicEquipment(this);
+    finalize_game_capture__CaptureDynamicEquipment(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::capture
 
-void CaptureExpand_82d0c100::destroy() {
-    finalizeCaptureExpand_82d0c100(this);
+namespace game::param {
+void CaptureExpand__vfn_0::destroy() {
+    finalize_game_param__CaptureExpand__vfn_0(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::param
 
+namespace game::capture {
 void CaptureExpandParam::destroy() {
-    finalizeCaptureExpandParam(this);
+    finalize_game_capture__CaptureExpandParam(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::capture
 
+namespace game::capture {
 void CaptureStaticEquipment::destroy() {
-    finalizeCaptureStaticEquipment(this);
+    finalize_game_capture__CaptureStaticEquipment(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::capture
 
-void Node_82d10ae0::destroy() {
-    finalizeNode_82d10ae0(this);
+namespace game::capture {
+void ModelUnitOverrideInfo::destroy() {
+    finalize_game_capture__ModelUnitOverrideInfo(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::capture
 
-void Node_82d10e80::destroy() {
-    finalizeNode_82d10e80(this);
+namespace game::cls {
+void Class_84b5a408::destroy() {
+    finalize_game_cls__Class_84b5a408(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_82d13780::destroy() {
-    finalizeNode_82d13780(this);
+namespace game::cls {
+void Class_84b5a448::destroy() {
+    finalize_game_cls__Class_84b5a448(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_82d138c0::destroy() {
-    finalizeNode_82d138c0(this);
+namespace game::cls {
+void Class_84b5a468::destroy() {
+    finalize_game_cls__Class_84b5a468(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_82d15c10::destroy() {
-    finalizeNode_82d15c10(this);
+namespace game::cls {
+void Class_84b5a588::destroy() {
+    finalize_game_cls__Class_84b5a588(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void MrgChmElm_82d1f460::destroy() {
-    finalizeMrgChmElm_82d1f460(this);
+namespace game::cls {
+void MrgChmElm::destroy() {
+    finalize_game_cls__MrgChmElm(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_82d266b0::destroy() {
-    finalizeNode_82d266b0(this);
+namespace game::cls {
+void Class_84b5ae98::destroy() {
+    finalize_game_cls__Class_84b5ae98(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_82d286d0::destroy() {
-    finalizeNode_82d286d0(this);
+namespace game::cls {
+void Class_84b5af50::destroy() {
+    finalize_game_cls__Class_84b5af50(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
+namespace game::component {
 void ActorMergeParam::destroy() {
-    finalizeActorMergeParam(this);
+    finalize_game_component__ActorMergeParam(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::component
 
+namespace game::apc {
 void ActorPositionAndRotationData::destroy() {
-    finalizeActorPositionAndRotationData(this);
+    finalize_game_apc__ActorPositionAndRotationData(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::apc
 
+namespace game::apc {
 void ActorPositionAndRotationDataWithName::destroy() {
-    finalizeActorPositionAndRotationDataWithName(this);
+    finalize_game_apc__ActorPositionAndRotationDataWithName(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::apc
 
+namespace game::apc {
 void ActorPositionData::destroy() {
-    finalizeActorPositionData(this);
+    finalize_game_apc__ActorPositionData(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::apc
 
-void ActorPositionDataBase::destroy() {
-    finalizeActorPositionDataBase(this);
+namespace game::cls {
+void ActorPositionDataBase__vfn_0::destroy() {
+    finalize_game_cls__ActorPositionDataBase__vfn_0(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
+namespace game::component {
 void ArmorParam::destroy() {
-    finalizeArmorParam(this);
+    finalize_game_component__ArmorParam(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::component
 
+namespace game::component {
 void ChemicalEmitterParam::destroy() {
-    finalizeChemicalEmitterParam(this);
+    finalize_game_component__ChemicalEmitterParam(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::component
 
+namespace game::component {
 void CustomDebugObjectParam::destroy() {
-    finalizeCustomDebugObjectParam(this);
+    finalize_game_component__CustomDebugObjectParam(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::component
 
+namespace game::component {
 void DynamicEquipmentParam::destroy() {
-    finalizeDynamicEquipmentParam(this);
+    finalize_game_component__DynamicEquipmentParam(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::component
 
+namespace game::component {
 void DynamicNavMeshParam::destroy() {
-    finalizeDynamicNavMeshParam(this);
+    finalize_game_component__DynamicNavMeshParam(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::component
 
-void EquipmentBaseParam::destroy() {
-    finalizeEquipmentBaseParam(this);
+namespace game::component {
+void EquipmentBaseParamObjectMembers::destroy() {
+    finalize_game_component__EquipmentBaseParamObjectMembers(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::component
 
-void EventColorVariationParam::destroy() {
-    finalizeEventColorVariationParam(this);
+namespace game::param {
+void EventColorVariationParam__vfn_0::destroy() {
+    finalize_game_param__EventColorVariationParam__vfn_0(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::param
 
+namespace game::component {
 void FishParam::destroy() {
-    finalizeFishParam(this);
+    finalize_game_component__FishParam(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::component
 
-void HelmetParam_82d73780::destroy() {
-    finalizeHelmetParam_82d73780(this);
+namespace game::cls {
+void HelmetParam__vfn_0::destroy() {
+    finalize_game_cls__HelmetParam__vfn_0(this);
     ::operator delete(this, sizeof(*this));
 }
-
 }  // namespace game::cls

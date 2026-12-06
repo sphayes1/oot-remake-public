@@ -1,697 +1,885 @@
 #include "game/cls/autoClassDescriptorsPic11.h"
 
 extern "C" {
-extern const void* const gMethodTable_84c9dbc0[];
-extern const void* const gMethodTable_84c9dbd8[];
-extern const void* const gMethodTable_84ca1458[];
-extern const void* const gMethodTable_84ca20e8[];
-extern const void* const gMethodTable_84ca2258[];
 extern const void* const gMethodTable_84ca3b80[];
-extern const void* const gMethodTable_84ca4608[];
-extern const void* const gMethodTable_84ca6f10[];
-extern const void* const gMethodTable_84ca6f48[];
+extern long long ggame_cls__Class_84eb1828ClassGuard;
+extern ::game::cls::ClassDescriptor ggame_cls__Class_84eb1828Class;
+extern const void* const gMethodTable_84c9dbd8[];
+extern long long ggame_param__EffectLimiterGroupList__vfn_0ClassGuard;
+extern ::game::cls::ClassDescriptor ggame_param__EffectLimiterGroupList__vfn_0Class;
+extern long long gengine_effect__EffectLimiterGroupClassGuard;
+extern ::game::cls::ClassDescriptor gengine_effect__EffectLimiterGroupClass;
+extern long long gengine_component__ModelVariationAnimClassGuard;
+extern ::game::cls::ClassDescriptor gengine_component__ModelVariationAnimClass;
+extern long long gengine_actor__ActorSystemSettingClassGuard;
+extern ::game::cls::ClassDescriptor gengine_actor__ActorSystemSettingClass;
+extern long long gengine_actor__AIInfoFieldsClassGuard;
+extern ::game::cls::ClassDescriptor gengine_actor__AIInfoFieldsClass;
 extern const void* const gMethodTable_84cd95f8[];
-extern const void* const gMethodTable_84cd9940[];
+extern long long ggame_cls__GameParameterTable__vfn_0ClassGuard;
+extern ::game::cls::ClassDescriptor ggame_cls__GameParameterTable__vfn_0Class;
+extern const void* const gMethodTable_84ca4608[];
+extern long long ggame_cls__Class_84eb8718ClassGuard;
+extern ::game::cls::ClassDescriptor ggame_cls__Class_84eb8718Class;
+extern const void* const gMethodTable_84ca20e8[];
+extern long long ggame_cls__Class_84eb8728ClassGuard;
+extern ::game::cls::ClassDescriptor ggame_cls__Class_84eb8728Class;
+extern long long ggame_param__AnimationMetaDataElement__vfn_0ClassGuard;
+extern ::game::cls::ClassDescriptor ggame_param__AnimationMetaDataElement__vfn_0Class;
+extern long long ggame_cls__AnimationParam__vfn_0ClassGuard;
+extern ::game::cls::ClassDescriptor ggame_cls__AnimationParam__vfn_0Class;
+extern long long gengine_component__AnimationResourceFieldsClassGuard;
+extern ::game::cls::ClassDescriptor gengine_component__AnimationResourceFieldsClass;
+extern long long gengine_component__ASInfoClassGuard;
+extern ::game::cls::ClassDescriptor gengine_component__ASInfoClass;
+extern long long gengine_component__ASInfoAutoPlayCommandConfigClassGuard;
+extern ::game::cls::ClassDescriptor gengine_component__ASInfoAutoPlayCommandConfigClass;
+extern long long gengine_component__ASInfoBoneVisibilityAnimationConfigClassGuard;
+extern ::game::cls::ClassDescriptor gengine_component__ASInfoBoneVisibilityAnimationConfigClass;
+extern long long gengine_component__ASInfoMaterialAnimationConfigClassGuard;
+extern ::game::cls::ClassDescriptor gengine_component__ASInfoMaterialAnimationConfigClass;
+extern long long gengine_component__ASInfoShapeAnimationConfigClassGuard;
+extern ::game::cls::ClassDescriptor gengine_component__ASInfoShapeAnimationConfigClass;
+extern long long gengine_component__ASInfoPartialConfigClassGuard;
+extern ::game::cls::ClassDescriptor gengine_component__ASInfoPartialConfigClass;
+extern long long ggame_cls__ASOptimize__vfn_0ClassGuard;
+extern ::game::cls::ClassDescriptor ggame_cls__ASOptimize__vfn_0Class;
+extern long long gengine_component__ASOptimizeBoneClassGuard;
+extern ::game::cls::ClassDescriptor gengine_component__ASOptimizeBoneClass;
+extern long long gengine_component__BeforehandLoadEventParamClassGuard;
+extern ::game::cls::ClassDescriptor gengine_component__BeforehandLoadEventParamClass;
+extern const void* const gMethodTable_84c9dbc0[];
+extern long long ggame_cls__BoneBindParam__vfn_0ClassGuard;
+extern ::game::cls::ClassDescriptor ggame_cls__BoneBindParam__vfn_0Class;
+extern long long gengine_component__CalcSkipParamClassGuard;
+extern ::game::cls::ClassDescriptor gengine_component__CalcSkipParamClass;
+extern long long ggame_cls__CppExecutorParam__vfn_0ClassGuard;
+extern ::game::cls::ClassDescriptor ggame_cls__CppExecutorParam__vfn_0Class;
+extern long long gengine_component__DestructionBehaviorParamClassGuard;
+extern ::game::cls::ClassDescriptor gengine_component__DestructionBehaviorParamClass;
+extern long long ggame_param__DestructionOptionSetting__vfn_0ClassGuard;
+extern ::game::cls::ClassDescriptor ggame_param__DestructionOptionSetting__vfn_0Class;
+extern long long gengine_component__DestructionParamClassGuard;
+extern ::game::cls::ClassDescriptor gengine_component__DestructionParamClass;
+extern long long gengine_component__DestructionPhysicsSettingClassGuard;
+extern ::game::cls::ClassDescriptor gengine_component__DestructionPhysicsSettingClass;
+extern long long ggame_cls__Class_84eb83c8ClassGuard;
+extern ::game::cls::ClassDescriptor ggame_cls__Class_84eb83c8Class;
+extern long long gengine_component__EventMemberParamClassGuard;
+extern ::game::cls::ClassDescriptor gengine_component__EventMemberParamClass;
 extern const void* const gMethodTable_84cd9ce8[];
+extern long long gengine_component__EventPerformerParamClassGuard;
+extern ::game::cls::ClassDescriptor gengine_component__EventPerformerParamClass;
+extern long long gengine_component__LODParamClassGuard;
+extern ::game::cls::ClassDescriptor gengine_component__LODParamClass;
+extern long long gengine_component__ModelInfoObjectMembersClassGuard;
+extern ::game::cls::ClassDescriptor gengine_component__ModelInfoObjectMembersClass;
+extern long long gengine_component__SubModelClassGuard;
+extern ::game::cls::ClassDescriptor gengine_component__SubModelClass;
+extern long long gengine_component__NaviAnimatorParamObjectMembersClassGuard;
+extern ::game::cls::ClassDescriptor gengine_component__NaviAnimatorParamObjectMembersClass;
+extern long long gengine_component__NavVolumeCharacterParamClassGuard;
+extern ::game::cls::ClassDescriptor gengine_component__NavVolumeCharacterParamClass;
+extern long long gengine_component__ObstacleUnitParamClassGuard;
+extern ::game::cls::ClassDescriptor gengine_component__ObstacleUnitParamClass;
+extern long long gengine_component__PhysicsParamClassGuard;
+extern ::game::cls::ClassDescriptor gengine_component__PhysicsParamClass;
+extern long long gengine_component__ReactionObjectFieldsClassGuard;
+extern ::game::cls::ClassDescriptor gengine_component__ReactionObjectFieldsClass;
+extern long long ggame_cls__Class_84eb90b0ClassGuard;
+extern ::game::cls::ClassDescriptor ggame_cls__Class_84eb90b0Class;
+extern long long ggame_cls__Class_84eb60d8ClassGuard;
+extern ::game::cls::ClassDescriptor ggame_cls__Class_84eb60d8Class;
+extern const void* const gMethodTable_84ca6f48[];
+extern long long gengine_reaction__CollisionReactionSettingParamClassGuard;
+extern ::game::cls::ClassDescriptor gengine_reaction__CollisionReactionSettingParamClass;
+extern long long gengine_reaction__WaterSettingParamClassGuard;
+extern ::game::cls::ClassDescriptor gengine_reaction__WaterSettingParamClass;
+extern long long gengine_reaction__OverwritePropertyParamClassGuard;
+extern ::game::cls::ClassDescriptor gengine_reaction__OverwritePropertyParamClass;
+extern long long ggame_param__RetargetScaleAnimation__vfn_0ClassGuard;
+extern ::game::cls::ClassDescriptor ggame_param__RetargetScaleAnimation__vfn_0Class;
+extern long long gengine_component__SequenceRefClassGuard;
+extern ::game::cls::ClassDescriptor gengine_component__SequenceRefClass;
+extern long long gengine_component__SimpleVolumeStatsLoaderParamClassGuard;
+extern ::game::cls::ClassDescriptor gengine_component__SimpleVolumeStatsLoaderParamClass;
+extern long long gengine_component__SLinkParamClassGuard;
+extern ::game::cls::ClassDescriptor gengine_component__SLinkParamClass;
+extern long long gengine_component__XLinkParamClassGuard;
+extern ::game::cls::ClassDescriptor gengine_component__XLinkParamClass;
+extern const void* const gMethodTable_84cd9940[];
+extern long long gengine_cskip__DefaultPresetParametersClassGuard;
+extern ::game::cls::ClassDescriptor gengine_cskip__DefaultPresetParametersClass;
+extern long long ggame_param__PresetParameters__vfn_0ClassGuard;
+extern ::game::cls::ClassDescriptor ggame_param__PresetParameters__vfn_0Class;
+extern long long gengine_cskip__InitParametersClassGuard;
+extern ::game::cls::ClassDescriptor gengine_cskip__InitParametersClass;
+extern long long gengine_ecsharp__AllowStartCSharpListElementClassGuard;
+extern ::game::cls::ClassDescriptor gengine_ecsharp__AllowStartCSharpListElementClass;
+extern const void* const gMethodTable_84ca1458[];
+extern long long gpp__Class_84eb3060ClassGuard;
+extern ::game::cls::ClassDescriptor gpp__Class_84eb3060Class;
+extern long long gengine_event__ActorPosInfoWhenEventEndClassGuard;
+extern ::game::cls::ClassDescriptor gengine_event__ActorPosInfoWhenEventEndClass;
+extern long long gengine_event__ActorPosSettingClassGuard;
+extern ::game::cls::ClassDescriptor gengine_event__ActorPosSettingClass;
+extern long long gengine_event__ActorStateSettingRegistrationClassGuard;
+extern ::game::cls::ClassDescriptor gengine_event__ActorStateSettingRegistrationClass;
+extern long long gengine_event__EventOrderActorPosParamClassGuard;
+extern ::game::cls::ClassDescriptor gengine_event__EventOrderActorPosParamClass;
+extern long long gengine_event__EventPlayEnvSettingClassGuard;
+extern ::game::cls::ClassDescriptor gengine_event__EventPlayEnvSettingClass;
+extern long long ggame_cls__EventSettingComponentList__vfn_0ClassGuard;
+extern ::game::cls::ClassDescriptor ggame_cls__EventSettingComponentList__vfn_0Class;
+extern long long gengine_event__ExceptionalActorSettingObjectFieldsClassGuard;
+extern ::game::cls::ClassDescriptor gengine_event__ExceptionalActorSettingObjectFieldsClass;
+extern long long ggame_param__Class_84eb3e80ClassGuard;
+extern ::game::cls::ClassDescriptor ggame_param__Class_84eb3e80Class;
+extern long long ggame_param__GameDataParams__vfn_0ClassGuard;
+extern ::game::cls::ClassDescriptor ggame_param__GameDataParams__vfn_0Class;
+extern long long gengine_event__NonEventMemberDetailParamClassGuard;
+extern ::game::cls::ClassDescriptor gengine_event__NonEventMemberDetailParamClass;
+extern long long gengine_event__NonEventMemberSettingClassGuard;
+extern ::game::cls::ClassDescriptor gengine_event__NonEventMemberSettingClass;
+extern long long gengine_event__PrioritySettingClassGuard;
+extern ::game::cls::ClassDescriptor gengine_event__PrioritySettingClass;
+extern long long ggame_param__Class_84e41c00ClassGuard;
+extern ::game::cls::ClassDescriptor ggame_param__Class_84e41c00Class;
+extern long long ggame_cls__ResidentEventList__vfn_0ClassGuard;
+extern ::game::cls::ClassDescriptor ggame_cls__ResidentEventList__vfn_0Class;
+extern long long ggame_param__Class_84e41c10ClassGuard;
+extern ::game::cls::ClassDescriptor ggame_param__Class_84e41c10Class;
+extern long long gengine_event__TraverseCutAreaClassGuard;
+extern ::game::cls::ClassDescriptor gengine_event__TraverseCutAreaClass;
+extern long long gengine_event__TraverseSettingObjectMembersClassGuard;
+extern ::game::cls::ClassDescriptor gengine_event__TraverseSettingObjectMembersClass;
+extern long long gengine_framework__SpStepRateCellClassGuard;
+extern ::game::cls::ClassDescriptor gengine_framework__SpStepRateCellClass;
+extern long long gengine_infmap__InfluenceMapMixtureElementSettingClassGuard;
+extern ::game::cls::ClassDescriptor gengine_infmap__InfluenceMapMixtureElementSettingClass;
+extern long long gengine_infmap__InfluenceMapMixtureSettingClassGuard;
+extern ::game::cls::ClassDescriptor gengine_infmap__InfluenceMapMixtureSettingClass;
+extern const void* const gMethodTable_84ca2258[];
+extern long long ggame_cls__Class_84eb9ba8ClassGuard;
+extern ::game::cls::ClassDescriptor ggame_cls__Class_84eb9ba8Class;
+extern long long gengine_lua__AllowStartScriptListElementClassGuard;
+extern ::game::cls::ClassDescriptor gengine_lua__AllowStartScriptListElementClass;
+extern long long ggame_param__CellParam__vfn_0ClassGuard;
+extern ::game::cls::ClassDescriptor ggame_param__CellParam__vfn_0Class;
+extern long long ggame_cls__Class_84eb9ea0ClassGuard;
+extern ::game::cls::ClassDescriptor ggame_cls__Class_84eb9ea0Class;
+extern long long gengine_reaction__TriggerParamClassGuard;
+extern ::game::cls::ClassDescriptor gengine_reaction__TriggerParamClass;
+extern const void* const gMethodTable_84ca6f10[];
+extern long long gengine_reaction__CollisionReactionSystemSettingObjectMembersClassGuard;
+extern ::game::cls::ClassDescriptor gengine_reaction__CollisionReactionSystemSettingObjectMembersClass;
+extern long long gengine_reaction__ReactionTypeParamClassGuard;
+extern ::game::cls::ClassDescriptor gengine_reaction__ReactionTypeParamClass;
+extern long long gengine_reaction__TableObjectFieldsClassGuard;
+extern ::game::cls::ClassDescriptor gengine_reaction__TableObjectFieldsClass;
+extern long long gengine_reaction__TablePropertyDefinitionParamClassGuard;
+extern ::game::cls::ClassDescriptor gengine_reaction__TablePropertyDefinitionParamClass;
+extern long long gengine_reaction__WaterReactionSystemSettingClassGuard;
+extern ::game::cls::ClassDescriptor gengine_reaction__WaterReactionSystemSettingClass;
+extern long long gengine_sound__VolumeCheckParameterClassGuard;
+extern ::game::cls::ClassDescriptor gengine_sound__VolumeCheckParameterClass;
+extern long long gpp__Class_84eb7e40ClassGuard;
+extern ::game::cls::ClassDescriptor gpp__Class_84eb7e40Class;
+extern long long gengine_xlink__PropertyEnumEntryClassGuard;
+extern ::game::cls::ClassDescriptor gengine_xlink__PropertyEnumEntryClass;
+extern long long gengine_xlink__PropertyEnumParamClassGuard;
+extern ::game::cls::ClassDescriptor gengine_xlink__PropertyEnumParamClass;
+extern long long gengine_xlink__PropertyParamClassGuard;
+extern ::game::cls::ClassDescriptor gengine_xlink__PropertyParamClass;
+extern long long ggame_param__Class_84eb84d8ClassGuard;
+extern ::game::cls::ClassDescriptor ggame_param__Class_84eb84d8Class;
+extern long long ggame_param__PropertyTableParam__vfn_0ClassGuard;
+extern ::game::cls::ClassDescriptor ggame_param__PropertyTableParam__vfn_0Class;
 extern const void* const gMethodTable_84cda468[];
+extern long long gengine__rsdb_84c9ced8ClassGuard;
+extern ::game::cls::ClassDescriptor gengine__rsdb_84c9ced8Class;
 extern const void* const gMethodTable_84cda508[];
+extern long long gengine__rsdb_84c9d0e0ClassGuard;
+extern ::game::cls::ClassDescriptor gengine__rsdb_84c9d0e0Class;
 extern const void* const gMethodTable_84cda530[];
-extern const void* const gMethodTable_84cda558[];
+extern long long gengine_rsdb__TableBase0ClassGuard;
+extern ::game::cls::ClassDescriptor gengine_rsdb__TableBase0Class;
 extern const void* const gMethodTable_84cda580[];
-extern long long gNode_83bf8580ClassGuard;
-extern game::cls::ClassDescriptor gNode_83bf8580Class;
-extern long long gEffectLimiterGroupList_83bf8ba0ClassGuard;
-extern game::cls::ClassDescriptor gEffectLimiterGroupList_83bf8ba0Class;
-extern long long gEffectLimiterGroup_83bf9590ClassGuard;
-extern game::cls::ClassDescriptor gEffectLimiterGroup_83bf9590Class;
-extern long long gModelVariationAnimClassGuard;
-extern game::cls::ClassDescriptor gModelVariationAnimClass;
-extern long long gNode_83bfa470ClassGuard;
-extern game::cls::ClassDescriptor gNode_83bfa470Class;
-extern long long gAIInfoClassGuard;
-extern game::cls::ClassDescriptor gAIInfoClass;
-extern long long gGameParameterTable_83bfadf0ClassGuard;
-extern game::cls::ClassDescriptor gGameParameterTable_83bfadf0Class;
-extern long long gNode_83bfc830ClassGuard;
-extern game::cls::ClassDescriptor gNode_83bfc830Class;
-extern long long gNode_83bfd1d0ClassGuard;
-extern game::cls::ClassDescriptor gNode_83bfd1d0Class;
-extern long long gAnimationMetaDataElement_83bfde20ClassGuard;
-extern game::cls::ClassDescriptor gAnimationMetaDataElement_83bfde20Class;
-extern long long gAnimationParamClassGuard;
-extern game::cls::ClassDescriptor gAnimationParamClass;
-extern long long gAnimationResourceClassGuard;
-extern game::cls::ClassDescriptor gAnimationResourceClass;
-extern long long gNode_83c00b60ClassGuard;
-extern game::cls::ClassDescriptor gNode_83c00b60Class;
-extern long long gASInfoAutoPlayCommandConfig_83c02f10ClassGuard;
-extern game::cls::ClassDescriptor gASInfoAutoPlayCommandConfig_83c02f10Class;
-extern long long gASInfoBoneVisibilityAnimationConfig_83c03450ClassGuard;
-extern game::cls::ClassDescriptor gASInfoBoneVisibilityAnimationConfig_83c03450Class;
-extern long long gASInfoMaterialAnimationConfig_83c03a10ClassGuard;
-extern game::cls::ClassDescriptor gASInfoMaterialAnimationConfig_83c03a10Class;
-extern long long gASInfoShapeAnimationConfig_83c03f20ClassGuard;
-extern game::cls::ClassDescriptor gASInfoShapeAnimationConfig_83c03f20Class;
-extern long long gASInfoPartialConfigClassGuard;
-extern game::cls::ClassDescriptor gASInfoPartialConfigClass;
-extern long long gASOptimizeClassGuard;
-extern game::cls::ClassDescriptor gASOptimizeClass;
-extern long long gASOptimizeBoneClassGuard;
-extern game::cls::ClassDescriptor gASOptimizeBoneClass;
-extern long long gBeforehandLoadEventParam_83c07440ClassGuard;
-extern game::cls::ClassDescriptor gBeforehandLoadEventParam_83c07440Class;
-extern long long gBoneBindParam_83c07580ClassGuard;
-extern game::cls::ClassDescriptor gBoneBindParam_83c07580Class;
-extern long long gCalcSkipParam_83c07b00ClassGuard;
-extern game::cls::ClassDescriptor gCalcSkipParam_83c07b00Class;
-extern long long gCppExecutorParamClassGuard;
-extern game::cls::ClassDescriptor gCppExecutorParamClass;
-extern long long gDestructionBehaviorParamClassGuard;
-extern game::cls::ClassDescriptor gDestructionBehaviorParamClass;
-extern long long gDestructionOptionSetting_83c0a030ClassGuard;
-extern game::cls::ClassDescriptor gDestructionOptionSetting_83c0a030Class;
-extern long long gNode_83c0afd0ClassGuard;
-extern game::cls::ClassDescriptor gNode_83c0afd0Class;
-extern long long gDestructionPhysicsSettingClassGuard;
-extern game::cls::ClassDescriptor gDestructionPhysicsSettingClass;
-extern long long gNode_83c0c1c0ClassGuard;
-extern game::cls::ClassDescriptor gNode_83c0c1c0Class;
-extern long long gNode_83c0c8c0ClassGuard;
-extern game::cls::ClassDescriptor gNode_83c0c8c0Class;
-extern long long gEventPerformerParamClassGuard;
-extern game::cls::ClassDescriptor gEventPerformerParamClass;
-extern long long gLODParamClassGuard;
-extern game::cls::ClassDescriptor gLODParamClass;
-extern long long gModelInfoClassGuard;
-extern game::cls::ClassDescriptor gModelInfoClass;
-extern long long gSubModelClassGuard;
-extern game::cls::ClassDescriptor gSubModelClass;
-extern long long gNaviAnimatorParam_83c12af0ClassGuard;
-extern game::cls::ClassDescriptor gNaviAnimatorParam_83c12af0Class;
-extern long long gNavVolumeCharacterParam_83c137a0ClassGuard;
-extern game::cls::ClassDescriptor gNavVolumeCharacterParam_83c137a0Class;
-extern long long gNode_83c151c0ClassGuard;
-extern game::cls::ClassDescriptor gNode_83c151c0Class;
-extern long long gPhysicsParamClassGuard;
-extern game::cls::ClassDescriptor gPhysicsParamClass;
-extern long long gNode_83c19a30ClassGuard;
-extern game::cls::ClassDescriptor gNode_83c19a30Class;
-extern long long gNode_83c19f30ClassGuard;
-extern game::cls::ClassDescriptor gNode_83c19f30Class;
-extern long long gNode_83c1b250ClassGuard;
-extern game::cls::ClassDescriptor gNode_83c1b250Class;
-extern long long gCollisionReactionSettingParamClassGuard;
-extern game::cls::ClassDescriptor gCollisionReactionSettingParamClass;
-extern long long gWaterSettingParamClassGuard;
-extern game::cls::ClassDescriptor gWaterSettingParamClass;
-extern long long gNode_83c1d490ClassGuard;
-extern game::cls::ClassDescriptor gNode_83c1d490Class;
-extern long long gRetargetScaleAnimation_83c1e1d0ClassGuard;
-extern game::cls::ClassDescriptor gRetargetScaleAnimation_83c1e1d0Class;
-extern long long gSequenceRef_83c1e810ClassGuard;
-extern game::cls::ClassDescriptor gSequenceRef_83c1e810Class;
-extern long long gSimpleVolumeStatsLoaderParam_83c1f230ClassGuard;
-extern game::cls::ClassDescriptor gSimpleVolumeStatsLoaderParam_83c1f230Class;
-extern long long gNode_83c1fc90ClassGuard;
-extern game::cls::ClassDescriptor gNode_83c1fc90Class;
-extern long long gXLinkParamClassGuard;
-extern game::cls::ClassDescriptor gXLinkParamClass;
-extern long long gDefaultPresetParameters_83c20f00ClassGuard;
-extern game::cls::ClassDescriptor gDefaultPresetParameters_83c20f00Class;
-extern long long gPresetParameters_83c215d0ClassGuard;
-extern game::cls::ClassDescriptor gPresetParameters_83c215d0Class;
-extern long long gInitParameters_83c23d40ClassGuard;
-extern game::cls::ClassDescriptor gInitParameters_83c23d40Class;
-extern long long gAllowStartCSharpListElement_83c25060ClassGuard;
-extern game::cls::ClassDescriptor gAllowStartCSharpListElement_83c25060Class;
-extern long long gNode_83c25480ClassGuard;
-extern game::cls::ClassDescriptor gNode_83c25480Class;
-extern long long gActorPosInfoWhenEventEnd_83c259c0ClassGuard;
-extern game::cls::ClassDescriptor gActorPosInfoWhenEventEnd_83c259c0Class;
-extern long long gActorPosSetting_83c25f20ClassGuard;
-extern game::cls::ClassDescriptor gActorPosSetting_83c25f20Class;
-extern long long gActorStateSetting_83c26880ClassGuard;
-extern game::cls::ClassDescriptor gActorStateSetting_83c26880Class;
-extern long long gEventOrderActorPosParam_83c27530ClassGuard;
-extern game::cls::ClassDescriptor gEventOrderActorPosParam_83c27530Class;
-extern long long gNode_83c28750ClassGuard;
-extern game::cls::ClassDescriptor gNode_83c28750Class;
-extern long long gEventSettingComponentList_83c28a20ClassGuard;
-extern game::cls::ClassDescriptor gEventSettingComponentList_83c28a20Class;
-extern long long gNode_83c29c90ClassGuard;
-extern game::cls::ClassDescriptor gNode_83c29c90Class;
-extern long long gNode_83c2a130ClassGuard;
-extern game::cls::ClassDescriptor gNode_83c2a130Class;
-extern long long gGameDataParams_83c2b280ClassGuard;
-extern game::cls::ClassDescriptor gGameDataParams_83c2b280Class;
-extern long long gNonEventMemberDetailParam_83c2c590ClassGuard;
-extern game::cls::ClassDescriptor gNonEventMemberDetailParam_83c2c590Class;
-extern long long gNonEventMemberSetting_83c2cd20ClassGuard;
-extern game::cls::ClassDescriptor gNonEventMemberSetting_83c2cd20Class;
-extern long long gPrioritySetting_83c2d9e0ClassGuard;
-extern game::cls::ClassDescriptor gPrioritySetting_83c2d9e0Class;
-extern long long gNode_83c2e2e0ClassGuard;
-extern game::cls::ClassDescriptor gNode_83c2e2e0Class;
-extern long long gResidentEventList_83c2e740ClassGuard;
-extern game::cls::ClassDescriptor gResidentEventList_83c2e740Class;
-extern long long gNode_83c2f460ClassGuard;
-extern game::cls::ClassDescriptor gNode_83c2f460Class;
-extern long long gTraverseCutArea_83c2fbb0ClassGuard;
-extern game::cls::ClassDescriptor gTraverseCutArea_83c2fbb0Class;
-extern long long gTraverseSetting_83c30b30ClassGuard;
-extern game::cls::ClassDescriptor gTraverseSetting_83c30b30Class;
-extern long long gSpStepRateCell_83c31850ClassGuard;
-extern game::cls::ClassDescriptor gSpStepRateCell_83c31850Class;
-extern long long gInfluenceMapMixtureElementSetting_83c32ba0ClassGuard;
-extern game::cls::ClassDescriptor gInfluenceMapMixtureElementSetting_83c32ba0Class;
-extern long long gInfluenceMapMixtureSetting_83c340b0ClassGuard;
-extern game::cls::ClassDescriptor gInfluenceMapMixtureSetting_83c340b0Class;
-extern long long gNode_83c34250ClassGuard;
-extern game::cls::ClassDescriptor gNode_83c34250Class;
-extern long long gAllowStartScriptListElementClassGuard;
-extern game::cls::ClassDescriptor gAllowStartScriptListElementClass;
-extern long long gCellParam_83c3b5d0ClassGuard;
-extern game::cls::ClassDescriptor gCellParam_83c3b5d0Class;
-extern long long gNode_83c3b860ClassGuard;
-extern game::cls::ClassDescriptor gNode_83c3b860Class;
-extern long long gTriggerParam_83c3c790ClassGuard;
-extern game::cls::ClassDescriptor gTriggerParam_83c3c790Class;
-extern long long gCollisionReactionSystemSetting_83c3cf60ClassGuard;
-extern game::cls::ClassDescriptor gCollisionReactionSystemSetting_83c3cf60Class;
-extern long long gReactionTypeParamClassGuard;
-extern game::cls::ClassDescriptor gReactionTypeParamClass;
-extern long long gTableParam_83c3eda0ClassGuard;
-extern game::cls::ClassDescriptor gTableParam_83c3eda0Class;
-extern long long gNode_83c40760ClassGuard;
-extern game::cls::ClassDescriptor gNode_83c40760Class;
-extern long long gWaterReactionSystemSetting_83c41320ClassGuard;
-extern game::cls::ClassDescriptor gWaterReactionSystemSetting_83c41320Class;
-extern long long gVolumeCheckParameter_83c42800ClassGuard;
-extern game::cls::ClassDescriptor gVolumeCheckParameter_83c42800Class;
-extern long long gNode_83c43010ClassGuard;
-extern game::cls::ClassDescriptor gNode_83c43010Class;
-extern long long gNode_83c436a0ClassGuard;
-extern game::cls::ClassDescriptor gNode_83c436a0Class;
-extern long long gPropertyEnumParam_83c43d50ClassGuard;
-extern game::cls::ClassDescriptor gPropertyEnumParam_83c43d50Class;
-extern long long gPropertyParam_83c44a50ClassGuard;
-extern game::cls::ClassDescriptor gPropertyParam_83c44a50Class;
-extern long long gNode_83c45470ClassGuard;
-extern game::cls::ClassDescriptor gNode_83c45470Class;
-extern long long gPropertyTableParam_83c459b0ClassGuard;
-extern game::cls::ClassDescriptor gPropertyTableParam_83c459b0Class;
-extern long long gDebugSignBoardTableClassGuard;
-extern game::cls::ClassDescriptor gDebugSignBoardTableClass;
-extern long long gSceneForDebugTableClassGuard;
-extern game::cls::ClassDescriptor gSceneForDebugTableClass;
-extern long long gUIScreenTableClassGuard;
-extern game::cls::ClassDescriptor gUIScreenTableClass;
-extern long long gXLinkPropertyTableListTableClassGuard;
-extern game::cls::ClassDescriptor gXLinkPropertyTableListTableClass;
-extern long long gXLinkPropertyTableClassGuard;
-extern game::cls::ClassDescriptor gXLinkPropertyTableClass;
+extern long long gengine__rsdb_84c9d308ClassGuard;
+extern ::game::cls::ClassDescriptor gengine__rsdb_84c9d308Class;
+extern const void* const gMethodTable_84cda558[];
+extern long long gengine__rsdb_84c9d3b8ClassGuard;
+extern ::game::cls::ClassDescriptor gengine__rsdb_84c9d3b8Class;
 }
 
 namespace game::cls {
-
-const ClassDescriptor* Node_83bf8580::classDescriptor() const {
-    initializeClassDescriptor(gNode_83bf8580ClassGuard, [] { gNode_83bf8580Class.methods = gMethodTable_84ca3b80 + 2; });
-    return &gNode_83bf8580Class;
+const ::game::cls::ClassDescriptor* Class_84eb1828::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_cls__Class_84eb1828ClassGuard, [] { ggame_cls__Class_84eb1828Class.methods = gMethodTable_84ca3b80 + 2; });
+    return &ggame_cls__Class_84eb1828Class;
 }
-
-const ClassDescriptor* EffectLimiterGroupList_83bf8ba0::classDescriptor() const {
-    initializeClassDescriptor(gEffectLimiterGroupList_83bf8ba0ClassGuard, [] { gEffectLimiterGroupList_83bf8ba0Class.methods = gMethodTable_84c9dbd8 + 2; });
-    return &gEffectLimiterGroupList_83bf8ba0Class;
-}
-
-const ClassDescriptor* EffectLimiterGroup_83bf9590::classDescriptor() const {
-    initializeClassDescriptor(gEffectLimiterGroup_83bf9590ClassGuard, [] { gEffectLimiterGroup_83bf9590Class.methods = gMethodTable_84c9dbd8 + 2; });
-    return &gEffectLimiterGroup_83bf9590Class;
-}
-
-const ClassDescriptor* ModelVariationAnim::classDescriptor() const {
-    initializeClassDescriptor(gModelVariationAnimClassGuard, [] { gModelVariationAnimClass.methods = gMethodTable_84c9dbd8 + 2; });
-    return &gModelVariationAnimClass;
-}
-
-const ClassDescriptor* Node_83bfa470::classDescriptor() const {
-    initializeClassDescriptor(gNode_83bfa470ClassGuard, [] { gNode_83bfa470Class.methods = gMethodTable_84c9dbd8 + 2; });
-    return &gNode_83bfa470Class;
-}
-
-const ClassDescriptor* AIInfo::classDescriptor() const {
-    initializeClassDescriptor(gAIInfoClassGuard, [] { gAIInfoClass.methods = gMethodTable_84c9dbd8 + 2; });
-    return &gAIInfoClass;
-}
-
-const ClassDescriptor* GameParameterTable_83bfadf0::classDescriptor() const {
-    initializeClassDescriptor(gGameParameterTable_83bfadf0ClassGuard, [] { gGameParameterTable_83bfadf0Class.methods = gMethodTable_84cd95f8 + 2; });
-    return &gGameParameterTable_83bfadf0Class;
-}
-
-const ClassDescriptor* Node_83bfc830::classDescriptor() const {
-    initializeClassDescriptor(gNode_83bfc830ClassGuard, [] { gNode_83bfc830Class.methods = gMethodTable_84ca4608 + 2; });
-    return &gNode_83bfc830Class;
-}
-
-const ClassDescriptor* Node_83bfd1d0::classDescriptor() const {
-    initializeClassDescriptor(gNode_83bfd1d0ClassGuard, [] { gNode_83bfd1d0Class.methods = gMethodTable_84ca20e8 + 2; });
-    return &gNode_83bfd1d0Class;
-}
-
-const ClassDescriptor* AnimationMetaDataElement_83bfde20::classDescriptor() const {
-    initializeClassDescriptor(gAnimationMetaDataElement_83bfde20ClassGuard, [] { gAnimationMetaDataElement_83bfde20Class.methods = gMethodTable_84c9dbd8 + 2; });
-    return &gAnimationMetaDataElement_83bfde20Class;
-}
-
-const ClassDescriptor* AnimationParam::classDescriptor() const {
-    initializeClassDescriptor(gAnimationParamClassGuard, [] { gAnimationParamClass.methods = gMethodTable_84c9dbd8 + 2; });
-    return &gAnimationParamClass;
-}
-
-const ClassDescriptor* AnimationResource::classDescriptor() const {
-    initializeClassDescriptor(gAnimationResourceClassGuard, [] { gAnimationResourceClass.methods = gMethodTable_84c9dbd8 + 2; });
-    return &gAnimationResourceClass;
-}
-
-const ClassDescriptor* Node_83c00b60::classDescriptor() const {
-    initializeClassDescriptor(gNode_83c00b60ClassGuard, [] { gNode_83c00b60Class.methods = gMethodTable_84c9dbd8 + 2; });
-    return &gNode_83c00b60Class;
-}
-
-const ClassDescriptor* ASInfoAutoPlayCommandConfig_83c02f10::classDescriptor() const {
-    initializeClassDescriptor(gASInfoAutoPlayCommandConfig_83c02f10ClassGuard, [] { gASInfoAutoPlayCommandConfig_83c02f10Class.methods = gMethodTable_84c9dbd8 + 2; });
-    return &gASInfoAutoPlayCommandConfig_83c02f10Class;
-}
-
-const ClassDescriptor* ASInfoBoneVisibilityAnimationConfig_83c03450::classDescriptor() const {
-    initializeClassDescriptor(gASInfoBoneVisibilityAnimationConfig_83c03450ClassGuard, [] { gASInfoBoneVisibilityAnimationConfig_83c03450Class.methods = gMethodTable_84c9dbd8 + 2; });
-    return &gASInfoBoneVisibilityAnimationConfig_83c03450Class;
-}
-
-const ClassDescriptor* ASInfoMaterialAnimationConfig_83c03a10::classDescriptor() const {
-    initializeClassDescriptor(gASInfoMaterialAnimationConfig_83c03a10ClassGuard, [] { gASInfoMaterialAnimationConfig_83c03a10Class.methods = gMethodTable_84c9dbd8 + 2; });
-    return &gASInfoMaterialAnimationConfig_83c03a10Class;
-}
-
-const ClassDescriptor* ASInfoShapeAnimationConfig_83c03f20::classDescriptor() const {
-    initializeClassDescriptor(gASInfoShapeAnimationConfig_83c03f20ClassGuard, [] { gASInfoShapeAnimationConfig_83c03f20Class.methods = gMethodTable_84c9dbd8 + 2; });
-    return &gASInfoShapeAnimationConfig_83c03f20Class;
-}
-
-const ClassDescriptor* ASInfoPartialConfig::classDescriptor() const {
-    initializeClassDescriptor(gASInfoPartialConfigClassGuard, [] { gASInfoPartialConfigClass.methods = gMethodTable_84c9dbd8 + 2; });
-    return &gASInfoPartialConfigClass;
-}
-
-const ClassDescriptor* ASOptimize::classDescriptor() const {
-    initializeClassDescriptor(gASOptimizeClassGuard, [] { gASOptimizeClass.methods = gMethodTable_84c9dbd8 + 2; });
-    return &gASOptimizeClass;
-}
-
-const ClassDescriptor* ASOptimizeBone::classDescriptor() const {
-    initializeClassDescriptor(gASOptimizeBoneClassGuard, [] { gASOptimizeBoneClass.methods = gMethodTable_84c9dbd8 + 2; });
-    return &gASOptimizeBoneClass;
-}
-
-const ClassDescriptor* BeforehandLoadEventParam_83c07440::classDescriptor() const {
-    initializeClassDescriptor(gBeforehandLoadEventParam_83c07440ClassGuard, [] { gBeforehandLoadEventParam_83c07440Class.methods = gMethodTable_84c9dbd8 + 2; });
-    return &gBeforehandLoadEventParam_83c07440Class;
-}
-
-const ClassDescriptor* BoneBindParam_83c07580::classDescriptor() const {
-    initializeClassDescriptor(gBoneBindParam_83c07580ClassGuard, [] { gBoneBindParam_83c07580Class.methods = gMethodTable_84c9dbc0 + 2; });
-    return &gBoneBindParam_83c07580Class;
-}
-
-const ClassDescriptor* CalcSkipParam_83c07b00::classDescriptor() const {
-    initializeClassDescriptor(gCalcSkipParam_83c07b00ClassGuard, [] { gCalcSkipParam_83c07b00Class.methods = gMethodTable_84c9dbd8 + 2; });
-    return &gCalcSkipParam_83c07b00Class;
-}
-
-const ClassDescriptor* CppExecutorParam::classDescriptor() const {
-    initializeClassDescriptor(gCppExecutorParamClassGuard, [] { gCppExecutorParamClass.methods = gMethodTable_84c9dbc0 + 2; });
-    return &gCppExecutorParamClass;
-}
-
-const ClassDescriptor* DestructionBehaviorParam::classDescriptor() const {
-    initializeClassDescriptor(gDestructionBehaviorParamClassGuard, [] { gDestructionBehaviorParamClass.methods = gMethodTable_84c9dbd8 + 2; });
-    return &gDestructionBehaviorParamClass;
-}
-
-const ClassDescriptor* DestructionOptionSetting_83c0a030::classDescriptor() const {
-    initializeClassDescriptor(gDestructionOptionSetting_83c0a030ClassGuard, [] { gDestructionOptionSetting_83c0a030Class.methods = gMethodTable_84c9dbd8 + 2; });
-    return &gDestructionOptionSetting_83c0a030Class;
-}
-
-const ClassDescriptor* Node_83c0afd0::classDescriptor() const {
-    initializeClassDescriptor(gNode_83c0afd0ClassGuard, [] { gNode_83c0afd0Class.methods = gMethodTable_84c9dbd8 + 2; });
-    return &gNode_83c0afd0Class;
-}
-
-const ClassDescriptor* DestructionPhysicsSetting::classDescriptor() const {
-    initializeClassDescriptor(gDestructionPhysicsSettingClassGuard, [] { gDestructionPhysicsSettingClass.methods = gMethodTable_84c9dbd8 + 2; });
-    return &gDestructionPhysicsSettingClass;
-}
-
-const ClassDescriptor* Node_83c0c1c0::classDescriptor() const {
-    initializeClassDescriptor(gNode_83c0c1c0ClassGuard, [] { gNode_83c0c1c0Class.methods = gMethodTable_84c9dbd8 + 2; });
-    return &gNode_83c0c1c0Class;
-}
-
-const ClassDescriptor* Node_83c0c8c0::classDescriptor() const {
-    initializeClassDescriptor(gNode_83c0c8c0ClassGuard, [] { gNode_83c0c8c0Class.methods = gMethodTable_84c9dbc0 + 2; });
-    return &gNode_83c0c8c0Class;
-}
-
-const ClassDescriptor* EventPerformerParam::classDescriptor() const {
-    initializeClassDescriptor(gEventPerformerParamClassGuard, [] { gEventPerformerParamClass.methods = gMethodTable_84cd9ce8 + 2; });
-    return &gEventPerformerParamClass;
-}
-
-const ClassDescriptor* LODParam::classDescriptor() const {
-    initializeClassDescriptor(gLODParamClassGuard, [] { gLODParamClass.methods = gMethodTable_84c9dbd8 + 2; });
-    return &gLODParamClass;
-}
-
-const ClassDescriptor* ModelInfo::classDescriptor() const {
-    initializeClassDescriptor(gModelInfoClassGuard, [] { gModelInfoClass.methods = gMethodTable_84c9dbd8 + 2; });
-    return &gModelInfoClass;
-}
-
-const ClassDescriptor* SubModel::classDescriptor() const {
-    initializeClassDescriptor(gSubModelClassGuard, [] { gSubModelClass.methods = gMethodTable_84c9dbd8 + 2; });
-    return &gSubModelClass;
-}
-
-const ClassDescriptor* NaviAnimatorParam_83c12af0::classDescriptor() const {
-    initializeClassDescriptor(gNaviAnimatorParam_83c12af0ClassGuard, [] { gNaviAnimatorParam_83c12af0Class.methods = gMethodTable_84c9dbd8 + 2; });
-    return &gNaviAnimatorParam_83c12af0Class;
-}
-
-const ClassDescriptor* NavVolumeCharacterParam_83c137a0::classDescriptor() const {
-    initializeClassDescriptor(gNavVolumeCharacterParam_83c137a0ClassGuard, [] { gNavVolumeCharacterParam_83c137a0Class.methods = gMethodTable_84c9dbd8 + 2; });
-    return &gNavVolumeCharacterParam_83c137a0Class;
-}
-
-const ClassDescriptor* Node_83c151c0::classDescriptor() const {
-    initializeClassDescriptor(gNode_83c151c0ClassGuard, [] { gNode_83c151c0Class.methods = gMethodTable_84c9dbd8 + 2; });
-    return &gNode_83c151c0Class;
-}
-
-const ClassDescriptor* PhysicsParam::classDescriptor() const {
-    initializeClassDescriptor(gPhysicsParamClassGuard, [] { gPhysicsParamClass.methods = gMethodTable_84c9dbd8 + 2; });
-    return &gPhysicsParamClass;
-}
-
-const ClassDescriptor* Node_83c19a30::classDescriptor() const {
-    initializeClassDescriptor(gNode_83c19a30ClassGuard, [] { gNode_83c19a30Class.methods = gMethodTable_84c9dbd8 + 2; });
-    return &gNode_83c19a30Class;
-}
-
-const ClassDescriptor* Node_83c19f30::classDescriptor() const {
-    initializeClassDescriptor(gNode_83c19f30ClassGuard, [] { gNode_83c19f30Class.methods = gMethodTable_84ca20e8 + 2; });
-    return &gNode_83c19f30Class;
-}
-
-const ClassDescriptor* Node_83c1b250::classDescriptor() const {
-    initializeClassDescriptor(gNode_83c1b250ClassGuard, [] { gNode_83c1b250Class.methods = gMethodTable_84c9dbd8 + 2; });
-    return &gNode_83c1b250Class;
-}
-
-const ClassDescriptor* CollisionReactionSettingParam::classDescriptor() const {
-    initializeClassDescriptor(gCollisionReactionSettingParamClassGuard, [] { gCollisionReactionSettingParamClass.methods = gMethodTable_84ca6f48 + 2; });
-    return &gCollisionReactionSettingParamClass;
-}
-
-const ClassDescriptor* WaterSettingParam::classDescriptor() const {
-    initializeClassDescriptor(gWaterSettingParamClassGuard, [] { gWaterSettingParamClass.methods = gMethodTable_84ca6f48 + 2; });
-    return &gWaterSettingParamClass;
-}
-
-const ClassDescriptor* Node_83c1d490::classDescriptor() const {
-    initializeClassDescriptor(gNode_83c1d490ClassGuard, [] { gNode_83c1d490Class.methods = gMethodTable_84c9dbd8 + 2; });
-    return &gNode_83c1d490Class;
-}
-
-const ClassDescriptor* RetargetScaleAnimation_83c1e1d0::classDescriptor() const {
-    initializeClassDescriptor(gRetargetScaleAnimation_83c1e1d0ClassGuard, [] { gRetargetScaleAnimation_83c1e1d0Class.methods = gMethodTable_84c9dbd8 + 2; });
-    return &gRetargetScaleAnimation_83c1e1d0Class;
-}
-
-const ClassDescriptor* SequenceRef_83c1e810::classDescriptor() const {
-    initializeClassDescriptor(gSequenceRef_83c1e810ClassGuard, [] { gSequenceRef_83c1e810Class.methods = gMethodTable_84c9dbd8 + 2; });
-    return &gSequenceRef_83c1e810Class;
-}
-
-const ClassDescriptor* SimpleVolumeStatsLoaderParam_83c1f230::classDescriptor() const {
-    initializeClassDescriptor(gSimpleVolumeStatsLoaderParam_83c1f230ClassGuard, [] { gSimpleVolumeStatsLoaderParam_83c1f230Class.methods = gMethodTable_84c9dbd8 + 2; });
-    return &gSimpleVolumeStatsLoaderParam_83c1f230Class;
-}
-
-const ClassDescriptor* Node_83c1fc90::classDescriptor() const {
-    initializeClassDescriptor(gNode_83c1fc90ClassGuard, [] { gNode_83c1fc90Class.methods = gMethodTable_84c9dbd8 + 2; });
-    return &gNode_83c1fc90Class;
-}
-
-const ClassDescriptor* XLinkParam::classDescriptor() const {
-    initializeClassDescriptor(gXLinkParamClassGuard, [] { gXLinkParamClass.methods = gMethodTable_84c9dbd8 + 2; });
-    return &gXLinkParamClass;
-}
-
-const ClassDescriptor* DefaultPresetParameters_83c20f00::classDescriptor() const {
-    initializeClassDescriptor(gDefaultPresetParameters_83c20f00ClassGuard, [] { gDefaultPresetParameters_83c20f00Class.methods = gMethodTable_84cd9940 + 2; });
-    return &gDefaultPresetParameters_83c20f00Class;
-}
-
-const ClassDescriptor* PresetParameters_83c215d0::classDescriptor() const {
-    initializeClassDescriptor(gPresetParameters_83c215d0ClassGuard, [] { gPresetParameters_83c215d0Class.methods = gMethodTable_84c9dbd8 + 2; });
-    return &gPresetParameters_83c215d0Class;
-}
-
-const ClassDescriptor* InitParameters_83c23d40::classDescriptor() const {
-    initializeClassDescriptor(gInitParameters_83c23d40ClassGuard, [] { gInitParameters_83c23d40Class.methods = gMethodTable_84c9dbd8 + 2; });
-    return &gInitParameters_83c23d40Class;
-}
-
-const ClassDescriptor* AllowStartCSharpListElement_83c25060::classDescriptor() const {
-    initializeClassDescriptor(gAllowStartCSharpListElement_83c25060ClassGuard, [] { gAllowStartCSharpListElement_83c25060Class.methods = gMethodTable_84c9dbd8 + 2; });
-    return &gAllowStartCSharpListElement_83c25060Class;
-}
-
-const ClassDescriptor* Node_83c25480::classDescriptor() const {
-    initializeClassDescriptor(gNode_83c25480ClassGuard, [] { gNode_83c25480Class.methods = gMethodTable_84ca1458 + 2; });
-    return &gNode_83c25480Class;
-}
-
-const ClassDescriptor* ActorPosInfoWhenEventEnd_83c259c0::classDescriptor() const {
-    initializeClassDescriptor(gActorPosInfoWhenEventEnd_83c259c0ClassGuard, [] { gActorPosInfoWhenEventEnd_83c259c0Class.methods = gMethodTable_84c9dbd8 + 2; });
-    return &gActorPosInfoWhenEventEnd_83c259c0Class;
-}
-
-const ClassDescriptor* ActorPosSetting_83c25f20::classDescriptor() const {
-    initializeClassDescriptor(gActorPosSetting_83c25f20ClassGuard, [] { gActorPosSetting_83c25f20Class.methods = gMethodTable_84c9dbd8 + 2; });
-    return &gActorPosSetting_83c25f20Class;
-}
-
-const ClassDescriptor* ActorStateSetting_83c26880::classDescriptor() const {
-    initializeClassDescriptor(gActorStateSetting_83c26880ClassGuard, [] { gActorStateSetting_83c26880Class.methods = gMethodTable_84c9dbd8 + 2; });
-    return &gActorStateSetting_83c26880Class;
-}
-
-const ClassDescriptor* EventOrderActorPosParam_83c27530::classDescriptor() const {
-    initializeClassDescriptor(gEventOrderActorPosParam_83c27530ClassGuard, [] { gEventOrderActorPosParam_83c27530Class.methods = gMethodTable_84c9dbd8 + 2; });
-    return &gEventOrderActorPosParam_83c27530Class;
-}
-
-const ClassDescriptor* Node_83c28750::classDescriptor() const {
-    initializeClassDescriptor(gNode_83c28750ClassGuard, [] { gNode_83c28750Class.methods = gMethodTable_84c9dbd8 + 2; });
-    return &gNode_83c28750Class;
-}
-
-const ClassDescriptor* EventSettingComponentList_83c28a20::classDescriptor() const {
-    initializeClassDescriptor(gEventSettingComponentList_83c28a20ClassGuard, [] { gEventSettingComponentList_83c28a20Class.methods = gMethodTable_84cd95f8 + 2; });
-    return &gEventSettingComponentList_83c28a20Class;
-}
-
-const ClassDescriptor* Node_83c29c90::classDescriptor() const {
-    initializeClassDescriptor(gNode_83c29c90ClassGuard, [] { gNode_83c29c90Class.methods = gMethodTable_84c9dbd8 + 2; });
-    return &gNode_83c29c90Class;
-}
-
-const ClassDescriptor* Node_83c2a130::classDescriptor() const {
-    initializeClassDescriptor(gNode_83c2a130ClassGuard, [] { gNode_83c2a130Class.methods = gMethodTable_84c9dbd8 + 2; });
-    return &gNode_83c2a130Class;
-}
-
-const ClassDescriptor* GameDataParams_83c2b280::classDescriptor() const {
-    initializeClassDescriptor(gGameDataParams_83c2b280ClassGuard, [] { gGameDataParams_83c2b280Class.methods = gMethodTable_84c9dbd8 + 2; });
-    return &gGameDataParams_83c2b280Class;
-}
-
-const ClassDescriptor* NonEventMemberDetailParam_83c2c590::classDescriptor() const {
-    initializeClassDescriptor(gNonEventMemberDetailParam_83c2c590ClassGuard, [] { gNonEventMemberDetailParam_83c2c590Class.methods = gMethodTable_84c9dbd8 + 2; });
-    return &gNonEventMemberDetailParam_83c2c590Class;
-}
-
-const ClassDescriptor* NonEventMemberSetting_83c2cd20::classDescriptor() const {
-    initializeClassDescriptor(gNonEventMemberSetting_83c2cd20ClassGuard, [] { gNonEventMemberSetting_83c2cd20Class.methods = gMethodTable_84c9dbd8 + 2; });
-    return &gNonEventMemberSetting_83c2cd20Class;
-}
-
-const ClassDescriptor* PrioritySetting_83c2d9e0::classDescriptor() const {
-    initializeClassDescriptor(gPrioritySetting_83c2d9e0ClassGuard, [] { gPrioritySetting_83c2d9e0Class.methods = gMethodTable_84c9dbd8 + 2; });
-    return &gPrioritySetting_83c2d9e0Class;
-}
-
-const ClassDescriptor* Node_83c2e2e0::classDescriptor() const {
-    initializeClassDescriptor(gNode_83c2e2e0ClassGuard, [] { gNode_83c2e2e0Class.methods = gMethodTable_84c9dbd8 + 2; });
-    return &gNode_83c2e2e0Class;
-}
-
-const ClassDescriptor* ResidentEventList_83c2e740::classDescriptor() const {
-    initializeClassDescriptor(gResidentEventList_83c2e740ClassGuard, [] { gResidentEventList_83c2e740Class.methods = gMethodTable_84c9dbd8 + 2; });
-    return &gResidentEventList_83c2e740Class;
-}
-
-const ClassDescriptor* Node_83c2f460::classDescriptor() const {
-    initializeClassDescriptor(gNode_83c2f460ClassGuard, [] { gNode_83c2f460Class.methods = gMethodTable_84c9dbd8 + 2; });
-    return &gNode_83c2f460Class;
-}
-
-const ClassDescriptor* TraverseCutArea_83c2fbb0::classDescriptor() const {
-    initializeClassDescriptor(gTraverseCutArea_83c2fbb0ClassGuard, [] { gTraverseCutArea_83c2fbb0Class.methods = gMethodTable_84c9dbd8 + 2; });
-    return &gTraverseCutArea_83c2fbb0Class;
-}
-
-const ClassDescriptor* TraverseSetting_83c30b30::classDescriptor() const {
-    initializeClassDescriptor(gTraverseSetting_83c30b30ClassGuard, [] { gTraverseSetting_83c30b30Class.methods = gMethodTable_84c9dbd8 + 2; });
-    return &gTraverseSetting_83c30b30Class;
-}
-
-const ClassDescriptor* SpStepRateCell_83c31850::classDescriptor() const {
-    initializeClassDescriptor(gSpStepRateCell_83c31850ClassGuard, [] { gSpStepRateCell_83c31850Class.methods = gMethodTable_84ca1458 + 2; });
-    return &gSpStepRateCell_83c31850Class;
-}
-
-const ClassDescriptor* InfluenceMapMixtureElementSetting_83c32ba0::classDescriptor() const {
-    initializeClassDescriptor(gInfluenceMapMixtureElementSetting_83c32ba0ClassGuard, [] { gInfluenceMapMixtureElementSetting_83c32ba0Class.methods = gMethodTable_84c9dbd8 + 2; });
-    return &gInfluenceMapMixtureElementSetting_83c32ba0Class;
-}
-
-const ClassDescriptor* InfluenceMapMixtureSetting_83c340b0::classDescriptor() const {
-    initializeClassDescriptor(gInfluenceMapMixtureSetting_83c340b0ClassGuard, [] { gInfluenceMapMixtureSetting_83c340b0Class.methods = gMethodTable_84c9dbd8 + 2; });
-    return &gInfluenceMapMixtureSetting_83c340b0Class;
-}
-
-const ClassDescriptor* Node_83c34250::classDescriptor() const {
-    initializeClassDescriptor(gNode_83c34250ClassGuard, [] { gNode_83c34250Class.methods = gMethodTable_84ca2258 + 2; });
-    return &gNode_83c34250Class;
-}
-
-const ClassDescriptor* AllowStartScriptListElement::classDescriptor() const {
-    initializeClassDescriptor(gAllowStartScriptListElementClassGuard, [] { gAllowStartScriptListElementClass.methods = gMethodTable_84c9dbd8 + 2; });
-    return &gAllowStartScriptListElementClass;
-}
-
-const ClassDescriptor* CellParam_83c3b5d0::classDescriptor() const {
-    initializeClassDescriptor(gCellParam_83c3b5d0ClassGuard, [] { gCellParam_83c3b5d0Class.methods = gMethodTable_84c9dbd8 + 2; });
-    return &gCellParam_83c3b5d0Class;
-}
-
-const ClassDescriptor* Node_83c3b860::classDescriptor() const {
-    initializeClassDescriptor(gNode_83c3b860ClassGuard, [] { gNode_83c3b860Class.methods = gMethodTable_84ca2258 + 2; });
-    return &gNode_83c3b860Class;
-}
-
-const ClassDescriptor* TriggerParam_83c3c790::classDescriptor() const {
-    initializeClassDescriptor(gTriggerParam_83c3c790ClassGuard, [] { gTriggerParam_83c3c790Class.methods = gMethodTable_84c9dbd8 + 2; });
-    return &gTriggerParam_83c3c790Class;
-}
-
-const ClassDescriptor* CollisionReactionSystemSetting_83c3cf60::classDescriptor() const {
-    initializeClassDescriptor(gCollisionReactionSystemSetting_83c3cf60ClassGuard, [] { gCollisionReactionSystemSetting_83c3cf60Class.methods = gMethodTable_84ca6f10 + 2; });
-    return &gCollisionReactionSystemSetting_83c3cf60Class;
-}
-
-const ClassDescriptor* ReactionTypeParam::classDescriptor() const {
-    initializeClassDescriptor(gReactionTypeParamClassGuard, [] { gReactionTypeParamClass.methods = gMethodTable_84c9dbd8 + 2; });
-    return &gReactionTypeParamClass;
-}
-
-const ClassDescriptor* TableParam_83c3eda0::classDescriptor() const {
-    initializeClassDescriptor(gTableParam_83c3eda0ClassGuard, [] { gTableParam_83c3eda0Class.methods = gMethodTable_84c9dbd8 + 2; });
-    return &gTableParam_83c3eda0Class;
-}
-
-const ClassDescriptor* Node_83c40760::classDescriptor() const {
-    initializeClassDescriptor(gNode_83c40760ClassGuard, [] { gNode_83c40760Class.methods = gMethodTable_84c9dbd8 + 2; });
-    return &gNode_83c40760Class;
-}
-
-const ClassDescriptor* WaterReactionSystemSetting_83c41320::classDescriptor() const {
-    initializeClassDescriptor(gWaterReactionSystemSetting_83c41320ClassGuard, [] { gWaterReactionSystemSetting_83c41320Class.methods = gMethodTable_84ca6f10 + 2; });
-    return &gWaterReactionSystemSetting_83c41320Class;
-}
-
-const ClassDescriptor* VolumeCheckParameter_83c42800::classDescriptor() const {
-    initializeClassDescriptor(gVolumeCheckParameter_83c42800ClassGuard, [] { gVolumeCheckParameter_83c42800Class.methods = gMethodTable_84c9dbd8 + 2; });
-    return &gVolumeCheckParameter_83c42800Class;
-}
-
-const ClassDescriptor* Node_83c43010::classDescriptor() const {
-    initializeClassDescriptor(gNode_83c43010ClassGuard, [] { gNode_83c43010Class.methods = gMethodTable_84ca1458 + 2; });
-    return &gNode_83c43010Class;
-}
-
-const ClassDescriptor* Node_83c436a0::classDescriptor() const {
-    initializeClassDescriptor(gNode_83c436a0ClassGuard, [] { gNode_83c436a0Class.methods = gMethodTable_84c9dbd8 + 2; });
-    return &gNode_83c436a0Class;
-}
-
-const ClassDescriptor* PropertyEnumParam_83c43d50::classDescriptor() const {
-    initializeClassDescriptor(gPropertyEnumParam_83c43d50ClassGuard, [] { gPropertyEnumParam_83c43d50Class.methods = gMethodTable_84c9dbd8 + 2; });
-    return &gPropertyEnumParam_83c43d50Class;
-}
-
-const ClassDescriptor* PropertyParam_83c44a50::classDescriptor() const {
-    initializeClassDescriptor(gPropertyParam_83c44a50ClassGuard, [] { gPropertyParam_83c44a50Class.methods = gMethodTable_84c9dbd8 + 2; });
-    return &gPropertyParam_83c44a50Class;
-}
-
-const ClassDescriptor* Node_83c45470::classDescriptor() const {
-    initializeClassDescriptor(gNode_83c45470ClassGuard, [] { gNode_83c45470Class.methods = gMethodTable_84c9dbd8 + 2; });
-    return &gNode_83c45470Class;
-}
-
-const ClassDescriptor* PropertyTableParam_83c459b0::classDescriptor() const {
-    initializeClassDescriptor(gPropertyTableParam_83c459b0ClassGuard, [] { gPropertyTableParam_83c459b0Class.methods = gMethodTable_84c9dbd8 + 2; });
-    return &gPropertyTableParam_83c459b0Class;
-}
-
-const ClassDescriptor* DebugSignBoardTable::classDescriptor() const {
-    initializeClassDescriptor(gDebugSignBoardTableClassGuard, [] { gDebugSignBoardTableClass.methods = gMethodTable_84cda468 + 2; });
-    return &gDebugSignBoardTableClass;
-}
-
-const ClassDescriptor* SceneForDebugTable::classDescriptor() const {
-    initializeClassDescriptor(gSceneForDebugTableClassGuard, [] { gSceneForDebugTableClass.methods = gMethodTable_84cda508 + 2; });
-    return &gSceneForDebugTableClass;
-}
-
-const ClassDescriptor* UIScreenTable::classDescriptor() const {
-    initializeClassDescriptor(gUIScreenTableClassGuard, [] { gUIScreenTableClass.methods = gMethodTable_84cda530 + 2; });
-    return &gUIScreenTableClass;
-}
-
-const ClassDescriptor* XLinkPropertyTableListTable::classDescriptor() const {
-    initializeClassDescriptor(gXLinkPropertyTableListTableClassGuard, [] { gXLinkPropertyTableListTableClass.methods = gMethodTable_84cda580 + 2; });
-    return &gXLinkPropertyTableListTableClass;
-}
-
-const ClassDescriptor* XLinkPropertyTable::classDescriptor() const {
-    initializeClassDescriptor(gXLinkPropertyTableClassGuard, [] { gXLinkPropertyTableClass.methods = gMethodTable_84cda558 + 2; });
-    return &gXLinkPropertyTableClass;
-}
-
 }  // namespace game::cls
+
+namespace game::param {
+const ::game::cls::ClassDescriptor* EffectLimiterGroupList__vfn_0::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_param__EffectLimiterGroupList__vfn_0ClassGuard, [] { ggame_param__EffectLimiterGroupList__vfn_0Class.methods = gMethodTable_84c9dbd8 + 2; });
+    return &ggame_param__EffectLimiterGroupList__vfn_0Class;
+}
+}  // namespace game::param
+
+namespace engine::effect {
+const ::game::cls::ClassDescriptor* EffectLimiterGroup::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(gengine_effect__EffectLimiterGroupClassGuard, [] { gengine_effect__EffectLimiterGroupClass.methods = gMethodTable_84c9dbd8 + 2; });
+    return &gengine_effect__EffectLimiterGroupClass;
+}
+}  // namespace engine::effect
+
+namespace engine::component {
+const ::game::cls::ClassDescriptor* ModelVariationAnim::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(gengine_component__ModelVariationAnimClassGuard, [] { gengine_component__ModelVariationAnimClass.methods = gMethodTable_84c9dbd8 + 2; });
+    return &gengine_component__ModelVariationAnimClass;
+}
+}  // namespace engine::component
+
+namespace engine::actor {
+const ::game::cls::ClassDescriptor* ActorSystemSetting::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(gengine_actor__ActorSystemSettingClassGuard, [] { gengine_actor__ActorSystemSettingClass.methods = gMethodTable_84c9dbd8 + 2; });
+    return &gengine_actor__ActorSystemSettingClass;
+}
+}  // namespace engine::actor
+
+namespace engine::actor {
+const ::game::cls::ClassDescriptor* AIInfoFields::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(gengine_actor__AIInfoFieldsClassGuard, [] { gengine_actor__AIInfoFieldsClass.methods = gMethodTable_84c9dbd8 + 2; });
+    return &gengine_actor__AIInfoFieldsClass;
+}
+}  // namespace engine::actor
+
+namespace game::cls {
+const ::game::cls::ClassDescriptor* GameParameterTable__vfn_0::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_cls__GameParameterTable__vfn_0ClassGuard, [] { ggame_cls__GameParameterTable__vfn_0Class.methods = gMethodTable_84cd95f8 + 2; });
+    return &ggame_cls__GameParameterTable__vfn_0Class;
+}
+}  // namespace game::cls
+
+namespace game::cls {
+const ::game::cls::ClassDescriptor* Class_84eb8718::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_cls__Class_84eb8718ClassGuard, [] { ggame_cls__Class_84eb8718Class.methods = gMethodTable_84ca4608 + 2; });
+    return &ggame_cls__Class_84eb8718Class;
+}
+}  // namespace game::cls
+
+namespace game::cls {
+const ::game::cls::ClassDescriptor* Class_84eb8728::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_cls__Class_84eb8728ClassGuard, [] { ggame_cls__Class_84eb8728Class.methods = gMethodTable_84ca20e8 + 2; });
+    return &ggame_cls__Class_84eb8728Class;
+}
+}  // namespace game::cls
+
+namespace game::param {
+const ::game::cls::ClassDescriptor* AnimationMetaDataElement__vfn_0::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_param__AnimationMetaDataElement__vfn_0ClassGuard, [] { ggame_param__AnimationMetaDataElement__vfn_0Class.methods = gMethodTable_84c9dbd8 + 2; });
+    return &ggame_param__AnimationMetaDataElement__vfn_0Class;
+}
+}  // namespace game::param
+
+namespace game::cls {
+const ::game::cls::ClassDescriptor* AnimationParam__vfn_0::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_cls__AnimationParam__vfn_0ClassGuard, [] { ggame_cls__AnimationParam__vfn_0Class.methods = gMethodTable_84c9dbd8 + 2; });
+    return &ggame_cls__AnimationParam__vfn_0Class;
+}
+}  // namespace game::cls
+
+namespace engine::component {
+const ::game::cls::ClassDescriptor* AnimationResourceFields::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(gengine_component__AnimationResourceFieldsClassGuard, [] { gengine_component__AnimationResourceFieldsClass.methods = gMethodTable_84c9dbd8 + 2; });
+    return &gengine_component__AnimationResourceFieldsClass;
+}
+}  // namespace engine::component
+
+namespace engine::component {
+const ::game::cls::ClassDescriptor* ASInfo::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(gengine_component__ASInfoClassGuard, [] { gengine_component__ASInfoClass.methods = gMethodTable_84c9dbd8 + 2; });
+    return &gengine_component__ASInfoClass;
+}
+}  // namespace engine::component
+
+namespace engine::component {
+const ::game::cls::ClassDescriptor* ASInfoAutoPlayCommandConfig::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(gengine_component__ASInfoAutoPlayCommandConfigClassGuard, [] { gengine_component__ASInfoAutoPlayCommandConfigClass.methods = gMethodTable_84c9dbd8 + 2; });
+    return &gengine_component__ASInfoAutoPlayCommandConfigClass;
+}
+}  // namespace engine::component
+
+namespace engine::component {
+const ::game::cls::ClassDescriptor* ASInfoBoneVisibilityAnimationConfig::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(gengine_component__ASInfoBoneVisibilityAnimationConfigClassGuard, [] { gengine_component__ASInfoBoneVisibilityAnimationConfigClass.methods = gMethodTable_84c9dbd8 + 2; });
+    return &gengine_component__ASInfoBoneVisibilityAnimationConfigClass;
+}
+}  // namespace engine::component
+
+namespace engine::component {
+const ::game::cls::ClassDescriptor* ASInfoMaterialAnimationConfig::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(gengine_component__ASInfoMaterialAnimationConfigClassGuard, [] { gengine_component__ASInfoMaterialAnimationConfigClass.methods = gMethodTable_84c9dbd8 + 2; });
+    return &gengine_component__ASInfoMaterialAnimationConfigClass;
+}
+}  // namespace engine::component
+
+namespace engine::component {
+const ::game::cls::ClassDescriptor* ASInfoShapeAnimationConfig::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(gengine_component__ASInfoShapeAnimationConfigClassGuard, [] { gengine_component__ASInfoShapeAnimationConfigClass.methods = gMethodTable_84c9dbd8 + 2; });
+    return &gengine_component__ASInfoShapeAnimationConfigClass;
+}
+}  // namespace engine::component
+
+namespace engine::component {
+const ::game::cls::ClassDescriptor* ASInfoPartialConfig::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(gengine_component__ASInfoPartialConfigClassGuard, [] { gengine_component__ASInfoPartialConfigClass.methods = gMethodTable_84c9dbd8 + 2; });
+    return &gengine_component__ASInfoPartialConfigClass;
+}
+}  // namespace engine::component
+
+namespace game::cls {
+const ::game::cls::ClassDescriptor* ASOptimize__vfn_0::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_cls__ASOptimize__vfn_0ClassGuard, [] { ggame_cls__ASOptimize__vfn_0Class.methods = gMethodTable_84c9dbd8 + 2; });
+    return &ggame_cls__ASOptimize__vfn_0Class;
+}
+}  // namespace game::cls
+
+namespace engine::component {
+const ::game::cls::ClassDescriptor* ASOptimizeBone::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(gengine_component__ASOptimizeBoneClassGuard, [] { gengine_component__ASOptimizeBoneClass.methods = gMethodTable_84c9dbd8 + 2; });
+    return &gengine_component__ASOptimizeBoneClass;
+}
+}  // namespace engine::component
+
+namespace engine::component {
+const ::game::cls::ClassDescriptor* BeforehandLoadEventParam::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(gengine_component__BeforehandLoadEventParamClassGuard, [] { gengine_component__BeforehandLoadEventParamClass.methods = gMethodTable_84c9dbd8 + 2; });
+    return &gengine_component__BeforehandLoadEventParamClass;
+}
+}  // namespace engine::component
+
+namespace game::cls {
+const ::game::cls::ClassDescriptor* BoneBindParam__vfn_0::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_cls__BoneBindParam__vfn_0ClassGuard, [] { ggame_cls__BoneBindParam__vfn_0Class.methods = gMethodTable_84c9dbc0 + 2; });
+    return &ggame_cls__BoneBindParam__vfn_0Class;
+}
+}  // namespace game::cls
+
+namespace engine::component {
+const ::game::cls::ClassDescriptor* CalcSkipParam::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(gengine_component__CalcSkipParamClassGuard, [] { gengine_component__CalcSkipParamClass.methods = gMethodTable_84c9dbd8 + 2; });
+    return &gengine_component__CalcSkipParamClass;
+}
+}  // namespace engine::component
+
+namespace game::cls {
+const ::game::cls::ClassDescriptor* CppExecutorParam__vfn_0::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_cls__CppExecutorParam__vfn_0ClassGuard, [] { ggame_cls__CppExecutorParam__vfn_0Class.methods = gMethodTable_84c9dbc0 + 2; });
+    return &ggame_cls__CppExecutorParam__vfn_0Class;
+}
+}  // namespace game::cls
+
+namespace engine::component {
+const ::game::cls::ClassDescriptor* DestructionBehaviorParam::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(gengine_component__DestructionBehaviorParamClassGuard, [] { gengine_component__DestructionBehaviorParamClass.methods = gMethodTable_84c9dbd8 + 2; });
+    return &gengine_component__DestructionBehaviorParamClass;
+}
+}  // namespace engine::component
+
+namespace game::param {
+const ::game::cls::ClassDescriptor* DestructionOptionSetting__vfn_0::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_param__DestructionOptionSetting__vfn_0ClassGuard, [] { ggame_param__DestructionOptionSetting__vfn_0Class.methods = gMethodTable_84c9dbd8 + 2; });
+    return &ggame_param__DestructionOptionSetting__vfn_0Class;
+}
+}  // namespace game::param
+
+namespace engine::component {
+const ::game::cls::ClassDescriptor* DestructionParam::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(gengine_component__DestructionParamClassGuard, [] { gengine_component__DestructionParamClass.methods = gMethodTable_84c9dbd8 + 2; });
+    return &gengine_component__DestructionParamClass;
+}
+}  // namespace engine::component
+
+namespace engine::component {
+const ::game::cls::ClassDescriptor* DestructionPhysicsSetting::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(gengine_component__DestructionPhysicsSettingClassGuard, [] { gengine_component__DestructionPhysicsSettingClass.methods = gMethodTable_84c9dbd8 + 2; });
+    return &gengine_component__DestructionPhysicsSettingClass;
+}
+}  // namespace engine::component
+
+namespace game::cls {
+const ::game::cls::ClassDescriptor* Class_84eb83c8::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_cls__Class_84eb83c8ClassGuard, [] { ggame_cls__Class_84eb83c8Class.methods = gMethodTable_84c9dbd8 + 2; });
+    return &ggame_cls__Class_84eb83c8Class;
+}
+}  // namespace game::cls
+
+namespace engine::component {
+const ::game::cls::ClassDescriptor* EventMemberParam::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(gengine_component__EventMemberParamClassGuard, [] { gengine_component__EventMemberParamClass.methods = gMethodTable_84c9dbc0 + 2; });
+    return &gengine_component__EventMemberParamClass;
+}
+}  // namespace engine::component
+
+namespace engine::component {
+const ::game::cls::ClassDescriptor* EventPerformerParam::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(gengine_component__EventPerformerParamClassGuard, [] { gengine_component__EventPerformerParamClass.methods = gMethodTable_84cd9ce8 + 2; });
+    return &gengine_component__EventPerformerParamClass;
+}
+}  // namespace engine::component
+
+namespace engine::component {
+const ::game::cls::ClassDescriptor* LODParam::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(gengine_component__LODParamClassGuard, [] { gengine_component__LODParamClass.methods = gMethodTable_84c9dbd8 + 2; });
+    return &gengine_component__LODParamClass;
+}
+}  // namespace engine::component
+
+namespace engine::component {
+const ::game::cls::ClassDescriptor* ModelInfoObjectMembers::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(gengine_component__ModelInfoObjectMembersClassGuard, [] { gengine_component__ModelInfoObjectMembersClass.methods = gMethodTable_84c9dbd8 + 2; });
+    return &gengine_component__ModelInfoObjectMembersClass;
+}
+}  // namespace engine::component
+
+namespace engine::component {
+const ::game::cls::ClassDescriptor* SubModel::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(gengine_component__SubModelClassGuard, [] { gengine_component__SubModelClass.methods = gMethodTable_84c9dbd8 + 2; });
+    return &gengine_component__SubModelClass;
+}
+}  // namespace engine::component
+
+namespace engine::component {
+const ::game::cls::ClassDescriptor* NaviAnimatorParamObjectMembers::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(gengine_component__NaviAnimatorParamObjectMembersClassGuard, [] { gengine_component__NaviAnimatorParamObjectMembersClass.methods = gMethodTable_84c9dbd8 + 2; });
+    return &gengine_component__NaviAnimatorParamObjectMembersClass;
+}
+}  // namespace engine::component
+
+namespace engine::component {
+const ::game::cls::ClassDescriptor* NavVolumeCharacterParam::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(gengine_component__NavVolumeCharacterParamClassGuard, [] { gengine_component__NavVolumeCharacterParamClass.methods = gMethodTable_84c9dbd8 + 2; });
+    return &gengine_component__NavVolumeCharacterParamClass;
+}
+}  // namespace engine::component
+
+namespace engine::component {
+const ::game::cls::ClassDescriptor* ObstacleUnitParam::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(gengine_component__ObstacleUnitParamClassGuard, [] { gengine_component__ObstacleUnitParamClass.methods = gMethodTable_84c9dbd8 + 2; });
+    return &gengine_component__ObstacleUnitParamClass;
+}
+}  // namespace engine::component
+
+namespace engine::component {
+const ::game::cls::ClassDescriptor* PhysicsParam::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(gengine_component__PhysicsParamClassGuard, [] { gengine_component__PhysicsParamClass.methods = gMethodTable_84c9dbd8 + 2; });
+    return &gengine_component__PhysicsParamClass;
+}
+}  // namespace engine::component
+
+namespace engine::component {
+const ::game::cls::ClassDescriptor* ReactionObjectFields::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(gengine_component__ReactionObjectFieldsClassGuard, [] { gengine_component__ReactionObjectFieldsClass.methods = gMethodTable_84c9dbd8 + 2; });
+    return &gengine_component__ReactionObjectFieldsClass;
+}
+}  // namespace engine::component
+
+namespace game::cls {
+const ::game::cls::ClassDescriptor* Class_84eb90b0::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_cls__Class_84eb90b0ClassGuard, [] { ggame_cls__Class_84eb90b0Class.methods = gMethodTable_84ca20e8 + 2; });
+    return &ggame_cls__Class_84eb90b0Class;
+}
+}  // namespace game::cls
+
+namespace game::cls {
+const ::game::cls::ClassDescriptor* Class_84eb60d8::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_cls__Class_84eb60d8ClassGuard, [] { ggame_cls__Class_84eb60d8Class.methods = gMethodTable_84c9dbd8 + 2; });
+    return &ggame_cls__Class_84eb60d8Class;
+}
+}  // namespace game::cls
+
+namespace engine::reaction {
+const ::game::cls::ClassDescriptor* CollisionReactionSettingParam::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(gengine_reaction__CollisionReactionSettingParamClassGuard, [] { gengine_reaction__CollisionReactionSettingParamClass.methods = gMethodTable_84ca6f48 + 2; });
+    return &gengine_reaction__CollisionReactionSettingParamClass;
+}
+}  // namespace engine::reaction
+
+namespace engine::reaction {
+const ::game::cls::ClassDescriptor* WaterSettingParam::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(gengine_reaction__WaterSettingParamClassGuard, [] { gengine_reaction__WaterSettingParamClass.methods = gMethodTable_84ca6f48 + 2; });
+    return &gengine_reaction__WaterSettingParamClass;
+}
+}  // namespace engine::reaction
+
+namespace engine::reaction {
+const ::game::cls::ClassDescriptor* OverwritePropertyParam::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(gengine_reaction__OverwritePropertyParamClassGuard, [] { gengine_reaction__OverwritePropertyParamClass.methods = gMethodTable_84c9dbd8 + 2; });
+    return &gengine_reaction__OverwritePropertyParamClass;
+}
+}  // namespace engine::reaction
+
+namespace game::param {
+const ::game::cls::ClassDescriptor* RetargetScaleAnimation__vfn_0::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_param__RetargetScaleAnimation__vfn_0ClassGuard, [] { ggame_param__RetargetScaleAnimation__vfn_0Class.methods = gMethodTable_84c9dbd8 + 2; });
+    return &ggame_param__RetargetScaleAnimation__vfn_0Class;
+}
+}  // namespace game::param
+
+namespace engine::component {
+const ::game::cls::ClassDescriptor* SequenceRef::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(gengine_component__SequenceRefClassGuard, [] { gengine_component__SequenceRefClass.methods = gMethodTable_84c9dbd8 + 2; });
+    return &gengine_component__SequenceRefClass;
+}
+}  // namespace engine::component
+
+namespace engine::component {
+const ::game::cls::ClassDescriptor* SimpleVolumeStatsLoaderParam::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(gengine_component__SimpleVolumeStatsLoaderParamClassGuard, [] { gengine_component__SimpleVolumeStatsLoaderParamClass.methods = gMethodTable_84c9dbd8 + 2; });
+    return &gengine_component__SimpleVolumeStatsLoaderParamClass;
+}
+}  // namespace engine::component
+
+namespace engine::component {
+const ::game::cls::ClassDescriptor* SLinkParam::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(gengine_component__SLinkParamClassGuard, [] { gengine_component__SLinkParamClass.methods = gMethodTable_84c9dbd8 + 2; });
+    return &gengine_component__SLinkParamClass;
+}
+}  // namespace engine::component
+
+namespace engine::component {
+const ::game::cls::ClassDescriptor* XLinkParam::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(gengine_component__XLinkParamClassGuard, [] { gengine_component__XLinkParamClass.methods = gMethodTable_84c9dbd8 + 2; });
+    return &gengine_component__XLinkParamClass;
+}
+}  // namespace engine::component
+
+namespace engine::cskip {
+const ::game::cls::ClassDescriptor* DefaultPresetParameters::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(gengine_cskip__DefaultPresetParametersClassGuard, [] { gengine_cskip__DefaultPresetParametersClass.methods = gMethodTable_84cd9940 + 2; });
+    return &gengine_cskip__DefaultPresetParametersClass;
+}
+}  // namespace engine::cskip
+
+namespace game::param {
+const ::game::cls::ClassDescriptor* PresetParameters__vfn_0::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_param__PresetParameters__vfn_0ClassGuard, [] { ggame_param__PresetParameters__vfn_0Class.methods = gMethodTable_84c9dbd8 + 2; });
+    return &ggame_param__PresetParameters__vfn_0Class;
+}
+}  // namespace game::param
+
+namespace engine::cskip {
+const ::game::cls::ClassDescriptor* InitParameters::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(gengine_cskip__InitParametersClassGuard, [] { gengine_cskip__InitParametersClass.methods = gMethodTable_84c9dbd8 + 2; });
+    return &gengine_cskip__InitParametersClass;
+}
+}  // namespace engine::cskip
+
+namespace engine::ecsharp {
+const ::game::cls::ClassDescriptor* AllowStartCSharpListElement::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(gengine_ecsharp__AllowStartCSharpListElementClassGuard, [] { gengine_ecsharp__AllowStartCSharpListElementClass.methods = gMethodTable_84c9dbd8 + 2; });
+    return &gengine_ecsharp__AllowStartCSharpListElementClass;
+}
+}  // namespace engine::ecsharp
+
+namespace pp {
+const ::game::cls::ClassDescriptor* Class_84eb3060::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(gpp__Class_84eb3060ClassGuard, [] { gpp__Class_84eb3060Class.methods = gMethodTable_84ca1458 + 2; });
+    return &gpp__Class_84eb3060Class;
+}
+}  // namespace pp
+
+namespace engine::event {
+const ::game::cls::ClassDescriptor* ActorPosInfoWhenEventEnd::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(gengine_event__ActorPosInfoWhenEventEndClassGuard, [] { gengine_event__ActorPosInfoWhenEventEndClass.methods = gMethodTable_84c9dbd8 + 2; });
+    return &gengine_event__ActorPosInfoWhenEventEndClass;
+}
+}  // namespace engine::event
+
+namespace engine::event {
+const ::game::cls::ClassDescriptor* ActorPosSetting::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(gengine_event__ActorPosSettingClassGuard, [] { gengine_event__ActorPosSettingClass.methods = gMethodTable_84c9dbd8 + 2; });
+    return &gengine_event__ActorPosSettingClass;
+}
+}  // namespace engine::event
+
+namespace engine::event {
+const ::game::cls::ClassDescriptor* ActorStateSettingRegistration::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(gengine_event__ActorStateSettingRegistrationClassGuard, [] { gengine_event__ActorStateSettingRegistrationClass.methods = gMethodTable_84c9dbd8 + 2; });
+    return &gengine_event__ActorStateSettingRegistrationClass;
+}
+}  // namespace engine::event
+
+namespace engine::event {
+const ::game::cls::ClassDescriptor* EventOrderActorPosParam::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(gengine_event__EventOrderActorPosParamClassGuard, [] { gengine_event__EventOrderActorPosParamClass.methods = gMethodTable_84c9dbd8 + 2; });
+    return &gengine_event__EventOrderActorPosParamClass;
+}
+}  // namespace engine::event
+
+namespace engine::event {
+const ::game::cls::ClassDescriptor* EventPlayEnvSetting::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(gengine_event__EventPlayEnvSettingClassGuard, [] { gengine_event__EventPlayEnvSettingClass.methods = gMethodTable_84c9dbd8 + 2; });
+    return &gengine_event__EventPlayEnvSettingClass;
+}
+}  // namespace engine::event
+
+namespace game::cls {
+const ::game::cls::ClassDescriptor* EventSettingComponentList__vfn_0::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_cls__EventSettingComponentList__vfn_0ClassGuard, [] { ggame_cls__EventSettingComponentList__vfn_0Class.methods = gMethodTable_84cd95f8 + 2; });
+    return &ggame_cls__EventSettingComponentList__vfn_0Class;
+}
+}  // namespace game::cls
+
+namespace engine::event {
+const ::game::cls::ClassDescriptor* ExceptionalActorSettingObjectFields::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(gengine_event__ExceptionalActorSettingObjectFieldsClassGuard, [] { gengine_event__ExceptionalActorSettingObjectFieldsClass.methods = gMethodTable_84c9dbd8 + 2; });
+    return &gengine_event__ExceptionalActorSettingObjectFieldsClass;
+}
+}  // namespace engine::event
+
+namespace game::param {
+const ::game::cls::ClassDescriptor* Class_84eb3e80::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_param__Class_84eb3e80ClassGuard, [] { ggame_param__Class_84eb3e80Class.methods = gMethodTable_84c9dbd8 + 2; });
+    return &ggame_param__Class_84eb3e80Class;
+}
+}  // namespace game::param
+
+namespace game::param {
+const ::game::cls::ClassDescriptor* GameDataParams__vfn_0::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_param__GameDataParams__vfn_0ClassGuard, [] { ggame_param__GameDataParams__vfn_0Class.methods = gMethodTable_84c9dbd8 + 2; });
+    return &ggame_param__GameDataParams__vfn_0Class;
+}
+}  // namespace game::param
+
+namespace engine::event {
+const ::game::cls::ClassDescriptor* NonEventMemberDetailParam::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(gengine_event__NonEventMemberDetailParamClassGuard, [] { gengine_event__NonEventMemberDetailParamClass.methods = gMethodTable_84c9dbd8 + 2; });
+    return &gengine_event__NonEventMemberDetailParamClass;
+}
+}  // namespace engine::event
+
+namespace engine::event {
+const ::game::cls::ClassDescriptor* NonEventMemberSetting::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(gengine_event__NonEventMemberSettingClassGuard, [] { gengine_event__NonEventMemberSettingClass.methods = gMethodTable_84c9dbd8 + 2; });
+    return &gengine_event__NonEventMemberSettingClass;
+}
+}  // namespace engine::event
+
+namespace engine::event {
+const ::game::cls::ClassDescriptor* PrioritySetting::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(gengine_event__PrioritySettingClassGuard, [] { gengine_event__PrioritySettingClass.methods = gMethodTable_84c9dbd8 + 2; });
+    return &gengine_event__PrioritySettingClass;
+}
+}  // namespace engine::event
+
+namespace game::param {
+const ::game::cls::ClassDescriptor* Class_84e41c00::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_param__Class_84e41c00ClassGuard, [] { ggame_param__Class_84e41c00Class.methods = gMethodTable_84c9dbd8 + 2; });
+    return &ggame_param__Class_84e41c00Class;
+}
+}  // namespace game::param
+
+namespace game::cls {
+const ::game::cls::ClassDescriptor* ResidentEventList__vfn_0::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_cls__ResidentEventList__vfn_0ClassGuard, [] { ggame_cls__ResidentEventList__vfn_0Class.methods = gMethodTable_84c9dbd8 + 2; });
+    return &ggame_cls__ResidentEventList__vfn_0Class;
+}
+}  // namespace game::cls
+
+namespace game::param {
+const ::game::cls::ClassDescriptor* Class_84e41c10::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_param__Class_84e41c10ClassGuard, [] { ggame_param__Class_84e41c10Class.methods = gMethodTable_84c9dbd8 + 2; });
+    return &ggame_param__Class_84e41c10Class;
+}
+}  // namespace game::param
+
+namespace engine::event {
+const ::game::cls::ClassDescriptor* TraverseCutArea::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(gengine_event__TraverseCutAreaClassGuard, [] { gengine_event__TraverseCutAreaClass.methods = gMethodTable_84c9dbd8 + 2; });
+    return &gengine_event__TraverseCutAreaClass;
+}
+}  // namespace engine::event
+
+namespace engine::event {
+const ::game::cls::ClassDescriptor* TraverseSettingObjectMembers::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(gengine_event__TraverseSettingObjectMembersClassGuard, [] { gengine_event__TraverseSettingObjectMembersClass.methods = gMethodTable_84c9dbd8 + 2; });
+    return &gengine_event__TraverseSettingObjectMembersClass;
+}
+}  // namespace engine::event
+
+namespace engine::framework {
+const ::game::cls::ClassDescriptor* SpStepRateCell::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(gengine_framework__SpStepRateCellClassGuard, [] { gengine_framework__SpStepRateCellClass.methods = gMethodTable_84ca1458 + 2; });
+    return &gengine_framework__SpStepRateCellClass;
+}
+}  // namespace engine::framework
+
+namespace engine::infmap {
+const ::game::cls::ClassDescriptor* InfluenceMapMixtureElementSetting::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(gengine_infmap__InfluenceMapMixtureElementSettingClassGuard, [] { gengine_infmap__InfluenceMapMixtureElementSettingClass.methods = gMethodTable_84c9dbd8 + 2; });
+    return &gengine_infmap__InfluenceMapMixtureElementSettingClass;
+}
+}  // namespace engine::infmap
+
+namespace engine::infmap {
+const ::game::cls::ClassDescriptor* InfluenceMapMixtureSetting::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(gengine_infmap__InfluenceMapMixtureSettingClassGuard, [] { gengine_infmap__InfluenceMapMixtureSettingClass.methods = gMethodTable_84c9dbd8 + 2; });
+    return &gengine_infmap__InfluenceMapMixtureSettingClass;
+}
+}  // namespace engine::infmap
+
+namespace game::cls {
+const ::game::cls::ClassDescriptor* Class_84eb9ba8::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_cls__Class_84eb9ba8ClassGuard, [] { ggame_cls__Class_84eb9ba8Class.methods = gMethodTable_84ca2258 + 2; });
+    return &ggame_cls__Class_84eb9ba8Class;
+}
+}  // namespace game::cls
+
+namespace engine::lua {
+const ::game::cls::ClassDescriptor* AllowStartScriptListElement::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(gengine_lua__AllowStartScriptListElementClassGuard, [] { gengine_lua__AllowStartScriptListElementClass.methods = gMethodTable_84c9dbd8 + 2; });
+    return &gengine_lua__AllowStartScriptListElementClass;
+}
+}  // namespace engine::lua
+
+namespace game::param {
+const ::game::cls::ClassDescriptor* CellParam__vfn_0::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_param__CellParam__vfn_0ClassGuard, [] { ggame_param__CellParam__vfn_0Class.methods = gMethodTable_84c9dbd8 + 2; });
+    return &ggame_param__CellParam__vfn_0Class;
+}
+}  // namespace game::param
+
+namespace game::cls {
+const ::game::cls::ClassDescriptor* Class_84eb9ea0::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_cls__Class_84eb9ea0ClassGuard, [] { ggame_cls__Class_84eb9ea0Class.methods = gMethodTable_84ca2258 + 2; });
+    return &ggame_cls__Class_84eb9ea0Class;
+}
+}  // namespace game::cls
+
+namespace engine::reaction {
+const ::game::cls::ClassDescriptor* TriggerParam::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(gengine_reaction__TriggerParamClassGuard, [] { gengine_reaction__TriggerParamClass.methods = gMethodTable_84c9dbd8 + 2; });
+    return &gengine_reaction__TriggerParamClass;
+}
+}  // namespace engine::reaction
+
+namespace engine::reaction {
+const ::game::cls::ClassDescriptor* CollisionReactionSystemSettingObjectMembers::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(gengine_reaction__CollisionReactionSystemSettingObjectMembersClassGuard, [] { gengine_reaction__CollisionReactionSystemSettingObjectMembersClass.methods = gMethodTable_84ca6f10 + 2; });
+    return &gengine_reaction__CollisionReactionSystemSettingObjectMembersClass;
+}
+}  // namespace engine::reaction
+
+namespace engine::reaction {
+const ::game::cls::ClassDescriptor* ReactionTypeParam::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(gengine_reaction__ReactionTypeParamClassGuard, [] { gengine_reaction__ReactionTypeParamClass.methods = gMethodTable_84c9dbd8 + 2; });
+    return &gengine_reaction__ReactionTypeParamClass;
+}
+}  // namespace engine::reaction
+
+namespace engine::reaction {
+const ::game::cls::ClassDescriptor* TableObjectFields::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(gengine_reaction__TableObjectFieldsClassGuard, [] { gengine_reaction__TableObjectFieldsClass.methods = gMethodTable_84c9dbd8 + 2; });
+    return &gengine_reaction__TableObjectFieldsClass;
+}
+}  // namespace engine::reaction
+
+namespace engine::reaction {
+const ::game::cls::ClassDescriptor* TablePropertyDefinitionParam::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(gengine_reaction__TablePropertyDefinitionParamClassGuard, [] { gengine_reaction__TablePropertyDefinitionParamClass.methods = gMethodTable_84c9dbd8 + 2; });
+    return &gengine_reaction__TablePropertyDefinitionParamClass;
+}
+}  // namespace engine::reaction
+
+namespace engine::reaction {
+const ::game::cls::ClassDescriptor* WaterReactionSystemSetting::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(gengine_reaction__WaterReactionSystemSettingClassGuard, [] { gengine_reaction__WaterReactionSystemSettingClass.methods = gMethodTable_84ca6f10 + 2; });
+    return &gengine_reaction__WaterReactionSystemSettingClass;
+}
+}  // namespace engine::reaction
+
+namespace engine::sound {
+const ::game::cls::ClassDescriptor* VolumeCheckParameter::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(gengine_sound__VolumeCheckParameterClassGuard, [] { gengine_sound__VolumeCheckParameterClass.methods = gMethodTable_84c9dbd8 + 2; });
+    return &gengine_sound__VolumeCheckParameterClass;
+}
+}  // namespace engine::sound
+
+namespace pp {
+const ::game::cls::ClassDescriptor* Class_84eb7e40::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(gpp__Class_84eb7e40ClassGuard, [] { gpp__Class_84eb7e40Class.methods = gMethodTable_84ca1458 + 2; });
+    return &gpp__Class_84eb7e40Class;
+}
+}  // namespace pp
+
+namespace engine::xlink {
+const ::game::cls::ClassDescriptor* PropertyEnumEntry::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(gengine_xlink__PropertyEnumEntryClassGuard, [] { gengine_xlink__PropertyEnumEntryClass.methods = gMethodTable_84c9dbd8 + 2; });
+    return &gengine_xlink__PropertyEnumEntryClass;
+}
+}  // namespace engine::xlink
+
+namespace engine::xlink {
+const ::game::cls::ClassDescriptor* PropertyEnumParam::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(gengine_xlink__PropertyEnumParamClassGuard, [] { gengine_xlink__PropertyEnumParamClass.methods = gMethodTable_84c9dbd8 + 2; });
+    return &gengine_xlink__PropertyEnumParamClass;
+}
+}  // namespace engine::xlink
+
+namespace engine::xlink {
+const ::game::cls::ClassDescriptor* PropertyParam::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(gengine_xlink__PropertyParamClassGuard, [] { gengine_xlink__PropertyParamClass.methods = gMethodTable_84c9dbd8 + 2; });
+    return &gengine_xlink__PropertyParamClass;
+}
+}  // namespace engine::xlink
+
+namespace game::param {
+const ::game::cls::ClassDescriptor* Class_84eb84d8::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_param__Class_84eb84d8ClassGuard, [] { ggame_param__Class_84eb84d8Class.methods = gMethodTable_84c9dbd8 + 2; });
+    return &ggame_param__Class_84eb84d8Class;
+}
+}  // namespace game::param
+
+namespace game::param {
+const ::game::cls::ClassDescriptor* PropertyTableParam__vfn_0::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(ggame_param__PropertyTableParam__vfn_0ClassGuard, [] { ggame_param__PropertyTableParam__vfn_0Class.methods = gMethodTable_84c9dbd8 + 2; });
+    return &ggame_param__PropertyTableParam__vfn_0Class;
+}
+}  // namespace game::param
+
+namespace engine {
+const ::game::cls::ClassDescriptor* rsdb_84c9ced8::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(gengine__rsdb_84c9ced8ClassGuard, [] { gengine__rsdb_84c9ced8Class.methods = gMethodTable_84cda468 + 2; });
+    return &gengine__rsdb_84c9ced8Class;
+}
+}  // namespace engine
+
+namespace engine {
+const ::game::cls::ClassDescriptor* rsdb_84c9d0e0::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(gengine__rsdb_84c9d0e0ClassGuard, [] { gengine__rsdb_84c9d0e0Class.methods = gMethodTable_84cda508 + 2; });
+    return &gengine__rsdb_84c9d0e0Class;
+}
+}  // namespace engine
+
+namespace engine::rsdb {
+const ::game::cls::ClassDescriptor* TableBase0::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(gengine_rsdb__TableBase0ClassGuard, [] { gengine_rsdb__TableBase0Class.methods = gMethodTable_84cda530 + 2; });
+    return &gengine_rsdb__TableBase0Class;
+}
+}  // namespace engine::rsdb
+
+namespace engine {
+const ::game::cls::ClassDescriptor* rsdb_84c9d308::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(gengine__rsdb_84c9d308ClassGuard, [] { gengine__rsdb_84c9d308Class.methods = gMethodTable_84cda580 + 2; });
+    return &gengine__rsdb_84c9d308Class;
+}
+}  // namespace engine
+
+namespace engine {
+const ::game::cls::ClassDescriptor* rsdb_84c9d3b8::classDescriptor() const {
+    ::game::cls::initializeClassDescriptor(gengine__rsdb_84c9d3b8ClassGuard, [] { gengine__rsdb_84c9d3b8Class.methods = gMethodTable_84cda558 + 2; });
+    return &gengine__rsdb_84c9d3b8Class;
+}
+}  // namespace engine

@@ -1,0 +1,102 @@
+{
+  "format": "upstream-shard-v1",
+  "lane": "task5-zero-quota",
+  "library": "zstd-1.4.4",
+  "archives": {},
+  "external_include_trees": {},
+  "freestanding_headers_sha256": {},
+  "matches": [
+    {
+      "library": "zstd-1.4.4",
+      "source": "lib/common/zstd_common.c",
+      "symbol": "ZSTD_malloc",
+      "va": "0x834abd50",
+      "size": 32,
+      "source_sha256": "b39418b8a5091f3519af68d8cabdb75a72a0fcbb2ca5bd4b9523c3bcd3bdc376",
+      "compiler_override": "22.1.8-switch2",
+      "extra_flags": [
+        "-Os",
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fno-strict-aliasing"
+      ],
+      "link": true,
+      "symbols": {
+        "malloc": 2169400464
+      },
+      "callsite_bindings": {
+        "0x1c": "0x834abd6c"
+      }
+    },
+    {
+      "library": "zstd-1.4.4",
+      "source": "lib/common/zstd_common.c",
+      "symbol": "ZSTD_free",
+      "va": "0x834abd70",
+      "size": 36,
+      "source_sha256": "b39418b8a5091f3519af68d8cabdb75a72a0fcbb2ca5bd4b9523c3bcd3bdc376",
+      "compiler_override": "22.1.8-switch2",
+      "extra_flags": [
+        "-O3",
+        "-fno-omit-frame-pointer",
+        "-momit-leaf-frame-pointer",
+        "-funwind-tables",
+        "-fno-strict-aliasing"
+      ],
+      "link": true,
+      "symbols": {
+        "free": 2154861952
+      },
+      "callsite_bindings": {
+        "0x20": "0x834abd90"
+      }
+    },
+    {
+      "library": "zstd-1.4.4",
+      "source": "lib/compress/zstd_ldm.c",
+      "symbol": "ZSTD_ldm_adjustParameters",
+      "va": "0x83a7d010",
+      "size": 132,
+      "source_sha256": "1362b53fc3b45f2add6593f2b50510a22fef28e73f7d44ae22604e1b3dcb5be9",
+      "compiler_override": "22.1.8-switch2",
+      "extra_flags": [
+        "-Os",
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fno-strict-aliasing"
+      ]
+    },
+    {
+      "library": "zstd-1.4.4",
+      "source": "lib/compress/zstd_ldm.c",
+      "symbol": "ZSTD_ldm_getTableSize",
+      "va": "0x83a7d0a0",
+      "size": 52,
+      "source_sha256": "1362b53fc3b45f2add6593f2b50510a22fef28e73f7d44ae22604e1b3dcb5be9",
+      "compiler_override": "22.1.8-switch2",
+      "extra_flags": [
+        "-Os",
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fno-strict-aliasing"
+      ]
+    },
+    {
+      "library": "zstd-1.4.4",
+      "source": "lib/compress/zstd_ldm.c",
+      "symbol": "ZSTD_ldm_getMaxNbSeq",
+      "va": "0x83a7d0e0",
+      "size": 28,
+      "source_sha256": "1362b53fc3b45f2add6593f2b50510a22fef28e73f7d44ae22604e1b3dcb5be9",
+      "compiler_override": "22.1.8-switch2",
+      "extra_flags": [
+        "-Os",
+        "-fno-omit-frame-pointer",
+        "-funwind-tables",
+        "-fno-strict-aliasing",
+        "-mllvm",
+        "-enable-post-misched=false"
+      ]
+    }
+  ]
+}

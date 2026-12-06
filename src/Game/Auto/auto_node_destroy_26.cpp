@@ -1,1508 +1,2004 @@
 #include "game/cls/autoNodeDestroy26.h"
 
 extern "C" {
-void finalizeNode_83b00650(void* node);
-void finalizeNode_83b00ad0(void* node);
-void finalizeNode_83b03320(void* node);
-void finalizeNode_83b033e0(void* node);
-void finalizeNode_83b05480(void* node);
-void finalizeNode_83b05970(void* node);
-void finalizeNode_83b077a0(void* node);
-void finalizeNode_83b077d0(void* node);
-void finalizeNode_83b0a9b0(void* node);
-void finalizeNode_83b0cff0(void* node);
-void finalizeNode_83b0d7e0(void* node);
-void finalizeNode_83b0f570(void* node);
-void finalizeNode_83b12d70(void* node);
-void finalizeNode_83b14510(void* node);
-void finalizeNode_83b146f0(void* node);
-void finalizeNode_83b15b50(void* node);
-void finalizeNode_83b160a0(void* node);
-void finalizeNode_83b16630(void* node);
-void finalizeNode_83b177c0(void* node);
-void finalizeBlackboardParam(void* node);
-void finalizeBlackboardParamClr4f(void* node);
-void finalizeBlackboardParamFloatBase(void* node);
-void finalizeBlackboardParamF64(void* node);
-void finalizeBlackboardParamQuatf(void* node);
-void finalizeBlackboardParamS16(void* node);
-void finalizeBlackboardParamIntBase(void* node);
-void finalizeBlackboardParamS64(void* node);
-void finalizeBlackboardParamS8(void* node);
-void finalizeBlackboardParamU16(void* node);
-void finalizeBlackboardParamU8(void* node);
-void finalizeBlackboardParamUIntBase(void* node);
-void finalizeBlackboardParamVec3i(void* node);
-void finalizeCameraParam(void* node);
-void finalizeBoneBindSettingParam(void* node);
-void finalizeComponentParamBase(void* node);
-void finalizeNode_83b44060(void* node);
-void finalizeNode_83b444d0(void* node);
-void finalizeNode_83b46740(void* node);
-void finalizeNode_83b46820(void* node);
-void finalizeNode_83b46870(void* node);
-void finalizeNode_83b478d0(void* node);
-void finalizeNode_83b47e60(void* node);
-void finalizeNode_83b48f00(void* node);
-void finalizeDestructionExtraParam(void* node);
-void finalizeNode_83b49480(void* node);
-void finalizeNode_83b49ca0(void* node);
-void finalizeNode_83b50ca0(void* node);
-void finalizeNode_83b50d30(void* node);
-void finalizeNode_83b54c80(void* node);
-void finalizeNode_83b56b70(void* node);
-void finalizeNode_83b57460(void* node);
-void finalizeNode_83b5a070(void* node);
-void finalizeNode_83b5c430(void* node);
-void finalizeNode_83b5e230(void* node);
-void finalizeNode_83b5f270(void* node);
-void finalizeNode_83b60150(void* node);
-void finalizeNode_83b61320(void* node);
-void finalizeNode_83b63770(void* node);
-void finalizeNode_83b638c0(void* node);
-void finalizeNode_83b64010(void* node);
-void finalizeNode_83b64830(void* node);
-void finalizeNode_83b660d0(void* node);
-void finalizeNode_83b66160(void* node);
-void finalizeNode_83b67200(void* node);
-void finalizeNode_83b688e0(void* node);
-void finalizeNode_83b68b10(void* node);
-void finalizeEventBaseSetting(void* node);
-void finalizeEventEffectSetting(void* node);
-void finalizeEventSoundSetting(void* node);
-void finalizeNode_83b6b460(void* node);
-void finalizeNode_83b6cc80(void* node);
-void finalizeNode_83b6d040(void* node);
-void finalizeNode_83b6d380(void* node);
-void finalizeNode_83b6d410(void* node);
-void finalizeNode_83b6d620(void* node);
-void finalizeNode_83b6da50(void* node);
-void finalizeNode_83b6dd70(void* node);
-void finalizeNode_83b6ef30(void* node);
-void finalizeNode_83b6f4a0(void* node);
-void finalizeGameData(void* node);
-void finalizeNode_83b71030(void* node);
-void finalizeNode_83b71330(void* node);
-void finalizeNode_83b73960(void* node);
-void finalizeNode_83b73a00(void* node);
-void finalizeNode_83b73e20(void* node);
-void finalizeNode_83b74d00(void* node);
-void finalizeNode_83b784a0(void* node);
-void finalizeNode_83b788f0(void* node);
-void finalizeNode_83b78920(void* node);
-void finalizeNode_83b78cd0(void* node);
-void finalizeNode_83b79050(void* node);
-void finalizeNode_83b79160(void* node);
-void finalizeNode_83b79280(void* node);
-void finalizeNode_83b793d0(void* node);
-void finalizeNode_83b794f0(void* node);
-void finalizeNode_83b79690(void* node);
-void finalizeNode_83b79720(void* node);
-void finalizeNode_83b7bbc0(void* node);
-void finalizeNode_83b7bf40(void* node);
-void finalizeNode_83b81b30(void* node);
-void finalizeNode_83b83520(void* node);
-void finalizeNode_83b85e30(void* node);
-void finalizeNode_83b88f60(void* node);
-void finalizeNode_83b89da0(void* node);
-void finalizeNode_83b89dd0(void* node);
-void finalizeNode_83b9bba0(void* node);
-void finalizeNode_83b9bbd0(void* node);
-void finalizeNode_83b9bc00(void* node);
-void finalizeNode_83b9c530(void* node);
-void finalizeNode_83b9c780(void* node);
-void finalizeNode_83b9c900(void* node);
-void finalizeNode_83b9d4e0(void* node);
-void finalizeNode_83b9d810(void* node);
-void finalizeLimiterParam(void* node);
-void finalizeReactionConfig(void* node);
-void finalizePropertyElementParam(void* node);
-void finalizePropertyParam(void* node);
-void finalizeSettingBaseParam(void* node);
-void finalizeSystemSettingBase(void* node);
-void finalizeNode_83bad230(void* node);
-void finalizeNode_83bada40(void* node);
-void finalizeNode_83bae210(void* node);
-void finalizeNode_83bae4f0(void* node);
-void finalizeNode_83bae7e0(void* node);
-void finalizeNode_83baed20(void* node);
-void finalizeNode_83baf000(void* node);
-void finalizeNode_83baf9e0(void* node);
-void finalizeNode_83bafcc0(void* node);
-void finalizeNode_83baffc0(void* node);
-void finalizeNode_83bb02a0(void* node);
-void finalizeNode_83bb05b0(void* node);
-void finalizeNode_83bb0890(void* node);
-void finalizeNode_83bb0a50(void* node);
-void finalizeNode_83bb0d40(void* node);
-void finalizeNode_83bb0fb0(void* node);
-void finalizeNode_83bb1170(void* node);
-void finalizeNode_83bb1580(void* node);
-void finalizeNode_83bb1f40(void* node);
-void finalizeNode_83bb30b0(void* node);
-void finalizeNode_83bb3b30(void* node);
-void finalizeNode_83bb4510(void* node);
-void finalizeNode_83bb6e40(void* node);
-void finalizeNode_83bb83d0(void* node);
-void finalizeNode_83bb89d0(void* node);
-void finalizeNode_83bb9060(void* node);
-void finalizeNode_83bb92f0(void* node);
-void finalizeNode_83bba300(void* node);
-void finalizeNode_83bba640(void* node);
-void finalizeNode_83bc2390(void* node);
-void finalizeNode_83bc3860(void* node);
-void finalizeNode_83bc4970(void* node);
-void finalizeGameParameterTable(void* node);
-void finalizeNode_83bc9f80(void* node);
-void finalizeNode_83bca640(void* node);
-void finalizeNode_83bcb8d0(void* node);
-void finalizeNode_83bcbf90(void* node);
-void finalizeNode_83bcc490(void* node);
-void finalizeNode_83bcc8f0(void* node);
-void finalizeNode_83bccb30(void* node);
-void finalizeNode_83bccd80(void* node);
-void finalizeNode_83bcd150(void* node);
-void finalizeNode_83bcd4a0(void* node);
-void finalizeSeqExecuteRequestCancelSleep_83bcdb20(void* node);
-void finalizeNode_83bcdee0(void* node);
-void finalizeNode_83bce150(void* node);
-void finalizeNode_83bce4a0(void* node);
-void finalizeNode_83bce770(void* node);
-void finalizeNode_83bcea00(void* node);
-void finalizeNode_83bced80(void* node);
-void finalizeNode_83bceff0(void* node);
-void finalizeNode_83bcf700(void* node);
-void finalizeNode_83bcfb20(void* node);
-void finalizeNode_83bcfdd0(void* node);
-void finalizeNode_83bd0160(void* node);
-void finalizeNode_83bd0390(void* node);
-void finalizeNode_83bd05e0(void* node);
-void finalizeNode_83bd0860(void* node);
-void finalizeNode_83bd0ae0(void* node);
-void finalizeNode_83bd0d10(void* node);
-void finalizeSeqExecuteWaitGlobalResidentEventLoad_83bd0ef0(void* node);
-void finalizeNode_83bd10f0(void* node);
-void finalizeNode_83bd1670(void* node);
-void finalizeNode_83bd18e0(void* node);
-void finalizeNode_83bd1b50(void* node);
-void finalizeNode_83bd1db0(void* node);
-void finalizeNode_83bd2150(void* node);
-void finalizeNode_83bd2400(void* node);
-void finalizeNode_83bd2620(void* node);
-void finalizeNode_83bd2830(void* node);
-void finalizeNode_83bd2a40(void* node);
-void finalizeNode_83bd2ca0(void* node);
-void finalizeSeqOneShotClearAllDynamicPreActor_83bd2e50(void* node);
-void finalizeSeqOneShotFinalizeActorSceneModule_83bd3000(void* node);
-void finalizeSeqOneShotFinalizeGsysViewer_83bd31b0(void* node);
-void finalizeSeqOneShotFinishDeleteAllActorForSequence_83bd3390(void* node);
-void finalizeNode_83bd3550(void* node);
-void finalizeNode_83bd37a0(void* node);
-void finalizeNode_83bd39c0(void* node);
-void finalizeNode_83bd3be0(void* node);
-void finalizeNode_83bd3ea0(void* node);
-void finalizeNode_83bd4170(void* node);
-void finalizeNode_83bd4370(void* node);
-void finalizeNode_83bd4570(void* node);
-void finalizeNode_83bd4720(void* node);
-void finalizeNode_83bd4990(void* node);
-void finalizeNode_83bd4bd0(void* node);
-void finalizeNode_83bd4e10(void* node);
-void finalizeNode_83bd5050(void* node);
-void finalizeNode_83bd5290(void* node);
-void finalizeNode_83bd58d0(void* node);
-void finalizeNode_83bd5b20(void* node);
-void finalizeNode_83bd5dc0(void* node);
-void finalizeNode_83bd5fe0(void* node);
-void finalizeNode_83bd61e0(void* node);
-void finalizeNode_83bd6400(void* node);
-void finalizeNode_83bd6660(void* node);
-void finalizeNode_83bd68c0(void* node);
-void finalizeNode_83bd6b20(void* node);
-void finalizeNode_83bd6d40(void* node);
-void finalizeNode_83bd6f50(void* node);
-void finalizeNode_83bd7160(void* node);
-void finalizeNode_83bd7360(void* node);
-void finalizeNode_83bd7650(void* node);
-void finalizeNode_83bd7820(void* node);
-void finalizeNode_83bd7ac0(void* node);
-void finalizeSeqOneShotUnloadAllScreen_83bd7c80(void* node);
-void finalizeNode_83bd7e90(void* node);
-void finalizeNode_83bd80e0(void* node);
-void finalizeNode_83bd83e0(void* node);
-void finalizeSeqOneShotUpdateProjectionSetting_83bd8730(void* node);
-void finalizeNode_83bd89d0(void* node);
-void finalizeNode_83bd8fb0(void* node);
-void finalizeNode_83bd9430(void* node);
-void finalizeNode_83bd9920(void* node);
-void finalizeNode_83bd9d10(void* node);
-void finalizeNode_83bd9f90(void* node);
-void finalizeNode_83bda400(void* node);
-void finalizeNode_83bda720(void* node);
-void finalizeNode_83bda9e0(void* node);
-void finalizeNode_83bdac70(void* node);
-void finalizeNode_83bdaf00(void* node);
-void finalizeNode_83bdb1a0(void* node);
-void finalizeNode_83bdb440(void* node);
-void finalizeNode_83bdb6e0(void* node);
-void finalizeNode_83bdb970(void* node);
-void finalizeNode_83bdbc30(void* node);
-void finalizeNode_83bdbef0(void* node);
-void finalizeNode_83bdc190(void* node);
-void finalizeNode_83bdc3b0(void* node);
-void finalizeNode_83bdc5c0(void* node);
+void finalize_game_cls__Class_84c7c990(void* node);
+void finalize_game_cls__Class_84c7cb78(void* node);
+void finalize_game_cls__Class_84c7ce30(void* node);
+void finalize_game_cls__Class_84c7ce80(void* node);
+void finalize_game_cls__Class_84c7cef0(void* node);
+void finalize_game_cls__Class_84c7cf10(void* node);
+void finalize_game_cls__Class_84c7cf30(void* node);
+void finalize_game_cls__Class_84c7cf58(void* node);
+void finalize_game_cls__Class_84c7d048(void* node);
+void finalize_game_cls__Class_84c7d108(void* node);
+void finalize_game_cls__Class_84c7d128(void* node);
+void finalize_game_cls__Class_84c7d358(void* node);
+void finalize_game_cls__BancParam__getName(void* node);
+void finalize_game_cls__Class_84c7d9f8(void* node);
+void finalize_game_cls__Class_84c7da18(void* node);
+void finalize_game_cls__Class_84c7dc48(void* node);
+void finalize_game_cls__Class_84c7dc88(void* node);
+void finalize_game_cls__Class_84c7dca8(void* node);
+void finalize_game_cls__Class_84eb19f8(void* node);
+void finalize_engine_component__BlackboardParam(void* node);
+void finalize_engine_component__BlackboardParamClr4f__vfn_0(void* node);
+void finalize_engine_component__BlackboardParamFloatBase(void* node);
+void finalize_engine_component__BlackboardParamF64__vfn_0(void* node);
+void finalize_engine_component__BlackboardParamQuatf__vfn_0(void* node);
+void finalize_engine_component__BlackboardParamS16__vfn_0(void* node);
+void finalize_engine_component__BlackboardParamIntBase(void* node);
+void finalize_engine_component__BlackboardParamS64__vfn_0(void* node);
+void finalize_engine_component__BlackboardParamS8__vfn_0(void* node);
+void finalize_engine_component__BlackboardParamU16__vfn_0(void* node);
+void finalize_game_cls__BlackboardParamU8__vfn_0(void* node);
+void finalize_engine_component__BlackboardParamUIntBase(void* node);
+void finalize_engine_component__BlackboardParamVec3i(void* node);
+void finalize_game_cls__CameraParam__vfn_0(void* node);
+void finalize_engine_component__BoneBindSettingParamFields(void* node);
+void finalize_game_cls__ComponentParamBase__vfn_0(void* node);
+void finalize_game_cls__Class_84c818c8(void* node);
+void finalize_game_cls__Class_84c818e8(void* node);
+void finalize_game_cls__Class_84c81a08(void* node);
+void finalize_game_cls__Class_84c81a40(void* node);
+void finalize_game_cls__Class_84c81aa0(void* node);
+void finalize_game_cls__Class_84ea4bb0(void* node);
+void finalize_game_cls__Class_84eb2f28(void* node);
+void finalize_game_cls__Class_84c81fb8(void* node);
+void finalize_game_cls__DestructionExtraParam__vfn_0(void* node);
+void finalize_game_cls__Class_84c821c8(void* node);
+void finalize_game_cls__Class_84c821e8(void* node);
+void finalize_game_cls__Class_84c82428(void* node);
+void finalize_game_cls__Class_84c82448(void* node);
+void finalize_game_cls__Class_84c82468(void* node);
+void finalize_game_cls__Class_84e41ad0(void* node);
+void finalize_game_cls__Class_84e1de28(void* node);
+void finalize_game_cls__Class_84c828c8(void* node);
+void finalize_game_cls__Class_84c829f0(void* node);
+void finalize_game_cls__Class_84eb3700(void* node);
+void finalize_game_cls__Class_84e069c8(void* node);
+void finalize_game_cls__Class_84c82ea8(void* node);
+void finalize_game_cls__Class_84c82f20(void* node);
+void finalize_game_cls__Class_84c83140(void* node);
+void finalize_game_cls__Class_84c83160(void* node);
+void finalize_game_cls__Class_84c831d0(void* node);
+void finalize_game_cls__Class_84e41bb0(void* node);
+void finalize_game_cls__Class_84c832d8(void* node);
+void finalize_game_cls__Class_84c832f8(void* node);
+void finalize_game_cls__Class_84e40c20(void* node);
+void finalize_game_cls__Class_84c83490(void* node);
+void finalize_game_cls__Class_84c834b0(void* node);
+void finalize_engine_event__EventBaseSetting(void* node);
+void finalize_game_param__EventEffectSetting__vfn_0(void* node);
+void finalize_engine_event__EventSoundSetting(void* node);
+void finalize_game_cls__Class_84c839f0(void* node);
+void finalize_game_cls__Class_84c83aa0(void* node);
+void finalize_game_cls__Class_84eb4848(void* node);
+void finalize_game_cls__Class_84c83be0(void* node);
+void finalize_game_cls__Class_84c83c00(void* node);
+void finalize_game_cls__Class_84c83d20(void* node);
+void finalize_game_cls__Class_84c83e60(void* node);
+void finalize_game_cls__Class_84c83e80(void* node);
+void finalize_game_cls__Class_84c840e8(void* node);
+void finalize_game_cls__Class_84c84108(void* node);
+void finalize_game_cls__GameData(void* node);
+void finalize_game_cls__Class_84c84478(void* node);
+void finalize_game_cls__Class_84c844c8(void* node);
+void finalize_game_cls__Class_84c84608(void* node);
+void finalize_game_cls__Class_84eb5078(void* node);
+void finalize_game_cls__Class_84c847f0(void* node);
+void finalize_game_cls__Class_84c84aa0(void* node);
+void finalize_game_cls__Class_84c84ac0(void* node);
+void finalize_game_cls__Class_84c84c58(void* node);
+void finalize_game_cls__Class_84c84c78(void* node);
+void finalize_game_cls__Class_84c84d78(void* node);
+void finalize_game_cls__Class_84c84eb8(void* node);
+void finalize_game_cls__Class_84c84f80(void* node);
+void finalize_game_cls__Class_84c850c0(void* node);
+void finalize_game_cls__Class_84c85200(void* node);
+void finalize_game_cls__Class_84c85340(void* node);
+void finalize_game_cls__Class_84c85510(void* node);
+void finalize_game_cls__Class_84c85530(void* node);
+void finalize_game_cls__Class_84c85830(void* node);
+void finalize_game_cls__Class_84c85950(void* node);
+void finalize_game_cls__Class_84c85aa0(void* node);
+void finalize_game_cls__Class_84c85b50(void* node);
+void finalize_game_ai__QueryMathF32Min(void* node);
+void finalize_game_cls__Class_84c862b0(void* node);
+void finalize_game_cls__Class_84c863f0(void* node);
+void finalize_game_cls__Class_84c86418(void* node);
+void finalize_game_cls__Class_84eb5fe8(void* node);
+void finalize_game_cls__Class_84c86798(void* node);
+void finalize_game_cls__Class_84c867c0(void* node);
+void finalize_game_cls__Class_84c867e8(void* node);
+void finalize_game_cls__Class_84c86928(void* node);
+void finalize_game_cls__Class_84c86a68(void* node);
+void finalize_game_cls__Class_84c86ac0(void* node);
+void finalize_game_cls__Class_84c86b00(void* node);
+void finalize_engine_reaction__LimiterParam(void* node);
+void finalize_engine_reaction__ReactionConfigObjectFields(void* node);
+void finalize_engine_reaction__PropertyElementParam(void* node);
+void finalize_engine_reaction__PropertyParam(void* node);
+void finalize_engine_reaction__SettingBaseParam(void* node);
+void finalize_game_param__SystemSettingBase__vfn_0(void* node);
+void finalize_game_cls__Class_84c876f8(void* node);
+void finalize_game_cls__Class_84c87988(void* node);
+void finalize_game_cls__Class_84eb6330(void* node);
+void finalize_game_cls__Class_84eb6340(void* node);
+void finalize_game_cls__Class_84eb6350(void* node);
+void finalize_game_cls__Class_84eb6360(void* node);
+void finalize_game_cls__Class_84eb6370(void* node);
+void finalize_game_cls__Class_84eb6380(void* node);
+void finalize_game_cls__Class_84eb6390(void* node);
+void finalize_game_cls__Class_84eb63a0(void* node);
+void finalize_game_cls__Class_84eb63b0(void* node);
+void finalize_game_cls__Class_84eb63c0(void* node);
+void finalize_game_cls__Class_84eb63d0(void* node);
+void finalize_game_cls__Class_84eb63e0(void* node);
+void finalize_game_cls__Class_84eb63f0(void* node);
+void finalize_game_cls__Class_84eb6400(void* node);
+void finalize_game_cls__Class_84eb6410(void* node);
+void finalize_game_cls__Class_84ea2f80(void* node);
+void finalize_game_cls__Class_84eb6420(void* node);
+void finalize_game_cls__Class_84c88480(void* node);
+void finalize_game_cls__Class_84eb6440(void* node);
+void finalize_game_cls__Class_84eb6498(void* node);
+void finalize_game_cls__Class_84c88790(void* node);
+void finalize_game_cls__GfMgrCallback(void* node);
+void finalize_game_cls__Class_84eb6530(void* node);
+void finalize_game_cls__Class_84eb6570(void* node);
+void finalize_game_cls__Class_84eb6598(void* node);
+void finalize_game_cls__Class_84eb6588(void* node);
+void finalize_game_cls__Class_84eb65a8(void* node);
+void finalize_game_cls__Class_84c89628(void* node);
+void finalize_game_cls__Class_84c898b8(void* node);
+void finalize_game_cls__Class_84c89ad8(void* node);
+void finalize_game_cls__GameParameterTable(void* node);
+void finalize_game_cls__Class_84c89f78(void* node);
+void finalize_game_cls__Class_84c89f98(void* node);
+void finalize_game_cls__Class_84c8a160(void* node);
+void finalize_game_ai__Class_84eb7688(void* node);
+void finalize_game_ai__Class_84eb76b8(void* node);
+void finalize_game_ai__Class_84eb76c8(void* node);
+void finalize_game_ai__SeqExecuteFrameCounterBool(void* node);
+void finalize_game_ai__Class_84eb76e8(void* node);
+void finalize_game_ai__SeqExecuteLoadStartupMap(void* node);
+void finalize_game_ai__Class_84eb7708(void* node);
+void finalize_game_ai__SeqExecuteRequestCancelSleep(void* node);
+void finalize_game_ai__SeqExecuteRequestSaveGameData(void* node);
+void finalize_game_ai__Class_84eb7738(void* node);
+void finalize_game_ai__SeqExecuteShowControllerSupportApplet(void* node);
+void finalize_game_ai__SeqExecuteSwitchBool(void* node);
+void finalize_game_ai__SeqExecuteSwitchInt(void* node);
+void finalize_game_ai__SeqExecuteSwitchSequenceCalcSystem(void* node);
+void finalize_game_ai__SeqExecuteSwitchString(void* node);
+void finalize_game_ai__AutoParamNode_83bcf620(void* node);
+void finalize_game_ai__SeqExecuteUIPrototypingGridSelect(void* node);
+void finalize_game_ai__SeqExecuteUIPrototypingImage(void* node);
+void finalize_game_ai__SeqExecuteUIPrototypingListSelect(void* node);
+void finalize_game_ai__SeqExecuteUIPrototypingLoading(void* node);
+void finalize_game_ai__SeqExecuteUIPrototypingText(void* node);
+void finalize_game_ai__SeqExecuteWaitEventEnd(void* node);
+void finalize_game_ai__Class_84eb7818(void* node);
+void finalize_game_ai__AutoParamNode_83bd0c40(void* node);
+void finalize_game_ai__SeqExecuteWaitGlobalResidentEventLoad(void* node);
+void finalize_game_ai__Class_84eb7848(void* node);
+void finalize_game_ai__SeqExecuteWaitScreenClosed(void* node);
+void finalize_game_ai__SeqExecuteXLinkSetGlobalPropertyEnum(void* node);
+void finalize_game_ai__SeqExecuteXLinkSetGlobalPropertyS32(void* node);
+void finalize_game_ai__Class_84c8cb28(void* node);
+void finalize_game_ai__Class_84eb78b8(void* node);
+void finalize_game_ai__Class_84eb78c8(void* node);
+void finalize_game_ai__Class_84eb78d8(void* node);
+void finalize_game_ai__Class_84eb78e8(void* node);
+void finalize_game_ai__Class_84eb78f8(void* node);
+void finalize_game_ai__AutoParamNode_83bd2be0(void* node);
+void finalize_game_ai__SeqOneShotClearAllDynamicPreActor(void* node);
+void finalize_game_ai__SeqOneShotFinalizeActorSceneModule(void* node);
+void finalize_game_ai__SeqOneShotFinalizeGsysViewer(void* node);
+void finalize_game_ai__SeqOneShotFinishDeleteAllActorForSequence(void* node);
+void finalize_game_ai__Class_84eb7958(void* node);
+void finalize_game_ai__Class_84eb7968(void* node);
+void finalize_game_ai__Class_84eb7978(void* node);
+void finalize_game_ai__Class_84eb7988(void* node);
+void finalize_game_ai__Class_84eb7998(void* node);
+void finalize_game_ai__SeqOneShotRequestLoadBancAsync(void* node);
+void finalize_game_ai__Class_84eb79b8(void* node);
+void finalize_game_ai__SeqOneShotRequestReleasePause(void* node);
+void finalize_game_ai__Class_84eb79d8(void* node);
+void finalize_game_ai__SeqOneShotSetAutoShowControllerSupport(void* node);
+void finalize_game_ai__AutoParamNode_83bd4ae0(void* node);
+void finalize_game_ai__AutoParamNode_83bd4d20(void* node);
+void finalize_game_ai__AutoParamNode_83bd4f60(void* node);
+void finalize_game_ai__AutoParamNode_83bd51a0(void* node);
+void finalize_game_ai__Class_84eb7a48(void* node);
+void finalize_game_ai__Class_84eb7a58(void* node);
+void finalize_game_ai__Class_84eb7a68(void* node);
+void finalize_game_ai__Class_84eb7a78(void* node);
+void finalize_game_ai__Class_84eb7a88(void* node);
+void finalize_game_ai__Class_84eb7a98(void* node);
+void finalize_game_ai__Class_84eb7aa8(void* node);
+void finalize_game_ai__Class_84eb7ab8(void* node);
+void finalize_game_ai__Class_84eb7ac8(void* node);
+void finalize_game_ai__Class_84eb7ad8(void* node);
+void finalize_game_ai__Class_84eb7ae8(void* node);
+void finalize_game_ai__Class_84eb7af8(void* node);
+void finalize_game_ai__Class_84eb7b08(void* node);
+void finalize_game_ai__Class_84eb7b18(void* node);
+void finalize_game_ai__SeqOneShotSetWinControllerActiveWindowsOnly(void* node);
+void finalize_game_ai__SeqOneShotUISoundManualCall(void* node);
+void finalize_game_ai__SeqOneShotUnloadAllScreen(void* node);
+void finalize_game_ai__Class_84eb7b58(void* node);
+void finalize_game_ai__Class_84eb7b68(void* node);
+void finalize_game_ai__SeqOneShotUpdateLayerSetting(void* node);
+void finalize_game_ai__SeqOneShotUpdateProjectionSetting(void* node);
+void finalize_game_ai__AutoParamNode_83bd88d0(void* node);
+void finalize_game_ai__SeqQueryCompareEnumGameData(void* node);
+void finalize_game_ai__Class_84eb7bc8(void* node);
+void finalize_game_ai__Class_84eb7bd8(void* node);
+void finalize_game_ai__SeqQueryGetControllerMask(void* node);
+void finalize_game_ai__Class_84eb7bf8(void* node);
+void finalize_game_ai__Class_84eb7c08(void* node);
+void finalize_game_ai__Class_84eb7c18(void* node);
+void finalize_game_ai__Class_84eb7c28(void* node);
+void finalize_game_ai__Class_84eb7c38(void* node);
+void finalize_game_ai__Class_84eb7c48(void* node);
+void finalize_game_ai__Class_84eb7c58(void* node);
+void finalize_game_ai__Class_84eb7c68(void* node);
+void finalize_game_ai__Class_84eb7c78(void* node);
+void finalize_game_ai__SeqQueryGetNonStructGameDataStruct(void* node);
+void finalize_game_ai__Class_84eb7c98(void* node);
+void finalize_game_ai__Class_84eb7ca8(void* node);
+void finalize_game_ai__Class_84eb7cb8(void* node);
+void finalize_game_ai__SeqQueryIsEnablePauseWhenEvent(void* node);
+void finalize_game_ai__SeqQueryIsEventRunning(void* node);
 }
 
 namespace game::cls {
-
-void Node_83b00650::destroy() {
-    finalizeNode_83b00650(this);
+void Class_84c7c990::destroy() {
+    finalize_game_cls__Class_84c7c990(this);
     ::operator delete(this, sizeof(*this));
 }
-
-void Node_83b00ad0::destroy() {
-    finalizeNode_83b00ad0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83b03320::destroy() {
-    finalizeNode_83b03320(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83b033e0::destroy() {
-    finalizeNode_83b033e0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83b05480::destroy() {
-    finalizeNode_83b05480(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83b05970::destroy() {
-    finalizeNode_83b05970(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83b077a0::destroy() {
-    finalizeNode_83b077a0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83b077d0::destroy() {
-    finalizeNode_83b077d0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83b0a9b0::destroy() {
-    finalizeNode_83b0a9b0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83b0cff0::destroy() {
-    finalizeNode_83b0cff0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83b0d7e0::destroy() {
-    finalizeNode_83b0d7e0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83b0f570::destroy() {
-    finalizeNode_83b0f570(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83b12d70::destroy() {
-    finalizeNode_83b12d70(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83b14510::destroy() {
-    finalizeNode_83b14510(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83b146f0::destroy() {
-    finalizeNode_83b146f0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83b15b50::destroy() {
-    finalizeNode_83b15b50(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83b160a0::destroy() {
-    finalizeNode_83b160a0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83b16630::destroy() {
-    finalizeNode_83b16630(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83b177c0::destroy() {
-    finalizeNode_83b177c0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void BlackboardParam::destroy() {
-    finalizeBlackboardParam(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void BlackboardParamClr4f::destroy() {
-    finalizeBlackboardParamClr4f(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void BlackboardParamFloatBase::destroy() {
-    finalizeBlackboardParamFloatBase(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void BlackboardParamF64::destroy() {
-    finalizeBlackboardParamF64(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void BlackboardParamQuatf::destroy() {
-    finalizeBlackboardParamQuatf(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void BlackboardParamS16::destroy() {
-    finalizeBlackboardParamS16(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void BlackboardParamIntBase::destroy() {
-    finalizeBlackboardParamIntBase(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void BlackboardParamS64::destroy() {
-    finalizeBlackboardParamS64(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void BlackboardParamS8::destroy() {
-    finalizeBlackboardParamS8(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void BlackboardParamU16::destroy() {
-    finalizeBlackboardParamU16(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void BlackboardParamU8::destroy() {
-    finalizeBlackboardParamU8(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void BlackboardParamUIntBase::destroy() {
-    finalizeBlackboardParamUIntBase(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void BlackboardParamVec3i::destroy() {
-    finalizeBlackboardParamVec3i(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void CameraParam::destroy() {
-    finalizeCameraParam(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void BoneBindSettingParam::destroy() {
-    finalizeBoneBindSettingParam(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void ComponentParamBase::destroy() {
-    finalizeComponentParamBase(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83b44060::destroy() {
-    finalizeNode_83b44060(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83b444d0::destroy() {
-    finalizeNode_83b444d0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83b46740::destroy() {
-    finalizeNode_83b46740(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83b46820::destroy() {
-    finalizeNode_83b46820(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83b46870::destroy() {
-    finalizeNode_83b46870(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83b478d0::destroy() {
-    finalizeNode_83b478d0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83b47e60::destroy() {
-    finalizeNode_83b47e60(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83b48f00::destroy() {
-    finalizeNode_83b48f00(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void DestructionExtraParam::destroy() {
-    finalizeDestructionExtraParam(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83b49480::destroy() {
-    finalizeNode_83b49480(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83b49ca0::destroy() {
-    finalizeNode_83b49ca0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83b50ca0::destroy() {
-    finalizeNode_83b50ca0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83b50d30::destroy() {
-    finalizeNode_83b50d30(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83b54c80::destroy() {
-    finalizeNode_83b54c80(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83b56b70::destroy() {
-    finalizeNode_83b56b70(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83b57460::destroy() {
-    finalizeNode_83b57460(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83b5a070::destroy() {
-    finalizeNode_83b5a070(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83b5c430::destroy() {
-    finalizeNode_83b5c430(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83b5e230::destroy() {
-    finalizeNode_83b5e230(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83b5f270::destroy() {
-    finalizeNode_83b5f270(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83b60150::destroy() {
-    finalizeNode_83b60150(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83b61320::destroy() {
-    finalizeNode_83b61320(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83b63770::destroy() {
-    finalizeNode_83b63770(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83b638c0::destroy() {
-    finalizeNode_83b638c0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83b64010::destroy() {
-    finalizeNode_83b64010(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83b64830::destroy() {
-    finalizeNode_83b64830(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83b660d0::destroy() {
-    finalizeNode_83b660d0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83b66160::destroy() {
-    finalizeNode_83b66160(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83b67200::destroy() {
-    finalizeNode_83b67200(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83b688e0::destroy() {
-    finalizeNode_83b688e0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83b68b10::destroy() {
-    finalizeNode_83b68b10(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void EventBaseSetting::destroy() {
-    finalizeEventBaseSetting(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void EventEffectSetting::destroy() {
-    finalizeEventEffectSetting(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void EventSoundSetting::destroy() {
-    finalizeEventSoundSetting(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83b6b460::destroy() {
-    finalizeNode_83b6b460(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83b6cc80::destroy() {
-    finalizeNode_83b6cc80(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83b6d040::destroy() {
-    finalizeNode_83b6d040(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83b6d380::destroy() {
-    finalizeNode_83b6d380(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83b6d410::destroy() {
-    finalizeNode_83b6d410(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83b6d620::destroy() {
-    finalizeNode_83b6d620(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83b6da50::destroy() {
-    finalizeNode_83b6da50(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83b6dd70::destroy() {
-    finalizeNode_83b6dd70(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83b6ef30::destroy() {
-    finalizeNode_83b6ef30(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83b6f4a0::destroy() {
-    finalizeNode_83b6f4a0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void GameData::destroy() {
-    finalizeGameData(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83b71030::destroy() {
-    finalizeNode_83b71030(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83b71330::destroy() {
-    finalizeNode_83b71330(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83b73960::destroy() {
-    finalizeNode_83b73960(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83b73a00::destroy() {
-    finalizeNode_83b73a00(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83b73e20::destroy() {
-    finalizeNode_83b73e20(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83b74d00::destroy() {
-    finalizeNode_83b74d00(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83b784a0::destroy() {
-    finalizeNode_83b784a0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83b788f0::destroy() {
-    finalizeNode_83b788f0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83b78920::destroy() {
-    finalizeNode_83b78920(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83b78cd0::destroy() {
-    finalizeNode_83b78cd0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83b79050::destroy() {
-    finalizeNode_83b79050(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83b79160::destroy() {
-    finalizeNode_83b79160(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83b79280::destroy() {
-    finalizeNode_83b79280(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83b793d0::destroy() {
-    finalizeNode_83b793d0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83b794f0::destroy() {
-    finalizeNode_83b794f0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83b79690::destroy() {
-    finalizeNode_83b79690(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83b79720::destroy() {
-    finalizeNode_83b79720(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83b7bbc0::destroy() {
-    finalizeNode_83b7bbc0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83b7bf40::destroy() {
-    finalizeNode_83b7bf40(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83b81b30::destroy() {
-    finalizeNode_83b81b30(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83b83520::destroy() {
-    finalizeNode_83b83520(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83b85e30::destroy() {
-    finalizeNode_83b85e30(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83b88f60::destroy() {
-    finalizeNode_83b88f60(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83b89da0::destroy() {
-    finalizeNode_83b89da0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83b89dd0::destroy() {
-    finalizeNode_83b89dd0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83b9bba0::destroy() {
-    finalizeNode_83b9bba0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83b9bbd0::destroy() {
-    finalizeNode_83b9bbd0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83b9bc00::destroy() {
-    finalizeNode_83b9bc00(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83b9c530::destroy() {
-    finalizeNode_83b9c530(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83b9c780::destroy() {
-    finalizeNode_83b9c780(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83b9c900::destroy() {
-    finalizeNode_83b9c900(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83b9d4e0::destroy() {
-    finalizeNode_83b9d4e0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83b9d810::destroy() {
-    finalizeNode_83b9d810(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void LimiterParam::destroy() {
-    finalizeLimiterParam(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void ReactionConfig::destroy() {
-    finalizeReactionConfig(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void PropertyElementParam::destroy() {
-    finalizePropertyElementParam(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void PropertyParam::destroy() {
-    finalizePropertyParam(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SettingBaseParam::destroy() {
-    finalizeSettingBaseParam(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SystemSettingBase::destroy() {
-    finalizeSystemSettingBase(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83bad230::destroy() {
-    finalizeNode_83bad230(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83bada40::destroy() {
-    finalizeNode_83bada40(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83bae210::destroy() {
-    finalizeNode_83bae210(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83bae4f0::destroy() {
-    finalizeNode_83bae4f0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83bae7e0::destroy() {
-    finalizeNode_83bae7e0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83baed20::destroy() {
-    finalizeNode_83baed20(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83baf000::destroy() {
-    finalizeNode_83baf000(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83baf9e0::destroy() {
-    finalizeNode_83baf9e0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83bafcc0::destroy() {
-    finalizeNode_83bafcc0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83baffc0::destroy() {
-    finalizeNode_83baffc0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83bb02a0::destroy() {
-    finalizeNode_83bb02a0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83bb05b0::destroy() {
-    finalizeNode_83bb05b0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83bb0890::destroy() {
-    finalizeNode_83bb0890(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83bb0a50::destroy() {
-    finalizeNode_83bb0a50(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83bb0d40::destroy() {
-    finalizeNode_83bb0d40(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83bb0fb0::destroy() {
-    finalizeNode_83bb0fb0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83bb1170::destroy() {
-    finalizeNode_83bb1170(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83bb1580::destroy() {
-    finalizeNode_83bb1580(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83bb1f40::destroy() {
-    finalizeNode_83bb1f40(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83bb30b0::destroy() {
-    finalizeNode_83bb30b0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83bb3b30::destroy() {
-    finalizeNode_83bb3b30(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83bb4510::destroy() {
-    finalizeNode_83bb4510(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83bb6e40::destroy() {
-    finalizeNode_83bb6e40(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83bb83d0::destroy() {
-    finalizeNode_83bb83d0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83bb89d0::destroy() {
-    finalizeNode_83bb89d0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83bb9060::destroy() {
-    finalizeNode_83bb9060(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83bb92f0::destroy() {
-    finalizeNode_83bb92f0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83bba300::destroy() {
-    finalizeNode_83bba300(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83bba640::destroy() {
-    finalizeNode_83bba640(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83bc2390::destroy() {
-    finalizeNode_83bc2390(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83bc3860::destroy() {
-    finalizeNode_83bc3860(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83bc4970::destroy() {
-    finalizeNode_83bc4970(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void GameParameterTable::destroy() {
-    finalizeGameParameterTable(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83bc9f80::destroy() {
-    finalizeNode_83bc9f80(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83bca640::destroy() {
-    finalizeNode_83bca640(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83bcb8d0::destroy() {
-    finalizeNode_83bcb8d0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83bcbf90::destroy() {
-    finalizeNode_83bcbf90(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83bcc490::destroy() {
-    finalizeNode_83bcc490(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83bcc8f0::destroy() {
-    finalizeNode_83bcc8f0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83bccb30::destroy() {
-    finalizeNode_83bccb30(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83bccd80::destroy() {
-    finalizeNode_83bccd80(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83bcd150::destroy() {
-    finalizeNode_83bcd150(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83bcd4a0::destroy() {
-    finalizeNode_83bcd4a0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SeqExecuteRequestCancelSleep_83bcdb20::destroy() {
-    finalizeSeqExecuteRequestCancelSleep_83bcdb20(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83bcdee0::destroy() {
-    finalizeNode_83bcdee0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83bce150::destroy() {
-    finalizeNode_83bce150(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83bce4a0::destroy() {
-    finalizeNode_83bce4a0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83bce770::destroy() {
-    finalizeNode_83bce770(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83bcea00::destroy() {
-    finalizeNode_83bcea00(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83bced80::destroy() {
-    finalizeNode_83bced80(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83bceff0::destroy() {
-    finalizeNode_83bceff0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83bcf700::destroy() {
-    finalizeNode_83bcf700(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83bcfb20::destroy() {
-    finalizeNode_83bcfb20(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83bcfdd0::destroy() {
-    finalizeNode_83bcfdd0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83bd0160::destroy() {
-    finalizeNode_83bd0160(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83bd0390::destroy() {
-    finalizeNode_83bd0390(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83bd05e0::destroy() {
-    finalizeNode_83bd05e0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83bd0860::destroy() {
-    finalizeNode_83bd0860(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83bd0ae0::destroy() {
-    finalizeNode_83bd0ae0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83bd0d10::destroy() {
-    finalizeNode_83bd0d10(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SeqExecuteWaitGlobalResidentEventLoad_83bd0ef0::destroy() {
-    finalizeSeqExecuteWaitGlobalResidentEventLoad_83bd0ef0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83bd10f0::destroy() {
-    finalizeNode_83bd10f0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83bd1670::destroy() {
-    finalizeNode_83bd1670(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83bd18e0::destroy() {
-    finalizeNode_83bd18e0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83bd1b50::destroy() {
-    finalizeNode_83bd1b50(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83bd1db0::destroy() {
-    finalizeNode_83bd1db0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83bd2150::destroy() {
-    finalizeNode_83bd2150(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83bd2400::destroy() {
-    finalizeNode_83bd2400(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83bd2620::destroy() {
-    finalizeNode_83bd2620(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83bd2830::destroy() {
-    finalizeNode_83bd2830(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83bd2a40::destroy() {
-    finalizeNode_83bd2a40(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83bd2ca0::destroy() {
-    finalizeNode_83bd2ca0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SeqOneShotClearAllDynamicPreActor_83bd2e50::destroy() {
-    finalizeSeqOneShotClearAllDynamicPreActor_83bd2e50(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SeqOneShotFinalizeActorSceneModule_83bd3000::destroy() {
-    finalizeSeqOneShotFinalizeActorSceneModule_83bd3000(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SeqOneShotFinalizeGsysViewer_83bd31b0::destroy() {
-    finalizeSeqOneShotFinalizeGsysViewer_83bd31b0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SeqOneShotFinishDeleteAllActorForSequence_83bd3390::destroy() {
-    finalizeSeqOneShotFinishDeleteAllActorForSequence_83bd3390(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83bd3550::destroy() {
-    finalizeNode_83bd3550(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83bd37a0::destroy() {
-    finalizeNode_83bd37a0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83bd39c0::destroy() {
-    finalizeNode_83bd39c0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83bd3be0::destroy() {
-    finalizeNode_83bd3be0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83bd3ea0::destroy() {
-    finalizeNode_83bd3ea0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83bd4170::destroy() {
-    finalizeNode_83bd4170(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83bd4370::destroy() {
-    finalizeNode_83bd4370(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83bd4570::destroy() {
-    finalizeNode_83bd4570(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83bd4720::destroy() {
-    finalizeNode_83bd4720(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83bd4990::destroy() {
-    finalizeNode_83bd4990(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83bd4bd0::destroy() {
-    finalizeNode_83bd4bd0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83bd4e10::destroy() {
-    finalizeNode_83bd4e10(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83bd5050::destroy() {
-    finalizeNode_83bd5050(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83bd5290::destroy() {
-    finalizeNode_83bd5290(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83bd58d0::destroy() {
-    finalizeNode_83bd58d0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83bd5b20::destroy() {
-    finalizeNode_83bd5b20(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83bd5dc0::destroy() {
-    finalizeNode_83bd5dc0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83bd5fe0::destroy() {
-    finalizeNode_83bd5fe0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83bd61e0::destroy() {
-    finalizeNode_83bd61e0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83bd6400::destroy() {
-    finalizeNode_83bd6400(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83bd6660::destroy() {
-    finalizeNode_83bd6660(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83bd68c0::destroy() {
-    finalizeNode_83bd68c0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83bd6b20::destroy() {
-    finalizeNode_83bd6b20(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83bd6d40::destroy() {
-    finalizeNode_83bd6d40(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83bd6f50::destroy() {
-    finalizeNode_83bd6f50(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83bd7160::destroy() {
-    finalizeNode_83bd7160(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83bd7360::destroy() {
-    finalizeNode_83bd7360(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83bd7650::destroy() {
-    finalizeNode_83bd7650(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83bd7820::destroy() {
-    finalizeNode_83bd7820(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83bd7ac0::destroy() {
-    finalizeNode_83bd7ac0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SeqOneShotUnloadAllScreen_83bd7c80::destroy() {
-    finalizeSeqOneShotUnloadAllScreen_83bd7c80(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83bd7e90::destroy() {
-    finalizeNode_83bd7e90(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83bd80e0::destroy() {
-    finalizeNode_83bd80e0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83bd83e0::destroy() {
-    finalizeNode_83bd83e0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SeqOneShotUpdateProjectionSetting_83bd8730::destroy() {
-    finalizeSeqOneShotUpdateProjectionSetting_83bd8730(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83bd89d0::destroy() {
-    finalizeNode_83bd89d0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83bd8fb0::destroy() {
-    finalizeNode_83bd8fb0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83bd9430::destroy() {
-    finalizeNode_83bd9430(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83bd9920::destroy() {
-    finalizeNode_83bd9920(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83bd9d10::destroy() {
-    finalizeNode_83bd9d10(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83bd9f90::destroy() {
-    finalizeNode_83bd9f90(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83bda400::destroy() {
-    finalizeNode_83bda400(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83bda720::destroy() {
-    finalizeNode_83bda720(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83bda9e0::destroy() {
-    finalizeNode_83bda9e0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83bdac70::destroy() {
-    finalizeNode_83bdac70(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83bdaf00::destroy() {
-    finalizeNode_83bdaf00(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83bdb1a0::destroy() {
-    finalizeNode_83bdb1a0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83bdb440::destroy() {
-    finalizeNode_83bdb440(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83bdb6e0::destroy() {
-    finalizeNode_83bdb6e0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83bdb970::destroy() {
-    finalizeNode_83bdb970(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83bdbc30::destroy() {
-    finalizeNode_83bdbc30(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83bdbef0::destroy() {
-    finalizeNode_83bdbef0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83bdc190::destroy() {
-    finalizeNode_83bdc190(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83bdc3b0::destroy() {
-    finalizeNode_83bdc3b0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83bdc5c0::destroy() {
-    finalizeNode_83bdc5c0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
 }  // namespace game::cls
+
+namespace game::cls {
+void Class_84c7cb78::destroy() {
+    finalize_game_cls__Class_84c7cb78(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84c7ce30::destroy() {
+    finalize_game_cls__Class_84c7ce30(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84c7ce80::destroy() {
+    finalize_game_cls__Class_84c7ce80(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84c7cef0::destroy() {
+    finalize_game_cls__Class_84c7cef0(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84c7cf10::destroy() {
+    finalize_game_cls__Class_84c7cf10(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84c7cf30::destroy() {
+    finalize_game_cls__Class_84c7cf30(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84c7cf58::destroy() {
+    finalize_game_cls__Class_84c7cf58(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84c7d048::destroy() {
+    finalize_game_cls__Class_84c7d048(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84c7d108::destroy() {
+    finalize_game_cls__Class_84c7d108(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84c7d128::destroy() {
+    finalize_game_cls__Class_84c7d128(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84c7d358::destroy() {
+    finalize_game_cls__Class_84c7d358(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void BancParam__getName::destroy() {
+    finalize_game_cls__BancParam__getName(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84c7d9f8::destroy() {
+    finalize_game_cls__Class_84c7d9f8(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84c7da18::destroy() {
+    finalize_game_cls__Class_84c7da18(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84c7dc48::destroy() {
+    finalize_game_cls__Class_84c7dc48(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84c7dc88::destroy() {
+    finalize_game_cls__Class_84c7dc88(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84c7dca8::destroy() {
+    finalize_game_cls__Class_84c7dca8(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84eb19f8::destroy() {
+    finalize_game_cls__Class_84eb19f8(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace engine::component {
+void BlackboardParam::destroy() {
+    finalize_engine_component__BlackboardParam(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace engine::component
+
+namespace engine::component {
+void BlackboardParamClr4f__vfn_0::destroy() {
+    finalize_engine_component__BlackboardParamClr4f__vfn_0(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace engine::component
+
+namespace engine::component {
+void BlackboardParamFloatBase::destroy() {
+    finalize_engine_component__BlackboardParamFloatBase(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace engine::component
+
+namespace engine::component {
+void BlackboardParamF64__vfn_0::destroy() {
+    finalize_engine_component__BlackboardParamF64__vfn_0(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace engine::component
+
+namespace engine::component {
+void BlackboardParamQuatf__vfn_0::destroy() {
+    finalize_engine_component__BlackboardParamQuatf__vfn_0(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace engine::component
+
+namespace engine::component {
+void BlackboardParamS16__vfn_0::destroy() {
+    finalize_engine_component__BlackboardParamS16__vfn_0(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace engine::component
+
+namespace engine::component {
+void BlackboardParamIntBase::destroy() {
+    finalize_engine_component__BlackboardParamIntBase(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace engine::component
+
+namespace engine::component {
+void BlackboardParamS64__vfn_0::destroy() {
+    finalize_engine_component__BlackboardParamS64__vfn_0(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace engine::component
+
+namespace engine::component {
+void BlackboardParamS8__vfn_0::destroy() {
+    finalize_engine_component__BlackboardParamS8__vfn_0(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace engine::component
+
+namespace engine::component {
+void BlackboardParamU16__vfn_0::destroy() {
+    finalize_engine_component__BlackboardParamU16__vfn_0(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace engine::component
+
+namespace game::cls {
+void BlackboardParamU8__vfn_0::destroy() {
+    finalize_game_cls__BlackboardParamU8__vfn_0(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace engine::component {
+void BlackboardParamUIntBase::destroy() {
+    finalize_engine_component__BlackboardParamUIntBase(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace engine::component
+
+namespace engine::component {
+void BlackboardParamVec3i::destroy() {
+    finalize_engine_component__BlackboardParamVec3i(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace engine::component
+
+namespace game::cls {
+void CameraParam__vfn_0::destroy() {
+    finalize_game_cls__CameraParam__vfn_0(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace engine::component {
+void BoneBindSettingParamFields::destroy() {
+    finalize_engine_component__BoneBindSettingParamFields(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace engine::component
+
+namespace game::cls {
+void ComponentParamBase__vfn_0::destroy() {
+    finalize_game_cls__ComponentParamBase__vfn_0(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84c818c8::destroy() {
+    finalize_game_cls__Class_84c818c8(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84c818e8::destroy() {
+    finalize_game_cls__Class_84c818e8(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84c81a08::destroy() {
+    finalize_game_cls__Class_84c81a08(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84c81a40::destroy() {
+    finalize_game_cls__Class_84c81a40(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84c81aa0::destroy() {
+    finalize_game_cls__Class_84c81aa0(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84ea4bb0::destroy() {
+    finalize_game_cls__Class_84ea4bb0(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84eb2f28::destroy() {
+    finalize_game_cls__Class_84eb2f28(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84c81fb8::destroy() {
+    finalize_game_cls__Class_84c81fb8(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void DestructionExtraParam__vfn_0::destroy() {
+    finalize_game_cls__DestructionExtraParam__vfn_0(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84c821c8::destroy() {
+    finalize_game_cls__Class_84c821c8(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84c821e8::destroy() {
+    finalize_game_cls__Class_84c821e8(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84c82428::destroy() {
+    finalize_game_cls__Class_84c82428(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84c82448::destroy() {
+    finalize_game_cls__Class_84c82448(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84c82468::destroy() {
+    finalize_game_cls__Class_84c82468(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84e41ad0::destroy() {
+    finalize_game_cls__Class_84e41ad0(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84e1de28::destroy() {
+    finalize_game_cls__Class_84e1de28(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84c828c8::destroy() {
+    finalize_game_cls__Class_84c828c8(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84c829f0::destroy() {
+    finalize_game_cls__Class_84c829f0(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84eb3700::destroy() {
+    finalize_game_cls__Class_84eb3700(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84e069c8::destroy() {
+    finalize_game_cls__Class_84e069c8(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84c82ea8::destroy() {
+    finalize_game_cls__Class_84c82ea8(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84c82f20::destroy() {
+    finalize_game_cls__Class_84c82f20(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84c83140::destroy() {
+    finalize_game_cls__Class_84c83140(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84c83160::destroy() {
+    finalize_game_cls__Class_84c83160(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84c831d0::destroy() {
+    finalize_game_cls__Class_84c831d0(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84e41bb0::destroy() {
+    finalize_game_cls__Class_84e41bb0(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84c832d8::destroy() {
+    finalize_game_cls__Class_84c832d8(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84c832f8::destroy() {
+    finalize_game_cls__Class_84c832f8(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84e40c20::destroy() {
+    finalize_game_cls__Class_84e40c20(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84c83490::destroy() {
+    finalize_game_cls__Class_84c83490(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84c834b0::destroy() {
+    finalize_game_cls__Class_84c834b0(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace engine::event {
+void EventBaseSetting::destroy() {
+    finalize_engine_event__EventBaseSetting(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace engine::event
+
+namespace game::param {
+void EventEffectSetting__vfn_0::destroy() {
+    finalize_game_param__EventEffectSetting__vfn_0(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::param
+
+namespace engine::event {
+void EventSoundSetting::destroy() {
+    finalize_engine_event__EventSoundSetting(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace engine::event
+
+namespace game::cls {
+void Class_84c839f0::destroy() {
+    finalize_game_cls__Class_84c839f0(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84c83aa0::destroy() {
+    finalize_game_cls__Class_84c83aa0(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84eb4848::destroy() {
+    finalize_game_cls__Class_84eb4848(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84c83be0::destroy() {
+    finalize_game_cls__Class_84c83be0(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84c83c00::destroy() {
+    finalize_game_cls__Class_84c83c00(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84c83d20::destroy() {
+    finalize_game_cls__Class_84c83d20(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84c83e60::destroy() {
+    finalize_game_cls__Class_84c83e60(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84c83e80::destroy() {
+    finalize_game_cls__Class_84c83e80(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84c840e8::destroy() {
+    finalize_game_cls__Class_84c840e8(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84c84108::destroy() {
+    finalize_game_cls__Class_84c84108(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void GameData::destroy() {
+    finalize_game_cls__GameData(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84c84478::destroy() {
+    finalize_game_cls__Class_84c84478(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84c844c8::destroy() {
+    finalize_game_cls__Class_84c844c8(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84c84608::destroy() {
+    finalize_game_cls__Class_84c84608(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84eb5078::destroy() {
+    finalize_game_cls__Class_84eb5078(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84c847f0::destroy() {
+    finalize_game_cls__Class_84c847f0(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84c84aa0::destroy() {
+    finalize_game_cls__Class_84c84aa0(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84c84ac0::destroy() {
+    finalize_game_cls__Class_84c84ac0(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84c84c58::destroy() {
+    finalize_game_cls__Class_84c84c58(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84c84c78::destroy() {
+    finalize_game_cls__Class_84c84c78(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84c84d78::destroy() {
+    finalize_game_cls__Class_84c84d78(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84c84eb8::destroy() {
+    finalize_game_cls__Class_84c84eb8(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84c84f80::destroy() {
+    finalize_game_cls__Class_84c84f80(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84c850c0::destroy() {
+    finalize_game_cls__Class_84c850c0(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84c85200::destroy() {
+    finalize_game_cls__Class_84c85200(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84c85340::destroy() {
+    finalize_game_cls__Class_84c85340(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84c85510::destroy() {
+    finalize_game_cls__Class_84c85510(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84c85530::destroy() {
+    finalize_game_cls__Class_84c85530(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84c85830::destroy() {
+    finalize_game_cls__Class_84c85830(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84c85950::destroy() {
+    finalize_game_cls__Class_84c85950(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84c85aa0::destroy() {
+    finalize_game_cls__Class_84c85aa0(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84c85b50::destroy() {
+    finalize_game_cls__Class_84c85b50(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::ai {
+void QueryMathF32Min::destroy() {
+    finalize_game_ai__QueryMathF32Min(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::cls {
+void Class_84c862b0::destroy() {
+    finalize_game_cls__Class_84c862b0(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84c863f0::destroy() {
+    finalize_game_cls__Class_84c863f0(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84c86418::destroy() {
+    finalize_game_cls__Class_84c86418(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84eb5fe8::destroy() {
+    finalize_game_cls__Class_84eb5fe8(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84c86798::destroy() {
+    finalize_game_cls__Class_84c86798(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84c867c0::destroy() {
+    finalize_game_cls__Class_84c867c0(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84c867e8::destroy() {
+    finalize_game_cls__Class_84c867e8(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84c86928::destroy() {
+    finalize_game_cls__Class_84c86928(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84c86a68::destroy() {
+    finalize_game_cls__Class_84c86a68(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84c86ac0::destroy() {
+    finalize_game_cls__Class_84c86ac0(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84c86b00::destroy() {
+    finalize_game_cls__Class_84c86b00(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace engine::reaction {
+void LimiterParam::destroy() {
+    finalize_engine_reaction__LimiterParam(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace engine::reaction
+
+namespace engine::reaction {
+void ReactionConfigObjectFields::destroy() {
+    finalize_engine_reaction__ReactionConfigObjectFields(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace engine::reaction
+
+namespace engine::reaction {
+void PropertyElementParam::destroy() {
+    finalize_engine_reaction__PropertyElementParam(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace engine::reaction
+
+namespace engine::reaction {
+void PropertyParam::destroy() {
+    finalize_engine_reaction__PropertyParam(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace engine::reaction
+
+namespace engine::reaction {
+void SettingBaseParam::destroy() {
+    finalize_engine_reaction__SettingBaseParam(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace engine::reaction
+
+namespace game::param {
+void SystemSettingBase__vfn_0::destroy() {
+    finalize_game_param__SystemSettingBase__vfn_0(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::param
+
+namespace game::cls {
+void Class_84c876f8::destroy() {
+    finalize_game_cls__Class_84c876f8(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84c87988::destroy() {
+    finalize_game_cls__Class_84c87988(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84eb6330::destroy() {
+    finalize_game_cls__Class_84eb6330(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84eb6340::destroy() {
+    finalize_game_cls__Class_84eb6340(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84eb6350::destroy() {
+    finalize_game_cls__Class_84eb6350(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84eb6360::destroy() {
+    finalize_game_cls__Class_84eb6360(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84eb6370::destroy() {
+    finalize_game_cls__Class_84eb6370(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84eb6380::destroy() {
+    finalize_game_cls__Class_84eb6380(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84eb6390::destroy() {
+    finalize_game_cls__Class_84eb6390(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84eb63a0::destroy() {
+    finalize_game_cls__Class_84eb63a0(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84eb63b0::destroy() {
+    finalize_game_cls__Class_84eb63b0(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84eb63c0::destroy() {
+    finalize_game_cls__Class_84eb63c0(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84eb63d0::destroy() {
+    finalize_game_cls__Class_84eb63d0(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84eb63e0::destroy() {
+    finalize_game_cls__Class_84eb63e0(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84eb63f0::destroy() {
+    finalize_game_cls__Class_84eb63f0(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84eb6400::destroy() {
+    finalize_game_cls__Class_84eb6400(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84eb6410::destroy() {
+    finalize_game_cls__Class_84eb6410(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84ea2f80::destroy() {
+    finalize_game_cls__Class_84ea2f80(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84eb6420::destroy() {
+    finalize_game_cls__Class_84eb6420(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84c88480::destroy() {
+    finalize_game_cls__Class_84c88480(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84eb6440::destroy() {
+    finalize_game_cls__Class_84eb6440(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84eb6498::destroy() {
+    finalize_game_cls__Class_84eb6498(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84c88790::destroy() {
+    finalize_game_cls__Class_84c88790(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void GfMgrCallback::destroy() {
+    finalize_game_cls__GfMgrCallback(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84eb6530::destroy() {
+    finalize_game_cls__Class_84eb6530(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84eb6570::destroy() {
+    finalize_game_cls__Class_84eb6570(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84eb6598::destroy() {
+    finalize_game_cls__Class_84eb6598(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84eb6588::destroy() {
+    finalize_game_cls__Class_84eb6588(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84eb65a8::destroy() {
+    finalize_game_cls__Class_84eb65a8(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84c89628::destroy() {
+    finalize_game_cls__Class_84c89628(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84c898b8::destroy() {
+    finalize_game_cls__Class_84c898b8(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84c89ad8::destroy() {
+    finalize_game_cls__Class_84c89ad8(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void GameParameterTable::destroy() {
+    finalize_game_cls__GameParameterTable(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84c89f78::destroy() {
+    finalize_game_cls__Class_84c89f78(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84c89f98::destroy() {
+    finalize_game_cls__Class_84c89f98(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84c8a160::destroy() {
+    finalize_game_cls__Class_84c8a160(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::ai {
+void Class_84eb7688::destroy() {
+    finalize_game_ai__Class_84eb7688(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void Class_84eb76b8::destroy() {
+    finalize_game_ai__Class_84eb76b8(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void Class_84eb76c8::destroy() {
+    finalize_game_ai__Class_84eb76c8(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqExecuteFrameCounterBool::destroy() {
+    finalize_game_ai__SeqExecuteFrameCounterBool(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void Class_84eb76e8::destroy() {
+    finalize_game_ai__Class_84eb76e8(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqExecuteLoadStartupMap::destroy() {
+    finalize_game_ai__SeqExecuteLoadStartupMap(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void Class_84eb7708::destroy() {
+    finalize_game_ai__Class_84eb7708(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqExecuteRequestCancelSleep::destroy() {
+    finalize_game_ai__SeqExecuteRequestCancelSleep(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqExecuteRequestSaveGameData::destroy() {
+    finalize_game_ai__SeqExecuteRequestSaveGameData(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void Class_84eb7738::destroy() {
+    finalize_game_ai__Class_84eb7738(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqExecuteShowControllerSupportApplet::destroy() {
+    finalize_game_ai__SeqExecuteShowControllerSupportApplet(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqExecuteSwitchBool::destroy() {
+    finalize_game_ai__SeqExecuteSwitchBool(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqExecuteSwitchInt::destroy() {
+    finalize_game_ai__SeqExecuteSwitchInt(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqExecuteSwitchSequenceCalcSystem::destroy() {
+    finalize_game_ai__SeqExecuteSwitchSequenceCalcSystem(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqExecuteSwitchString::destroy() {
+    finalize_game_ai__SeqExecuteSwitchString(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void AutoParamNode_83bcf620::destroy() {
+    finalize_game_ai__AutoParamNode_83bcf620(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqExecuteUIPrototypingGridSelect::destroy() {
+    finalize_game_ai__SeqExecuteUIPrototypingGridSelect(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqExecuteUIPrototypingImage::destroy() {
+    finalize_game_ai__SeqExecuteUIPrototypingImage(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqExecuteUIPrototypingListSelect::destroy() {
+    finalize_game_ai__SeqExecuteUIPrototypingListSelect(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqExecuteUIPrototypingLoading::destroy() {
+    finalize_game_ai__SeqExecuteUIPrototypingLoading(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqExecuteUIPrototypingText::destroy() {
+    finalize_game_ai__SeqExecuteUIPrototypingText(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqExecuteWaitEventEnd::destroy() {
+    finalize_game_ai__SeqExecuteWaitEventEnd(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void Class_84eb7818::destroy() {
+    finalize_game_ai__Class_84eb7818(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void AutoParamNode_83bd0c40::destroy() {
+    finalize_game_ai__AutoParamNode_83bd0c40(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqExecuteWaitGlobalResidentEventLoad::destroy() {
+    finalize_game_ai__SeqExecuteWaitGlobalResidentEventLoad(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void Class_84eb7848::destroy() {
+    finalize_game_ai__Class_84eb7848(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqExecuteWaitScreenClosed::destroy() {
+    finalize_game_ai__SeqExecuteWaitScreenClosed(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqExecuteXLinkSetGlobalPropertyEnum::destroy() {
+    finalize_game_ai__SeqExecuteXLinkSetGlobalPropertyEnum(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqExecuteXLinkSetGlobalPropertyS32::destroy() {
+    finalize_game_ai__SeqExecuteXLinkSetGlobalPropertyS32(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void Class_84c8cb28::destroy() {
+    finalize_game_ai__Class_84c8cb28(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void Class_84eb78b8::destroy() {
+    finalize_game_ai__Class_84eb78b8(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void Class_84eb78c8::destroy() {
+    finalize_game_ai__Class_84eb78c8(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void Class_84eb78d8::destroy() {
+    finalize_game_ai__Class_84eb78d8(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void Class_84eb78e8::destroy() {
+    finalize_game_ai__Class_84eb78e8(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void Class_84eb78f8::destroy() {
+    finalize_game_ai__Class_84eb78f8(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void AutoParamNode_83bd2be0::destroy() {
+    finalize_game_ai__AutoParamNode_83bd2be0(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqOneShotClearAllDynamicPreActor::destroy() {
+    finalize_game_ai__SeqOneShotClearAllDynamicPreActor(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqOneShotFinalizeActorSceneModule::destroy() {
+    finalize_game_ai__SeqOneShotFinalizeActorSceneModule(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqOneShotFinalizeGsysViewer::destroy() {
+    finalize_game_ai__SeqOneShotFinalizeGsysViewer(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqOneShotFinishDeleteAllActorForSequence::destroy() {
+    finalize_game_ai__SeqOneShotFinishDeleteAllActorForSequence(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void Class_84eb7958::destroy() {
+    finalize_game_ai__Class_84eb7958(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void Class_84eb7968::destroy() {
+    finalize_game_ai__Class_84eb7968(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void Class_84eb7978::destroy() {
+    finalize_game_ai__Class_84eb7978(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void Class_84eb7988::destroy() {
+    finalize_game_ai__Class_84eb7988(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void Class_84eb7998::destroy() {
+    finalize_game_ai__Class_84eb7998(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqOneShotRequestLoadBancAsync::destroy() {
+    finalize_game_ai__SeqOneShotRequestLoadBancAsync(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void Class_84eb79b8::destroy() {
+    finalize_game_ai__Class_84eb79b8(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqOneShotRequestReleasePause::destroy() {
+    finalize_game_ai__SeqOneShotRequestReleasePause(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void Class_84eb79d8::destroy() {
+    finalize_game_ai__Class_84eb79d8(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqOneShotSetAutoShowControllerSupport::destroy() {
+    finalize_game_ai__SeqOneShotSetAutoShowControllerSupport(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void AutoParamNode_83bd4ae0::destroy() {
+    finalize_game_ai__AutoParamNode_83bd4ae0(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void AutoParamNode_83bd4d20::destroy() {
+    finalize_game_ai__AutoParamNode_83bd4d20(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void AutoParamNode_83bd4f60::destroy() {
+    finalize_game_ai__AutoParamNode_83bd4f60(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void AutoParamNode_83bd51a0::destroy() {
+    finalize_game_ai__AutoParamNode_83bd51a0(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void Class_84eb7a48::destroy() {
+    finalize_game_ai__Class_84eb7a48(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void Class_84eb7a58::destroy() {
+    finalize_game_ai__Class_84eb7a58(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void Class_84eb7a68::destroy() {
+    finalize_game_ai__Class_84eb7a68(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void Class_84eb7a78::destroy() {
+    finalize_game_ai__Class_84eb7a78(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void Class_84eb7a88::destroy() {
+    finalize_game_ai__Class_84eb7a88(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void Class_84eb7a98::destroy() {
+    finalize_game_ai__Class_84eb7a98(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void Class_84eb7aa8::destroy() {
+    finalize_game_ai__Class_84eb7aa8(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void Class_84eb7ab8::destroy() {
+    finalize_game_ai__Class_84eb7ab8(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void Class_84eb7ac8::destroy() {
+    finalize_game_ai__Class_84eb7ac8(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void Class_84eb7ad8::destroy() {
+    finalize_game_ai__Class_84eb7ad8(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void Class_84eb7ae8::destroy() {
+    finalize_game_ai__Class_84eb7ae8(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void Class_84eb7af8::destroy() {
+    finalize_game_ai__Class_84eb7af8(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void Class_84eb7b08::destroy() {
+    finalize_game_ai__Class_84eb7b08(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void Class_84eb7b18::destroy() {
+    finalize_game_ai__Class_84eb7b18(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqOneShotSetWinControllerActiveWindowsOnly::destroy() {
+    finalize_game_ai__SeqOneShotSetWinControllerActiveWindowsOnly(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqOneShotUISoundManualCall::destroy() {
+    finalize_game_ai__SeqOneShotUISoundManualCall(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqOneShotUnloadAllScreen::destroy() {
+    finalize_game_ai__SeqOneShotUnloadAllScreen(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void Class_84eb7b58::destroy() {
+    finalize_game_ai__Class_84eb7b58(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void Class_84eb7b68::destroy() {
+    finalize_game_ai__Class_84eb7b68(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqOneShotUpdateLayerSetting::destroy() {
+    finalize_game_ai__SeqOneShotUpdateLayerSetting(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqOneShotUpdateProjectionSetting::destroy() {
+    finalize_game_ai__SeqOneShotUpdateProjectionSetting(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void AutoParamNode_83bd88d0::destroy() {
+    finalize_game_ai__AutoParamNode_83bd88d0(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqQueryCompareEnumGameData::destroy() {
+    finalize_game_ai__SeqQueryCompareEnumGameData(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void Class_84eb7bc8::destroy() {
+    finalize_game_ai__Class_84eb7bc8(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void Class_84eb7bd8::destroy() {
+    finalize_game_ai__Class_84eb7bd8(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqQueryGetControllerMask::destroy() {
+    finalize_game_ai__SeqQueryGetControllerMask(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void Class_84eb7bf8::destroy() {
+    finalize_game_ai__Class_84eb7bf8(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void Class_84eb7c08::destroy() {
+    finalize_game_ai__Class_84eb7c08(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void Class_84eb7c18::destroy() {
+    finalize_game_ai__Class_84eb7c18(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void Class_84eb7c28::destroy() {
+    finalize_game_ai__Class_84eb7c28(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void Class_84eb7c38::destroy() {
+    finalize_game_ai__Class_84eb7c38(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void Class_84eb7c48::destroy() {
+    finalize_game_ai__Class_84eb7c48(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void Class_84eb7c58::destroy() {
+    finalize_game_ai__Class_84eb7c58(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void Class_84eb7c68::destroy() {
+    finalize_game_ai__Class_84eb7c68(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void Class_84eb7c78::destroy() {
+    finalize_game_ai__Class_84eb7c78(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqQueryGetNonStructGameDataStruct::destroy() {
+    finalize_game_ai__SeqQueryGetNonStructGameDataStruct(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void Class_84eb7c98::destroy() {
+    finalize_game_ai__Class_84eb7c98(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void Class_84eb7ca8::destroy() {
+    finalize_game_ai__Class_84eb7ca8(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void Class_84eb7cb8::destroy() {
+    finalize_game_ai__Class_84eb7cb8(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqQueryIsEnablePauseWhenEvent::destroy() {
+    finalize_game_ai__SeqQueryIsEnablePauseWhenEvent(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqQueryIsEventRunning::destroy() {
+    finalize_game_ai__SeqQueryIsEventRunning(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai

@@ -31,6 +31,14 @@ FLAGS = ['--target=aarch64-none-elf', '-ffunction-sections', '-fdata-sections',
          '-ffreestanding', '-fno-stack-protector', '-O3', '-mcpu=cortex-a78c',
          '-mtune=cortex-x1', '-mbranch-protection=pac-ret+b-key']
 COMPILERS = {
+    '20.1.8': {
+        'clang': FOUNDATION / 'build/phase0-llvm-releases/20.1.8/bin/clang.exe',
+        'clangxx': FOUNDATION / 'build/phase0-llvm-releases/20.1.8/bin/clang++.exe',
+        'lld': FOUNDATION / 'build/phase0-llvm-releases/20.1.8/bin/ld.lld.exe',
+        'sha256': '57e32b1ea2456f12f97bf802453171bbff12d56b2c486b4eca0c75343c0cda2c',
+        'lld_sha256': '6590ac0122cd5e11fcd05cc9cd5b7ad01cb89961487b9b81c4330fb59abcb5d9',
+        'resource': FOUNDATION / 'build/phase0-llvm-releases/20.1.8/lib/clang/20/include',
+    },
     '21.1.8': {
         'clang': FOUNDATION / 'build/phase0-llvm-releases/21.1.8/bin/clang.exe',
         'clangxx': FOUNDATION / 'build/phase0-llvm-releases/21.1.8/bin/clang++.exe',
@@ -294,6 +302,23 @@ def main():
                 elif 'curl_config' in trees:
                     extra.append('-I' + str(Path(trees['curl_config']['path'])))
                 extra += ['-I' + str(roots[lib] / 'include'), '-I' + str(roots[lib] / 'lib')]
+            elif lib == 'zstd-1.4.4':
+                musl = Path(trees['musl']['path'])
+                extra = [
+                    '-nostdinc',
+                    '-isystem' + str(resource),
+                    '-isystem' + str(musl),
+                    '-DXXH_NAMESPACE=ZSTD_',
+                    '-DZSTD_LEGACY_SUPPORT=0',
+                    '-DZSTD_STRIP_ERROR_STRINGS=1',
+                    '-DDYNAMIC_BMI2=0',
+                    '-DXXH_FORCE_MEMORY_ACCESS=1',
+                    '-DNDEBUG=1',
+                    '-I' + str(roots[lib] / 'lib'),
+                    '-I' + str(roots[lib] / 'lib/common'),
+                    '-I' + str(roots[lib] / 'lib/compress'),
+                    '-I' + str(roots[lib] / 'lib/decompress'),
+                ]
             else:
                 raise ValueError('Unsupported library: ' + lib)
             return extra + list(extra_flags)
@@ -403,6 +428,7 @@ def main():
                 'curl-7.64.1': 'curl-7.64.1',
                 'libcurl-7.64.1': 'curl-7.64.1',
                 'curl': 'curl-7.64.1',
+                'zstd-1.4.4': 'zstd-1.4.4',
             }[lib]
             extent_kind = 'audited FDE-less SDK span' if m.get('fde_less') else 'full unmasked FDE byte equality'
             rows.append({'entry': hex(va), 'end_exclusive': hex(va + m['size']), 'size': m['size'],

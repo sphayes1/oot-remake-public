@@ -1,1508 +1,2004 @@
 #include "game/cls/autoNodeDestroy11.h"
 
 extern "C" {
-void finalizeOneShotPhysicsChangeRidableAll_82922540(void* node);
-void finalizeOneShotPhysicsChangeRigidBodyLayerBitFlagSensor_82922ac0(void* node);
-void finalizeOneShotPhysicsChangeShapeSphere_829230f0(void* node);
-void finalizeOneShotPhysicsConstraintSetEnableMotor_82923500(void* node);
-void finalizeOneShotPhysicsConstraintSetMotorForce_82923910(void* node);
-void finalizeOneShotPhysicsConstraintSetMotorVelocity_82923cc0(void* node);
-void finalizeOneShotPhysicsMatterRigidBodySetContactMassScale_829247a0(void* node);
-void finalizeOneShotPhysicsRequestDeathContactActorDiesFromGimmick(void* node);
-void finalizeOneShotPhysicsRequestDeathContactBombActor_829257f0(void* node);
-void finalizeOneShotPhysicsRequestDeathContactPodActor_82925c60(void* node);
-void finalizeOneShotPhysicsResetSystemGroupID_82925fa0(void* node);
-void finalizeOneShotPhysicsRigidBodyChangeEnableSubLayerMask_82926570(void* node);
-void finalizeOneShotPhysicsRigidBodyChangeMotionProperties_829267d0(void* node);
-void finalizeOneShotPhysicsRigidBodyChangePositionAndRotation_82926a80(void* node);
-void finalizeOneShotPhysicsRigidBodyChangeShapeSpecific_82927130(void* node);
-void finalizeOneShotPhysicsRigidBodySetLinearVelocityToMoveTo_82927d60(void* node);
-void finalizeOneShotPhysicsSetActivateTailBoneController_82928190(void* node);
-void finalizeOneShotPhysicsSetBoneModifierPause_829286f0(void* node);
-void finalizeOneShotPhysicsSetBoneRotationLimitModification_829289e0(void* node);
-void finalizeOneShotPhysicsSetEnableHandIK_82928e70(void* node);
-void finalizeOneShotPhysicsSetForceFieldParam_82929440(void* node);
-void finalizeOneShotPhysicsSetFrictionScale_829296f0(void* node);
-void finalizeOneShotPhysicsSpecificRigidBodyChangeShape_8292a0b0(void* node);
-void finalizeOneShotPhysicsTailBoneChangeCurrentParamVariationByName_8292a350(void* node);
-void finalizeOneShotPlayAutoFixedTune_8292a540(void* node);
-void finalizeOneShotPlayExample_8292a700(void* node);
-void finalizeOneShotPlayScarecrowSongForEnding_8292a8b0(void* node);
-void finalizeOneShotPlayedNaviEvent_8292ab00(void* node);
-void finalizeOneShotPlayerActionBase(void* node);
-void finalizeOneShotPlayerOffMainActionStatus_8292bc60(void* node);
-void finalizeOneShotPlayerOffSpActionStatus_8292c070(void* node);
-void finalizeOneShotPlayerOverwriteRequestModelMorphBuffer_8292c6a0(void* node);
-void finalizeOneShotPlayerRequestEquipmentSheathedOnly_8292cf30(void* node);
-void finalizeOneShotPlayerResetRequestASInfo_8292d670(void* node);
-void finalizeOneShotPlayerRideMovableObj_8292ef90(void* node);
-void finalizeOneShotPlayerSetF32ASBB_8292fa80(void* node);
-void finalizeOneShotPlayerSetPostCalcResetFlag_82930490(void* node);
-void finalizeOneShotPlayerSetPreCalcResetFlag_82930ac0(void* node);
-void finalizeOneShotPlayerSetSpActionStatus_82931360(void* node);
-void finalizeOneShotPoeBigInitGameDataProc_829322d0(void* node);
-void finalizeOneShotPoeBigRequestSetIsRespawnFlag_82932640(void* node);
-void finalizeOneShotPoeBigSelectCurveParamKey_82932990(void* node);
-void finalizeOneShotPoeBigSetCanAppear_82932cf0(void* node);
-void finalizeOneShotPoeHyruleRaffleCurveParamKey_82933160(void* node);
-void finalizeOneShotPoeMegSendSameMassgeToAllDummy_829337f0(void* node);
-void finalizeOneShotPoeMusicianCanteraSetDropTombStoneTransceiverId_82933f80(void* node);
-void finalizeOneShotPoeMusicianSendToTombStoneOwnActorLink_829342c0(void* node);
-void finalizeOneShotPoeSistersEmitXLinkEquipTorch_82934670(void* node);
-void finalizeOneShotPoeSistersXLinkFadeByKeyEquipTorch_82934a50(void* node);
-void finalizeOneShotPoeWarpTo_829350d0(void* node);
-void finalizeOneShotPreComputedCullingDisableUntilEventEnd_829359f0(void* node);
-void finalizeOneShotPreparePlayExample_82935bd0(void* node);
-void finalizeOneShotPreparePlayExampleForSession_82935db0(void* node);
-void finalizeOneShotPrepareScoreForFrog_82935fc0(void* node);
-void finalizeOneShotQuadrupedChangeCanRodeo_82936c10(void* node);
-void finalizeOneShotQuadrupedChangePartialSplitNeck_82936fa0(void* node);
-void finalizeOneShotQuadrupedChangePartialToWholeBody_829371a0(void* node);
-void finalizeOneShotRagdollReactionChangeStateToIdle_82937da0(void* node);
-void finalizeOneShotRagdollReactionRequestDisableAutoReactionNext_82938150(void* node);
-void finalizeOneShotRebuildConditionEnvTimePalette_82938980(void* node);
-void finalizeOneShotRecordBestTimeForDreamWorld_82938bf0(void* node);
-void finalizeOneShotRecoverByCureItem_82938dc0(void* node);
-void finalizeOneShotRegisterChangeBancPoint_829393b0(void* node);
-void finalizeOneShotRemoveAllDroppedItemActors_82939720(void* node);
-void finalizeOneShotRemoveFromPouchWeaponKeepSheath_82939c10(void* node);
-void finalizeOneShotRemoveFromSpecificBottle_82939ec0(void* node);
-void finalizeOneShotRemovePouchContentInEquip_8293a460(void* node);
-void finalizeOneShotRemoveSwordBigGoronChallengeActor_8293a670(void* node);
-void finalizeOneShotReqeustCheckAndSetBestTimeForTimeTrial_8293ab90(void* node);
-void finalizeOneShotRequestCreateConditionSensor_8293b950(void* node);
-void finalizeOneShotRequestDeleteChallengeMenuTapestry_8293bb20(void* node);
-void finalizeOneShotRequestDeleteConditionSensor_8293bce0(void* node);
-void finalizeOneShotRequestDeletePlayerEquipmentFromPouch_8293be90(void* node);
-void finalizeOneShotRequestFlushForFishMiniGameScore_8293c2d0(void* node);
-void finalizeOneShotRequestHealConfusion_8293c7d0(void* node);
-void finalizeOneShotRequestHorsesUpdateForceEquipSaddle_8293ca10(void* node);
-void finalizeOneShotRequestHorsesWarpToAnchorAction_8293cbc0(void* node);
-void finalizeOneShotRequestInvokeTraverse_8293cd60(void* node);
-void finalizeOneShotRequestLastRiddenAnimalWarpToHomePosition_8293cf20(void* node);
-void finalizeOneShotRequestLoadStaffRollTable_8293d0e0(void* node);
-void finalizeOneShotRequestLockOnForRider_8293d700(void* node);
-void finalizeOneShotRequestLoseRunningRaceAfterBancChanged_8293d8c0(void* node);
-void finalizeOneShotRequestOpenActionGuide_8293dc30(void* node);
-void finalizeOneShotRequestOpenLoseRunningRaceSimpleInfo_8293df50(void* node);
-void finalizeOneShotRequestOpenPickUpWindow_8293e0c0(void* node);
-void finalizeOneShotRequestOpenVanishExchangeItemSimpleInfo_8293e4e0(void* node);
-void finalizeOneShotRequestOwnedHorseForceChangeBanc_8293e6d0(void* node);
-void finalizeOneShotRequestOwnedHorseWarpToSafePositionIfInWater_8293e890(void* node);
-void finalizeOneShotRequestReplaceEventSkipDucking_8293ed70(void* node);
-void finalizeOneShotRequestRotateActor_8293f1b0(void* node);
-void finalizeOneShotRequestSaveLoadIcon_8293f450(void* node);
-void finalizeOneShotRequestSendDailyReportScreenShot_8293f7b0(void* node);
-void finalizeOneShotRequestStaffRollEndInOut_8293fa80(void* node);
-void finalizeOneShotRequestUpdateBrainNextFrameDodongo(void* node);
-void finalizeOneShotRequestUpdateBrainNextFrameDodongoBombEat_82940fa0(void* node);
-void finalizeOneShotRequestUpdateBrainNextFrameDodongoTrackTargetCliffClimingUp_82941160(void* node);
-void finalizeOneShotRequestUpdateBrainNextFrameFish_82941320(void* node);
-void finalizeOneShotRequestUpdateBrainNextFrameFlareDancerRideOff_829414e0(void* node);
-void finalizeOneShotRequestUpdateBrainNextFrameGerudoThief_829416a0(void* node);
-void finalizeOneShotRequestUpdateBrainNextFrameIronKnuckle_82941860(void* node);
-void finalizeOneShotRequestUpdateBrainNextFrameKeeseWait_82941a20(void* node);
-void finalizeOneShotRequestUpdateBrainNextFrameLizalfos_82941be0(void* node);
-void finalizeOneShotRequestUpdateBrainNextFramePoeChangeInvincible_82941ef0(void* node);
-void finalizeOneShotRequestUpdateBrainNextFramePoeHyruleOutsideOfTerritory_829420b0(void* node);
-void finalizeOneShotRequestUpdateBrainNextFramePoeSistersInsideOfTerritory_82942270(void* node);
-void finalizeOneShotRequestUpdateBrainNextFrameStalfos_82942580(void* node);
-void finalizeOneShotRequestVanishExchangeItemAfterBancChanged_829427c0(void* node);
-void finalizeOneShotRequestVisualOnlyTime_829429b0(void* node);
-void finalizeOneShotReserveBornHeartGaugeDefence_82942b80(void* node);
-void finalizeOneShotReserveBornMPGauge_82942d60(void* node);
-void finalizeOneShotReserveNoActorVoiceType_82942fb0(void* node);
-void finalizeOneShotReserveRecoverOrAddHeartGauge_82943190(void* node);
-void finalizeOneShotResetAttentionSenderClientPriorityDistanceOffset_82943410(void* node);
-void finalizeOneShotResetContactAreaCanCallPierre_82943610(void* node);
-void finalizeOneShotResetIsGreetToNpcFriends_82943a80(void* node);
-void finalizeOneShotResetPlayedNoteAppliedPitch_82943c40(void* node);
-void finalizeOneShotResetSimpleInfo_82943e00(void* node);
-void finalizeOneShotRestorePouchFromEnemyMuseum_82943fb0(void* node);
-void finalizeOneShotResumeSendRoomMessageVoice_829441b0(void* node);
-void finalizeOneShotReturnSplitPoeMessageSend_829446c0(void* node);
-void finalizeOneShotRidableResetSaddleOffsetTranslation_829453f0(void* node);
-void finalizeOneShotRidableSetSaddleOffsetRotation_82945820(void* node);
-void finalizeOneShotRidableSetSaddleOffsetTranslation_82945ab0(void* node);
-void finalizeOneShotRiderOrderToMoveToPosPrecisely_82945f50(void* node);
-void finalizeOneShotRiderRide_829462a0(void* node);
-void finalizeOneShotRiderSetSeatingOffset_829467f0(void* node);
-void finalizeOneShotRigidBodyDestructionTest_82946a00(void* node);
-void finalizeOneShotScrubForestStageElderChoiceItemDekuNutBag_82947e70(void* node);
-void finalizeOneShotScrubForestStageElderChoiceItemDekuStickBag_82948440(void* node);
-void finalizeOneShotScrubForestStageElderHoldItemDekuNutBag_82948880(void* node);
-void finalizeOneShotScrubForestStageElderHoldItemDekuStickBag_82948cc0(void* node);
-void finalizeNode_82949360(void* node);
-void finalizeOneShotSendEnemyCoopAttackRequestMessage_82949d70(void* node);
-void finalizeNode_8294a160(void* node);
-void finalizeOneShotSendEnemyCoopWriteBlackboardBoolMessage_8294aee0(void* node);
-void finalizeOneShotSendEnemyCoopWriteBlackboardVec3fMessage_8294b270(void* node);
-void finalizeNode_8294b650(void* node);
-void finalizeOneShotSendEnemyDictionaryMessage_8294b990(void* node);
-void finalizeOneShotSendFloormasterActorHolderDataIndexMessage_8294bee0(void* node);
-void finalizeOneShotSendFloormasterAggregationPosMessage_8294c1f0(void* node);
-void finalizeOneShotSendFloormasterJustBeforeEnlargementMessage_8294c4c0(void* node);
-void finalizeOneShotSendFloormasterLittleEnlargementMessage_8294c7c0(void* node);
-void finalizeOneShotSendFloormasterLittlePermitEnlargement_8294ca90(void* node);
-void finalizeOneShotSendMessageThatFoundFoodToMogurudoBaby_8294d200(void* node);
-void finalizeOneShotSendPlayReportForEnemyMuseumBattleTime_8294e4d0(void* node);
-void finalizeOneShotSendPressDynamicFireWoodMessage_8294e720(void* node);
-void finalizeOneShotSendScrubForestStageApproachToElderMessage_8294f4e0(void* node);
-void finalizeOneShotSenseDelayChangeValid_8294fe00(void* node);
-void finalizeOneShotSensorHitAtSensorOff_82950060(void* node);
-void finalizeOneShotSensorHitRequestChangeAtLayer_82950450(void* node);
-void finalizeOneShotSensorHitResetRequestChangeAtLayer_82950650(void* node);
-void finalizeOneShotSensorHitSetIgnoreAttackIdFromBlackboard_82950970(void* node);
-void finalizeOneShotSetAgonyStoneDungeonRoomID_82951350(void* node);
-void finalizeOneShotSetAttentionSenderClientPriorityDistanceOffset_82951660(void* node);
-void finalizeOneShotSetBestTimeInfoForBossRush_829518e0(void* node);
-void finalizeOneShotSetBgmLocalPropertyNextTimeDiv_82951b20(void* node);
-void finalizeOneShotSetBgmWindmillRotateSpeed_82951dd0(void* node);
-void finalizeOneShotSetContactAreaCanCallPierre_829524a0(void* node);
-void finalizeOneShotSetCurrentMelodyBtnIndexForCursor_82952680(void* node);
-void finalizeOneShotSetCurrentMenuCategory_82952840(void* node);
-void finalizeOneShotSetDisableImpactIntensityToOtherAutoReset_82952bc0(void* node);
-void finalizeOneShotSetDisplayBossKey_82952f60(void* node);
-void finalizeOneShotSetDisplayHeartGauge_82953180(void* node);
-void finalizeOneShotSetDisplayMiniMap_82953380(void* node);
-void finalizeOneShotSetDisplaySmallKey_82953580(void* node);
-void finalizeOneShotSetDreamBossStageWarpPoint_82953e40(void* node);
-void finalizeOneShotSetDreamWorldWarpPoint_82954760(void* node);
-void finalizeOneShotSetDropActiveOrDeactive_829549e0(void* node);
-void finalizeOneShotSetDungeonRoomDirect_82954bb0(void* node);
-void finalizeOneShotSetDungeonRoomIDForWarpPoint_82954f40(void* node);
-void finalizeOneShotSetFaroreWindPoint_82955e60(void* node);
-void finalizeOneShotSetGameDataBase(void* node);
-void finalizeOneShotSetGameDataEnum_829570c0(void* node);
-void finalizeOneShotSetGameDataInt_82957390(void* node);
-void finalizeOneShotSetGameDataUInt_82957660(void* node);
-void finalizeOneShotSetGameModelAlpha_829578c0(void* node);
-void finalizeOneShotSetHavePlayedGetEvent_82957a30(void* node);
-void finalizeOneShotSetIsEnableActionTriggerVoice_829580e0(void* node);
-void finalizeOneShotSetIsOpenLocationIfInMainEvent_829584d0(void* node);
-void finalizeOneShotSetIsPlayingMainEvent_82958850(void* node);
-void finalizeOneShotSetIsSheikahStoneOpen_82958b40(void* node);
-void finalizeOneShotSetIsVisitLocation_82958e20(void* node);
-void finalizeOneShotSetLastPlayedEventBgm_82959040(void* node);
-void finalizeOneShotSetLayerVisible_82959430(void* node);
-void finalizeOneShotSetMessageLogDisable_82959790(void* node);
-void finalizeOneShotSetMiniGameTypeForPlayerStatus_82959db0(void* node);
-void finalizeOneShotSetNaviExtensionMessageId_8295a1e0(void* node);
-void finalizeOneShotSetNonStructGameDataBase(void* node);
-void finalizeOneShotSetNonStructGameDataEnum_8295af70(void* node);
-void finalizeOneShotSetNonStructGameDataFloat_8295b120(void* node);
-void finalizeOneShotSetNonStructGameDataString16_8295b4a0(void* node);
-void finalizeOneShotSetNonStructGameDataString32_8295b6b0(void* node);
-void finalizeOneShotSetNonStructGameDataUInt_8295bab0(void* node);
-void finalizeOneShotSetNonStructGameDataUInt64_8295bc80(void* node);
-void finalizeOneShotSetOcclusionReferenceToListener_8295c110(void* node);
-void finalizeOneShotSetPerformerSystem_8295c570(void* node);
-void finalizeOneShotSetPierrePerformanceGameData_8295c730(void* node);
-void finalizeOneShotSetPondSoundShapeToFish_8295c9b0(void* node);
-void finalizeOneShotSetRepresentativeBoneLocalPos_8295cce0(void* node);
-void finalizeOneShotSetScarecrowMelodyGameData_8295d0e0(void* node);
-void finalizeOneShotSetScreenVisible_8295d3a0(void* node);
-void finalizeOneShotSetStrayDogTakenAwayDisableAll_8295db60(void* node);
-void finalizeOneShotSetTargetSensorControllerIdxForAltoShape_8295ddb0(void* node);
-void finalizeOneShotSetTimerUnvisibleEvent_8295e130(void* node);
-void finalizeOneShotSetUIMessageDialogScreenSLinkIsKakashiPlayProperty_8295e310(void* node);
-void finalizeOneShotSetUngrayoutEvent_8295e4e0(void* node);
-void finalizeOneShotSetUpOcarinaPreAuto_8295e6b0(void* node);
-void finalizeOneShotSetVisibleForMiniGameOnEvent_8295eb40(void* node);
-void finalizeOneShotSetWastelandRatioTargetForSound_8295ee90(void* node);
-void finalizeOneShotSetWaterTurbidityRatioForFlowchart_8295f1d0(void* node);
-void finalizeOneShotSetXLinkButterflyNoteProperty_8295f4c0(void* node);
-void finalizeOneShotSetupCctGroundEdgeUnstuckerParam_8295f7d0(void* node);
-void finalizeOneShotShooterRequestChangeStateReflected_8295fe60(void* node);
-void finalizeOneShotShooterRequestSleepForPrepareStateShootable_829607b0(void* node);
-void finalizeOneShotShooterShootShockwave_82962450(void* node);
-void finalizeOneShotShowChallengeProgressUI_82962f50(void* node);
-void finalizeOneShotSimpleAddNPCTalkCount_82963eb0(void* node);
-void finalizeOneShotSliderConstraintSetting_82964750(void* node);
-void finalizeOneShotSoundBeginForbidDialogDucking_82965910(void* node);
-void finalizeOneShotSoundBgmIgnoreDucking_82965bc0(void* node);
-void finalizeOneShotSoundChangeActiveEnvSound_82965fd0(void* node);
-void finalizeOneShotSoundChangeBgmDetachOnFade_82966520(void* node);
-void finalizeOneShotSoundChangeEnableBgmInWaterFilter_82966820(void* node);
-void finalizeOneShotSoundChangeListenerPreset_82967280(void* node);
-void finalizeOneShotSoundChangeScenery_82967530(void* node);
-void finalizeOneShotSoundControlCurrentBgm_82967900(void* node);
-void finalizeOneShotSoundControlScenery(void* node);
-void finalizeOneShotSoundEndForbidDialogDucking_82967f10(void* node);
-void finalizeOneShotSoundEndForbidScreenDucking_82968130(void* node);
-void finalizeOneShotSoundEventControlScenery(void* node);
-void finalizeOneShotSoundIgnoreDuckingBaseEnv_82968bd0(void* node);
-void finalizeOneShotSoundIgnoreSceneChangeError_82968da0(void* node);
-void finalizeOneShotSoundOverrideFootstepParam_829692e0(void* node);
-void finalizeOneShotSoundReleaseDucking_829697d0(void* node);
-void finalizeOneShotSoundReleaseDuckingDirectReset_82969a60(void* node);
-void finalizeOneShotSoundRequestBgmEntryNode_82969d20(void* node);
-void finalizeOneShotSoundRequestDucking_8296a370(void* node);
-void finalizeOneShotSoundRequestIgnoreSkipDucking_8296a530(void* node);
-void finalizeOneShotSoundRequestWaitSetupNextEvent_8296a720(void* node);
-void finalizeOneShotSoundResetBattleBgmInfo_8296a8f0(void* node);
-void finalizeOneShotSoundResetSuspendInfo_8296aae0(void* node);
-void finalizeOneShotSoundSetAllBgmLocalPropertyInt_8296ad30(void* node);
-void finalizeOneShotSoundSetAllBgmLocalPropertyString_8296b050(void* node);
-void finalizeOneShotSoundSetBgmGlobalPropertyFloat_8296b220(void* node);
-void finalizeOneShotSoundSetBgmGlobalPropertyString_8296b5a0(void* node);
-void finalizeOneShotSoundSetBgmLocalPropertyFloat_8296b7b0(void* node);
-void finalizeOneShotSoundSetBgmLocalPropertyInt_8296b9c0(void* node);
-void finalizeOneShotSoundSetBgmLocalPropertyString_8296bbd0(void* node);
-void finalizeOneShotSoundSetEnableEquipmentNoise_8296be20(void* node);
-void finalizeOneShotSoundSetFaroreWarpOn_8296bfe0(void* node);
+void finalize_game_ai__OneShotPhysicsChangeRidableAll(void* node);
+void finalize_game_ai__OneShotPhysicsChangeRigidBodyLayerBitFlagSensor(void* node);
+void finalize_game_ai__OneShotPhysicsChangeShapeSphere(void* node);
+void finalize_game_ai__OneShotPhysicsConstraintSetEnableMotor(void* node);
+void finalize_game_ai__OneShotPhysicsConstraintSetMotorForce(void* node);
+void finalize_game_ai__OneShotPhysicsConstraintSetMotorVelocity(void* node);
+void finalize_game_ai__OneShotPhysicsMatterRigidBodySetContactMassScale(void* node);
+void finalize_game_ai__OneShotPhysicsRequestDeathContactActorDiesFromGimmick(void* node);
+void finalize_game_ai__OneShotPhysicsRequestDeathContactBombActor(void* node);
+void finalize_game_ai__OneShotPhysicsRequestDeathContactPodActor(void* node);
+void finalize_game_ai__OneShotPhysicsResetSystemGroupID(void* node);
+void finalize_game_ai__OneShotPhysicsRigidBodyChangeEnableSubLayerMask(void* node);
+void finalize_game_ai__OneShotPhysicsRigidBodyChangeMotionProperties(void* node);
+void finalize_game_ai__OneShotPhysicsRigidBodyChangePositionAndRotation(void* node);
+void finalize_game_ai__OneShotPhysicsRigidBodyChangeShapeSpecific(void* node);
+void finalize_game_ai__OneShotPhysicsRigidBodySetLinearVelocityToMoveTo(void* node);
+void finalize_game_ai__OneShotPhysicsSetActivateTailBoneController(void* node);
+void finalize_game_ai__OneShotPhysicsSetBoneModifierPause(void* node);
+void finalize_game_ai__OneShotPhysicsSetBoneRotationLimitModification(void* node);
+void finalize_game_ai__OneShotPhysicsSetEnableHandIK(void* node);
+void finalize_game_ai__OneShotPhysicsSetForceFieldParam(void* node);
+void finalize_game_ai__OneShotPhysicsSetFrictionScale(void* node);
+void finalize_game_ai__OneShotPhysicsSpecificRigidBodyChangeShape(void* node);
+void finalize_game_ai__OneShotPhysicsTailBoneChangeCurrentParamVariationByName(void* node);
+void finalize_game_ai__OneShotPlayAutoFixedTune(void* node);
+void finalize_game_ai__OneShotPlayExample(void* node);
+void finalize_game_ai__OneShotPlayScarecrowSongForEnding(void* node);
+void finalize_game_ai__OneShotPlayedNaviEvent(void* node);
+void finalize_game_ai__OneShotPlayerActionBase(void* node);
+void finalize_game_ai__OneShotPlayerOffMainActionStatus(void* node);
+void finalize_game_ai__OneShotPlayerOffSpActionStatus(void* node);
+void finalize_game_ai__OneShotPlayerOverwriteRequestModelMorphBuffer(void* node);
+void finalize_game_ai__OneShotPlayerRequestEquipmentSheathedOnly(void* node);
+void finalize_game_ai__OneShotPlayerResetRequestASInfo(void* node);
+void finalize_game_ai__OneShotPlayerRideMovableObj(void* node);
+void finalize_game_ai__OneShotPlayerSetF32ASBB(void* node);
+void finalize_game_ai__OneShotPlayerSetPostCalcResetFlag(void* node);
+void finalize_game_ai__OneShotPlayerSetPreCalcResetFlag(void* node);
+void finalize_game_ai__OneShotPlayerSetSpActionStatus(void* node);
+void finalize_game_ai__OneShotPoeBigInitGameDataProc(void* node);
+void finalize_game_ai__OneShotPoeBigRequestSetIsRespawnFlag(void* node);
+void finalize_game_ai__OneShotPoeBigSelectCurveParamKey(void* node);
+void finalize_game_ai__OneShotPoeBigSetCanAppear(void* node);
+void finalize_game_ai__OneShotPoeHyruleRaffleCurveParamKey(void* node);
+void finalize_game_ai__OneShotPoeMegSendSameMassgeToAllDummy(void* node);
+void finalize_game_ai__OneShotPoeMusicianCanteraSetDropTombStoneTransceiverId(void* node);
+void finalize_game_ai__OneShotPoeMusicianSendToTombStoneOwnActorLink(void* node);
+void finalize_game_ai__OneShotPoeSistersEmitXLinkEquipTorch(void* node);
+void finalize_game_ai__OneShotPoeSistersXLinkFadeByKeyEquipTorch(void* node);
+void finalize_game_ai__OneShotPoeWarpTo(void* node);
+void finalize_game_ai__OneShotPreComputedCullingDisableUntilEventEnd(void* node);
+void finalize_game_ai__OneShotPreparePlayExample(void* node);
+void finalize_game_ai__OneShotPreparePlayExampleForSession(void* node);
+void finalize_game_ai__OneShotPrepareScoreForFrog(void* node);
+void finalize_game_ai__OneShotQuadrupedChangeCanRodeo(void* node);
+void finalize_game_ai__OneShotQuadrupedChangePartialSplitNeck(void* node);
+void finalize_game_ai__OneShotQuadrupedChangePartialToWholeBody(void* node);
+void finalize_game_ai__OneShotRagdollReactionChangeStateToIdle(void* node);
+void finalize_game_ai__OneShotRagdollReactionRequestDisableAutoReactionNext(void* node);
+void finalize_game_ai__OneShotRebuildConditionEnvTimePalette(void* node);
+void finalize_game_ai__OneShotRecordBestTimeForDreamWorld(void* node);
+void finalize_game_ai__OneShotRecoverByCureItem(void* node);
+void finalize_game_ai__OneShotRegisterChangeBancPoint(void* node);
+void finalize_game_ai__OneShotRemoveAllDroppedItemActors(void* node);
+void finalize_game_ai__OneShotRemoveFromPouchWeaponKeepSheath(void* node);
+void finalize_game_ai__OneShotRemoveFromSpecificBottle(void* node);
+void finalize_game_ai__OneShotRemovePouchContentInEquip(void* node);
+void finalize_game_ai__OneShotRemoveSwordBigGoronChallengeActor(void* node);
+void finalize_game_ai__OneShotReqeustCheckAndSetBestTimeForTimeTrial(void* node);
+void finalize_game_ai__OneShotRequestCreateConditionSensor(void* node);
+void finalize_game_ai__OneShotRequestDeleteChallengeMenuTapestry(void* node);
+void finalize_game_ai__OneShotRequestDeleteConditionSensor(void* node);
+void finalize_game_ai__OneShotRequestDeletePlayerEquipmentFromPouch(void* node);
+void finalize_game_ai__OneShotRequestFlushForFishMiniGameScore(void* node);
+void finalize_game_ai__OneShotRequestHealConfusion(void* node);
+void finalize_game_ai__OneShotRequestHorsesUpdateForceEquipSaddle(void* node);
+void finalize_game_ai__OneShotRequestHorsesWarpToAnchorAction(void* node);
+void finalize_game_ai__OneShotRequestInvokeTraverse(void* node);
+void finalize_game_ai__OneShotRequestLastRiddenAnimalWarpToHomePosition(void* node);
+void finalize_game_ai__OneShotRequestLoadStaffRollTable(void* node);
+void finalize_game_ai__OneShotRequestLockOnForRider(void* node);
+void finalize_game_ai__OneShotRequestLoseRunningRaceAfterBancChanged(void* node);
+void finalize_game_ai__OneShotRequestOpenActionGuide(void* node);
+void finalize_game_ai__OneShotRequestOpenLoseRunningRaceSimpleInfo(void* node);
+void finalize_game_ai__OneShotRequestOpenPickUpWindow(void* node);
+void finalize_game_ai__OneShotRequestOpenVanishExchangeItemSimpleInfo(void* node);
+void finalize_game_ai__OneShotRequestOwnedHorseForceChangeBanc(void* node);
+void finalize_game_ai__OneShotRequestOwnedHorseWarpToSafePositionIfInWater(void* node);
+void finalize_game_ai__OneShotRequestReplaceEventSkipDucking(void* node);
+void finalize_game_ai__OneShotRequestRotateActor(void* node);
+void finalize_game_ai__OneShotRequestSaveLoadIcon(void* node);
+void finalize_game_ai__OneShotRequestSendDailyReportScreenShot(void* node);
+void finalize_game_ai__OneShotRequestStaffRollEndInOut(void* node);
+void finalize_game_ai__OneShotRequestUpdateBrainNextFrameDodongo(void* node);
+void finalize_game_ai__OneShotRequestUpdateBrainNextFrameDodongoBombEat(void* node);
+void finalize_game_ai__OneShotRequestUpdateBrainNextFrameDodongoTrackTargetCliffClimingUp(void* node);
+void finalize_game_ai__OneShotRequestUpdateBrainNextFrameFish(void* node);
+void finalize_game_ai__OneShotRequestUpdateBrainNextFrameFlareDancerRideOff(void* node);
+void finalize_game_ai__OneShotRequestUpdateBrainNextFrameGerudoThief(void* node);
+void finalize_game_ai__OneShotRequestUpdateBrainNextFrameIronKnuckle(void* node);
+void finalize_game_ai__OneShotRequestUpdateBrainNextFrameKeeseWait(void* node);
+void finalize_game_ai__OneShotRequestUpdateBrainNextFrameLizalfos(void* node);
+void finalize_game_ai__OneShotRequestUpdateBrainNextFramePoeChangeInvincible(void* node);
+void finalize_game_ai__OneShotRequestUpdateBrainNextFramePoeHyruleOutsideOfTerritory(void* node);
+void finalize_game_ai__OneShotRequestUpdateBrainNextFramePoeSistersInsideOfTerritory(void* node);
+void finalize_game_ai__OneShotRequestUpdateBrainNextFrameStalfos(void* node);
+void finalize_game_ai__OneShotRequestVanishExchangeItemAfterBancChanged(void* node);
+void finalize_game_ai__OneShotRequestVisualOnlyTime(void* node);
+void finalize_game_ai__OneShotReserveBornHeartGaugeDefence(void* node);
+void finalize_game_ai__OneShotReserveBornMPGauge(void* node);
+void finalize_game_ai__OneShotReserveNoActorVoiceType(void* node);
+void finalize_game_ai__OneShotReserveRecoverOrAddHeartGauge(void* node);
+void finalize_game_ai__OneShotResetAttentionSenderClientPriorityDistanceOffset(void* node);
+void finalize_game_ai__OneShotResetContactAreaCanCallPierre(void* node);
+void finalize_game_ai__OneShotResetIsGreetToNpcFriends(void* node);
+void finalize_game_ai__OneShotResetPlayedNoteAppliedPitch(void* node);
+void finalize_game_ai__OneShotResetSimpleInfo(void* node);
+void finalize_game_ai__OneShotRestorePouchFromEnemyMuseum(void* node);
+void finalize_game_ai__OneShotResumeSendRoomMessageVoice(void* node);
+void finalize_game_ai__OneShotReturnSplitPoeMessageSend(void* node);
+void finalize_game_ai__OneShotRidableResetSaddleOffsetTranslation(void* node);
+void finalize_game_ai__OneShotRidableSetSaddleOffsetRotation(void* node);
+void finalize_game_ai__OneShotRidableSetSaddleOffsetTranslation(void* node);
+void finalize_game_ai__OneShotRiderOrderToMoveToPosPrecisely(void* node);
+void finalize_game_ai__OneShotRiderRide(void* node);
+void finalize_game_ai__OneShotRiderSetSeatingOffset(void* node);
+void finalize_game_ai__OneShotRigidBodyDestructionTest(void* node);
+void finalize_game_ai__OneShotScrubForestStageElderChoiceItemDekuNutBag(void* node);
+void finalize_game_ai__OneShotScrubForestStageElderChoiceItemDekuStickBag(void* node);
+void finalize_game_ai__OneShotScrubForestStageElderHoldItemDekuNutBag(void* node);
+void finalize_game_ai__OneShotScrubForestStageElderHoldItemDekuStickBag(void* node);
+void finalize_game_ai__Class_84e14ff8(void* node);
+void finalize_game_ai__OneShotSendEnemyCoopAttackRequestMessage(void* node);
+void finalize_game_cls__Class_84a4df38(void* node);
+void finalize_game_ai__OneShotSendEnemyCoopWriteBlackboardBoolMessage(void* node);
+void finalize_game_ai__OneShotSendEnemyCoopWriteBlackboardVec3fMessage(void* node);
+void finalize_game_cls__Class_84a4e678(void* node);
+void finalize_game_ai__OneShotSendEnemyDictionaryMessage(void* node);
+void finalize_game_ai__OneShotSendFloormasterActorHolderDataIndexMessage(void* node);
+void finalize_game_ai__OneShotSendFloormasterAggregationPosMessage(void* node);
+void finalize_game_ai__OneShotSendFloormasterJustBeforeEnlargementMessage(void* node);
+void finalize_game_ai__OneShotSendFloormasterLittleEnlargementMessage(void* node);
+void finalize_game_ai__OneShotSendFloormasterLittlePermitEnlargement(void* node);
+void finalize_game_ai__OneShotSendMessageThatFoundFoodToMogurudoBaby(void* node);
+void finalize_game_ai__OneShotSendPlayReportForEnemyMuseumBattleTime(void* node);
+void finalize_game_ai__OneShotSendPressDynamicFireWoodMessage(void* node);
+void finalize_game_ai__OneShotSendScrubForestStageApproachToElderMessage(void* node);
+void finalize_game_ai__OneShotSenseDelayChangeValid(void* node);
+void finalize_game_ai__OneShotSensorHitAtSensorOff(void* node);
+void finalize_game_ai__OneShotSensorHitRequestChangeAtLayer(void* node);
+void finalize_game_ai__OneShotSensorHitResetRequestChangeAtLayer(void* node);
+void finalize_game_ai__OneShotSensorHitSetIgnoreAttackIdFromBlackboard(void* node);
+void finalize_game_ai__OneShotSetAgonyStoneDungeonRoomID(void* node);
+void finalize_game_ai__OneShotSetAttentionSenderClientPriorityDistanceOffset(void* node);
+void finalize_game_ai__OneShotSetBestTimeInfoForBossRush(void* node);
+void finalize_game_ai__OneShotSetBgmLocalPropertyNextTimeDiv(void* node);
+void finalize_game_ai__OneShotSetBgmWindmillRotateSpeed(void* node);
+void finalize_game_ai__OneShotSetContactAreaCanCallPierre(void* node);
+void finalize_game_ai__OneShotSetCurrentMelodyBtnIndexForCursor(void* node);
+void finalize_game_ai__OneShotSetCurrentMenuCategory(void* node);
+void finalize_game_ai__OneShotSetDisableImpactIntensityToOtherAutoReset(void* node);
+void finalize_game_ai__OneShotSetDisplayBossKey(void* node);
+void finalize_game_ai__OneShotSetDisplayHeartGauge(void* node);
+void finalize_game_ai__OneShotSetDisplayMiniMap(void* node);
+void finalize_game_ai__OneShotSetDisplaySmallKey(void* node);
+void finalize_game_ai__OneShotSetDreamBossStageWarpPoint(void* node);
+void finalize_game_ai__OneShotSetDreamWorldWarpPoint(void* node);
+void finalize_game_ai__OneShotSetDropActiveOrDeactive(void* node);
+void finalize_game_ai__OneShotSetDungeonRoomDirect(void* node);
+void finalize_game_ai__OneShotSetDungeonRoomIDForWarpPoint(void* node);
+void finalize_game_ai__OneShotSetFaroreWindPoint(void* node);
+void finalize_game_ai__OneShotSetGameDataBase(void* node);
+void finalize_game_ai__OneShotSetGameDataEnum(void* node);
+void finalize_game_ai__OneShotSetGameDataInt(void* node);
+void finalize_game_ai__OneShotSetGameDataUInt(void* node);
+void finalize_game_ai__OneShotSetGameModelAlpha(void* node);
+void finalize_game_ai__OneShotSetHavePlayedGetEvent(void* node);
+void finalize_game_ai__OneShotSetIsEnableActionTriggerVoice(void* node);
+void finalize_game_ai__OneShotSetIsOpenLocationIfInMainEvent(void* node);
+void finalize_game_ai__OneShotSetIsPlayingMainEvent(void* node);
+void finalize_game_ai__OneShotSetIsSheikahStoneOpen(void* node);
+void finalize_game_ai__OneShotSetIsVisitLocation(void* node);
+void finalize_game_ai__OneShotSetLastPlayedEventBgm(void* node);
+void finalize_game_ai__OneShotSetLayerVisible(void* node);
+void finalize_game_ai__OneShotSetMessageLogDisable(void* node);
+void finalize_game_ai__OneShotSetMiniGameTypeForPlayerStatus(void* node);
+void finalize_game_ai__OneShotSetNaviExtensionMessageId(void* node);
+void finalize_game_ai__OneShotSetNonStructGameDataBase(void* node);
+void finalize_game_ai__OneShotSetNonStructGameDataEnum(void* node);
+void finalize_game_ai__OneShotSetNonStructGameDataFloat(void* node);
+void finalize_game_ai__OneShotSetNonStructGameDataString16(void* node);
+void finalize_game_ai__OneShotSetNonStructGameDataString32(void* node);
+void finalize_game_ai__OneShotSetNonStructGameDataUInt(void* node);
+void finalize_game_ai__OneShotSetNonStructGameDataUInt64(void* node);
+void finalize_game_ai__OneShotSetOcclusionReferenceToListener(void* node);
+void finalize_game_ai__OneShotSetPerformerSystem(void* node);
+void finalize_game_ai__OneShotSetPierrePerformanceGameData(void* node);
+void finalize_game_ai__OneShotSetPondSoundShapeToFish(void* node);
+void finalize_game_ai__OneShotSetRepresentativeBoneLocalPos(void* node);
+void finalize_game_ai__OneShotSetScarecrowMelodyGameData(void* node);
+void finalize_game_ai__OneShotSetScreenVisible(void* node);
+void finalize_game_ai__OneShotSetStrayDogTakenAwayDisableAll(void* node);
+void finalize_game_ai__OneShotSetTargetSensorControllerIdxForAltoShape(void* node);
+void finalize_game_ai__OneShotSetTimerUnvisibleEvent(void* node);
+void finalize_game_ai__OneShotSetUIMessageDialogScreenSLinkIsKakashiPlayProperty(void* node);
+void finalize_game_ai__OneShotSetUngrayoutEvent(void* node);
+void finalize_game_ai__OneShotSetUpOcarinaPreAuto(void* node);
+void finalize_game_ai__OneShotSetVisibleForMiniGameOnEvent(void* node);
+void finalize_game_ai__OneShotSetWastelandRatioTargetForSound(void* node);
+void finalize_game_ai__OneShotSetWaterTurbidityRatioForFlowchart(void* node);
+void finalize_game_ai__OneShotSetXLinkButterflyNoteProperty(void* node);
+void finalize_game_ai__OneShotSetupCctGroundEdgeUnstuckerParam(void* node);
+void finalize_game_ai__OneShotShooterRequestChangeStateReflected(void* node);
+void finalize_game_ai__OneShotShooterRequestSleepForPrepareStateShootable(void* node);
+void finalize_game_ai__OneShotShooterShootShockwavePorts(void* node);
+void finalize_game_ai__OneShotShowChallengeProgressUI(void* node);
+void finalize_game_ai__OneShotSimpleAddNPCTalkCount(void* node);
+void finalize_game_ai__OneShotSliderConstraintSetting(void* node);
+void finalize_game_ai__OneShotSoundBeginForbidDialogDucking(void* node);
+void finalize_game_ai__OneShotSoundBgmIgnoreDucking(void* node);
+void finalize_game_ai__OneShotSoundChangeActiveEnvSound(void* node);
+void finalize_game_ai__OneShotSoundChangeBgmDetachOnFade(void* node);
+void finalize_game_ai__OneShotSoundChangeEnableBgmInWaterFilter(void* node);
+void finalize_game_ai__OneShotSoundChangeListenerPreset(void* node);
+void finalize_game_ai__OneShotSoundChangeScenery(void* node);
+void finalize_game_ai__OneShotSoundControlCurrentBgm(void* node);
+void finalize_game_ai__OneShotSoundControlScenery(void* node);
+void finalize_game_ai__OneShotSoundEndForbidDialogDucking(void* node);
+void finalize_game_ai__OneShotSoundEndForbidScreenDucking(void* node);
+void finalize_game_ai__OneShotSoundEventControlScenery(void* node);
+void finalize_game_ai__OneShotSoundIgnoreDuckingBaseEnv(void* node);
+void finalize_game_ai__OneShotSoundIgnoreSceneChangeError(void* node);
+void finalize_game_ai__OneShotSoundOverrideFootstepParam(void* node);
+void finalize_game_ai__OneShotSoundReleaseDucking(void* node);
+void finalize_game_ai__OneShotSoundReleaseDuckingDirectReset(void* node);
+void finalize_game_ai__OneShotSoundRequestBgmEntryNode(void* node);
+void finalize_game_ai__OneShotSoundRequestDucking(void* node);
+void finalize_game_ai__OneShotSoundRequestIgnoreSkipDucking(void* node);
+void finalize_game_ai__OneShotSoundRequestWaitSetupNextEvent(void* node);
+void finalize_game_ai__OneShotSoundResetBattleBgmInfo(void* node);
+void finalize_game_ai__OneShotSoundResetSuspendInfo(void* node);
+void finalize_game_ai__OneShotSoundSetAllBgmLocalPropertyInt(void* node);
+void finalize_game_ai__OneShotSoundSetAllBgmLocalPropertyString(void* node);
+void finalize_game_ai__OneShotSoundSetBgmGlobalPropertyFloat(void* node);
+void finalize_game_ai__OneShotSoundSetBgmGlobalPropertyString(void* node);
+void finalize_game_ai__OneShotSoundSetBgmLocalPropertyFloat(void* node);
+void finalize_game_ai__OneShotSoundSetBgmLocalPropertyInt(void* node);
+void finalize_game_ai__OneShotSoundSetBgmLocalPropertyString(void* node);
+void finalize_game_ai__OneShotSoundSetEnableEquipmentNoise(void* node);
+void finalize_game_ai__OneShotSoundSetFaroreWarpOn(void* node);
 }
+
+namespace game::ai {
+void OneShotPhysicsChangeRidableAll::destroy() {
+    finalize_game_ai__OneShotPhysicsChangeRidableAll(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotPhysicsChangeRigidBodyLayerBitFlagSensor::destroy() {
+    finalize_game_ai__OneShotPhysicsChangeRigidBodyLayerBitFlagSensor(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotPhysicsChangeShapeSphere::destroy() {
+    finalize_game_ai__OneShotPhysicsChangeShapeSphere(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotPhysicsConstraintSetEnableMotor::destroy() {
+    finalize_game_ai__OneShotPhysicsConstraintSetEnableMotor(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotPhysicsConstraintSetMotorForce::destroy() {
+    finalize_game_ai__OneShotPhysicsConstraintSetMotorForce(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotPhysicsConstraintSetMotorVelocity::destroy() {
+    finalize_game_ai__OneShotPhysicsConstraintSetMotorVelocity(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotPhysicsMatterRigidBodySetContactMassScale::destroy() {
+    finalize_game_ai__OneShotPhysicsMatterRigidBodySetContactMassScale(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotPhysicsRequestDeathContactActorDiesFromGimmick::destroy() {
+    finalize_game_ai__OneShotPhysicsRequestDeathContactActorDiesFromGimmick(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotPhysicsRequestDeathContactBombActor::destroy() {
+    finalize_game_ai__OneShotPhysicsRequestDeathContactBombActor(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotPhysicsRequestDeathContactPodActor::destroy() {
+    finalize_game_ai__OneShotPhysicsRequestDeathContactPodActor(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotPhysicsResetSystemGroupID::destroy() {
+    finalize_game_ai__OneShotPhysicsResetSystemGroupID(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotPhysicsRigidBodyChangeEnableSubLayerMask::destroy() {
+    finalize_game_ai__OneShotPhysicsRigidBodyChangeEnableSubLayerMask(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotPhysicsRigidBodyChangeMotionProperties::destroy() {
+    finalize_game_ai__OneShotPhysicsRigidBodyChangeMotionProperties(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotPhysicsRigidBodyChangePositionAndRotation::destroy() {
+    finalize_game_ai__OneShotPhysicsRigidBodyChangePositionAndRotation(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotPhysicsRigidBodyChangeShapeSpecific::destroy() {
+    finalize_game_ai__OneShotPhysicsRigidBodyChangeShapeSpecific(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotPhysicsRigidBodySetLinearVelocityToMoveTo::destroy() {
+    finalize_game_ai__OneShotPhysicsRigidBodySetLinearVelocityToMoveTo(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotPhysicsSetActivateTailBoneController::destroy() {
+    finalize_game_ai__OneShotPhysicsSetActivateTailBoneController(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotPhysicsSetBoneModifierPause::destroy() {
+    finalize_game_ai__OneShotPhysicsSetBoneModifierPause(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotPhysicsSetBoneRotationLimitModification::destroy() {
+    finalize_game_ai__OneShotPhysicsSetBoneRotationLimitModification(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotPhysicsSetEnableHandIK::destroy() {
+    finalize_game_ai__OneShotPhysicsSetEnableHandIK(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotPhysicsSetForceFieldParam::destroy() {
+    finalize_game_ai__OneShotPhysicsSetForceFieldParam(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotPhysicsSetFrictionScale::destroy() {
+    finalize_game_ai__OneShotPhysicsSetFrictionScale(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotPhysicsSpecificRigidBodyChangeShape::destroy() {
+    finalize_game_ai__OneShotPhysicsSpecificRigidBodyChangeShape(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotPhysicsTailBoneChangeCurrentParamVariationByName::destroy() {
+    finalize_game_ai__OneShotPhysicsTailBoneChangeCurrentParamVariationByName(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotPlayAutoFixedTune::destroy() {
+    finalize_game_ai__OneShotPlayAutoFixedTune(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotPlayExample::destroy() {
+    finalize_game_ai__OneShotPlayExample(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotPlayScarecrowSongForEnding::destroy() {
+    finalize_game_ai__OneShotPlayScarecrowSongForEnding(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotPlayedNaviEvent::destroy() {
+    finalize_game_ai__OneShotPlayedNaviEvent(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotPlayerActionBase::destroy() {
+    finalize_game_ai__OneShotPlayerActionBase(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotPlayerOffMainActionStatus::destroy() {
+    finalize_game_ai__OneShotPlayerOffMainActionStatus(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotPlayerOffSpActionStatus::destroy() {
+    finalize_game_ai__OneShotPlayerOffSpActionStatus(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotPlayerOverwriteRequestModelMorphBuffer::destroy() {
+    finalize_game_ai__OneShotPlayerOverwriteRequestModelMorphBuffer(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotPlayerRequestEquipmentSheathedOnly::destroy() {
+    finalize_game_ai__OneShotPlayerRequestEquipmentSheathedOnly(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotPlayerResetRequestASInfo::destroy() {
+    finalize_game_ai__OneShotPlayerResetRequestASInfo(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotPlayerRideMovableObj::destroy() {
+    finalize_game_ai__OneShotPlayerRideMovableObj(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotPlayerSetF32ASBB::destroy() {
+    finalize_game_ai__OneShotPlayerSetF32ASBB(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotPlayerSetPostCalcResetFlag::destroy() {
+    finalize_game_ai__OneShotPlayerSetPostCalcResetFlag(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotPlayerSetPreCalcResetFlag::destroy() {
+    finalize_game_ai__OneShotPlayerSetPreCalcResetFlag(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotPlayerSetSpActionStatus::destroy() {
+    finalize_game_ai__OneShotPlayerSetSpActionStatus(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotPoeBigInitGameDataProc::destroy() {
+    finalize_game_ai__OneShotPoeBigInitGameDataProc(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotPoeBigRequestSetIsRespawnFlag::destroy() {
+    finalize_game_ai__OneShotPoeBigRequestSetIsRespawnFlag(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotPoeBigSelectCurveParamKey::destroy() {
+    finalize_game_ai__OneShotPoeBigSelectCurveParamKey(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotPoeBigSetCanAppear::destroy() {
+    finalize_game_ai__OneShotPoeBigSetCanAppear(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotPoeHyruleRaffleCurveParamKey::destroy() {
+    finalize_game_ai__OneShotPoeHyruleRaffleCurveParamKey(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotPoeMegSendSameMassgeToAllDummy::destroy() {
+    finalize_game_ai__OneShotPoeMegSendSameMassgeToAllDummy(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotPoeMusicianCanteraSetDropTombStoneTransceiverId::destroy() {
+    finalize_game_ai__OneShotPoeMusicianCanteraSetDropTombStoneTransceiverId(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotPoeMusicianSendToTombStoneOwnActorLink::destroy() {
+    finalize_game_ai__OneShotPoeMusicianSendToTombStoneOwnActorLink(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotPoeSistersEmitXLinkEquipTorch::destroy() {
+    finalize_game_ai__OneShotPoeSistersEmitXLinkEquipTorch(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotPoeSistersXLinkFadeByKeyEquipTorch::destroy() {
+    finalize_game_ai__OneShotPoeSistersXLinkFadeByKeyEquipTorch(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotPoeWarpTo::destroy() {
+    finalize_game_ai__OneShotPoeWarpTo(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotPreComputedCullingDisableUntilEventEnd::destroy() {
+    finalize_game_ai__OneShotPreComputedCullingDisableUntilEventEnd(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotPreparePlayExample::destroy() {
+    finalize_game_ai__OneShotPreparePlayExample(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotPreparePlayExampleForSession::destroy() {
+    finalize_game_ai__OneShotPreparePlayExampleForSession(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotPrepareScoreForFrog::destroy() {
+    finalize_game_ai__OneShotPrepareScoreForFrog(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotQuadrupedChangeCanRodeo::destroy() {
+    finalize_game_ai__OneShotQuadrupedChangeCanRodeo(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotQuadrupedChangePartialSplitNeck::destroy() {
+    finalize_game_ai__OneShotQuadrupedChangePartialSplitNeck(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotQuadrupedChangePartialToWholeBody::destroy() {
+    finalize_game_ai__OneShotQuadrupedChangePartialToWholeBody(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotRagdollReactionChangeStateToIdle::destroy() {
+    finalize_game_ai__OneShotRagdollReactionChangeStateToIdle(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotRagdollReactionRequestDisableAutoReactionNext::destroy() {
+    finalize_game_ai__OneShotRagdollReactionRequestDisableAutoReactionNext(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotRebuildConditionEnvTimePalette::destroy() {
+    finalize_game_ai__OneShotRebuildConditionEnvTimePalette(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotRecordBestTimeForDreamWorld::destroy() {
+    finalize_game_ai__OneShotRecordBestTimeForDreamWorld(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotRecoverByCureItem::destroy() {
+    finalize_game_ai__OneShotRecoverByCureItem(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotRegisterChangeBancPoint::destroy() {
+    finalize_game_ai__OneShotRegisterChangeBancPoint(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotRemoveAllDroppedItemActors::destroy() {
+    finalize_game_ai__OneShotRemoveAllDroppedItemActors(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotRemoveFromPouchWeaponKeepSheath::destroy() {
+    finalize_game_ai__OneShotRemoveFromPouchWeaponKeepSheath(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotRemoveFromSpecificBottle::destroy() {
+    finalize_game_ai__OneShotRemoveFromSpecificBottle(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotRemovePouchContentInEquip::destroy() {
+    finalize_game_ai__OneShotRemovePouchContentInEquip(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotRemoveSwordBigGoronChallengeActor::destroy() {
+    finalize_game_ai__OneShotRemoveSwordBigGoronChallengeActor(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotReqeustCheckAndSetBestTimeForTimeTrial::destroy() {
+    finalize_game_ai__OneShotReqeustCheckAndSetBestTimeForTimeTrial(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotRequestCreateConditionSensor::destroy() {
+    finalize_game_ai__OneShotRequestCreateConditionSensor(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotRequestDeleteChallengeMenuTapestry::destroy() {
+    finalize_game_ai__OneShotRequestDeleteChallengeMenuTapestry(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotRequestDeleteConditionSensor::destroy() {
+    finalize_game_ai__OneShotRequestDeleteConditionSensor(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotRequestDeletePlayerEquipmentFromPouch::destroy() {
+    finalize_game_ai__OneShotRequestDeletePlayerEquipmentFromPouch(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotRequestFlushForFishMiniGameScore::destroy() {
+    finalize_game_ai__OneShotRequestFlushForFishMiniGameScore(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotRequestHealConfusion::destroy() {
+    finalize_game_ai__OneShotRequestHealConfusion(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotRequestHorsesUpdateForceEquipSaddle::destroy() {
+    finalize_game_ai__OneShotRequestHorsesUpdateForceEquipSaddle(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotRequestHorsesWarpToAnchorAction::destroy() {
+    finalize_game_ai__OneShotRequestHorsesWarpToAnchorAction(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotRequestInvokeTraverse::destroy() {
+    finalize_game_ai__OneShotRequestInvokeTraverse(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotRequestLastRiddenAnimalWarpToHomePosition::destroy() {
+    finalize_game_ai__OneShotRequestLastRiddenAnimalWarpToHomePosition(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotRequestLoadStaffRollTable::destroy() {
+    finalize_game_ai__OneShotRequestLoadStaffRollTable(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotRequestLockOnForRider::destroy() {
+    finalize_game_ai__OneShotRequestLockOnForRider(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotRequestLoseRunningRaceAfterBancChanged::destroy() {
+    finalize_game_ai__OneShotRequestLoseRunningRaceAfterBancChanged(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotRequestOpenActionGuide::destroy() {
+    finalize_game_ai__OneShotRequestOpenActionGuide(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotRequestOpenLoseRunningRaceSimpleInfo::destroy() {
+    finalize_game_ai__OneShotRequestOpenLoseRunningRaceSimpleInfo(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotRequestOpenPickUpWindow::destroy() {
+    finalize_game_ai__OneShotRequestOpenPickUpWindow(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotRequestOpenVanishExchangeItemSimpleInfo::destroy() {
+    finalize_game_ai__OneShotRequestOpenVanishExchangeItemSimpleInfo(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotRequestOwnedHorseForceChangeBanc::destroy() {
+    finalize_game_ai__OneShotRequestOwnedHorseForceChangeBanc(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotRequestOwnedHorseWarpToSafePositionIfInWater::destroy() {
+    finalize_game_ai__OneShotRequestOwnedHorseWarpToSafePositionIfInWater(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotRequestReplaceEventSkipDucking::destroy() {
+    finalize_game_ai__OneShotRequestReplaceEventSkipDucking(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotRequestRotateActor::destroy() {
+    finalize_game_ai__OneShotRequestRotateActor(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotRequestSaveLoadIcon::destroy() {
+    finalize_game_ai__OneShotRequestSaveLoadIcon(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotRequestSendDailyReportScreenShot::destroy() {
+    finalize_game_ai__OneShotRequestSendDailyReportScreenShot(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotRequestStaffRollEndInOut::destroy() {
+    finalize_game_ai__OneShotRequestStaffRollEndInOut(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotRequestUpdateBrainNextFrameDodongo::destroy() {
+    finalize_game_ai__OneShotRequestUpdateBrainNextFrameDodongo(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotRequestUpdateBrainNextFrameDodongoBombEat::destroy() {
+    finalize_game_ai__OneShotRequestUpdateBrainNextFrameDodongoBombEat(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotRequestUpdateBrainNextFrameDodongoTrackTargetCliffClimingUp::destroy() {
+    finalize_game_ai__OneShotRequestUpdateBrainNextFrameDodongoTrackTargetCliffClimingUp(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotRequestUpdateBrainNextFrameFish::destroy() {
+    finalize_game_ai__OneShotRequestUpdateBrainNextFrameFish(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotRequestUpdateBrainNextFrameFlareDancerRideOff::destroy() {
+    finalize_game_ai__OneShotRequestUpdateBrainNextFrameFlareDancerRideOff(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotRequestUpdateBrainNextFrameGerudoThief::destroy() {
+    finalize_game_ai__OneShotRequestUpdateBrainNextFrameGerudoThief(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotRequestUpdateBrainNextFrameIronKnuckle::destroy() {
+    finalize_game_ai__OneShotRequestUpdateBrainNextFrameIronKnuckle(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotRequestUpdateBrainNextFrameKeeseWait::destroy() {
+    finalize_game_ai__OneShotRequestUpdateBrainNextFrameKeeseWait(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotRequestUpdateBrainNextFrameLizalfos::destroy() {
+    finalize_game_ai__OneShotRequestUpdateBrainNextFrameLizalfos(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotRequestUpdateBrainNextFramePoeChangeInvincible::destroy() {
+    finalize_game_ai__OneShotRequestUpdateBrainNextFramePoeChangeInvincible(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotRequestUpdateBrainNextFramePoeHyruleOutsideOfTerritory::destroy() {
+    finalize_game_ai__OneShotRequestUpdateBrainNextFramePoeHyruleOutsideOfTerritory(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotRequestUpdateBrainNextFramePoeSistersInsideOfTerritory::destroy() {
+    finalize_game_ai__OneShotRequestUpdateBrainNextFramePoeSistersInsideOfTerritory(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotRequestUpdateBrainNextFrameStalfos::destroy() {
+    finalize_game_ai__OneShotRequestUpdateBrainNextFrameStalfos(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotRequestVanishExchangeItemAfterBancChanged::destroy() {
+    finalize_game_ai__OneShotRequestVanishExchangeItemAfterBancChanged(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotRequestVisualOnlyTime::destroy() {
+    finalize_game_ai__OneShotRequestVisualOnlyTime(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotReserveBornHeartGaugeDefence::destroy() {
+    finalize_game_ai__OneShotReserveBornHeartGaugeDefence(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotReserveBornMPGauge::destroy() {
+    finalize_game_ai__OneShotReserveBornMPGauge(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotReserveNoActorVoiceType::destroy() {
+    finalize_game_ai__OneShotReserveNoActorVoiceType(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotReserveRecoverOrAddHeartGauge::destroy() {
+    finalize_game_ai__OneShotReserveRecoverOrAddHeartGauge(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotResetAttentionSenderClientPriorityDistanceOffset::destroy() {
+    finalize_game_ai__OneShotResetAttentionSenderClientPriorityDistanceOffset(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotResetContactAreaCanCallPierre::destroy() {
+    finalize_game_ai__OneShotResetContactAreaCanCallPierre(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotResetIsGreetToNpcFriends::destroy() {
+    finalize_game_ai__OneShotResetIsGreetToNpcFriends(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotResetPlayedNoteAppliedPitch::destroy() {
+    finalize_game_ai__OneShotResetPlayedNoteAppliedPitch(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotResetSimpleInfo::destroy() {
+    finalize_game_ai__OneShotResetSimpleInfo(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotRestorePouchFromEnemyMuseum::destroy() {
+    finalize_game_ai__OneShotRestorePouchFromEnemyMuseum(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotResumeSendRoomMessageVoice::destroy() {
+    finalize_game_ai__OneShotResumeSendRoomMessageVoice(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotReturnSplitPoeMessageSend::destroy() {
+    finalize_game_ai__OneShotReturnSplitPoeMessageSend(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotRidableResetSaddleOffsetTranslation::destroy() {
+    finalize_game_ai__OneShotRidableResetSaddleOffsetTranslation(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotRidableSetSaddleOffsetRotation::destroy() {
+    finalize_game_ai__OneShotRidableSetSaddleOffsetRotation(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotRidableSetSaddleOffsetTranslation::destroy() {
+    finalize_game_ai__OneShotRidableSetSaddleOffsetTranslation(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotRiderOrderToMoveToPosPrecisely::destroy() {
+    finalize_game_ai__OneShotRiderOrderToMoveToPosPrecisely(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotRiderRide::destroy() {
+    finalize_game_ai__OneShotRiderRide(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotRiderSetSeatingOffset::destroy() {
+    finalize_game_ai__OneShotRiderSetSeatingOffset(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotRigidBodyDestructionTest::destroy() {
+    finalize_game_ai__OneShotRigidBodyDestructionTest(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotScrubForestStageElderChoiceItemDekuNutBag::destroy() {
+    finalize_game_ai__OneShotScrubForestStageElderChoiceItemDekuNutBag(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotScrubForestStageElderChoiceItemDekuStickBag::destroy() {
+    finalize_game_ai__OneShotScrubForestStageElderChoiceItemDekuStickBag(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotScrubForestStageElderHoldItemDekuNutBag::destroy() {
+    finalize_game_ai__OneShotScrubForestStageElderHoldItemDekuNutBag(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotScrubForestStageElderHoldItemDekuStickBag::destroy() {
+    finalize_game_ai__OneShotScrubForestStageElderHoldItemDekuStickBag(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void Class_84e14ff8::destroy() {
+    finalize_game_ai__Class_84e14ff8(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotSendEnemyCoopAttackRequestMessage::destroy() {
+    finalize_game_ai__OneShotSendEnemyCoopAttackRequestMessage(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
 
 namespace game::cls {
-
-void OneShotPhysicsChangeRidableAll_82922540::destroy() {
-    finalizeOneShotPhysicsChangeRidableAll_82922540(this);
+void Class_84a4df38::destroy() {
+    finalize_game_cls__Class_84a4df38(this);
     ::operator delete(this, sizeof(*this));
 }
-
-void OneShotPhysicsChangeRigidBodyLayerBitFlagSensor_82922ac0::destroy() {
-    finalizeOneShotPhysicsChangeRigidBodyLayerBitFlagSensor_82922ac0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotPhysicsChangeShapeSphere_829230f0::destroy() {
-    finalizeOneShotPhysicsChangeShapeSphere_829230f0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotPhysicsConstraintSetEnableMotor_82923500::destroy() {
-    finalizeOneShotPhysicsConstraintSetEnableMotor_82923500(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotPhysicsConstraintSetMotorForce_82923910::destroy() {
-    finalizeOneShotPhysicsConstraintSetMotorForce_82923910(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotPhysicsConstraintSetMotorVelocity_82923cc0::destroy() {
-    finalizeOneShotPhysicsConstraintSetMotorVelocity_82923cc0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotPhysicsMatterRigidBodySetContactMassScale_829247a0::destroy() {
-    finalizeOneShotPhysicsMatterRigidBodySetContactMassScale_829247a0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotPhysicsRequestDeathContactActorDiesFromGimmick::destroy() {
-    finalizeOneShotPhysicsRequestDeathContactActorDiesFromGimmick(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotPhysicsRequestDeathContactBombActor_829257f0::destroy() {
-    finalizeOneShotPhysicsRequestDeathContactBombActor_829257f0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotPhysicsRequestDeathContactPodActor_82925c60::destroy() {
-    finalizeOneShotPhysicsRequestDeathContactPodActor_82925c60(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotPhysicsResetSystemGroupID_82925fa0::destroy() {
-    finalizeOneShotPhysicsResetSystemGroupID_82925fa0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotPhysicsRigidBodyChangeEnableSubLayerMask_82926570::destroy() {
-    finalizeOneShotPhysicsRigidBodyChangeEnableSubLayerMask_82926570(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotPhysicsRigidBodyChangeMotionProperties_829267d0::destroy() {
-    finalizeOneShotPhysicsRigidBodyChangeMotionProperties_829267d0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotPhysicsRigidBodyChangePositionAndRotation_82926a80::destroy() {
-    finalizeOneShotPhysicsRigidBodyChangePositionAndRotation_82926a80(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotPhysicsRigidBodyChangeShapeSpecific_82927130::destroy() {
-    finalizeOneShotPhysicsRigidBodyChangeShapeSpecific_82927130(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotPhysicsRigidBodySetLinearVelocityToMoveTo_82927d60::destroy() {
-    finalizeOneShotPhysicsRigidBodySetLinearVelocityToMoveTo_82927d60(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotPhysicsSetActivateTailBoneController_82928190::destroy() {
-    finalizeOneShotPhysicsSetActivateTailBoneController_82928190(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotPhysicsSetBoneModifierPause_829286f0::destroy() {
-    finalizeOneShotPhysicsSetBoneModifierPause_829286f0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotPhysicsSetBoneRotationLimitModification_829289e0::destroy() {
-    finalizeOneShotPhysicsSetBoneRotationLimitModification_829289e0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotPhysicsSetEnableHandIK_82928e70::destroy() {
-    finalizeOneShotPhysicsSetEnableHandIK_82928e70(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotPhysicsSetForceFieldParam_82929440::destroy() {
-    finalizeOneShotPhysicsSetForceFieldParam_82929440(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotPhysicsSetFrictionScale_829296f0::destroy() {
-    finalizeOneShotPhysicsSetFrictionScale_829296f0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotPhysicsSpecificRigidBodyChangeShape_8292a0b0::destroy() {
-    finalizeOneShotPhysicsSpecificRigidBodyChangeShape_8292a0b0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotPhysicsTailBoneChangeCurrentParamVariationByName_8292a350::destroy() {
-    finalizeOneShotPhysicsTailBoneChangeCurrentParamVariationByName_8292a350(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotPlayAutoFixedTune_8292a540::destroy() {
-    finalizeOneShotPlayAutoFixedTune_8292a540(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotPlayExample_8292a700::destroy() {
-    finalizeOneShotPlayExample_8292a700(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotPlayScarecrowSongForEnding_8292a8b0::destroy() {
-    finalizeOneShotPlayScarecrowSongForEnding_8292a8b0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotPlayedNaviEvent_8292ab00::destroy() {
-    finalizeOneShotPlayedNaviEvent_8292ab00(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotPlayerActionBase::destroy() {
-    finalizeOneShotPlayerActionBase(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotPlayerOffMainActionStatus_8292bc60::destroy() {
-    finalizeOneShotPlayerOffMainActionStatus_8292bc60(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotPlayerOffSpActionStatus_8292c070::destroy() {
-    finalizeOneShotPlayerOffSpActionStatus_8292c070(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotPlayerOverwriteRequestModelMorphBuffer_8292c6a0::destroy() {
-    finalizeOneShotPlayerOverwriteRequestModelMorphBuffer_8292c6a0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotPlayerRequestEquipmentSheathedOnly_8292cf30::destroy() {
-    finalizeOneShotPlayerRequestEquipmentSheathedOnly_8292cf30(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotPlayerResetRequestASInfo_8292d670::destroy() {
-    finalizeOneShotPlayerResetRequestASInfo_8292d670(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotPlayerRideMovableObj_8292ef90::destroy() {
-    finalizeOneShotPlayerRideMovableObj_8292ef90(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotPlayerSetF32ASBB_8292fa80::destroy() {
-    finalizeOneShotPlayerSetF32ASBB_8292fa80(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotPlayerSetPostCalcResetFlag_82930490::destroy() {
-    finalizeOneShotPlayerSetPostCalcResetFlag_82930490(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotPlayerSetPreCalcResetFlag_82930ac0::destroy() {
-    finalizeOneShotPlayerSetPreCalcResetFlag_82930ac0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotPlayerSetSpActionStatus_82931360::destroy() {
-    finalizeOneShotPlayerSetSpActionStatus_82931360(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotPoeBigInitGameDataProc_829322d0::destroy() {
-    finalizeOneShotPoeBigInitGameDataProc_829322d0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotPoeBigRequestSetIsRespawnFlag_82932640::destroy() {
-    finalizeOneShotPoeBigRequestSetIsRespawnFlag_82932640(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotPoeBigSelectCurveParamKey_82932990::destroy() {
-    finalizeOneShotPoeBigSelectCurveParamKey_82932990(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotPoeBigSetCanAppear_82932cf0::destroy() {
-    finalizeOneShotPoeBigSetCanAppear_82932cf0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotPoeHyruleRaffleCurveParamKey_82933160::destroy() {
-    finalizeOneShotPoeHyruleRaffleCurveParamKey_82933160(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotPoeMegSendSameMassgeToAllDummy_829337f0::destroy() {
-    finalizeOneShotPoeMegSendSameMassgeToAllDummy_829337f0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotPoeMusicianCanteraSetDropTombStoneTransceiverId_82933f80::destroy() {
-    finalizeOneShotPoeMusicianCanteraSetDropTombStoneTransceiverId_82933f80(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotPoeMusicianSendToTombStoneOwnActorLink_829342c0::destroy() {
-    finalizeOneShotPoeMusicianSendToTombStoneOwnActorLink_829342c0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotPoeSistersEmitXLinkEquipTorch_82934670::destroy() {
-    finalizeOneShotPoeSistersEmitXLinkEquipTorch_82934670(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotPoeSistersXLinkFadeByKeyEquipTorch_82934a50::destroy() {
-    finalizeOneShotPoeSistersXLinkFadeByKeyEquipTorch_82934a50(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotPoeWarpTo_829350d0::destroy() {
-    finalizeOneShotPoeWarpTo_829350d0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotPreComputedCullingDisableUntilEventEnd_829359f0::destroy() {
-    finalizeOneShotPreComputedCullingDisableUntilEventEnd_829359f0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotPreparePlayExample_82935bd0::destroy() {
-    finalizeOneShotPreparePlayExample_82935bd0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotPreparePlayExampleForSession_82935db0::destroy() {
-    finalizeOneShotPreparePlayExampleForSession_82935db0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotPrepareScoreForFrog_82935fc0::destroy() {
-    finalizeOneShotPrepareScoreForFrog_82935fc0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotQuadrupedChangeCanRodeo_82936c10::destroy() {
-    finalizeOneShotQuadrupedChangeCanRodeo_82936c10(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotQuadrupedChangePartialSplitNeck_82936fa0::destroy() {
-    finalizeOneShotQuadrupedChangePartialSplitNeck_82936fa0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotQuadrupedChangePartialToWholeBody_829371a0::destroy() {
-    finalizeOneShotQuadrupedChangePartialToWholeBody_829371a0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotRagdollReactionChangeStateToIdle_82937da0::destroy() {
-    finalizeOneShotRagdollReactionChangeStateToIdle_82937da0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotRagdollReactionRequestDisableAutoReactionNext_82938150::destroy() {
-    finalizeOneShotRagdollReactionRequestDisableAutoReactionNext_82938150(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotRebuildConditionEnvTimePalette_82938980::destroy() {
-    finalizeOneShotRebuildConditionEnvTimePalette_82938980(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotRecordBestTimeForDreamWorld_82938bf0::destroy() {
-    finalizeOneShotRecordBestTimeForDreamWorld_82938bf0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotRecoverByCureItem_82938dc0::destroy() {
-    finalizeOneShotRecoverByCureItem_82938dc0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotRegisterChangeBancPoint_829393b0::destroy() {
-    finalizeOneShotRegisterChangeBancPoint_829393b0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotRemoveAllDroppedItemActors_82939720::destroy() {
-    finalizeOneShotRemoveAllDroppedItemActors_82939720(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotRemoveFromPouchWeaponKeepSheath_82939c10::destroy() {
-    finalizeOneShotRemoveFromPouchWeaponKeepSheath_82939c10(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotRemoveFromSpecificBottle_82939ec0::destroy() {
-    finalizeOneShotRemoveFromSpecificBottle_82939ec0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotRemovePouchContentInEquip_8293a460::destroy() {
-    finalizeOneShotRemovePouchContentInEquip_8293a460(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotRemoveSwordBigGoronChallengeActor_8293a670::destroy() {
-    finalizeOneShotRemoveSwordBigGoronChallengeActor_8293a670(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotReqeustCheckAndSetBestTimeForTimeTrial_8293ab90::destroy() {
-    finalizeOneShotReqeustCheckAndSetBestTimeForTimeTrial_8293ab90(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotRequestCreateConditionSensor_8293b950::destroy() {
-    finalizeOneShotRequestCreateConditionSensor_8293b950(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotRequestDeleteChallengeMenuTapestry_8293bb20::destroy() {
-    finalizeOneShotRequestDeleteChallengeMenuTapestry_8293bb20(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotRequestDeleteConditionSensor_8293bce0::destroy() {
-    finalizeOneShotRequestDeleteConditionSensor_8293bce0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotRequestDeletePlayerEquipmentFromPouch_8293be90::destroy() {
-    finalizeOneShotRequestDeletePlayerEquipmentFromPouch_8293be90(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotRequestFlushForFishMiniGameScore_8293c2d0::destroy() {
-    finalizeOneShotRequestFlushForFishMiniGameScore_8293c2d0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotRequestHealConfusion_8293c7d0::destroy() {
-    finalizeOneShotRequestHealConfusion_8293c7d0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotRequestHorsesUpdateForceEquipSaddle_8293ca10::destroy() {
-    finalizeOneShotRequestHorsesUpdateForceEquipSaddle_8293ca10(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotRequestHorsesWarpToAnchorAction_8293cbc0::destroy() {
-    finalizeOneShotRequestHorsesWarpToAnchorAction_8293cbc0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotRequestInvokeTraverse_8293cd60::destroy() {
-    finalizeOneShotRequestInvokeTraverse_8293cd60(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotRequestLastRiddenAnimalWarpToHomePosition_8293cf20::destroy() {
-    finalizeOneShotRequestLastRiddenAnimalWarpToHomePosition_8293cf20(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotRequestLoadStaffRollTable_8293d0e0::destroy() {
-    finalizeOneShotRequestLoadStaffRollTable_8293d0e0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotRequestLockOnForRider_8293d700::destroy() {
-    finalizeOneShotRequestLockOnForRider_8293d700(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotRequestLoseRunningRaceAfterBancChanged_8293d8c0::destroy() {
-    finalizeOneShotRequestLoseRunningRaceAfterBancChanged_8293d8c0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotRequestOpenActionGuide_8293dc30::destroy() {
-    finalizeOneShotRequestOpenActionGuide_8293dc30(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotRequestOpenLoseRunningRaceSimpleInfo_8293df50::destroy() {
-    finalizeOneShotRequestOpenLoseRunningRaceSimpleInfo_8293df50(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotRequestOpenPickUpWindow_8293e0c0::destroy() {
-    finalizeOneShotRequestOpenPickUpWindow_8293e0c0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotRequestOpenVanishExchangeItemSimpleInfo_8293e4e0::destroy() {
-    finalizeOneShotRequestOpenVanishExchangeItemSimpleInfo_8293e4e0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotRequestOwnedHorseForceChangeBanc_8293e6d0::destroy() {
-    finalizeOneShotRequestOwnedHorseForceChangeBanc_8293e6d0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotRequestOwnedHorseWarpToSafePositionIfInWater_8293e890::destroy() {
-    finalizeOneShotRequestOwnedHorseWarpToSafePositionIfInWater_8293e890(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotRequestReplaceEventSkipDucking_8293ed70::destroy() {
-    finalizeOneShotRequestReplaceEventSkipDucking_8293ed70(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotRequestRotateActor_8293f1b0::destroy() {
-    finalizeOneShotRequestRotateActor_8293f1b0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotRequestSaveLoadIcon_8293f450::destroy() {
-    finalizeOneShotRequestSaveLoadIcon_8293f450(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotRequestSendDailyReportScreenShot_8293f7b0::destroy() {
-    finalizeOneShotRequestSendDailyReportScreenShot_8293f7b0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotRequestStaffRollEndInOut_8293fa80::destroy() {
-    finalizeOneShotRequestStaffRollEndInOut_8293fa80(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotRequestUpdateBrainNextFrameDodongo::destroy() {
-    finalizeOneShotRequestUpdateBrainNextFrameDodongo(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotRequestUpdateBrainNextFrameDodongoBombEat_82940fa0::destroy() {
-    finalizeOneShotRequestUpdateBrainNextFrameDodongoBombEat_82940fa0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotRequestUpdateBrainNextFrameDodongoTrackTargetCliffClimingUp_82941160::destroy() {
-    finalizeOneShotRequestUpdateBrainNextFrameDodongoTrackTargetCliffClimingUp_82941160(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotRequestUpdateBrainNextFrameFish_82941320::destroy() {
-    finalizeOneShotRequestUpdateBrainNextFrameFish_82941320(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotRequestUpdateBrainNextFrameFlareDancerRideOff_829414e0::destroy() {
-    finalizeOneShotRequestUpdateBrainNextFrameFlareDancerRideOff_829414e0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotRequestUpdateBrainNextFrameGerudoThief_829416a0::destroy() {
-    finalizeOneShotRequestUpdateBrainNextFrameGerudoThief_829416a0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotRequestUpdateBrainNextFrameIronKnuckle_82941860::destroy() {
-    finalizeOneShotRequestUpdateBrainNextFrameIronKnuckle_82941860(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotRequestUpdateBrainNextFrameKeeseWait_82941a20::destroy() {
-    finalizeOneShotRequestUpdateBrainNextFrameKeeseWait_82941a20(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotRequestUpdateBrainNextFrameLizalfos_82941be0::destroy() {
-    finalizeOneShotRequestUpdateBrainNextFrameLizalfos_82941be0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotRequestUpdateBrainNextFramePoeChangeInvincible_82941ef0::destroy() {
-    finalizeOneShotRequestUpdateBrainNextFramePoeChangeInvincible_82941ef0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotRequestUpdateBrainNextFramePoeHyruleOutsideOfTerritory_829420b0::destroy() {
-    finalizeOneShotRequestUpdateBrainNextFramePoeHyruleOutsideOfTerritory_829420b0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotRequestUpdateBrainNextFramePoeSistersInsideOfTerritory_82942270::destroy() {
-    finalizeOneShotRequestUpdateBrainNextFramePoeSistersInsideOfTerritory_82942270(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotRequestUpdateBrainNextFrameStalfos_82942580::destroy() {
-    finalizeOneShotRequestUpdateBrainNextFrameStalfos_82942580(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotRequestVanishExchangeItemAfterBancChanged_829427c0::destroy() {
-    finalizeOneShotRequestVanishExchangeItemAfterBancChanged_829427c0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotRequestVisualOnlyTime_829429b0::destroy() {
-    finalizeOneShotRequestVisualOnlyTime_829429b0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotReserveBornHeartGaugeDefence_82942b80::destroy() {
-    finalizeOneShotReserveBornHeartGaugeDefence_82942b80(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotReserveBornMPGauge_82942d60::destroy() {
-    finalizeOneShotReserveBornMPGauge_82942d60(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotReserveNoActorVoiceType_82942fb0::destroy() {
-    finalizeOneShotReserveNoActorVoiceType_82942fb0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotReserveRecoverOrAddHeartGauge_82943190::destroy() {
-    finalizeOneShotReserveRecoverOrAddHeartGauge_82943190(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotResetAttentionSenderClientPriorityDistanceOffset_82943410::destroy() {
-    finalizeOneShotResetAttentionSenderClientPriorityDistanceOffset_82943410(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotResetContactAreaCanCallPierre_82943610::destroy() {
-    finalizeOneShotResetContactAreaCanCallPierre_82943610(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotResetIsGreetToNpcFriends_82943a80::destroy() {
-    finalizeOneShotResetIsGreetToNpcFriends_82943a80(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotResetPlayedNoteAppliedPitch_82943c40::destroy() {
-    finalizeOneShotResetPlayedNoteAppliedPitch_82943c40(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotResetSimpleInfo_82943e00::destroy() {
-    finalizeOneShotResetSimpleInfo_82943e00(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotRestorePouchFromEnemyMuseum_82943fb0::destroy() {
-    finalizeOneShotRestorePouchFromEnemyMuseum_82943fb0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotResumeSendRoomMessageVoice_829441b0::destroy() {
-    finalizeOneShotResumeSendRoomMessageVoice_829441b0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotReturnSplitPoeMessageSend_829446c0::destroy() {
-    finalizeOneShotReturnSplitPoeMessageSend_829446c0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotRidableResetSaddleOffsetTranslation_829453f0::destroy() {
-    finalizeOneShotRidableResetSaddleOffsetTranslation_829453f0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotRidableSetSaddleOffsetRotation_82945820::destroy() {
-    finalizeOneShotRidableSetSaddleOffsetRotation_82945820(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotRidableSetSaddleOffsetTranslation_82945ab0::destroy() {
-    finalizeOneShotRidableSetSaddleOffsetTranslation_82945ab0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotRiderOrderToMoveToPosPrecisely_82945f50::destroy() {
-    finalizeOneShotRiderOrderToMoveToPosPrecisely_82945f50(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotRiderRide_829462a0::destroy() {
-    finalizeOneShotRiderRide_829462a0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotRiderSetSeatingOffset_829467f0::destroy() {
-    finalizeOneShotRiderSetSeatingOffset_829467f0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotRigidBodyDestructionTest_82946a00::destroy() {
-    finalizeOneShotRigidBodyDestructionTest_82946a00(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotScrubForestStageElderChoiceItemDekuNutBag_82947e70::destroy() {
-    finalizeOneShotScrubForestStageElderChoiceItemDekuNutBag_82947e70(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotScrubForestStageElderChoiceItemDekuStickBag_82948440::destroy() {
-    finalizeOneShotScrubForestStageElderChoiceItemDekuStickBag_82948440(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotScrubForestStageElderHoldItemDekuNutBag_82948880::destroy() {
-    finalizeOneShotScrubForestStageElderHoldItemDekuNutBag_82948880(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotScrubForestStageElderHoldItemDekuStickBag_82948cc0::destroy() {
-    finalizeOneShotScrubForestStageElderHoldItemDekuStickBag_82948cc0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_82949360::destroy() {
-    finalizeNode_82949360(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotSendEnemyCoopAttackRequestMessage_82949d70::destroy() {
-    finalizeOneShotSendEnemyCoopAttackRequestMessage_82949d70(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_8294a160::destroy() {
-    finalizeNode_8294a160(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotSendEnemyCoopWriteBlackboardBoolMessage_8294aee0::destroy() {
-    finalizeOneShotSendEnemyCoopWriteBlackboardBoolMessage_8294aee0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotSendEnemyCoopWriteBlackboardVec3fMessage_8294b270::destroy() {
-    finalizeOneShotSendEnemyCoopWriteBlackboardVec3fMessage_8294b270(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_8294b650::destroy() {
-    finalizeNode_8294b650(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotSendEnemyDictionaryMessage_8294b990::destroy() {
-    finalizeOneShotSendEnemyDictionaryMessage_8294b990(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotSendFloormasterActorHolderDataIndexMessage_8294bee0::destroy() {
-    finalizeOneShotSendFloormasterActorHolderDataIndexMessage_8294bee0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotSendFloormasterAggregationPosMessage_8294c1f0::destroy() {
-    finalizeOneShotSendFloormasterAggregationPosMessage_8294c1f0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotSendFloormasterJustBeforeEnlargementMessage_8294c4c0::destroy() {
-    finalizeOneShotSendFloormasterJustBeforeEnlargementMessage_8294c4c0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotSendFloormasterLittleEnlargementMessage_8294c7c0::destroy() {
-    finalizeOneShotSendFloormasterLittleEnlargementMessage_8294c7c0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotSendFloormasterLittlePermitEnlargement_8294ca90::destroy() {
-    finalizeOneShotSendFloormasterLittlePermitEnlargement_8294ca90(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotSendMessageThatFoundFoodToMogurudoBaby_8294d200::destroy() {
-    finalizeOneShotSendMessageThatFoundFoodToMogurudoBaby_8294d200(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotSendPlayReportForEnemyMuseumBattleTime_8294e4d0::destroy() {
-    finalizeOneShotSendPlayReportForEnemyMuseumBattleTime_8294e4d0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotSendPressDynamicFireWoodMessage_8294e720::destroy() {
-    finalizeOneShotSendPressDynamicFireWoodMessage_8294e720(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotSendScrubForestStageApproachToElderMessage_8294f4e0::destroy() {
-    finalizeOneShotSendScrubForestStageApproachToElderMessage_8294f4e0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotSenseDelayChangeValid_8294fe00::destroy() {
-    finalizeOneShotSenseDelayChangeValid_8294fe00(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotSensorHitAtSensorOff_82950060::destroy() {
-    finalizeOneShotSensorHitAtSensorOff_82950060(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotSensorHitRequestChangeAtLayer_82950450::destroy() {
-    finalizeOneShotSensorHitRequestChangeAtLayer_82950450(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotSensorHitResetRequestChangeAtLayer_82950650::destroy() {
-    finalizeOneShotSensorHitResetRequestChangeAtLayer_82950650(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotSensorHitSetIgnoreAttackIdFromBlackboard_82950970::destroy() {
-    finalizeOneShotSensorHitSetIgnoreAttackIdFromBlackboard_82950970(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotSetAgonyStoneDungeonRoomID_82951350::destroy() {
-    finalizeOneShotSetAgonyStoneDungeonRoomID_82951350(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotSetAttentionSenderClientPriorityDistanceOffset_82951660::destroy() {
-    finalizeOneShotSetAttentionSenderClientPriorityDistanceOffset_82951660(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotSetBestTimeInfoForBossRush_829518e0::destroy() {
-    finalizeOneShotSetBestTimeInfoForBossRush_829518e0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotSetBgmLocalPropertyNextTimeDiv_82951b20::destroy() {
-    finalizeOneShotSetBgmLocalPropertyNextTimeDiv_82951b20(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotSetBgmWindmillRotateSpeed_82951dd0::destroy() {
-    finalizeOneShotSetBgmWindmillRotateSpeed_82951dd0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotSetContactAreaCanCallPierre_829524a0::destroy() {
-    finalizeOneShotSetContactAreaCanCallPierre_829524a0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotSetCurrentMelodyBtnIndexForCursor_82952680::destroy() {
-    finalizeOneShotSetCurrentMelodyBtnIndexForCursor_82952680(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotSetCurrentMenuCategory_82952840::destroy() {
-    finalizeOneShotSetCurrentMenuCategory_82952840(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotSetDisableImpactIntensityToOtherAutoReset_82952bc0::destroy() {
-    finalizeOneShotSetDisableImpactIntensityToOtherAutoReset_82952bc0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotSetDisplayBossKey_82952f60::destroy() {
-    finalizeOneShotSetDisplayBossKey_82952f60(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotSetDisplayHeartGauge_82953180::destroy() {
-    finalizeOneShotSetDisplayHeartGauge_82953180(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotSetDisplayMiniMap_82953380::destroy() {
-    finalizeOneShotSetDisplayMiniMap_82953380(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotSetDisplaySmallKey_82953580::destroy() {
-    finalizeOneShotSetDisplaySmallKey_82953580(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotSetDreamBossStageWarpPoint_82953e40::destroy() {
-    finalizeOneShotSetDreamBossStageWarpPoint_82953e40(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotSetDreamWorldWarpPoint_82954760::destroy() {
-    finalizeOneShotSetDreamWorldWarpPoint_82954760(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotSetDropActiveOrDeactive_829549e0::destroy() {
-    finalizeOneShotSetDropActiveOrDeactive_829549e0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotSetDungeonRoomDirect_82954bb0::destroy() {
-    finalizeOneShotSetDungeonRoomDirect_82954bb0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotSetDungeonRoomIDForWarpPoint_82954f40::destroy() {
-    finalizeOneShotSetDungeonRoomIDForWarpPoint_82954f40(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotSetFaroreWindPoint_82955e60::destroy() {
-    finalizeOneShotSetFaroreWindPoint_82955e60(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotSetGameDataBase::destroy() {
-    finalizeOneShotSetGameDataBase(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotSetGameDataEnum_829570c0::destroy() {
-    finalizeOneShotSetGameDataEnum_829570c0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotSetGameDataInt_82957390::destroy() {
-    finalizeOneShotSetGameDataInt_82957390(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotSetGameDataUInt_82957660::destroy() {
-    finalizeOneShotSetGameDataUInt_82957660(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotSetGameModelAlpha_829578c0::destroy() {
-    finalizeOneShotSetGameModelAlpha_829578c0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotSetHavePlayedGetEvent_82957a30::destroy() {
-    finalizeOneShotSetHavePlayedGetEvent_82957a30(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotSetIsEnableActionTriggerVoice_829580e0::destroy() {
-    finalizeOneShotSetIsEnableActionTriggerVoice_829580e0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotSetIsOpenLocationIfInMainEvent_829584d0::destroy() {
-    finalizeOneShotSetIsOpenLocationIfInMainEvent_829584d0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotSetIsPlayingMainEvent_82958850::destroy() {
-    finalizeOneShotSetIsPlayingMainEvent_82958850(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotSetIsSheikahStoneOpen_82958b40::destroy() {
-    finalizeOneShotSetIsSheikahStoneOpen_82958b40(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotSetIsVisitLocation_82958e20::destroy() {
-    finalizeOneShotSetIsVisitLocation_82958e20(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotSetLastPlayedEventBgm_82959040::destroy() {
-    finalizeOneShotSetLastPlayedEventBgm_82959040(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotSetLayerVisible_82959430::destroy() {
-    finalizeOneShotSetLayerVisible_82959430(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotSetMessageLogDisable_82959790::destroy() {
-    finalizeOneShotSetMessageLogDisable_82959790(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotSetMiniGameTypeForPlayerStatus_82959db0::destroy() {
-    finalizeOneShotSetMiniGameTypeForPlayerStatus_82959db0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotSetNaviExtensionMessageId_8295a1e0::destroy() {
-    finalizeOneShotSetNaviExtensionMessageId_8295a1e0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotSetNonStructGameDataBase::destroy() {
-    finalizeOneShotSetNonStructGameDataBase(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotSetNonStructGameDataEnum_8295af70::destroy() {
-    finalizeOneShotSetNonStructGameDataEnum_8295af70(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotSetNonStructGameDataFloat_8295b120::destroy() {
-    finalizeOneShotSetNonStructGameDataFloat_8295b120(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotSetNonStructGameDataString16_8295b4a0::destroy() {
-    finalizeOneShotSetNonStructGameDataString16_8295b4a0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotSetNonStructGameDataString32_8295b6b0::destroy() {
-    finalizeOneShotSetNonStructGameDataString32_8295b6b0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotSetNonStructGameDataUInt_8295bab0::destroy() {
-    finalizeOneShotSetNonStructGameDataUInt_8295bab0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotSetNonStructGameDataUInt64_8295bc80::destroy() {
-    finalizeOneShotSetNonStructGameDataUInt64_8295bc80(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotSetOcclusionReferenceToListener_8295c110::destroy() {
-    finalizeOneShotSetOcclusionReferenceToListener_8295c110(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotSetPerformerSystem_8295c570::destroy() {
-    finalizeOneShotSetPerformerSystem_8295c570(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotSetPierrePerformanceGameData_8295c730::destroy() {
-    finalizeOneShotSetPierrePerformanceGameData_8295c730(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotSetPondSoundShapeToFish_8295c9b0::destroy() {
-    finalizeOneShotSetPondSoundShapeToFish_8295c9b0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotSetRepresentativeBoneLocalPos_8295cce0::destroy() {
-    finalizeOneShotSetRepresentativeBoneLocalPos_8295cce0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotSetScarecrowMelodyGameData_8295d0e0::destroy() {
-    finalizeOneShotSetScarecrowMelodyGameData_8295d0e0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotSetScreenVisible_8295d3a0::destroy() {
-    finalizeOneShotSetScreenVisible_8295d3a0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotSetStrayDogTakenAwayDisableAll_8295db60::destroy() {
-    finalizeOneShotSetStrayDogTakenAwayDisableAll_8295db60(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotSetTargetSensorControllerIdxForAltoShape_8295ddb0::destroy() {
-    finalizeOneShotSetTargetSensorControllerIdxForAltoShape_8295ddb0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotSetTimerUnvisibleEvent_8295e130::destroy() {
-    finalizeOneShotSetTimerUnvisibleEvent_8295e130(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotSetUIMessageDialogScreenSLinkIsKakashiPlayProperty_8295e310::destroy() {
-    finalizeOneShotSetUIMessageDialogScreenSLinkIsKakashiPlayProperty_8295e310(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotSetUngrayoutEvent_8295e4e0::destroy() {
-    finalizeOneShotSetUngrayoutEvent_8295e4e0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotSetUpOcarinaPreAuto_8295e6b0::destroy() {
-    finalizeOneShotSetUpOcarinaPreAuto_8295e6b0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotSetVisibleForMiniGameOnEvent_8295eb40::destroy() {
-    finalizeOneShotSetVisibleForMiniGameOnEvent_8295eb40(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotSetWastelandRatioTargetForSound_8295ee90::destroy() {
-    finalizeOneShotSetWastelandRatioTargetForSound_8295ee90(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotSetWaterTurbidityRatioForFlowchart_8295f1d0::destroy() {
-    finalizeOneShotSetWaterTurbidityRatioForFlowchart_8295f1d0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotSetXLinkButterflyNoteProperty_8295f4c0::destroy() {
-    finalizeOneShotSetXLinkButterflyNoteProperty_8295f4c0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotSetupCctGroundEdgeUnstuckerParam_8295f7d0::destroy() {
-    finalizeOneShotSetupCctGroundEdgeUnstuckerParam_8295f7d0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotShooterRequestChangeStateReflected_8295fe60::destroy() {
-    finalizeOneShotShooterRequestChangeStateReflected_8295fe60(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotShooterRequestSleepForPrepareStateShootable_829607b0::destroy() {
-    finalizeOneShotShooterRequestSleepForPrepareStateShootable_829607b0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotShooterShootShockwave_82962450::destroy() {
-    finalizeOneShotShooterShootShockwave_82962450(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotShowChallengeProgressUI_82962f50::destroy() {
-    finalizeOneShotShowChallengeProgressUI_82962f50(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotSimpleAddNPCTalkCount_82963eb0::destroy() {
-    finalizeOneShotSimpleAddNPCTalkCount_82963eb0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotSliderConstraintSetting_82964750::destroy() {
-    finalizeOneShotSliderConstraintSetting_82964750(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotSoundBeginForbidDialogDucking_82965910::destroy() {
-    finalizeOneShotSoundBeginForbidDialogDucking_82965910(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotSoundBgmIgnoreDucking_82965bc0::destroy() {
-    finalizeOneShotSoundBgmIgnoreDucking_82965bc0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotSoundChangeActiveEnvSound_82965fd0::destroy() {
-    finalizeOneShotSoundChangeActiveEnvSound_82965fd0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotSoundChangeBgmDetachOnFade_82966520::destroy() {
-    finalizeOneShotSoundChangeBgmDetachOnFade_82966520(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotSoundChangeEnableBgmInWaterFilter_82966820::destroy() {
-    finalizeOneShotSoundChangeEnableBgmInWaterFilter_82966820(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotSoundChangeListenerPreset_82967280::destroy() {
-    finalizeOneShotSoundChangeListenerPreset_82967280(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotSoundChangeScenery_82967530::destroy() {
-    finalizeOneShotSoundChangeScenery_82967530(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotSoundControlCurrentBgm_82967900::destroy() {
-    finalizeOneShotSoundControlCurrentBgm_82967900(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotSoundControlScenery::destroy() {
-    finalizeOneShotSoundControlScenery(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotSoundEndForbidDialogDucking_82967f10::destroy() {
-    finalizeOneShotSoundEndForbidDialogDucking_82967f10(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotSoundEndForbidScreenDucking_82968130::destroy() {
-    finalizeOneShotSoundEndForbidScreenDucking_82968130(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotSoundEventControlScenery::destroy() {
-    finalizeOneShotSoundEventControlScenery(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotSoundIgnoreDuckingBaseEnv_82968bd0::destroy() {
-    finalizeOneShotSoundIgnoreDuckingBaseEnv_82968bd0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotSoundIgnoreSceneChangeError_82968da0::destroy() {
-    finalizeOneShotSoundIgnoreSceneChangeError_82968da0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotSoundOverrideFootstepParam_829692e0::destroy() {
-    finalizeOneShotSoundOverrideFootstepParam_829692e0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotSoundReleaseDucking_829697d0::destroy() {
-    finalizeOneShotSoundReleaseDucking_829697d0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotSoundReleaseDuckingDirectReset_82969a60::destroy() {
-    finalizeOneShotSoundReleaseDuckingDirectReset_82969a60(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotSoundRequestBgmEntryNode_82969d20::destroy() {
-    finalizeOneShotSoundRequestBgmEntryNode_82969d20(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotSoundRequestDucking_8296a370::destroy() {
-    finalizeOneShotSoundRequestDucking_8296a370(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotSoundRequestIgnoreSkipDucking_8296a530::destroy() {
-    finalizeOneShotSoundRequestIgnoreSkipDucking_8296a530(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotSoundRequestWaitSetupNextEvent_8296a720::destroy() {
-    finalizeOneShotSoundRequestWaitSetupNextEvent_8296a720(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotSoundResetBattleBgmInfo_8296a8f0::destroy() {
-    finalizeOneShotSoundResetBattleBgmInfo_8296a8f0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotSoundResetSuspendInfo_8296aae0::destroy() {
-    finalizeOneShotSoundResetSuspendInfo_8296aae0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotSoundSetAllBgmLocalPropertyInt_8296ad30::destroy() {
-    finalizeOneShotSoundSetAllBgmLocalPropertyInt_8296ad30(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotSoundSetAllBgmLocalPropertyString_8296b050::destroy() {
-    finalizeOneShotSoundSetAllBgmLocalPropertyString_8296b050(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotSoundSetBgmGlobalPropertyFloat_8296b220::destroy() {
-    finalizeOneShotSoundSetBgmGlobalPropertyFloat_8296b220(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotSoundSetBgmGlobalPropertyString_8296b5a0::destroy() {
-    finalizeOneShotSoundSetBgmGlobalPropertyString_8296b5a0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotSoundSetBgmLocalPropertyFloat_8296b7b0::destroy() {
-    finalizeOneShotSoundSetBgmLocalPropertyFloat_8296b7b0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotSoundSetBgmLocalPropertyInt_8296b9c0::destroy() {
-    finalizeOneShotSoundSetBgmLocalPropertyInt_8296b9c0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotSoundSetBgmLocalPropertyString_8296bbd0::destroy() {
-    finalizeOneShotSoundSetBgmLocalPropertyString_8296bbd0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotSoundSetEnableEquipmentNoise_8296be20::destroy() {
-    finalizeOneShotSoundSetEnableEquipmentNoise_8296be20(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void OneShotSoundSetFaroreWarpOn_8296bfe0::destroy() {
-    finalizeOneShotSoundSetFaroreWarpOn_8296bfe0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
 }  // namespace game::cls
+
+namespace game::ai {
+void OneShotSendEnemyCoopWriteBlackboardBoolMessage::destroy() {
+    finalize_game_ai__OneShotSendEnemyCoopWriteBlackboardBoolMessage(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotSendEnemyCoopWriteBlackboardVec3fMessage::destroy() {
+    finalize_game_ai__OneShotSendEnemyCoopWriteBlackboardVec3fMessage(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::cls {
+void Class_84a4e678::destroy() {
+    finalize_game_cls__Class_84a4e678(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::ai {
+void OneShotSendEnemyDictionaryMessage::destroy() {
+    finalize_game_ai__OneShotSendEnemyDictionaryMessage(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotSendFloormasterActorHolderDataIndexMessage::destroy() {
+    finalize_game_ai__OneShotSendFloormasterActorHolderDataIndexMessage(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotSendFloormasterAggregationPosMessage::destroy() {
+    finalize_game_ai__OneShotSendFloormasterAggregationPosMessage(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotSendFloormasterJustBeforeEnlargementMessage::destroy() {
+    finalize_game_ai__OneShotSendFloormasterJustBeforeEnlargementMessage(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotSendFloormasterLittleEnlargementMessage::destroy() {
+    finalize_game_ai__OneShotSendFloormasterLittleEnlargementMessage(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotSendFloormasterLittlePermitEnlargement::destroy() {
+    finalize_game_ai__OneShotSendFloormasterLittlePermitEnlargement(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotSendMessageThatFoundFoodToMogurudoBaby::destroy() {
+    finalize_game_ai__OneShotSendMessageThatFoundFoodToMogurudoBaby(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotSendPlayReportForEnemyMuseumBattleTime::destroy() {
+    finalize_game_ai__OneShotSendPlayReportForEnemyMuseumBattleTime(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotSendPressDynamicFireWoodMessage::destroy() {
+    finalize_game_ai__OneShotSendPressDynamicFireWoodMessage(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotSendScrubForestStageApproachToElderMessage::destroy() {
+    finalize_game_ai__OneShotSendScrubForestStageApproachToElderMessage(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotSenseDelayChangeValid::destroy() {
+    finalize_game_ai__OneShotSenseDelayChangeValid(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotSensorHitAtSensorOff::destroy() {
+    finalize_game_ai__OneShotSensorHitAtSensorOff(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotSensorHitRequestChangeAtLayer::destroy() {
+    finalize_game_ai__OneShotSensorHitRequestChangeAtLayer(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotSensorHitResetRequestChangeAtLayer::destroy() {
+    finalize_game_ai__OneShotSensorHitResetRequestChangeAtLayer(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotSensorHitSetIgnoreAttackIdFromBlackboard::destroy() {
+    finalize_game_ai__OneShotSensorHitSetIgnoreAttackIdFromBlackboard(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotSetAgonyStoneDungeonRoomID::destroy() {
+    finalize_game_ai__OneShotSetAgonyStoneDungeonRoomID(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotSetAttentionSenderClientPriorityDistanceOffset::destroy() {
+    finalize_game_ai__OneShotSetAttentionSenderClientPriorityDistanceOffset(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotSetBestTimeInfoForBossRush::destroy() {
+    finalize_game_ai__OneShotSetBestTimeInfoForBossRush(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotSetBgmLocalPropertyNextTimeDiv::destroy() {
+    finalize_game_ai__OneShotSetBgmLocalPropertyNextTimeDiv(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotSetBgmWindmillRotateSpeed::destroy() {
+    finalize_game_ai__OneShotSetBgmWindmillRotateSpeed(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotSetContactAreaCanCallPierre::destroy() {
+    finalize_game_ai__OneShotSetContactAreaCanCallPierre(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotSetCurrentMelodyBtnIndexForCursor::destroy() {
+    finalize_game_ai__OneShotSetCurrentMelodyBtnIndexForCursor(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotSetCurrentMenuCategory::destroy() {
+    finalize_game_ai__OneShotSetCurrentMenuCategory(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotSetDisableImpactIntensityToOtherAutoReset::destroy() {
+    finalize_game_ai__OneShotSetDisableImpactIntensityToOtherAutoReset(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotSetDisplayBossKey::destroy() {
+    finalize_game_ai__OneShotSetDisplayBossKey(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotSetDisplayHeartGauge::destroy() {
+    finalize_game_ai__OneShotSetDisplayHeartGauge(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotSetDisplayMiniMap::destroy() {
+    finalize_game_ai__OneShotSetDisplayMiniMap(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotSetDisplaySmallKey::destroy() {
+    finalize_game_ai__OneShotSetDisplaySmallKey(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotSetDreamBossStageWarpPoint::destroy() {
+    finalize_game_ai__OneShotSetDreamBossStageWarpPoint(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotSetDreamWorldWarpPoint::destroy() {
+    finalize_game_ai__OneShotSetDreamWorldWarpPoint(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotSetDropActiveOrDeactive::destroy() {
+    finalize_game_ai__OneShotSetDropActiveOrDeactive(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotSetDungeonRoomDirect::destroy() {
+    finalize_game_ai__OneShotSetDungeonRoomDirect(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotSetDungeonRoomIDForWarpPoint::destroy() {
+    finalize_game_ai__OneShotSetDungeonRoomIDForWarpPoint(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotSetFaroreWindPoint::destroy() {
+    finalize_game_ai__OneShotSetFaroreWindPoint(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotSetGameDataBase::destroy() {
+    finalize_game_ai__OneShotSetGameDataBase(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotSetGameDataEnum::destroy() {
+    finalize_game_ai__OneShotSetGameDataEnum(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotSetGameDataInt::destroy() {
+    finalize_game_ai__OneShotSetGameDataInt(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotSetGameDataUInt::destroy() {
+    finalize_game_ai__OneShotSetGameDataUInt(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotSetGameModelAlpha::destroy() {
+    finalize_game_ai__OneShotSetGameModelAlpha(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotSetHavePlayedGetEvent::destroy() {
+    finalize_game_ai__OneShotSetHavePlayedGetEvent(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotSetIsEnableActionTriggerVoice::destroy() {
+    finalize_game_ai__OneShotSetIsEnableActionTriggerVoice(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotSetIsOpenLocationIfInMainEvent::destroy() {
+    finalize_game_ai__OneShotSetIsOpenLocationIfInMainEvent(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotSetIsPlayingMainEvent::destroy() {
+    finalize_game_ai__OneShotSetIsPlayingMainEvent(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotSetIsSheikahStoneOpen::destroy() {
+    finalize_game_ai__OneShotSetIsSheikahStoneOpen(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotSetIsVisitLocation::destroy() {
+    finalize_game_ai__OneShotSetIsVisitLocation(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotSetLastPlayedEventBgm::destroy() {
+    finalize_game_ai__OneShotSetLastPlayedEventBgm(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotSetLayerVisible::destroy() {
+    finalize_game_ai__OneShotSetLayerVisible(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotSetMessageLogDisable::destroy() {
+    finalize_game_ai__OneShotSetMessageLogDisable(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotSetMiniGameTypeForPlayerStatus::destroy() {
+    finalize_game_ai__OneShotSetMiniGameTypeForPlayerStatus(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotSetNaviExtensionMessageId::destroy() {
+    finalize_game_ai__OneShotSetNaviExtensionMessageId(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotSetNonStructGameDataBase::destroy() {
+    finalize_game_ai__OneShotSetNonStructGameDataBase(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotSetNonStructGameDataEnum::destroy() {
+    finalize_game_ai__OneShotSetNonStructGameDataEnum(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotSetNonStructGameDataFloat::destroy() {
+    finalize_game_ai__OneShotSetNonStructGameDataFloat(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotSetNonStructGameDataString16::destroy() {
+    finalize_game_ai__OneShotSetNonStructGameDataString16(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotSetNonStructGameDataString32::destroy() {
+    finalize_game_ai__OneShotSetNonStructGameDataString32(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotSetNonStructGameDataUInt::destroy() {
+    finalize_game_ai__OneShotSetNonStructGameDataUInt(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotSetNonStructGameDataUInt64::destroy() {
+    finalize_game_ai__OneShotSetNonStructGameDataUInt64(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotSetOcclusionReferenceToListener::destroy() {
+    finalize_game_ai__OneShotSetOcclusionReferenceToListener(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotSetPerformerSystem::destroy() {
+    finalize_game_ai__OneShotSetPerformerSystem(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotSetPierrePerformanceGameData::destroy() {
+    finalize_game_ai__OneShotSetPierrePerformanceGameData(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotSetPondSoundShapeToFish::destroy() {
+    finalize_game_ai__OneShotSetPondSoundShapeToFish(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotSetRepresentativeBoneLocalPos::destroy() {
+    finalize_game_ai__OneShotSetRepresentativeBoneLocalPos(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotSetScarecrowMelodyGameData::destroy() {
+    finalize_game_ai__OneShotSetScarecrowMelodyGameData(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotSetScreenVisible::destroy() {
+    finalize_game_ai__OneShotSetScreenVisible(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotSetStrayDogTakenAwayDisableAll::destroy() {
+    finalize_game_ai__OneShotSetStrayDogTakenAwayDisableAll(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotSetTargetSensorControllerIdxForAltoShape::destroy() {
+    finalize_game_ai__OneShotSetTargetSensorControllerIdxForAltoShape(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotSetTimerUnvisibleEvent::destroy() {
+    finalize_game_ai__OneShotSetTimerUnvisibleEvent(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotSetUIMessageDialogScreenSLinkIsKakashiPlayProperty::destroy() {
+    finalize_game_ai__OneShotSetUIMessageDialogScreenSLinkIsKakashiPlayProperty(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotSetUngrayoutEvent::destroy() {
+    finalize_game_ai__OneShotSetUngrayoutEvent(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotSetUpOcarinaPreAuto::destroy() {
+    finalize_game_ai__OneShotSetUpOcarinaPreAuto(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotSetVisibleForMiniGameOnEvent::destroy() {
+    finalize_game_ai__OneShotSetVisibleForMiniGameOnEvent(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotSetWastelandRatioTargetForSound::destroy() {
+    finalize_game_ai__OneShotSetWastelandRatioTargetForSound(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotSetWaterTurbidityRatioForFlowchart::destroy() {
+    finalize_game_ai__OneShotSetWaterTurbidityRatioForFlowchart(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotSetXLinkButterflyNoteProperty::destroy() {
+    finalize_game_ai__OneShotSetXLinkButterflyNoteProperty(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotSetupCctGroundEdgeUnstuckerParam::destroy() {
+    finalize_game_ai__OneShotSetupCctGroundEdgeUnstuckerParam(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotShooterRequestChangeStateReflected::destroy() {
+    finalize_game_ai__OneShotShooterRequestChangeStateReflected(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotShooterRequestSleepForPrepareStateShootable::destroy() {
+    finalize_game_ai__OneShotShooterRequestSleepForPrepareStateShootable(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotShooterShootShockwavePorts::destroy() {
+    finalize_game_ai__OneShotShooterShootShockwavePorts(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotShowChallengeProgressUI::destroy() {
+    finalize_game_ai__OneShotShowChallengeProgressUI(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotSimpleAddNPCTalkCount::destroy() {
+    finalize_game_ai__OneShotSimpleAddNPCTalkCount(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotSliderConstraintSetting::destroy() {
+    finalize_game_ai__OneShotSliderConstraintSetting(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotSoundBeginForbidDialogDucking::destroy() {
+    finalize_game_ai__OneShotSoundBeginForbidDialogDucking(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotSoundBgmIgnoreDucking::destroy() {
+    finalize_game_ai__OneShotSoundBgmIgnoreDucking(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotSoundChangeActiveEnvSound::destroy() {
+    finalize_game_ai__OneShotSoundChangeActiveEnvSound(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotSoundChangeBgmDetachOnFade::destroy() {
+    finalize_game_ai__OneShotSoundChangeBgmDetachOnFade(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotSoundChangeEnableBgmInWaterFilter::destroy() {
+    finalize_game_ai__OneShotSoundChangeEnableBgmInWaterFilter(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotSoundChangeListenerPreset::destroy() {
+    finalize_game_ai__OneShotSoundChangeListenerPreset(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotSoundChangeScenery::destroy() {
+    finalize_game_ai__OneShotSoundChangeScenery(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotSoundControlCurrentBgm::destroy() {
+    finalize_game_ai__OneShotSoundControlCurrentBgm(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotSoundControlScenery::destroy() {
+    finalize_game_ai__OneShotSoundControlScenery(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotSoundEndForbidDialogDucking::destroy() {
+    finalize_game_ai__OneShotSoundEndForbidDialogDucking(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotSoundEndForbidScreenDucking::destroy() {
+    finalize_game_ai__OneShotSoundEndForbidScreenDucking(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotSoundEventControlScenery::destroy() {
+    finalize_game_ai__OneShotSoundEventControlScenery(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotSoundIgnoreDuckingBaseEnv::destroy() {
+    finalize_game_ai__OneShotSoundIgnoreDuckingBaseEnv(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotSoundIgnoreSceneChangeError::destroy() {
+    finalize_game_ai__OneShotSoundIgnoreSceneChangeError(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotSoundOverrideFootstepParam::destroy() {
+    finalize_game_ai__OneShotSoundOverrideFootstepParam(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotSoundReleaseDucking::destroy() {
+    finalize_game_ai__OneShotSoundReleaseDucking(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotSoundReleaseDuckingDirectReset::destroy() {
+    finalize_game_ai__OneShotSoundReleaseDuckingDirectReset(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotSoundRequestBgmEntryNode::destroy() {
+    finalize_game_ai__OneShotSoundRequestBgmEntryNode(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotSoundRequestDucking::destroy() {
+    finalize_game_ai__OneShotSoundRequestDucking(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotSoundRequestIgnoreSkipDucking::destroy() {
+    finalize_game_ai__OneShotSoundRequestIgnoreSkipDucking(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotSoundRequestWaitSetupNextEvent::destroy() {
+    finalize_game_ai__OneShotSoundRequestWaitSetupNextEvent(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotSoundResetBattleBgmInfo::destroy() {
+    finalize_game_ai__OneShotSoundResetBattleBgmInfo(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotSoundResetSuspendInfo::destroy() {
+    finalize_game_ai__OneShotSoundResetSuspendInfo(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotSoundSetAllBgmLocalPropertyInt::destroy() {
+    finalize_game_ai__OneShotSoundSetAllBgmLocalPropertyInt(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotSoundSetAllBgmLocalPropertyString::destroy() {
+    finalize_game_ai__OneShotSoundSetAllBgmLocalPropertyString(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotSoundSetBgmGlobalPropertyFloat::destroy() {
+    finalize_game_ai__OneShotSoundSetBgmGlobalPropertyFloat(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotSoundSetBgmGlobalPropertyString::destroy() {
+    finalize_game_ai__OneShotSoundSetBgmGlobalPropertyString(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotSoundSetBgmLocalPropertyFloat::destroy() {
+    finalize_game_ai__OneShotSoundSetBgmLocalPropertyFloat(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotSoundSetBgmLocalPropertyInt::destroy() {
+    finalize_game_ai__OneShotSoundSetBgmLocalPropertyInt(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotSoundSetBgmLocalPropertyString::destroy() {
+    finalize_game_ai__OneShotSoundSetBgmLocalPropertyString(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotSoundSetEnableEquipmentNoise::destroy() {
+    finalize_game_ai__OneShotSoundSetEnableEquipmentNoise(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void OneShotSoundSetFaroreWarpOn::destroy() {
+    finalize_game_ai__OneShotSoundSetFaroreWarpOn(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai

@@ -1,1508 +1,2004 @@
 #include "game/cls/autoNodeDestroy20.h"
 
 extern "C" {
-void finalizeUIChallengeAttentionScreen(void* node);
-void finalizeEventCaptureSetting_8321c250(void* node);
-void finalizeNode_8321c850(void* node);
-void finalizeNode_83220e20(void* node);
-void finalizeNode_83226220(void* node);
-void finalizeNode_832263f0(void* node);
-void finalizeNode_83227680(void* node);
-void finalizeNode_8323e6e0(void* node);
-void finalizeCharacterResultPlayerApplyRigidBody(void* node);
-void finalizeNode_83248230(void* node);
-void finalizeGamePlayReport(void* node);
-void finalizeNode_83249c90(void* node);
-void finalizeNode_832518b0(void* node);
-void finalizeHitReactionConditionParam(void* node);
-void finalizeHitReactionDataSet(void* node);
-void finalizeHitReactionSystemSetting(void* node);
-void finalizeHitReactionUserEffect(void* node);
-void finalizeHitReactionUserSound_83266450(void* node);
-void finalizeHoldSettingParam(void* node);
-void finalizeNode_83267440(void* node);
-void finalizeNode_832689d0(void* node);
-void finalizeNode_8326a6c0(void* node);
-void finalizeNode_8327ccc0(void* node);
-void finalizeNode_8327d0d0(void* node);
-void finalizeNode_8327d4d0(void* node);
-void finalizeBancLoadMgrParam_832826d0(void* node);
-void finalizeDungeonMgr_83282d00(void* node);
-void finalizeDungeonParam(void* node);
-void finalizeDungeonRoomEnvConditionList(void* node);
-void finalizeNode_83286a80(void* node);
-void finalizeDungeonRoomStepParam(void* node);
-void finalizeModelViewer_832881e0(void* node);
-void finalizeNode_83289ca0(void* node);
-void finalizeNode_83292a70(void* node);
-void finalizeLimiterActorCountMgrParam_832d0fe0(void* node);
-void finalizeNode_832d1180(void* node);
-void finalizeNode_832d4080(void* node);
-void finalizeExecuteOneShotRequestGameScreenCaptureResize_832d5dd0(void* node);
-void finalizeSeqExecuteAddGameDataBase(void* node);
-void finalizeSeqExecuteAddGameDataFloat(void* node);
-void finalizeSeqExecuteAddGameDataInt_832d96f0(void* node);
-void finalizeSeqExecuteAddGameDataUInt_832d99c0(void* node);
-void finalizeSeqExecuteAddGameDataVector2_832d9c90(void* node);
-void finalizeSeqExecuteAddGameDataVector3_832d9f50(void* node);
-void finalizeSeqExecuteAddNonStructGameDataBase(void* node);
-void finalizeSeqExecuteAddNonStructGameDataUInt_832da870(void* node);
-void finalizeSeqExecuteAddNonStructGameDataVector2_832daad0(void* node);
-void finalizeSeqExecuteAddNonStructGameDataVector3_832dad30(void* node);
-void finalizeSeqExecuteCommitSave_832dc920(void* node);
-void finalizeSeqExecuteDebugExecutePrintPropertyString_832dd0e0(void* node);
-void finalizeSeqExecuteSaveFile_832e3d30(void* node);
-void finalizeSeqExecuteSetMenuBGTextureToPouchMgr_832e4b00(void* node);
-void finalizeSeqExecuteWaitCreateActorExceptModelCompose_832e6940(void* node);
-void finalizeSeqExecuteWaitCullingReady_832e6ce0(void* node);
-void finalizeSeqExecuteWaitInitializeEventMgr_832e75e0(void* node);
-void finalizeSeqExecuteWaitLoadDebugSave_832e7a80(void* node);
-void finalizeSeqExecuteWaitLoadEventSetting_832e7d40(void* node);
-void finalizeSeqQueryControllerHoldTimer_832e99f0(void* node);
-void finalizeSeqDestroyCaptionMgrSceneHeap(void* node);
-void finalizeSeqOneShotAddGameDataBase(void* node);
-void finalizeSeqOneShotAddGameDataFloat(void* node);
-void finalizeSeqOneShotAddGameDataInt_832eab50(void* node);
-void finalizeSeqOneShotAddGameDataUInt_832eae20(void* node);
-void finalizeSeqOneShotAddGameDataVector2_832eb0e0(void* node);
-void finalizeSeqOneShotAddGameDataVector3_832eb3a0(void* node);
-void finalizeSeqOneShotAddNonStructGameDataBase(void* node);
-void finalizeSeqOneShotAddNonStructGameDataFloat(void* node);
-void finalizeSeqOneShotAddNonStructGameDataUInt_832ebca0(void* node);
-void finalizeSeqOneShotAddNonStructGameDataVector2_832ebf00(void* node);
-void finalizeSeqOneShotAddNonStructGameDataVector3_832ec160(void* node);
-void finalizeSeqOneShotAllocTextureForIconCapture_832ec860(void* node);
-void finalizeSeqOneShotClearLODJudgeLayer_832edca0(void* node);
-void finalizeSeqOneShotDungeonRequestSendMessageEventProxyRequestActor_832f0600(void* node);
-void finalizeSeqOneShotEnableRestoreBG_832f0f80(void* node);
-void finalizeSeqOneShotEndMonitorRecord_832f1220(void* node);
-void finalizeSeqOneShotEventRequestForceSkip_832f1980(void* node);
-void finalizeSeqOneShotForbitNextOpenDirectSound_832f2870(void* node);
-void finalizeSeqOneShotFreeTextureForIconCapture_832f2a80(void* node);
-void finalizeSeqOneShotPlayedNaviEvent_832f9ad0(void* node);
-void finalizeSeqOneShotReleaseDucking_832fa470(void* node);
-void finalizeSeqOneShotRequestDucking_832fb0b0(void* node);
-void finalizeSeqOneShotRequestSaveLoadIcon_832fc4a0(void* node);
-void finalizeSeqOneShotResetForbidAutoTraverse_832fd4c0(void* node);
-void finalizeSeqOneShotResetForceIntervalFrame_832fd860(void* node);
-void finalizeSeqOneShotResetMenuInstantTips_832fdd10(void* node);
-void finalizeSeqOneShotResetSound_832fe4c0(void* node);
-void finalizeSeqOneShotSceneRequestCreateResidentActors_832fea30(void* node);
-void finalizeSeqOneShotSetCaptionMgrCanReceiveLoadRequest_832ffe90(void* node);
-void finalizeSeqOneShotSetForbidAutoTraverse_83301d60(void* node);
-void finalizeSeqOneShotSetGameDataAppearScarecrowFalseAll_83302380(void* node);
-void finalizeSeqOneShotSetGameDataBase(void* node);
-void finalizeSeqOneShotSetGameDataBinary(void* node);
-void finalizeSeqOneShotSetGameDataFloat_83302fd0(void* node);
-void finalizeSeqOneShotSetGameDataString16_833034f0(void* node);
-void finalizeSeqOneShotSetGameDataString32_83303840(void* node);
-void finalizeSeqOneShotSetGameDataString64_83303b90(void* node);
-void finalizeSeqOneShotSetGameDataUInt_83303e60(void* node);
-void finalizeSeqOneShotSetGameDataVector2_83304120(void* node);
-void finalizeSeqOneShotSetGameDataVector3_833043e0(void* node);
-void finalizeSeqOneShotSetLODJudgeLayer_83304db0(void* node);
-void finalizeSeqOneShotSetNonStructGameDataBase(void* node);
-void finalizeSeqOneShotSetNonStructGameDataString32_83307340(void* node);
-void finalizeSeqOneShotSetNonStructGameDataUInt_83307740(void* node);
-void finalizeSeqOneShotSetNonStructGameDataVector2_833079a0(void* node);
-void finalizeSeqOneShotSetRenderingModeCamera_83308530(void* node);
-void finalizeSeqOneShotSetUICurrentMapType_83309830(void* node);
-void finalizeSeqOneShotSetVisibleForMiniGameOnEvent_83309f70(void* node);
-void finalizeSeqOneShotSetupForDevelopMonitorPlay_8330a500(void* node);
-void finalizeSeqOneShotStartMonitorRecord_8330ab60(void* node);
-void finalizeSeqOneShotStopMessageVoice_8330ae90(void* node);
-void finalizeSeqOneShotStopSongEstimate_8330b090(void* node);
-void finalizeSeqOneShotUnloadFile_8330be30(void* node);
-void finalizeSeqOneShotUnloadScreenByLifetimeGroup_8330c310(void* node);
-void finalizeSeqOneshotEnableAutoConnectSpy_8330cd00(void* node);
-void finalizeSeqOneshotSetVisibleDebugTelop_8330d070(void* node);
-void finalizeSeqGetPrequelTimeDivision_8330da60(void* node);
-void finalizeSeqQueryBlackboardOverwriteParamAddBase(void* node);
-void finalizeSeqQueryBlackboardOverwriteParamAddBool(void* node);
-void finalizeSeqQueryBlackboardOverwriteParamAddF32_8330e240(void* node);
-void finalizeSeqQueryBlackboardOverwriteParamAddS32_8330e4b0(void* node);
-void finalizeSeqQueryBlackboardOverwriteParamAddU32_8330e860(void* node);
-void finalizeSeqQueryControllerGetStick_8330f0b0(void* node);
-void finalizeSeqQueryControllerReleaseMaskChecker_8330f8e0(void* node);
-void finalizeSeqQueryDungeonGetEventProxyRequestActorTrancesiverID_8330fee0(void* node);
-void finalizeSeqQueryGetCurrentLocation_83312160(void* node);
-void finalizeSeqQueryGetDate_83312bf0(void* node);
-void finalizeSeqQueryGetDungeonHintName_833130a0(void* node);
-void finalizeSeqQueryGetF32FromGameBancParam_83313350(void* node);
-void finalizeSeqQueryGetGameDataBase(void* node);
-void finalizeSeqQueryGetGameDataBoolExp_83313e40(void* node);
-void finalizeSeqQueryGetGameDataString16_83314ab0(void* node);
-void finalizeSeqQueryGetGameDataString32_83314e90(void* node);
-void finalizeSeqQueryGetGameDataString64_83315270(void* node);
-void finalizeSeqQueryGetGameDataUInt_83315970(void* node);
-void finalizeSeqQueryGetGameDataVector2_83315d90(void* node);
-void finalizeSeqQueryGetIsPlayerRidingTargetPrepareJump_83316870(void* node);
-void finalizeSeqQueryGetNonStructGameDataBase(void* node);
-void finalizeSeqQueryGetNonStructGameDataString32_83318260(void* node);
-void finalizeNode_833188d0(void* node);
-void finalizeNode_83318be0(void* node);
-void finalizeSeqQueryGetVector3iFromGameBancParam_8331a520(void* node);
-void finalizeSeqQueryHasAoCMQ_8331a8c0(void* node);
-void finalizeSeqQueryIsChangeGameDataBase_8331ade0(void* node);
-void finalizeSeqQueryIsChangeNonStructGameDataBase(void* node);
-void finalizeSeqQueryIsChangeNonStructGameDataEnum(void* node);
-void finalizeSeqQueryIsChangeNonStructGameDataInt_8331b630(void* node);
-void finalizeSeqQueryIsClosablePouch_8331bd70(void* node);
-void finalizeSeqQueryIsDisplayMiniMapOnEvent_8331c390(void* node);
-void finalizeSeqQueryIsEnableRandomPlayerStatus_8331c7b0(void* node);
-void finalizeSeqQueryIsExistScreen_8331d110(void* node);
-void finalizeSeqQueryIsInDungeon_8331d500(void* node);
-void finalizeSeqQueryIsLoadingPause_8331db10(void* node);
-void finalizeSeqQueryIsNaviAppear_8331dd60(void* node);
-void finalizeSeqQueryIsNeedRequestHintEvent_8331eb00(void* node);
-void finalizeSeqQueryIsOpenItemActionWindow_8331eeb0(void* node);
-void finalizeSeqQueryIsPlayerCalcState_8331f380(void* node);
-void finalizeSeqQueryIsPlayerLockOn_8331f5a0(void* node);
-void finalizeSeqQueryMathLessF32_83321480(void* node);
-void finalizeSeqQueryStringFormatInt_83322b00(void* node);
-void finalizeSeqSelectorMathCompareFloat_83323380(void* node);
-void finalizeNode_83325d90(void* node);
-void finalizeNode_83328590(void* node);
-void finalizeNode_8332dcb0(void* node);
-void finalizeNode_83330040(void* node);
-void finalizeNode_83332c10(void* node);
-void finalizeNode_83332cb0(void* node);
-void finalizeNode_83333080(void* node);
-void finalizeNode_833338c0(void* node);
-void finalizeNode_83335110(void* node);
-void finalizeNode_83335740(void* node);
-void finalizeNode_83336fa0(void* node);
-void finalizeNode_83337c50(void* node);
-void finalizegame_83337d80(void* node);
-void finalizeNode_83338ec0(void* node);
-void finalizeNode_83338f00(void* node);
-void finalizegame_833390c0(void* node);
-void finalizeAbsorptionTableCell(void* node);
-void finalizeBGMGeneralParam(void* node);
-void finalizeBaseNoiseControllerConfig(void* node);
-void finalizeBaseNoiseControllerSetting(void* node);
-void finalizeBaseNoiseGeneratorSetting(void* node);
-void finalizeBaseNoiseSettingParam(void* node);
-void finalizeBasePosInfoProviderSettingParam(void* node);
-void finalizeBgmAreaInfo(void* node);
-void finalizeBgmBaseParam(void* node);
-void finalizeBgmDuckingControllerParam(void* node);
-void finalizeBgmEnemyBattleParam(void* node);
-void finalizeBgmFadeData(void* node);
-void finalizeBgmGanonTowerParam_8334ad70(void* node);
-void finalizeBgmLostWoodParam(void* node);
-void finalizeBgmProcParam(void* node);
-void finalizeBgmPropertyName(void* node);
-void finalizeBgmProperty(void* node);
-void finalizeBgmPropertyRangeBase(void* node);
-void finalizeBgmPropertyRangeF32(void* node);
-void finalizeBgmPropertyRangeS32(void* node);
-void finalizeBgmPropertyS32(void* node);
-void finalizeBgmRangeF32(void* node);
-void finalizeBgmRangeS32(void* node);
-void finalizeBgmResumeParam(void* node);
-void finalizeBgmSuspendResumeParam_8334f500(void* node);
-void finalizeBgmVolumeControlParam(void* node);
-void finalizeBgmWindmillHouseParam(void* node);
-void finalizeDiffractionParam(void* node);
-void finalizeDirectivityParam(void* node);
-void finalizeDirectivityWithBackLobeParam(void* node);
-void finalizeEnvSoundAnimalActivitySetting(void* node);
-void finalizeEnvSoundBirdSetting(void* node);
-void finalizeEnvSoundBushSetting_83354680(void* node);
-void finalizeEnvSoundForestInsectSetting_83354f90(void* node);
-void finalizeEnvSoundGrassSetting_83357440(void* node);
-void finalizeEnvSoundRainSetting_8335b1d0(void* node);
-void finalizeEnvSoundShadeInsectSetting_8335c550(void* node);
-void finalizeEnvSoundTreeSetting(void* node);
-void finalizeEnvSoundWaterSetting(void* node);
-void finalizeEnvSoundWindSetting(void* node);
-void finalizeEnvWaterObjSetting_8335ff90(void* node);
-void finalizeEquipnentNoiseTableCell_83360670(void* node);
-void finalizeGameDataSequenceRangeBgmProperty(void* node);
-void finalizeGameDataToBgmPropertyParam(void* node);
-void finalizeBird_83362b30(void* node);
-void finalizeGameReverbControllerSetting(void* node);
-void finalizeGrassLeafFluctuatorSetting(void* node);
-void finalizeGroundMissingValueCheckerSetting(void* node);
-void finalizeI3DL2ReverbParam(void* node);
-void finalizeMultiOneshotDelayParam(void* node);
-void finalizePreActorCollectSetting(void* node);
-void finalizeNode_83367740(void* node);
-void finalizeReverbEnvCheckerSetting(void* node);
-void finalizeReverbParamSnapshot(void* node);
-void finalizeRoomReverbControllerSetting(void* node);
-void finalizeRoomReverbWallSetting(void* node);
-void finalizeSceneryParam(void* node);
-void finalizeSightlyValueCheckerSetting(void* node);
-void finalizeNode_8337e4e0(void* node);
-void finalizeNode_8337e640(void* node);
-void finalizegame_83380440(void* node);
-void finalizeNode_83380570(void* node);
-void finalizeNode_833805a0(void* node);
-void finalizeNode_83380850(void* node);
-void finalizeGameSound(void* node);
-void finalizeNode_8338f260(void* node);
-void finalizeNode_833922c0(void* node);
-void finalizeQueryMathGreaterThanF32(void* node);
-void finalizeQueryMathLessThanF32(void* node);
-void finalizeQueryMathMulS32(void* node);
-void finalizeQueryMathDivS32(void* node);
-void finalizeQueryMathGreaterThanS32(void* node);
-void finalizeQueryMathLessThanS32(void* node);
-void finalizeQueryMathAbsU32(void* node);
+void finalize_game_cls__UIChallengeAttentionScreen(void* node);
+void finalize_game_patrol__EventCaptureSetting(void* node);
+void finalize_game_cls__Class_84bba620(void* node);
+void finalize_game_cls__SenseParamBase__getName(void* node);
+void finalize_game_cls__Class_84bbb378(void* node);
+void finalize_game__PerceptionMgr(void* node);
+void finalize_game_cls__Class_84bbb5f0(void* node);
+void finalize_game_cls__Class_84e64260(void* node);
+void finalize_game_cls__CharacterResultPlayerApplyRigidBody(void* node);
+void finalize_game_cls__Class_84bbca80(void* node);
+void finalize_game_cls__GamePlayReport(void* node);
+void finalize_game_cls__Class_84bbcbe0(void* node);
+void finalize_game_cls__Class_84bbce98(void* node);
+void finalize_game_reaction__HitReactionConditionParamObjectMembers(void* node);
+void finalize_game_reaction__HitReactionDataSet(void* node);
+void finalize_game_reaction__HitReactionSystemSetting(void* node);
+void finalize_game_reaction__HitReactionUserEffect(void* node);
+void finalize_game_reaction__HitReactionUserSound(void* node);
+void finalize_game_reaction__HoldSettingParam(void* node);
+void finalize_game_cls__Class_84bbdca0(void* node);
+void finalize_game_cls__Class_84bbdcc0(void* node);
+void finalize_game_cls__Class_84bbe098(void* node);
+void finalize_game_cls__Class_84bbf1b8(void* node);
+void finalize_game_cls__Class_84e8c180(void* node);
+void finalize_game_cls__Class_84e8c1a0(void* node);
+void finalize_game_param__BancLoadMgrParam__vfn_0(void* node);
+void finalize_game_scene__DungeonMgr(void* node);
+void finalize_game_scene__DungeonParam(void* node);
+void finalize_game_scene__DungeonRoomEnvConditionList(void* node);
+void finalize_game_scene__DungeonRoomParam(void* node);
+void finalize_game_scene__DungeonRoomStepParam(void* node);
+void finalize_game_scene__ModelViewer(void* node);
+void finalize_game_cls__Class_84bc02f8(void* node);
+void finalize_game_cls__Class_84bc0608(void* node);
+void finalize_game_param__LimiterActorCountMgrParam__vfn_0(void* node);
+void finalize_game_cls__Class_84bc23c0(void* node);
+void finalize_game_cls__Class_84bc28c0(void* node);
+void finalize_game_ai__ExecuteOneShotRequestGameScreenCaptureResize(void* node);
+void finalize_game_ai__SeqExecuteAddGameDataBase(void* node);
+void finalize_game_ai__SeqExecuteAddGameDataFloat(void* node);
+void finalize_game_ai__SeqExecuteAddGameDataInt(void* node);
+void finalize_game_ai__SeqExecuteAddGameDataUInt(void* node);
+void finalize_game_ai__SeqExecuteAddGameDataVector2(void* node);
+void finalize_game_ai__SeqExecuteAddGameDataVector3(void* node);
+void finalize_game_ai__SeqExecuteAddNonStructGameDataBase(void* node);
+void finalize_game_ai__SeqExecuteAddNonStructGameDataUInt(void* node);
+void finalize_game_ai__SeqExecuteAddNonStructGameDataVector2(void* node);
+void finalize_game_ai__SeqExecuteAddNonStructGameDataVector3(void* node);
+void finalize_game_ai__SeqExecuteCommitSave(void* node);
+void finalize_game_ai__SeqExecuteDebugExecutePrintPropertyString(void* node);
+void finalize_game_ai__SeqExecuteSaveFile(void* node);
+void finalize_game_ai__SeqExecuteSetMenuBGTextureToPouchMgr(void* node);
+void finalize_game_ai__SeqExecuteWaitCreateActorExceptModelCompose(void* node);
+void finalize_game_ai__SeqExecuteWaitCullingReady(void* node);
+void finalize_game_ai__SeqExecuteWaitInitializeEventMgr(void* node);
+void finalize_game_ai__SeqExecuteWaitLoadDebugSave(void* node);
+void finalize_game_ai__SeqExecuteWaitLoadEventSetting(void* node);
+void finalize_game_ai__SeqQueryControllerHoldTimer(void* node);
+void finalize_game_ai__SeqDestroyCaptionMgrSceneHeap(void* node);
+void finalize_game_ai__SeqOneShotAddGameDataBase(void* node);
+void finalize_game_ai__SeqOneShotAddGameDataFloat(void* node);
+void finalize_game_ai__SeqOneShotAddGameDataInt(void* node);
+void finalize_game_ai__SeqOneShotAddGameDataUInt(void* node);
+void finalize_game_ai__SeqOneShotAddGameDataVector2(void* node);
+void finalize_game_ai__SeqOneShotAddGameDataVector3(void* node);
+void finalize_game_ai__SeqOneShotAddNonStructGameDataBase(void* node);
+void finalize_game_ai__SeqOneShotAddNonStructGameDataFloat(void* node);
+void finalize_game_ai__SeqOneShotAddNonStructGameDataUInt(void* node);
+void finalize_game_ai__SeqOneShotAddNonStructGameDataVector2(void* node);
+void finalize_game_ai__SeqOneShotAddNonStructGameDataVector3(void* node);
+void finalize_game_ai__SeqOneShotAllocTextureForIconCapture(void* node);
+void finalize_game_ai__SeqOneShotClearLODJudgeLayer(void* node);
+void finalize_game_ai__SeqOneShotDungeonRequestSendMessageEventProxyRequestActor(void* node);
+void finalize_game_ai__SeqOneShotEnableRestoreBG(void* node);
+void finalize_game_ai__SeqOneShotEndMonitorRecord(void* node);
+void finalize_game_ai__SeqOneShotEventRequestForceSkip(void* node);
+void finalize_game_ai__SeqOneShotForbitNextOpenDirectSound(void* node);
+void finalize_game_ai__SeqOneShotFreeTextureForIconCapture(void* node);
+void finalize_game_ai__SeqOneShotPlayedNaviEvent(void* node);
+void finalize_game_ai__SeqOneShotReleaseDucking(void* node);
+void finalize_game_ai__SeqOneShotRequestDucking(void* node);
+void finalize_game_ai__SeqOneShotRequestSaveLoadIcon(void* node);
+void finalize_game_ai__SeqOneShotResetForbidAutoTraverse(void* node);
+void finalize_game_ai__SeqOneShotResetForceIntervalFrame(void* node);
+void finalize_game_ai__SeqOneShotResetMenuInstantTips(void* node);
+void finalize_game_ai__SeqOneShotResetSound(void* node);
+void finalize_game_ai__SeqOneShotSceneRequestCreateResidentActors(void* node);
+void finalize_game_ai__SeqOneShotSetCaptionMgrCanReceiveLoadRequest(void* node);
+void finalize_game_ai__SeqOneShotSetForbidAutoTraverse(void* node);
+void finalize_game_ai__SeqOneShotSetGameDataAppearScarecrowFalseAll(void* node);
+void finalize_game_ai__SeqOneShotSetGameDataBase(void* node);
+void finalize_game_ai__SeqOneShotSetGameDataBinary(void* node);
+void finalize_game_ai__SeqOneShotSetGameDataFloat(void* node);
+void finalize_game_ai__SeqOneShotSetGameDataString16(void* node);
+void finalize_game_ai__SeqOneShotSetGameDataString32(void* node);
+void finalize_game_ai__SeqOneShotSetGameDataString64(void* node);
+void finalize_game_ai__SeqOneShotSetGameDataUInt(void* node);
+void finalize_game_ai__SeqOneShotSetGameDataVector2(void* node);
+void finalize_game_ai__SeqOneShotSetGameDataVector3(void* node);
+void finalize_game_ai__SeqOneShotSetLODJudgeLayer(void* node);
+void finalize_game_ai__SeqOneShotSetNonStructGameDataBase(void* node);
+void finalize_game_ai__SeqOneShotSetNonStructGameDataString32(void* node);
+void finalize_game_ai__SeqOneShotSetNonStructGameDataUInt(void* node);
+void finalize_game_ai__SeqOneShotSetNonStructGameDataVector2(void* node);
+void finalize_game_ai__SeqOneShotSetRenderingModeCamera(void* node);
+void finalize_game_ai__SeqOneShotSetUICurrentMapType(void* node);
+void finalize_game_ai__SeqOneShotSetVisibleForMiniGameOnEvent(void* node);
+void finalize_game_ai__SeqOneShotSetupForDevelopMonitorPlay(void* node);
+void finalize_game_ai__SeqOneShotStartMonitorRecord(void* node);
+void finalize_game_ai__SeqOneShotStopMessageVoice(void* node);
+void finalize_game_ai__SeqOneShotStopSongEstimate(void* node);
+void finalize_game_ai__SeqOneShotUnloadFile(void* node);
+void finalize_game_ai__SeqOneShotUnloadScreenByLifetimeGroup(void* node);
+void finalize_game_ai__SeqOneshotEnableAutoConnectSpy(void* node);
+void finalize_game_ai__SeqOneshotSetVisibleDebugTelop(void* node);
+void finalize_game_ai__SeqGetPrequelTimeDivision(void* node);
+void finalize_game_ai__SeqQueryBlackboardOverwriteParamAddBase(void* node);
+void finalize_game_ai__SeqQueryBlackboardOverwriteParamAddBool(void* node);
+void finalize_game_ai__SeqQueryBlackboardOverwriteParamAddF32(void* node);
+void finalize_game_ai__SeqQueryBlackboardOverwriteParamAddS32(void* node);
+void finalize_game_ai__SeqQueryBlackboardOverwriteParamAddU32(void* node);
+void finalize_game_ai__SeqQueryControllerGetStick(void* node);
+void finalize_game_ai__SeqQueryControllerReleaseMaskChecker(void* node);
+void finalize_game_ai__SeqQueryDungeonGetEventProxyRequestActorTrancesiverID(void* node);
+void finalize_game_ai__SeqQueryGetCurrentLocation(void* node);
+void finalize_game_ai__SeqQueryGetDate(void* node);
+void finalize_game_ai__SeqQueryGetDungeonHintName(void* node);
+void finalize_game_ai__SeqQueryGetF32FromGameBancParam(void* node);
+void finalize_game_ai__SeqQueryGetGameDataBase(void* node);
+void finalize_game_ai__SeqQueryGetGameDataBoolExp(void* node);
+void finalize_game_ai__SeqQueryGetGameDataString16(void* node);
+void finalize_game_ai__SeqQueryGetGameDataString32(void* node);
+void finalize_game_ai__SeqQueryGetGameDataString64(void* node);
+void finalize_game_ai__SeqQueryGetGameDataUInt(void* node);
+void finalize_game_ai__SeqQueryGetGameDataVector2(void* node);
+void finalize_game_ai__SeqQueryGetIsPlayerRidingTargetPrepareJump(void* node);
+void finalize_game_ai__SeqQueryGetNonStructGameDataBase(void* node);
+void finalize_game_ai__SeqQueryGetNonStructGameDataString32(void* node);
+void finalize_game_ai__Class_84e92ce8(void* node);
+void finalize_game_ai__Class_84e92d18(void* node);
+void finalize_game_ai__SeqQueryGetVector3iFromGameBancParam(void* node);
+void finalize_game_ai__SeqQueryHasAoCMQ(void* node);
+void finalize_game_ai__SeqQueryIsChangeGameDataBase(void* node);
+void finalize_game_ai__SeqQueryIsChangeNonStructGameDataBase(void* node);
+void finalize_game_ai__SeqQueryIsChangeNonStructGameDataEnum(void* node);
+void finalize_game_ai__SeqQueryIsChangeNonStructGameDataInt(void* node);
+void finalize_game_ai__SeqQueryIsClosablePouch(void* node);
+void finalize_game_ai__SeqQueryIsDisplayMiniMapOnEvent(void* node);
+void finalize_game_ai__SeqQueryIsEnableRandomPlayerStatus(void* node);
+void finalize_game_ai__SeqQueryIsExistScreen(void* node);
+void finalize_game_ai__SeqQueryIsInDungeon(void* node);
+void finalize_game_ai__SeqQueryIsLoadingPause(void* node);
+void finalize_game_ai__SeqQueryIsNaviAppear(void* node);
+void finalize_game_ai__SeqQueryIsNeedRequestHintEvent(void* node);
+void finalize_game_ai__SeqQueryIsOpenItemActionWindow(void* node);
+void finalize_game_ai__SeqQueryIsPlayerCalcState(void* node);
+void finalize_game_ai__SeqQueryIsPlayerLockOn(void* node);
+void finalize_game_ai__SeqQueryMathLessF32(void* node);
+void finalize_game_ai__SeqQueryStringFormatInt(void* node);
+void finalize_game_ai__SeqSelectorMathCompareFloat(void* node);
+void finalize_game_cls__Class_84bf0568(void* node);
+void finalize_game_cls__Class_84e93f78(void* node);
+void finalize_game_cls__Class_84bf0ed0(void* node);
+void finalize_game_cls__Class_84e94020_84bf1188(void* node);
+void finalize_game_cls__Class_84bf15e0(void* node);
+void finalize_game_cls__Class_84bf1638(void* node);
+void finalize_game_cls__Class_84bf1690(void* node);
+void finalize_game_cls__Class_84bf16f0(void* node);
+void finalize_game_cls__Class_84bf17a8(void* node);
+void finalize_game_cls__Class_84bf1938(void* node);
+void finalize_game_cls__Class_84bf1ba0(void* node);
+void finalize_game_cls__Class_84bf1be8(void* node);
+void finalize_game__NpcVoiceDirector(void* node);
+void finalize_game_cls__Class_84bf1ca0(void* node);
+void finalize_game_cls__Class_84bf1dd8(void* node);
+void finalize_game__NpcVoiceResource(void* node);
+void finalize_game_sound__AbsorptionTableCell(void* node);
+void finalize_game_sound__BGMGeneralParamObjectMembers(void* node);
+void finalize_game_sound__BaseNoiseControllerConfig(void* node);
+void finalize_game_sound__BaseNoiseControllerSetting(void* node);
+void finalize_game_sound__BaseNoiseGeneratorSetting(void* node);
+void finalize_game_sound__BaseNoiseSettingParam(void* node);
+void finalize_game_param__BasePosInfoProviderSettingParam__vfn_0(void* node);
+void finalize_game_sound__BgmAreaInfo(void* node);
+void finalize_game_param__BgmBaseParam__vfn_0(void* node);
+void finalize_game_sound__BgmDuckingControllerParam(void* node);
+void finalize_game_sound__BgmEnemyBattleParam(void* node);
+void finalize_game_sound__BgmFadeData(void* node);
+void finalize_game_sound__BgmGanonTowerParam(void* node);
+void finalize_game__sound_84bf35b8(void* node);
+void finalize_game_sound__BgmProcParam(void* node);
+void finalize_game_sound__BgmPropertyName(void* node);
+void finalize_game_cls__BgmProperty__vfn_0(void* node);
+void finalize_game_sound__BgmPropertyRangeBase(void* node);
+void finalize_game_cls__BgmPropertyRangeF32__vfn_0(void* node);
+void finalize_game_sound__BgmPropertyRangeS32__vfn_0(void* node);
+void finalize_game_sound__BgmPropertyS32(void* node);
+void finalize_game_sound__BgmRangeF32(void* node);
+void finalize_game_sound__BgmRangeS32(void* node);
+void finalize_game_sound__BgmResumeParam(void* node);
+void finalize_game_param__BgmSuspendResumeParam__vfn_0(void* node);
+void finalize_game_sound__BgmVolumeControlParam(void* node);
+void finalize_game_sound__BgmWindmillHouseParam(void* node);
+void finalize_game_sound__DiffractionParam(void* node);
+void finalize_game_sound__DirectivityParam(void* node);
+void finalize_game_sound__DirectivityWithBackLobeParam(void* node);
+void finalize_game_sound__EnvSoundAnimalActivitySetting(void* node);
+void finalize_game_sound__EnvSoundBirdSetting(void* node);
+void finalize_game_sound__EnvSoundBushSetting(void* node);
+void finalize_game_sound__EnvSoundForestInsectSetting(void* node);
+void finalize_game_sound__EnvSoundGrassSetting(void* node);
+void finalize_game_sound__EnvSoundRainSetting(void* node);
+void finalize_game_sound__EnvSoundShadeInsectSetting(void* node);
+void finalize_game_sound__EnvSoundTreeSetting(void* node);
+void finalize_game__sound_84bf4a88(void* node);
+void finalize_game__sound_84bf4be8(void* node);
+void finalize_game_sound__EnvWaterObjSetting(void* node);
+void finalize_game_sound__EquipnentNoiseTableCell(void* node);
+void finalize_game_sound__GameDataSequenceRangeBgmProperty(void* node);
+void finalize_game_sound__GameDataToBgmPropertyParam(void* node);
+void finalize_game_sound__Bird(void* node);
+void finalize_game_sound__GameReverbControllerSetting(void* node);
+void finalize_game_sound__GrassLeafFluctuatorSetting(void* node);
+void finalize_game_sound__GroundMissingValueCheckerSetting(void* node);
+void finalize_game_sound__I3DL2ReverbParam(void* node);
+void finalize_game_sound__MultiOneshotDelayParam(void* node);
+void finalize_game_sound__PreActorCollectSetting(void* node);
+void finalize_game__sound_84bf5828(void* node);
+void finalize_game_sound__ReverbEnvCheckerSetting(void* node);
+void finalize_game_sound__ReverbParamSnapshot(void* node);
+void finalize_game_sound__RoomReverbControllerSetting(void* node);
+void finalize_game_sound__RoomReverbWallSetting(void* node);
+void finalize_game_sound__SceneryParam(void* node);
+void finalize_game_sound__SightlyValueCheckerSetting(void* node);
+void finalize_game_cls__GameSoundSceneryMgr2(void* node);
+void finalize_game_cls__Class_84bf7200(void* node);
+void finalize_game__EventDirector(void* node);
+void finalize_game_cls__Class_84bf7310(void* node);
+void finalize_game_cls__Class_84bf7330(void* node);
+void finalize_game_cls__Class_84bf7450(void* node);
+void finalize_game_cls__GameSound(void* node);
+void finalize_game_cls__Class_84bf8380(void* node);
+void finalize_game_cls__Class_84bf86b0(void* node);
+void finalize_game_ai__QueryMathGreaterThanF32(void* node);
+void finalize_game_ai__QueryMathLessThanF32(void* node);
+void finalize_game_ai__QueryMathMulS32(void* node);
+void finalize_game_ai__QueryMathDivS32(void* node);
+void finalize_game_ai__QueryMathGreaterThanS32(void* node);
+void finalize_game_ai__QueryMathLessThanS32(void* node);
+void finalize_game_ai__QueryMathAbsU32(void* node);
 }
 
 namespace game::cls {
-
 void UIChallengeAttentionScreen::destroy() {
-    finalizeUIChallengeAttentionScreen(this);
+    finalize_game_cls__UIChallengeAttentionScreen(this);
     ::operator delete(this, sizeof(*this));
 }
-
-void EventCaptureSetting_8321c250::destroy() {
-    finalizeEventCaptureSetting_8321c250(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_8321c850::destroy() {
-    finalizeNode_8321c850(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83220e20::destroy() {
-    finalizeNode_83220e20(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83226220::destroy() {
-    finalizeNode_83226220(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_832263f0::destroy() {
-    finalizeNode_832263f0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83227680::destroy() {
-    finalizeNode_83227680(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_8323e6e0::destroy() {
-    finalizeNode_8323e6e0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void CharacterResultPlayerApplyRigidBody::destroy() {
-    finalizeCharacterResultPlayerApplyRigidBody(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83248230::destroy() {
-    finalizeNode_83248230(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void GamePlayReport::destroy() {
-    finalizeGamePlayReport(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83249c90::destroy() {
-    finalizeNode_83249c90(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_832518b0::destroy() {
-    finalizeNode_832518b0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void HitReactionConditionParam::destroy() {
-    finalizeHitReactionConditionParam(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void HitReactionDataSet::destroy() {
-    finalizeHitReactionDataSet(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void HitReactionSystemSetting::destroy() {
-    finalizeHitReactionSystemSetting(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void HitReactionUserEffect::destroy() {
-    finalizeHitReactionUserEffect(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void HitReactionUserSound_83266450::destroy() {
-    finalizeHitReactionUserSound_83266450(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void HoldSettingParam::destroy() {
-    finalizeHoldSettingParam(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83267440::destroy() {
-    finalizeNode_83267440(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_832689d0::destroy() {
-    finalizeNode_832689d0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_8326a6c0::destroy() {
-    finalizeNode_8326a6c0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_8327ccc0::destroy() {
-    finalizeNode_8327ccc0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_8327d0d0::destroy() {
-    finalizeNode_8327d0d0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_8327d4d0::destroy() {
-    finalizeNode_8327d4d0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void BancLoadMgrParam_832826d0::destroy() {
-    finalizeBancLoadMgrParam_832826d0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void DungeonMgr_83282d00::destroy() {
-    finalizeDungeonMgr_83282d00(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void DungeonParam::destroy() {
-    finalizeDungeonParam(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void DungeonRoomEnvConditionList::destroy() {
-    finalizeDungeonRoomEnvConditionList(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83286a80::destroy() {
-    finalizeNode_83286a80(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void DungeonRoomStepParam::destroy() {
-    finalizeDungeonRoomStepParam(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void ModelViewer_832881e0::destroy() {
-    finalizeModelViewer_832881e0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83289ca0::destroy() {
-    finalizeNode_83289ca0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83292a70::destroy() {
-    finalizeNode_83292a70(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void LimiterActorCountMgrParam_832d0fe0::destroy() {
-    finalizeLimiterActorCountMgrParam_832d0fe0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_832d1180::destroy() {
-    finalizeNode_832d1180(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_832d4080::destroy() {
-    finalizeNode_832d4080(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void ExecuteOneShotRequestGameScreenCaptureResize_832d5dd0::destroy() {
-    finalizeExecuteOneShotRequestGameScreenCaptureResize_832d5dd0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SeqExecuteAddGameDataBase::destroy() {
-    finalizeSeqExecuteAddGameDataBase(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SeqExecuteAddGameDataFloat::destroy() {
-    finalizeSeqExecuteAddGameDataFloat(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SeqExecuteAddGameDataInt_832d96f0::destroy() {
-    finalizeSeqExecuteAddGameDataInt_832d96f0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SeqExecuteAddGameDataUInt_832d99c0::destroy() {
-    finalizeSeqExecuteAddGameDataUInt_832d99c0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SeqExecuteAddGameDataVector2_832d9c90::destroy() {
-    finalizeSeqExecuteAddGameDataVector2_832d9c90(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SeqExecuteAddGameDataVector3_832d9f50::destroy() {
-    finalizeSeqExecuteAddGameDataVector3_832d9f50(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SeqExecuteAddNonStructGameDataBase::destroy() {
-    finalizeSeqExecuteAddNonStructGameDataBase(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SeqExecuteAddNonStructGameDataUInt_832da870::destroy() {
-    finalizeSeqExecuteAddNonStructGameDataUInt_832da870(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SeqExecuteAddNonStructGameDataVector2_832daad0::destroy() {
-    finalizeSeqExecuteAddNonStructGameDataVector2_832daad0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SeqExecuteAddNonStructGameDataVector3_832dad30::destroy() {
-    finalizeSeqExecuteAddNonStructGameDataVector3_832dad30(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SeqExecuteCommitSave_832dc920::destroy() {
-    finalizeSeqExecuteCommitSave_832dc920(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SeqExecuteDebugExecutePrintPropertyString_832dd0e0::destroy() {
-    finalizeSeqExecuteDebugExecutePrintPropertyString_832dd0e0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SeqExecuteSaveFile_832e3d30::destroy() {
-    finalizeSeqExecuteSaveFile_832e3d30(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SeqExecuteSetMenuBGTextureToPouchMgr_832e4b00::destroy() {
-    finalizeSeqExecuteSetMenuBGTextureToPouchMgr_832e4b00(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SeqExecuteWaitCreateActorExceptModelCompose_832e6940::destroy() {
-    finalizeSeqExecuteWaitCreateActorExceptModelCompose_832e6940(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SeqExecuteWaitCullingReady_832e6ce0::destroy() {
-    finalizeSeqExecuteWaitCullingReady_832e6ce0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SeqExecuteWaitInitializeEventMgr_832e75e0::destroy() {
-    finalizeSeqExecuteWaitInitializeEventMgr_832e75e0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SeqExecuteWaitLoadDebugSave_832e7a80::destroy() {
-    finalizeSeqExecuteWaitLoadDebugSave_832e7a80(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SeqExecuteWaitLoadEventSetting_832e7d40::destroy() {
-    finalizeSeqExecuteWaitLoadEventSetting_832e7d40(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SeqQueryControllerHoldTimer_832e99f0::destroy() {
-    finalizeSeqQueryControllerHoldTimer_832e99f0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SeqDestroyCaptionMgrSceneHeap::destroy() {
-    finalizeSeqDestroyCaptionMgrSceneHeap(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SeqOneShotAddGameDataBase::destroy() {
-    finalizeSeqOneShotAddGameDataBase(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SeqOneShotAddGameDataFloat::destroy() {
-    finalizeSeqOneShotAddGameDataFloat(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SeqOneShotAddGameDataInt_832eab50::destroy() {
-    finalizeSeqOneShotAddGameDataInt_832eab50(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SeqOneShotAddGameDataUInt_832eae20::destroy() {
-    finalizeSeqOneShotAddGameDataUInt_832eae20(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SeqOneShotAddGameDataVector2_832eb0e0::destroy() {
-    finalizeSeqOneShotAddGameDataVector2_832eb0e0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SeqOneShotAddGameDataVector3_832eb3a0::destroy() {
-    finalizeSeqOneShotAddGameDataVector3_832eb3a0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SeqOneShotAddNonStructGameDataBase::destroy() {
-    finalizeSeqOneShotAddNonStructGameDataBase(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SeqOneShotAddNonStructGameDataFloat::destroy() {
-    finalizeSeqOneShotAddNonStructGameDataFloat(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SeqOneShotAddNonStructGameDataUInt_832ebca0::destroy() {
-    finalizeSeqOneShotAddNonStructGameDataUInt_832ebca0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SeqOneShotAddNonStructGameDataVector2_832ebf00::destroy() {
-    finalizeSeqOneShotAddNonStructGameDataVector2_832ebf00(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SeqOneShotAddNonStructGameDataVector3_832ec160::destroy() {
-    finalizeSeqOneShotAddNonStructGameDataVector3_832ec160(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SeqOneShotAllocTextureForIconCapture_832ec860::destroy() {
-    finalizeSeqOneShotAllocTextureForIconCapture_832ec860(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SeqOneShotClearLODJudgeLayer_832edca0::destroy() {
-    finalizeSeqOneShotClearLODJudgeLayer_832edca0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SeqOneShotDungeonRequestSendMessageEventProxyRequestActor_832f0600::destroy() {
-    finalizeSeqOneShotDungeonRequestSendMessageEventProxyRequestActor_832f0600(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SeqOneShotEnableRestoreBG_832f0f80::destroy() {
-    finalizeSeqOneShotEnableRestoreBG_832f0f80(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SeqOneShotEndMonitorRecord_832f1220::destroy() {
-    finalizeSeqOneShotEndMonitorRecord_832f1220(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SeqOneShotEventRequestForceSkip_832f1980::destroy() {
-    finalizeSeqOneShotEventRequestForceSkip_832f1980(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SeqOneShotForbitNextOpenDirectSound_832f2870::destroy() {
-    finalizeSeqOneShotForbitNextOpenDirectSound_832f2870(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SeqOneShotFreeTextureForIconCapture_832f2a80::destroy() {
-    finalizeSeqOneShotFreeTextureForIconCapture_832f2a80(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SeqOneShotPlayedNaviEvent_832f9ad0::destroy() {
-    finalizeSeqOneShotPlayedNaviEvent_832f9ad0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SeqOneShotReleaseDucking_832fa470::destroy() {
-    finalizeSeqOneShotReleaseDucking_832fa470(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SeqOneShotRequestDucking_832fb0b0::destroy() {
-    finalizeSeqOneShotRequestDucking_832fb0b0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SeqOneShotRequestSaveLoadIcon_832fc4a0::destroy() {
-    finalizeSeqOneShotRequestSaveLoadIcon_832fc4a0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SeqOneShotResetForbidAutoTraverse_832fd4c0::destroy() {
-    finalizeSeqOneShotResetForbidAutoTraverse_832fd4c0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SeqOneShotResetForceIntervalFrame_832fd860::destroy() {
-    finalizeSeqOneShotResetForceIntervalFrame_832fd860(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SeqOneShotResetMenuInstantTips_832fdd10::destroy() {
-    finalizeSeqOneShotResetMenuInstantTips_832fdd10(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SeqOneShotResetSound_832fe4c0::destroy() {
-    finalizeSeqOneShotResetSound_832fe4c0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SeqOneShotSceneRequestCreateResidentActors_832fea30::destroy() {
-    finalizeSeqOneShotSceneRequestCreateResidentActors_832fea30(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SeqOneShotSetCaptionMgrCanReceiveLoadRequest_832ffe90::destroy() {
-    finalizeSeqOneShotSetCaptionMgrCanReceiveLoadRequest_832ffe90(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SeqOneShotSetForbidAutoTraverse_83301d60::destroy() {
-    finalizeSeqOneShotSetForbidAutoTraverse_83301d60(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SeqOneShotSetGameDataAppearScarecrowFalseAll_83302380::destroy() {
-    finalizeSeqOneShotSetGameDataAppearScarecrowFalseAll_83302380(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SeqOneShotSetGameDataBase::destroy() {
-    finalizeSeqOneShotSetGameDataBase(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SeqOneShotSetGameDataBinary::destroy() {
-    finalizeSeqOneShotSetGameDataBinary(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SeqOneShotSetGameDataFloat_83302fd0::destroy() {
-    finalizeSeqOneShotSetGameDataFloat_83302fd0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SeqOneShotSetGameDataString16_833034f0::destroy() {
-    finalizeSeqOneShotSetGameDataString16_833034f0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SeqOneShotSetGameDataString32_83303840::destroy() {
-    finalizeSeqOneShotSetGameDataString32_83303840(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SeqOneShotSetGameDataString64_83303b90::destroy() {
-    finalizeSeqOneShotSetGameDataString64_83303b90(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SeqOneShotSetGameDataUInt_83303e60::destroy() {
-    finalizeSeqOneShotSetGameDataUInt_83303e60(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SeqOneShotSetGameDataVector2_83304120::destroy() {
-    finalizeSeqOneShotSetGameDataVector2_83304120(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SeqOneShotSetGameDataVector3_833043e0::destroy() {
-    finalizeSeqOneShotSetGameDataVector3_833043e0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SeqOneShotSetLODJudgeLayer_83304db0::destroy() {
-    finalizeSeqOneShotSetLODJudgeLayer_83304db0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SeqOneShotSetNonStructGameDataBase::destroy() {
-    finalizeSeqOneShotSetNonStructGameDataBase(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SeqOneShotSetNonStructGameDataString32_83307340::destroy() {
-    finalizeSeqOneShotSetNonStructGameDataString32_83307340(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SeqOneShotSetNonStructGameDataUInt_83307740::destroy() {
-    finalizeSeqOneShotSetNonStructGameDataUInt_83307740(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SeqOneShotSetNonStructGameDataVector2_833079a0::destroy() {
-    finalizeSeqOneShotSetNonStructGameDataVector2_833079a0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SeqOneShotSetRenderingModeCamera_83308530::destroy() {
-    finalizeSeqOneShotSetRenderingModeCamera_83308530(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SeqOneShotSetUICurrentMapType_83309830::destroy() {
-    finalizeSeqOneShotSetUICurrentMapType_83309830(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SeqOneShotSetVisibleForMiniGameOnEvent_83309f70::destroy() {
-    finalizeSeqOneShotSetVisibleForMiniGameOnEvent_83309f70(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SeqOneShotSetupForDevelopMonitorPlay_8330a500::destroy() {
-    finalizeSeqOneShotSetupForDevelopMonitorPlay_8330a500(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SeqOneShotStartMonitorRecord_8330ab60::destroy() {
-    finalizeSeqOneShotStartMonitorRecord_8330ab60(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SeqOneShotStopMessageVoice_8330ae90::destroy() {
-    finalizeSeqOneShotStopMessageVoice_8330ae90(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SeqOneShotStopSongEstimate_8330b090::destroy() {
-    finalizeSeqOneShotStopSongEstimate_8330b090(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SeqOneShotUnloadFile_8330be30::destroy() {
-    finalizeSeqOneShotUnloadFile_8330be30(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SeqOneShotUnloadScreenByLifetimeGroup_8330c310::destroy() {
-    finalizeSeqOneShotUnloadScreenByLifetimeGroup_8330c310(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SeqOneshotEnableAutoConnectSpy_8330cd00::destroy() {
-    finalizeSeqOneshotEnableAutoConnectSpy_8330cd00(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SeqOneshotSetVisibleDebugTelop_8330d070::destroy() {
-    finalizeSeqOneshotSetVisibleDebugTelop_8330d070(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SeqGetPrequelTimeDivision_8330da60::destroy() {
-    finalizeSeqGetPrequelTimeDivision_8330da60(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SeqQueryBlackboardOverwriteParamAddBase::destroy() {
-    finalizeSeqQueryBlackboardOverwriteParamAddBase(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SeqQueryBlackboardOverwriteParamAddBool::destroy() {
-    finalizeSeqQueryBlackboardOverwriteParamAddBool(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SeqQueryBlackboardOverwriteParamAddF32_8330e240::destroy() {
-    finalizeSeqQueryBlackboardOverwriteParamAddF32_8330e240(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SeqQueryBlackboardOverwriteParamAddS32_8330e4b0::destroy() {
-    finalizeSeqQueryBlackboardOverwriteParamAddS32_8330e4b0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SeqQueryBlackboardOverwriteParamAddU32_8330e860::destroy() {
-    finalizeSeqQueryBlackboardOverwriteParamAddU32_8330e860(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SeqQueryControllerGetStick_8330f0b0::destroy() {
-    finalizeSeqQueryControllerGetStick_8330f0b0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SeqQueryControllerReleaseMaskChecker_8330f8e0::destroy() {
-    finalizeSeqQueryControllerReleaseMaskChecker_8330f8e0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SeqQueryDungeonGetEventProxyRequestActorTrancesiverID_8330fee0::destroy() {
-    finalizeSeqQueryDungeonGetEventProxyRequestActorTrancesiverID_8330fee0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SeqQueryGetCurrentLocation_83312160::destroy() {
-    finalizeSeqQueryGetCurrentLocation_83312160(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SeqQueryGetDate_83312bf0::destroy() {
-    finalizeSeqQueryGetDate_83312bf0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SeqQueryGetDungeonHintName_833130a0::destroy() {
-    finalizeSeqQueryGetDungeonHintName_833130a0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SeqQueryGetF32FromGameBancParam_83313350::destroy() {
-    finalizeSeqQueryGetF32FromGameBancParam_83313350(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SeqQueryGetGameDataBase::destroy() {
-    finalizeSeqQueryGetGameDataBase(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SeqQueryGetGameDataBoolExp_83313e40::destroy() {
-    finalizeSeqQueryGetGameDataBoolExp_83313e40(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SeqQueryGetGameDataString16_83314ab0::destroy() {
-    finalizeSeqQueryGetGameDataString16_83314ab0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SeqQueryGetGameDataString32_83314e90::destroy() {
-    finalizeSeqQueryGetGameDataString32_83314e90(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SeqQueryGetGameDataString64_83315270::destroy() {
-    finalizeSeqQueryGetGameDataString64_83315270(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SeqQueryGetGameDataUInt_83315970::destroy() {
-    finalizeSeqQueryGetGameDataUInt_83315970(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SeqQueryGetGameDataVector2_83315d90::destroy() {
-    finalizeSeqQueryGetGameDataVector2_83315d90(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SeqQueryGetIsPlayerRidingTargetPrepareJump_83316870::destroy() {
-    finalizeSeqQueryGetIsPlayerRidingTargetPrepareJump_83316870(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SeqQueryGetNonStructGameDataBase::destroy() {
-    finalizeSeqQueryGetNonStructGameDataBase(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SeqQueryGetNonStructGameDataString32_83318260::destroy() {
-    finalizeSeqQueryGetNonStructGameDataString32_83318260(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_833188d0::destroy() {
-    finalizeNode_833188d0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83318be0::destroy() {
-    finalizeNode_83318be0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SeqQueryGetVector3iFromGameBancParam_8331a520::destroy() {
-    finalizeSeqQueryGetVector3iFromGameBancParam_8331a520(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SeqQueryHasAoCMQ_8331a8c0::destroy() {
-    finalizeSeqQueryHasAoCMQ_8331a8c0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SeqQueryIsChangeGameDataBase_8331ade0::destroy() {
-    finalizeSeqQueryIsChangeGameDataBase_8331ade0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SeqQueryIsChangeNonStructGameDataBase::destroy() {
-    finalizeSeqQueryIsChangeNonStructGameDataBase(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SeqQueryIsChangeNonStructGameDataEnum::destroy() {
-    finalizeSeqQueryIsChangeNonStructGameDataEnum(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SeqQueryIsChangeNonStructGameDataInt_8331b630::destroy() {
-    finalizeSeqQueryIsChangeNonStructGameDataInt_8331b630(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SeqQueryIsClosablePouch_8331bd70::destroy() {
-    finalizeSeqQueryIsClosablePouch_8331bd70(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SeqQueryIsDisplayMiniMapOnEvent_8331c390::destroy() {
-    finalizeSeqQueryIsDisplayMiniMapOnEvent_8331c390(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SeqQueryIsEnableRandomPlayerStatus_8331c7b0::destroy() {
-    finalizeSeqQueryIsEnableRandomPlayerStatus_8331c7b0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SeqQueryIsExistScreen_8331d110::destroy() {
-    finalizeSeqQueryIsExistScreen_8331d110(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SeqQueryIsInDungeon_8331d500::destroy() {
-    finalizeSeqQueryIsInDungeon_8331d500(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SeqQueryIsLoadingPause_8331db10::destroy() {
-    finalizeSeqQueryIsLoadingPause_8331db10(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SeqQueryIsNaviAppear_8331dd60::destroy() {
-    finalizeSeqQueryIsNaviAppear_8331dd60(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SeqQueryIsNeedRequestHintEvent_8331eb00::destroy() {
-    finalizeSeqQueryIsNeedRequestHintEvent_8331eb00(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SeqQueryIsOpenItemActionWindow_8331eeb0::destroy() {
-    finalizeSeqQueryIsOpenItemActionWindow_8331eeb0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SeqQueryIsPlayerCalcState_8331f380::destroy() {
-    finalizeSeqQueryIsPlayerCalcState_8331f380(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SeqQueryIsPlayerLockOn_8331f5a0::destroy() {
-    finalizeSeqQueryIsPlayerLockOn_8331f5a0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SeqQueryMathLessF32_83321480::destroy() {
-    finalizeSeqQueryMathLessF32_83321480(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SeqQueryStringFormatInt_83322b00::destroy() {
-    finalizeSeqQueryStringFormatInt_83322b00(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SeqSelectorMathCompareFloat_83323380::destroy() {
-    finalizeSeqSelectorMathCompareFloat_83323380(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83325d90::destroy() {
-    finalizeNode_83325d90(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83328590::destroy() {
-    finalizeNode_83328590(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_8332dcb0::destroy() {
-    finalizeNode_8332dcb0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83330040::destroy() {
-    finalizeNode_83330040(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83332c10::destroy() {
-    finalizeNode_83332c10(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83332cb0::destroy() {
-    finalizeNode_83332cb0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83333080::destroy() {
-    finalizeNode_83333080(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_833338c0::destroy() {
-    finalizeNode_833338c0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83335110::destroy() {
-    finalizeNode_83335110(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83335740::destroy() {
-    finalizeNode_83335740(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83336fa0::destroy() {
-    finalizeNode_83336fa0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83337c50::destroy() {
-    finalizeNode_83337c50(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void game_83337d80::destroy() {
-    finalizegame_83337d80(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83338ec0::destroy() {
-    finalizeNode_83338ec0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83338f00::destroy() {
-    finalizeNode_83338f00(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void game_833390c0::destroy() {
-    finalizegame_833390c0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void AbsorptionTableCell::destroy() {
-    finalizeAbsorptionTableCell(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void BGMGeneralParam::destroy() {
-    finalizeBGMGeneralParam(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void BaseNoiseControllerConfig::destroy() {
-    finalizeBaseNoiseControllerConfig(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void BaseNoiseControllerSetting::destroy() {
-    finalizeBaseNoiseControllerSetting(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void BaseNoiseGeneratorSetting::destroy() {
-    finalizeBaseNoiseGeneratorSetting(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void BaseNoiseSettingParam::destroy() {
-    finalizeBaseNoiseSettingParam(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void BasePosInfoProviderSettingParam::destroy() {
-    finalizeBasePosInfoProviderSettingParam(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void BgmAreaInfo::destroy() {
-    finalizeBgmAreaInfo(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void BgmBaseParam::destroy() {
-    finalizeBgmBaseParam(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void BgmDuckingControllerParam::destroy() {
-    finalizeBgmDuckingControllerParam(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void BgmEnemyBattleParam::destroy() {
-    finalizeBgmEnemyBattleParam(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void BgmFadeData::destroy() {
-    finalizeBgmFadeData(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void BgmGanonTowerParam_8334ad70::destroy() {
-    finalizeBgmGanonTowerParam_8334ad70(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void BgmLostWoodParam::destroy() {
-    finalizeBgmLostWoodParam(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void BgmProcParam::destroy() {
-    finalizeBgmProcParam(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void BgmPropertyName::destroy() {
-    finalizeBgmPropertyName(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void BgmProperty::destroy() {
-    finalizeBgmProperty(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void BgmPropertyRangeBase::destroy() {
-    finalizeBgmPropertyRangeBase(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void BgmPropertyRangeF32::destroy() {
-    finalizeBgmPropertyRangeF32(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void BgmPropertyRangeS32::destroy() {
-    finalizeBgmPropertyRangeS32(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void BgmPropertyS32::destroy() {
-    finalizeBgmPropertyS32(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void BgmRangeF32::destroy() {
-    finalizeBgmRangeF32(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void BgmRangeS32::destroy() {
-    finalizeBgmRangeS32(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void BgmResumeParam::destroy() {
-    finalizeBgmResumeParam(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void BgmSuspendResumeParam_8334f500::destroy() {
-    finalizeBgmSuspendResumeParam_8334f500(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void BgmVolumeControlParam::destroy() {
-    finalizeBgmVolumeControlParam(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void BgmWindmillHouseParam::destroy() {
-    finalizeBgmWindmillHouseParam(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void DiffractionParam::destroy() {
-    finalizeDiffractionParam(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void DirectivityParam::destroy() {
-    finalizeDirectivityParam(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void DirectivityWithBackLobeParam::destroy() {
-    finalizeDirectivityWithBackLobeParam(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void EnvSoundAnimalActivitySetting::destroy() {
-    finalizeEnvSoundAnimalActivitySetting(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void EnvSoundBirdSetting::destroy() {
-    finalizeEnvSoundBirdSetting(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void EnvSoundBushSetting_83354680::destroy() {
-    finalizeEnvSoundBushSetting_83354680(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void EnvSoundForestInsectSetting_83354f90::destroy() {
-    finalizeEnvSoundForestInsectSetting_83354f90(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void EnvSoundGrassSetting_83357440::destroy() {
-    finalizeEnvSoundGrassSetting_83357440(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void EnvSoundRainSetting_8335b1d0::destroy() {
-    finalizeEnvSoundRainSetting_8335b1d0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void EnvSoundShadeInsectSetting_8335c550::destroy() {
-    finalizeEnvSoundShadeInsectSetting_8335c550(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void EnvSoundTreeSetting::destroy() {
-    finalizeEnvSoundTreeSetting(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void EnvSoundWaterSetting::destroy() {
-    finalizeEnvSoundWaterSetting(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void EnvSoundWindSetting::destroy() {
-    finalizeEnvSoundWindSetting(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void EnvWaterObjSetting_8335ff90::destroy() {
-    finalizeEnvWaterObjSetting_8335ff90(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void EquipnentNoiseTableCell_83360670::destroy() {
-    finalizeEquipnentNoiseTableCell_83360670(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void GameDataSequenceRangeBgmProperty::destroy() {
-    finalizeGameDataSequenceRangeBgmProperty(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void GameDataToBgmPropertyParam::destroy() {
-    finalizeGameDataToBgmPropertyParam(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Bird_83362b30::destroy() {
-    finalizeBird_83362b30(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void GameReverbControllerSetting::destroy() {
-    finalizeGameReverbControllerSetting(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void GrassLeafFluctuatorSetting::destroy() {
-    finalizeGrassLeafFluctuatorSetting(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void GroundMissingValueCheckerSetting::destroy() {
-    finalizeGroundMissingValueCheckerSetting(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void I3DL2ReverbParam::destroy() {
-    finalizeI3DL2ReverbParam(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void MultiOneshotDelayParam::destroy() {
-    finalizeMultiOneshotDelayParam(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void PreActorCollectSetting::destroy() {
-    finalizePreActorCollectSetting(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83367740::destroy() {
-    finalizeNode_83367740(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void ReverbEnvCheckerSetting::destroy() {
-    finalizeReverbEnvCheckerSetting(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void ReverbParamSnapshot::destroy() {
-    finalizeReverbParamSnapshot(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void RoomReverbControllerSetting::destroy() {
-    finalizeRoomReverbControllerSetting(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void RoomReverbWallSetting::destroy() {
-    finalizeRoomReverbWallSetting(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SceneryParam::destroy() {
-    finalizeSceneryParam(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void SightlyValueCheckerSetting::destroy() {
-    finalizeSightlyValueCheckerSetting(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_8337e4e0::destroy() {
-    finalizeNode_8337e4e0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_8337e640::destroy() {
-    finalizeNode_8337e640(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void game_83380440::destroy() {
-    finalizegame_83380440(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83380570::destroy() {
-    finalizeNode_83380570(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_833805a0::destroy() {
-    finalizeNode_833805a0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_83380850::destroy() {
-    finalizeNode_83380850(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void GameSound::destroy() {
-    finalizeGameSound(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_8338f260::destroy() {
-    finalizeNode_8338f260(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_833922c0::destroy() {
-    finalizeNode_833922c0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void QueryMathGreaterThanF32::destroy() {
-    finalizeQueryMathGreaterThanF32(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void QueryMathLessThanF32::destroy() {
-    finalizeQueryMathLessThanF32(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void QueryMathMulS32::destroy() {
-    finalizeQueryMathMulS32(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void QueryMathDivS32::destroy() {
-    finalizeQueryMathDivS32(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void QueryMathGreaterThanS32::destroy() {
-    finalizeQueryMathGreaterThanS32(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void QueryMathLessThanS32::destroy() {
-    finalizeQueryMathLessThanS32(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void QueryMathAbsU32::destroy() {
-    finalizeQueryMathAbsU32(this);
-    ::operator delete(this, sizeof(*this));
-}
-
 }  // namespace game::cls
+
+namespace game::patrol {
+void EventCaptureSetting::destroy() {
+    finalize_game_patrol__EventCaptureSetting(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::patrol
+
+namespace game::cls {
+void Class_84bba620::destroy() {
+    finalize_game_cls__Class_84bba620(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void SenseParamBase__getName::destroy() {
+    finalize_game_cls__SenseParamBase__getName(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84bbb378::destroy() {
+    finalize_game_cls__Class_84bbb378(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game {
+void PerceptionMgr::destroy() {
+    finalize_game__PerceptionMgr(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game
+
+namespace game::cls {
+void Class_84bbb5f0::destroy() {
+    finalize_game_cls__Class_84bbb5f0(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84e64260::destroy() {
+    finalize_game_cls__Class_84e64260(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void CharacterResultPlayerApplyRigidBody::destroy() {
+    finalize_game_cls__CharacterResultPlayerApplyRigidBody(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84bbca80::destroy() {
+    finalize_game_cls__Class_84bbca80(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void GamePlayReport::destroy() {
+    finalize_game_cls__GamePlayReport(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84bbcbe0::destroy() {
+    finalize_game_cls__Class_84bbcbe0(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84bbce98::destroy() {
+    finalize_game_cls__Class_84bbce98(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::reaction {
+void HitReactionConditionParamObjectMembers::destroy() {
+    finalize_game_reaction__HitReactionConditionParamObjectMembers(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::reaction
+
+namespace game::reaction {
+void HitReactionDataSet::destroy() {
+    finalize_game_reaction__HitReactionDataSet(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::reaction
+
+namespace game::reaction {
+void HitReactionSystemSetting::destroy() {
+    finalize_game_reaction__HitReactionSystemSetting(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::reaction
+
+namespace game::reaction {
+void HitReactionUserEffect::destroy() {
+    finalize_game_reaction__HitReactionUserEffect(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::reaction
+
+namespace game::reaction {
+void HitReactionUserSound::destroy() {
+    finalize_game_reaction__HitReactionUserSound(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::reaction
+
+namespace game::reaction {
+void HoldSettingParam::destroy() {
+    finalize_game_reaction__HoldSettingParam(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::reaction
+
+namespace game::cls {
+void Class_84bbdca0::destroy() {
+    finalize_game_cls__Class_84bbdca0(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84bbdcc0::destroy() {
+    finalize_game_cls__Class_84bbdcc0(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84bbe098::destroy() {
+    finalize_game_cls__Class_84bbe098(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84bbf1b8::destroy() {
+    finalize_game_cls__Class_84bbf1b8(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84e8c180::destroy() {
+    finalize_game_cls__Class_84e8c180(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84e8c1a0::destroy() {
+    finalize_game_cls__Class_84e8c1a0(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::param {
+void BancLoadMgrParam__vfn_0::destroy() {
+    finalize_game_param__BancLoadMgrParam__vfn_0(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::param
+
+namespace game::scene {
+void DungeonMgr::destroy() {
+    finalize_game_scene__DungeonMgr(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::scene
+
+namespace game::scene {
+void DungeonParam::destroy() {
+    finalize_game_scene__DungeonParam(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::scene
+
+namespace game::scene {
+void DungeonRoomEnvConditionList::destroy() {
+    finalize_game_scene__DungeonRoomEnvConditionList(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::scene
+
+namespace game::scene {
+void DungeonRoomParam::destroy() {
+    finalize_game_scene__DungeonRoomParam(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::scene
+
+namespace game::scene {
+void DungeonRoomStepParam::destroy() {
+    finalize_game_scene__DungeonRoomStepParam(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::scene
+
+namespace game::scene {
+void ModelViewer::destroy() {
+    finalize_game_scene__ModelViewer(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::scene
+
+namespace game::cls {
+void Class_84bc02f8::destroy() {
+    finalize_game_cls__Class_84bc02f8(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84bc0608::destroy() {
+    finalize_game_cls__Class_84bc0608(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::param {
+void LimiterActorCountMgrParam__vfn_0::destroy() {
+    finalize_game_param__LimiterActorCountMgrParam__vfn_0(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::param
+
+namespace game::cls {
+void Class_84bc23c0::destroy() {
+    finalize_game_cls__Class_84bc23c0(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84bc28c0::destroy() {
+    finalize_game_cls__Class_84bc28c0(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::ai {
+void ExecuteOneShotRequestGameScreenCaptureResize::destroy() {
+    finalize_game_ai__ExecuteOneShotRequestGameScreenCaptureResize(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqExecuteAddGameDataBase::destroy() {
+    finalize_game_ai__SeqExecuteAddGameDataBase(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqExecuteAddGameDataFloat::destroy() {
+    finalize_game_ai__SeqExecuteAddGameDataFloat(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqExecuteAddGameDataInt::destroy() {
+    finalize_game_ai__SeqExecuteAddGameDataInt(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqExecuteAddGameDataUInt::destroy() {
+    finalize_game_ai__SeqExecuteAddGameDataUInt(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqExecuteAddGameDataVector2::destroy() {
+    finalize_game_ai__SeqExecuteAddGameDataVector2(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqExecuteAddGameDataVector3::destroy() {
+    finalize_game_ai__SeqExecuteAddGameDataVector3(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqExecuteAddNonStructGameDataBase::destroy() {
+    finalize_game_ai__SeqExecuteAddNonStructGameDataBase(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqExecuteAddNonStructGameDataUInt::destroy() {
+    finalize_game_ai__SeqExecuteAddNonStructGameDataUInt(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqExecuteAddNonStructGameDataVector2::destroy() {
+    finalize_game_ai__SeqExecuteAddNonStructGameDataVector2(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqExecuteAddNonStructGameDataVector3::destroy() {
+    finalize_game_ai__SeqExecuteAddNonStructGameDataVector3(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqExecuteCommitSave::destroy() {
+    finalize_game_ai__SeqExecuteCommitSave(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqExecuteDebugExecutePrintPropertyString::destroy() {
+    finalize_game_ai__SeqExecuteDebugExecutePrintPropertyString(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqExecuteSaveFile::destroy() {
+    finalize_game_ai__SeqExecuteSaveFile(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqExecuteSetMenuBGTextureToPouchMgr::destroy() {
+    finalize_game_ai__SeqExecuteSetMenuBGTextureToPouchMgr(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqExecuteWaitCreateActorExceptModelCompose::destroy() {
+    finalize_game_ai__SeqExecuteWaitCreateActorExceptModelCompose(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqExecuteWaitCullingReady::destroy() {
+    finalize_game_ai__SeqExecuteWaitCullingReady(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqExecuteWaitInitializeEventMgr::destroy() {
+    finalize_game_ai__SeqExecuteWaitInitializeEventMgr(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqExecuteWaitLoadDebugSave::destroy() {
+    finalize_game_ai__SeqExecuteWaitLoadDebugSave(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqExecuteWaitLoadEventSetting::destroy() {
+    finalize_game_ai__SeqExecuteWaitLoadEventSetting(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqQueryControllerHoldTimer::destroy() {
+    finalize_game_ai__SeqQueryControllerHoldTimer(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqDestroyCaptionMgrSceneHeap::destroy() {
+    finalize_game_ai__SeqDestroyCaptionMgrSceneHeap(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqOneShotAddGameDataBase::destroy() {
+    finalize_game_ai__SeqOneShotAddGameDataBase(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqOneShotAddGameDataFloat::destroy() {
+    finalize_game_ai__SeqOneShotAddGameDataFloat(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqOneShotAddGameDataInt::destroy() {
+    finalize_game_ai__SeqOneShotAddGameDataInt(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqOneShotAddGameDataUInt::destroy() {
+    finalize_game_ai__SeqOneShotAddGameDataUInt(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqOneShotAddGameDataVector2::destroy() {
+    finalize_game_ai__SeqOneShotAddGameDataVector2(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqOneShotAddGameDataVector3::destroy() {
+    finalize_game_ai__SeqOneShotAddGameDataVector3(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqOneShotAddNonStructGameDataBase::destroy() {
+    finalize_game_ai__SeqOneShotAddNonStructGameDataBase(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqOneShotAddNonStructGameDataFloat::destroy() {
+    finalize_game_ai__SeqOneShotAddNonStructGameDataFloat(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqOneShotAddNonStructGameDataUInt::destroy() {
+    finalize_game_ai__SeqOneShotAddNonStructGameDataUInt(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqOneShotAddNonStructGameDataVector2::destroy() {
+    finalize_game_ai__SeqOneShotAddNonStructGameDataVector2(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqOneShotAddNonStructGameDataVector3::destroy() {
+    finalize_game_ai__SeqOneShotAddNonStructGameDataVector3(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqOneShotAllocTextureForIconCapture::destroy() {
+    finalize_game_ai__SeqOneShotAllocTextureForIconCapture(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqOneShotClearLODJudgeLayer::destroy() {
+    finalize_game_ai__SeqOneShotClearLODJudgeLayer(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqOneShotDungeonRequestSendMessageEventProxyRequestActor::destroy() {
+    finalize_game_ai__SeqOneShotDungeonRequestSendMessageEventProxyRequestActor(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqOneShotEnableRestoreBG::destroy() {
+    finalize_game_ai__SeqOneShotEnableRestoreBG(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqOneShotEndMonitorRecord::destroy() {
+    finalize_game_ai__SeqOneShotEndMonitorRecord(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqOneShotEventRequestForceSkip::destroy() {
+    finalize_game_ai__SeqOneShotEventRequestForceSkip(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqOneShotForbitNextOpenDirectSound::destroy() {
+    finalize_game_ai__SeqOneShotForbitNextOpenDirectSound(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqOneShotFreeTextureForIconCapture::destroy() {
+    finalize_game_ai__SeqOneShotFreeTextureForIconCapture(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqOneShotPlayedNaviEvent::destroy() {
+    finalize_game_ai__SeqOneShotPlayedNaviEvent(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqOneShotReleaseDucking::destroy() {
+    finalize_game_ai__SeqOneShotReleaseDucking(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqOneShotRequestDucking::destroy() {
+    finalize_game_ai__SeqOneShotRequestDucking(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqOneShotRequestSaveLoadIcon::destroy() {
+    finalize_game_ai__SeqOneShotRequestSaveLoadIcon(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqOneShotResetForbidAutoTraverse::destroy() {
+    finalize_game_ai__SeqOneShotResetForbidAutoTraverse(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqOneShotResetForceIntervalFrame::destroy() {
+    finalize_game_ai__SeqOneShotResetForceIntervalFrame(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqOneShotResetMenuInstantTips::destroy() {
+    finalize_game_ai__SeqOneShotResetMenuInstantTips(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqOneShotResetSound::destroy() {
+    finalize_game_ai__SeqOneShotResetSound(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqOneShotSceneRequestCreateResidentActors::destroy() {
+    finalize_game_ai__SeqOneShotSceneRequestCreateResidentActors(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqOneShotSetCaptionMgrCanReceiveLoadRequest::destroy() {
+    finalize_game_ai__SeqOneShotSetCaptionMgrCanReceiveLoadRequest(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqOneShotSetForbidAutoTraverse::destroy() {
+    finalize_game_ai__SeqOneShotSetForbidAutoTraverse(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqOneShotSetGameDataAppearScarecrowFalseAll::destroy() {
+    finalize_game_ai__SeqOneShotSetGameDataAppearScarecrowFalseAll(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqOneShotSetGameDataBase::destroy() {
+    finalize_game_ai__SeqOneShotSetGameDataBase(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqOneShotSetGameDataBinary::destroy() {
+    finalize_game_ai__SeqOneShotSetGameDataBinary(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqOneShotSetGameDataFloat::destroy() {
+    finalize_game_ai__SeqOneShotSetGameDataFloat(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqOneShotSetGameDataString16::destroy() {
+    finalize_game_ai__SeqOneShotSetGameDataString16(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqOneShotSetGameDataString32::destroy() {
+    finalize_game_ai__SeqOneShotSetGameDataString32(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqOneShotSetGameDataString64::destroy() {
+    finalize_game_ai__SeqOneShotSetGameDataString64(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqOneShotSetGameDataUInt::destroy() {
+    finalize_game_ai__SeqOneShotSetGameDataUInt(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqOneShotSetGameDataVector2::destroy() {
+    finalize_game_ai__SeqOneShotSetGameDataVector2(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqOneShotSetGameDataVector3::destroy() {
+    finalize_game_ai__SeqOneShotSetGameDataVector3(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqOneShotSetLODJudgeLayer::destroy() {
+    finalize_game_ai__SeqOneShotSetLODJudgeLayer(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqOneShotSetNonStructGameDataBase::destroy() {
+    finalize_game_ai__SeqOneShotSetNonStructGameDataBase(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqOneShotSetNonStructGameDataString32::destroy() {
+    finalize_game_ai__SeqOneShotSetNonStructGameDataString32(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqOneShotSetNonStructGameDataUInt::destroy() {
+    finalize_game_ai__SeqOneShotSetNonStructGameDataUInt(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqOneShotSetNonStructGameDataVector2::destroy() {
+    finalize_game_ai__SeqOneShotSetNonStructGameDataVector2(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqOneShotSetRenderingModeCamera::destroy() {
+    finalize_game_ai__SeqOneShotSetRenderingModeCamera(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqOneShotSetUICurrentMapType::destroy() {
+    finalize_game_ai__SeqOneShotSetUICurrentMapType(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqOneShotSetVisibleForMiniGameOnEvent::destroy() {
+    finalize_game_ai__SeqOneShotSetVisibleForMiniGameOnEvent(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqOneShotSetupForDevelopMonitorPlay::destroy() {
+    finalize_game_ai__SeqOneShotSetupForDevelopMonitorPlay(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqOneShotStartMonitorRecord::destroy() {
+    finalize_game_ai__SeqOneShotStartMonitorRecord(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqOneShotStopMessageVoice::destroy() {
+    finalize_game_ai__SeqOneShotStopMessageVoice(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqOneShotStopSongEstimate::destroy() {
+    finalize_game_ai__SeqOneShotStopSongEstimate(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqOneShotUnloadFile::destroy() {
+    finalize_game_ai__SeqOneShotUnloadFile(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqOneShotUnloadScreenByLifetimeGroup::destroy() {
+    finalize_game_ai__SeqOneShotUnloadScreenByLifetimeGroup(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqOneshotEnableAutoConnectSpy::destroy() {
+    finalize_game_ai__SeqOneshotEnableAutoConnectSpy(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqOneshotSetVisibleDebugTelop::destroy() {
+    finalize_game_ai__SeqOneshotSetVisibleDebugTelop(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqGetPrequelTimeDivision::destroy() {
+    finalize_game_ai__SeqGetPrequelTimeDivision(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqQueryBlackboardOverwriteParamAddBase::destroy() {
+    finalize_game_ai__SeqQueryBlackboardOverwriteParamAddBase(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqQueryBlackboardOverwriteParamAddBool::destroy() {
+    finalize_game_ai__SeqQueryBlackboardOverwriteParamAddBool(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqQueryBlackboardOverwriteParamAddF32::destroy() {
+    finalize_game_ai__SeqQueryBlackboardOverwriteParamAddF32(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqQueryBlackboardOverwriteParamAddS32::destroy() {
+    finalize_game_ai__SeqQueryBlackboardOverwriteParamAddS32(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqQueryBlackboardOverwriteParamAddU32::destroy() {
+    finalize_game_ai__SeqQueryBlackboardOverwriteParamAddU32(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqQueryControllerGetStick::destroy() {
+    finalize_game_ai__SeqQueryControllerGetStick(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqQueryControllerReleaseMaskChecker::destroy() {
+    finalize_game_ai__SeqQueryControllerReleaseMaskChecker(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqQueryDungeonGetEventProxyRequestActorTrancesiverID::destroy() {
+    finalize_game_ai__SeqQueryDungeonGetEventProxyRequestActorTrancesiverID(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqQueryGetCurrentLocation::destroy() {
+    finalize_game_ai__SeqQueryGetCurrentLocation(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqQueryGetDate::destroy() {
+    finalize_game_ai__SeqQueryGetDate(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqQueryGetDungeonHintName::destroy() {
+    finalize_game_ai__SeqQueryGetDungeonHintName(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqQueryGetF32FromGameBancParam::destroy() {
+    finalize_game_ai__SeqQueryGetF32FromGameBancParam(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqQueryGetGameDataBase::destroy() {
+    finalize_game_ai__SeqQueryGetGameDataBase(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqQueryGetGameDataBoolExp::destroy() {
+    finalize_game_ai__SeqQueryGetGameDataBoolExp(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqQueryGetGameDataString16::destroy() {
+    finalize_game_ai__SeqQueryGetGameDataString16(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqQueryGetGameDataString32::destroy() {
+    finalize_game_ai__SeqQueryGetGameDataString32(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqQueryGetGameDataString64::destroy() {
+    finalize_game_ai__SeqQueryGetGameDataString64(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqQueryGetGameDataUInt::destroy() {
+    finalize_game_ai__SeqQueryGetGameDataUInt(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqQueryGetGameDataVector2::destroy() {
+    finalize_game_ai__SeqQueryGetGameDataVector2(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqQueryGetIsPlayerRidingTargetPrepareJump::destroy() {
+    finalize_game_ai__SeqQueryGetIsPlayerRidingTargetPrepareJump(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqQueryGetNonStructGameDataBase::destroy() {
+    finalize_game_ai__SeqQueryGetNonStructGameDataBase(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqQueryGetNonStructGameDataString32::destroy() {
+    finalize_game_ai__SeqQueryGetNonStructGameDataString32(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void Class_84e92ce8::destroy() {
+    finalize_game_ai__Class_84e92ce8(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void Class_84e92d18::destroy() {
+    finalize_game_ai__Class_84e92d18(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqQueryGetVector3iFromGameBancParam::destroy() {
+    finalize_game_ai__SeqQueryGetVector3iFromGameBancParam(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqQueryHasAoCMQ::destroy() {
+    finalize_game_ai__SeqQueryHasAoCMQ(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqQueryIsChangeGameDataBase::destroy() {
+    finalize_game_ai__SeqQueryIsChangeGameDataBase(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqQueryIsChangeNonStructGameDataBase::destroy() {
+    finalize_game_ai__SeqQueryIsChangeNonStructGameDataBase(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqQueryIsChangeNonStructGameDataEnum::destroy() {
+    finalize_game_ai__SeqQueryIsChangeNonStructGameDataEnum(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqQueryIsChangeNonStructGameDataInt::destroy() {
+    finalize_game_ai__SeqQueryIsChangeNonStructGameDataInt(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqQueryIsClosablePouch::destroy() {
+    finalize_game_ai__SeqQueryIsClosablePouch(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqQueryIsDisplayMiniMapOnEvent::destroy() {
+    finalize_game_ai__SeqQueryIsDisplayMiniMapOnEvent(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqQueryIsEnableRandomPlayerStatus::destroy() {
+    finalize_game_ai__SeqQueryIsEnableRandomPlayerStatus(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqQueryIsExistScreen::destroy() {
+    finalize_game_ai__SeqQueryIsExistScreen(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqQueryIsInDungeon::destroy() {
+    finalize_game_ai__SeqQueryIsInDungeon(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqQueryIsLoadingPause::destroy() {
+    finalize_game_ai__SeqQueryIsLoadingPause(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqQueryIsNaviAppear::destroy() {
+    finalize_game_ai__SeqQueryIsNaviAppear(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqQueryIsNeedRequestHintEvent::destroy() {
+    finalize_game_ai__SeqQueryIsNeedRequestHintEvent(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqQueryIsOpenItemActionWindow::destroy() {
+    finalize_game_ai__SeqQueryIsOpenItemActionWindow(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqQueryIsPlayerCalcState::destroy() {
+    finalize_game_ai__SeqQueryIsPlayerCalcState(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqQueryIsPlayerLockOn::destroy() {
+    finalize_game_ai__SeqQueryIsPlayerLockOn(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqQueryMathLessF32::destroy() {
+    finalize_game_ai__SeqQueryMathLessF32(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqQueryStringFormatInt::destroy() {
+    finalize_game_ai__SeqQueryStringFormatInt(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void SeqSelectorMathCompareFloat::destroy() {
+    finalize_game_ai__SeqSelectorMathCompareFloat(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::cls {
+void Class_84bf0568::destroy() {
+    finalize_game_cls__Class_84bf0568(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84e93f78::destroy() {
+    finalize_game_cls__Class_84e93f78(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84bf0ed0::destroy() {
+    finalize_game_cls__Class_84bf0ed0(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84e94020_84bf1188::destroy() {
+    finalize_game_cls__Class_84e94020_84bf1188(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84bf15e0::destroy() {
+    finalize_game_cls__Class_84bf15e0(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84bf1638::destroy() {
+    finalize_game_cls__Class_84bf1638(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84bf1690::destroy() {
+    finalize_game_cls__Class_84bf1690(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84bf16f0::destroy() {
+    finalize_game_cls__Class_84bf16f0(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84bf17a8::destroy() {
+    finalize_game_cls__Class_84bf17a8(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84bf1938::destroy() {
+    finalize_game_cls__Class_84bf1938(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84bf1ba0::destroy() {
+    finalize_game_cls__Class_84bf1ba0(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84bf1be8::destroy() {
+    finalize_game_cls__Class_84bf1be8(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game {
+void NpcVoiceDirector::destroy() {
+    finalize_game__NpcVoiceDirector(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game
+
+namespace game::cls {
+void Class_84bf1ca0::destroy() {
+    finalize_game_cls__Class_84bf1ca0(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84bf1dd8::destroy() {
+    finalize_game_cls__Class_84bf1dd8(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game {
+void NpcVoiceResource::destroy() {
+    finalize_game__NpcVoiceResource(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game
+
+namespace game::sound {
+void AbsorptionTableCell::destroy() {
+    finalize_game_sound__AbsorptionTableCell(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::sound
+
+namespace game::sound {
+void BGMGeneralParamObjectMembers::destroy() {
+    finalize_game_sound__BGMGeneralParamObjectMembers(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::sound
+
+namespace game::sound {
+void BaseNoiseControllerConfig::destroy() {
+    finalize_game_sound__BaseNoiseControllerConfig(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::sound
+
+namespace game::sound {
+void BaseNoiseControllerSetting::destroy() {
+    finalize_game_sound__BaseNoiseControllerSetting(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::sound
+
+namespace game::sound {
+void BaseNoiseGeneratorSetting::destroy() {
+    finalize_game_sound__BaseNoiseGeneratorSetting(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::sound
+
+namespace game::sound {
+void BaseNoiseSettingParam::destroy() {
+    finalize_game_sound__BaseNoiseSettingParam(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::sound
+
+namespace game::param {
+void BasePosInfoProviderSettingParam__vfn_0::destroy() {
+    finalize_game_param__BasePosInfoProviderSettingParam__vfn_0(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::param
+
+namespace game::sound {
+void BgmAreaInfo::destroy() {
+    finalize_game_sound__BgmAreaInfo(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::sound
+
+namespace game::param {
+void BgmBaseParam__vfn_0::destroy() {
+    finalize_game_param__BgmBaseParam__vfn_0(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::param
+
+namespace game::sound {
+void BgmDuckingControllerParam::destroy() {
+    finalize_game_sound__BgmDuckingControllerParam(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::sound
+
+namespace game::sound {
+void BgmEnemyBattleParam::destroy() {
+    finalize_game_sound__BgmEnemyBattleParam(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::sound
+
+namespace game::sound {
+void BgmFadeData::destroy() {
+    finalize_game_sound__BgmFadeData(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::sound
+
+namespace game::sound {
+void BgmGanonTowerParam::destroy() {
+    finalize_game_sound__BgmGanonTowerParam(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::sound
+
+namespace game {
+void sound_84bf35b8::destroy() {
+    finalize_game__sound_84bf35b8(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game
+
+namespace game::sound {
+void BgmProcParam::destroy() {
+    finalize_game_sound__BgmProcParam(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::sound
+
+namespace game::sound {
+void BgmPropertyName::destroy() {
+    finalize_game_sound__BgmPropertyName(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::sound
+
+namespace game::cls {
+void BgmProperty__vfn_0::destroy() {
+    finalize_game_cls__BgmProperty__vfn_0(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::sound {
+void BgmPropertyRangeBase::destroy() {
+    finalize_game_sound__BgmPropertyRangeBase(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::sound
+
+namespace game::cls {
+void BgmPropertyRangeF32__vfn_0::destroy() {
+    finalize_game_cls__BgmPropertyRangeF32__vfn_0(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::sound {
+void BgmPropertyRangeS32__vfn_0::destroy() {
+    finalize_game_sound__BgmPropertyRangeS32__vfn_0(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::sound
+
+namespace game::sound {
+void BgmPropertyS32::destroy() {
+    finalize_game_sound__BgmPropertyS32(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::sound
+
+namespace game::sound {
+void BgmRangeF32::destroy() {
+    finalize_game_sound__BgmRangeF32(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::sound
+
+namespace game::sound {
+void BgmRangeS32::destroy() {
+    finalize_game_sound__BgmRangeS32(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::sound
+
+namespace game::sound {
+void BgmResumeParam::destroy() {
+    finalize_game_sound__BgmResumeParam(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::sound
+
+namespace game::param {
+void BgmSuspendResumeParam__vfn_0::destroy() {
+    finalize_game_param__BgmSuspendResumeParam__vfn_0(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::param
+
+namespace game::sound {
+void BgmVolumeControlParam::destroy() {
+    finalize_game_sound__BgmVolumeControlParam(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::sound
+
+namespace game::sound {
+void BgmWindmillHouseParam::destroy() {
+    finalize_game_sound__BgmWindmillHouseParam(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::sound
+
+namespace game::sound {
+void DiffractionParam::destroy() {
+    finalize_game_sound__DiffractionParam(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::sound
+
+namespace game::sound {
+void DirectivityParam::destroy() {
+    finalize_game_sound__DirectivityParam(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::sound
+
+namespace game::sound {
+void DirectivityWithBackLobeParam::destroy() {
+    finalize_game_sound__DirectivityWithBackLobeParam(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::sound
+
+namespace game::sound {
+void EnvSoundAnimalActivitySetting::destroy() {
+    finalize_game_sound__EnvSoundAnimalActivitySetting(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::sound
+
+namespace game::sound {
+void EnvSoundBirdSetting::destroy() {
+    finalize_game_sound__EnvSoundBirdSetting(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::sound
+
+namespace game::sound {
+void EnvSoundBushSetting::destroy() {
+    finalize_game_sound__EnvSoundBushSetting(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::sound
+
+namespace game::sound {
+void EnvSoundForestInsectSetting::destroy() {
+    finalize_game_sound__EnvSoundForestInsectSetting(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::sound
+
+namespace game::sound {
+void EnvSoundGrassSetting::destroy() {
+    finalize_game_sound__EnvSoundGrassSetting(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::sound
+
+namespace game::sound {
+void EnvSoundRainSetting::destroy() {
+    finalize_game_sound__EnvSoundRainSetting(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::sound
+
+namespace game::sound {
+void EnvSoundShadeInsectSetting::destroy() {
+    finalize_game_sound__EnvSoundShadeInsectSetting(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::sound
+
+namespace game::sound {
+void EnvSoundTreeSetting::destroy() {
+    finalize_game_sound__EnvSoundTreeSetting(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::sound
+
+namespace game {
+void sound_84bf4a88::destroy() {
+    finalize_game__sound_84bf4a88(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game
+
+namespace game {
+void sound_84bf4be8::destroy() {
+    finalize_game__sound_84bf4be8(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game
+
+namespace game::sound {
+void EnvWaterObjSetting::destroy() {
+    finalize_game_sound__EnvWaterObjSetting(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::sound
+
+namespace game::sound {
+void EquipnentNoiseTableCell::destroy() {
+    finalize_game_sound__EquipnentNoiseTableCell(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::sound
+
+namespace game::sound {
+void GameDataSequenceRangeBgmProperty::destroy() {
+    finalize_game_sound__GameDataSequenceRangeBgmProperty(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::sound
+
+namespace game::sound {
+void GameDataToBgmPropertyParam::destroy() {
+    finalize_game_sound__GameDataToBgmPropertyParam(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::sound
+
+namespace game::sound {
+void Bird::destroy() {
+    finalize_game_sound__Bird(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::sound
+
+namespace game::sound {
+void GameReverbControllerSetting::destroy() {
+    finalize_game_sound__GameReverbControllerSetting(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::sound
+
+namespace game::sound {
+void GrassLeafFluctuatorSetting::destroy() {
+    finalize_game_sound__GrassLeafFluctuatorSetting(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::sound
+
+namespace game::sound {
+void GroundMissingValueCheckerSetting::destroy() {
+    finalize_game_sound__GroundMissingValueCheckerSetting(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::sound
+
+namespace game::sound {
+void I3DL2ReverbParam::destroy() {
+    finalize_game_sound__I3DL2ReverbParam(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::sound
+
+namespace game::sound {
+void MultiOneshotDelayParam::destroy() {
+    finalize_game_sound__MultiOneshotDelayParam(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::sound
+
+namespace game::sound {
+void PreActorCollectSetting::destroy() {
+    finalize_game_sound__PreActorCollectSetting(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::sound
+
+namespace game {
+void sound_84bf5828::destroy() {
+    finalize_game__sound_84bf5828(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game
+
+namespace game::sound {
+void ReverbEnvCheckerSetting::destroy() {
+    finalize_game_sound__ReverbEnvCheckerSetting(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::sound
+
+namespace game::sound {
+void ReverbParamSnapshot::destroy() {
+    finalize_game_sound__ReverbParamSnapshot(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::sound
+
+namespace game::sound {
+void RoomReverbControllerSetting::destroy() {
+    finalize_game_sound__RoomReverbControllerSetting(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::sound
+
+namespace game::sound {
+void RoomReverbWallSetting::destroy() {
+    finalize_game_sound__RoomReverbWallSetting(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::sound
+
+namespace game::sound {
+void SceneryParam::destroy() {
+    finalize_game_sound__SceneryParam(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::sound
+
+namespace game::sound {
+void SightlyValueCheckerSetting::destroy() {
+    finalize_game_sound__SightlyValueCheckerSetting(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::sound
+
+namespace game::cls {
+void GameSoundSceneryMgr2::destroy() {
+    finalize_game_cls__GameSoundSceneryMgr2(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84bf7200::destroy() {
+    finalize_game_cls__Class_84bf7200(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game {
+void EventDirector::destroy() {
+    finalize_game__EventDirector(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game
+
+namespace game::cls {
+void Class_84bf7310::destroy() {
+    finalize_game_cls__Class_84bf7310(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84bf7330::destroy() {
+    finalize_game_cls__Class_84bf7330(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84bf7450::destroy() {
+    finalize_game_cls__Class_84bf7450(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void GameSound::destroy() {
+    finalize_game_cls__GameSound(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84bf8380::destroy() {
+    finalize_game_cls__Class_84bf8380(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::cls {
+void Class_84bf86b0::destroy() {
+    finalize_game_cls__Class_84bf86b0(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::cls
+
+namespace game::ai {
+void QueryMathGreaterThanF32::destroy() {
+    finalize_game_ai__QueryMathGreaterThanF32(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void QueryMathLessThanF32::destroy() {
+    finalize_game_ai__QueryMathLessThanF32(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void QueryMathMulS32::destroy() {
+    finalize_game_ai__QueryMathMulS32(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void QueryMathDivS32::destroy() {
+    finalize_game_ai__QueryMathDivS32(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void QueryMathGreaterThanS32::destroy() {
+    finalize_game_ai__QueryMathGreaterThanS32(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void QueryMathLessThanS32::destroy() {
+    finalize_game_ai__QueryMathLessThanS32(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void QueryMathAbsU32::destroy() {
+    finalize_game_ai__QueryMathAbsU32(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai

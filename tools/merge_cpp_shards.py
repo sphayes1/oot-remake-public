@@ -29,6 +29,8 @@ def merge_shards(dry_run: bool = False) -> dict:
     before_bytes = sum(int(x["size"]) for x in by_va.values())
     before_mods = len(mods_by_name)
     merged_files = []
+    added_count = 0
+    updated_count = 0
 
     if SHARDS_DIR.is_dir():
         for sp in sorted(SHARDS_DIR.glob("*.json")):
@@ -39,6 +41,10 @@ def merge_shards(dry_run: bool = False) -> dict:
                 va = _va_int(item["va"])
                 if va not in by_va:
                     by_va[va] = item
+                    added_count += 1
+                elif by_va[va] != item:
+                    by_va[va] = item
+                    updated_count += 1
             for mod in mods:
                 mods_by_name[mod["name"]] = mod
             merged_files.append(sp.name)
@@ -48,7 +54,7 @@ def merge_shards(dry_run: bool = False) -> dict:
     after_funcs = len(merged_funcs)
     after_bytes = sum(int(x["size"]) for x in merged_funcs)
 
-    if not dry_run and (after_funcs != before_funcs or len(merged_mods) != before_mods):
+    if not dry_run and (added_count > 0 or updated_count > 0 or len(merged_mods) != before_mods):
         base["cpp_matches"] = merged_funcs
         base["linked_modules"] = merged_mods
         MANIFEST_PATH.write_text(json.dumps(base, indent=2) + "\n", encoding="utf-8")
@@ -58,7 +64,8 @@ def merge_shards(dry_run: bool = False) -> dict:
         "shards_seen": merged_files,
         "before_funcs": before_funcs,
         "after_funcs": after_funcs,
-        "added_funcs": after_funcs - before_funcs,
+        "added_funcs": added_count,
+        "updated_funcs": updated_count,
         "before_bytes": before_bytes,
         "after_bytes": after_bytes,
         "added_bytes": after_bytes - before_bytes,

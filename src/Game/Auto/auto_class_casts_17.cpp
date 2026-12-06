@@ -1,2120 +1,2260 @@
 #include "game/cls/autoClassCasts17.h"
-#include "game/cls/autoClassDescriptors27.h"
-#include "game/cls/autoClassDescriptors28.h"
-#include "game/cls/autoClassDescriptors29.h"
-#include "game/cls/autoClassDescriptors30.h"
 
 extern "C" {
-extern long long gNode_83707780ClassGuard;
-extern game::cls::ClassDescriptor gNode_83707780Class;
-extern const void* const* const gNode_83707780ClassMethods;
-void* castNode_836f6c60(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gNode_83707a50ClassGuard;
-extern game::cls::ClassDescriptor gNode_83707a50Class;
-extern const void* const* const gNode_83707a50ClassMethods;
-void* castNode_836f6c60(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gNode_83707c00ClassGuard;
-extern game::cls::ClassDescriptor gNode_83707c00Class;
-extern const void* const* const gNode_83707c00ClassMethods;
-void* castNode_836f6c60(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gNode_83799f50ClassGuard;
-extern game::cls::ClassDescriptor gNode_83799f50Class;
-extern const void* const* const gNode_83799f50ClassMethods;
-void* castNode_834929a0(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gNumberAnimControlClassGuard;
-extern game::cls::ClassDescriptor gNumberAnimControlClass;
-extern const void* const* const gNumberAnimControlClassMethods;
-void* castNode_80f9f710(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gKeyDecideIconControlClassGuard;
-extern game::cls::ClassDescriptor gKeyDecideIconControlClass;
-extern const void* const* const gKeyDecideIconControlClassMethods;
-void* castNode_80f9f710(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gKeyHoldIconControlClassGuard;
-extern game::cls::ClassDescriptor gKeyHoldIconControlClass;
-extern const void* const* const gKeyHoldIconControlClassMethods;
-void* castNode_80f9f710(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gNode_837acd20ClassGuard;
-extern game::cls::ClassDescriptor gNode_837acd20Class;
-extern const void* const* const gNode_837acd20ClassMethods;
-void* castNode_837a5b50(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gNode_837ad3b0ClassGuard;
-extern game::cls::ClassDescriptor gNode_837ad3b0Class;
-extern const void* const* const gNode_837ad3b0ClassMethods;
-void* castNode_837a5b50(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gNode_837ad970ClassGuard;
-extern game::cls::ClassDescriptor gNode_837ad970Class;
-extern const void* const* const gNode_837ad970ClassMethods;
-void* castNode_837a5b50(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gNode_837adc90ClassGuard;
-extern game::cls::ClassDescriptor gNode_837adc90Class;
-extern const void* const* const gNode_837adc90ClassMethods;
-void* castNode_837a5b50(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gNode_837ade50ClassGuard;
-extern game::cls::ClassDescriptor gNode_837ade50Class;
-extern const void* const* const gNode_837ade50ClassMethods;
-void* castNode_837a5b50(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gElement_AlertClassGuard;
-extern game::cls::ClassDescriptor gElement_AlertClass;
-extern const void* const* const gElement_AlertClassMethods;
-void* castNode_837cca50(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gNode_837e78d0ClassGuard;
-extern game::cls::ClassDescriptor gNode_837e78d0Class;
-extern const void* const* const gNode_837e78d0ClassMethods;
-void* castNode_837e4d50(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gNode_837e7de0ClassGuard;
-extern game::cls::ClassDescriptor gNode_837e7de0Class;
-extern const void* const* const gNode_837e7de0ClassMethods;
-void* castNode_837e4d50(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gNode_837e8540ClassGuard;
-extern game::cls::ClassDescriptor gNode_837e8540Class;
-extern const void* const* const gNode_837e8540ClassMethods;
-void* castNode_837e4d50(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gNode_837ea5c0ClassGuard;
-extern game::cls::ClassDescriptor gNode_837ea5c0Class;
-extern const void* const* const gNode_837ea5c0ClassMethods;
-void* castNode_837e30c0(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gPoseFeatureMapperFootContactParamClassGuard;
-extern game::cls::ClassDescriptor gPoseFeatureMapperFootContactParamClass;
-extern const void* const* const gPoseFeatureMapperFootContactParamClassMethods;
-void* castNode_809b90b0(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gPoseFeatureMapperRootOffsetParamClassGuard;
-extern game::cls::ClassDescriptor gPoseFeatureMapperRootOffsetParamClass;
-extern const void* const* const gPoseFeatureMapperRootOffsetParamClassMethods;
-void* castNode_809b90b0(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gNode_83884600ClassGuard;
-extern game::cls::ClassDescriptor gNode_83884600Class;
-extern const void* const* const gNode_83884600ClassMethods;
-void* castNode_82be08a0(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gNode_83885580ClassGuard;
-extern game::cls::ClassDescriptor gNode_83885580Class;
-extern const void* const* const gNode_83885580ClassMethods;
-void* castNode_83881940(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gNode_838b1210ClassGuard;
-extern game::cls::ClassDescriptor gNode_838b1210Class;
-extern const void* const* const gNode_838b1210ClassMethods;
-void* castNode_8322a770(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gCharacterParameterCoreClassGuard;
-extern game::cls::ClassDescriptor gCharacterParameterCoreClass;
-extern const void* const* const gCharacterParameterCoreClassMethods;
-void* castNode_8322a770(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gNode_838b4a30ClassGuard;
-extern game::cls::ClassDescriptor gNode_838b4a30Class;
-extern const void* const* const gNode_838b4a30ClassMethods;
-void* castNode_8322a770(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gNode_83903c00ClassGuard;
-extern game::cls::ClassDescriptor gNode_83903c00Class;
-extern const void* const* const gNode_83903c00ClassMethods;
-void* castNode_82be08a0(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gNode_83921110ClassGuard;
-extern game::cls::ClassDescriptor gNode_83921110Class;
-extern const void* const* const gNode_83921110ClassMethods;
-void* castNode_80fdf980(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gNode_83921430ClassGuard;
-extern game::cls::ClassDescriptor gNode_83921430Class;
-extern const void* const* const gNode_83921430ClassMethods;
-void* castNode_80fdf980(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gClothCollidableParamClassGuard;
-extern game::cls::ClassDescriptor gClothCollidableParamClass;
-extern const void* const* const gClothCollidableParamClassMethods;
-void* castNode_809b90b0(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gClothMeshParamClassGuard;
-extern game::cls::ClassDescriptor gClothMeshParamClass;
-extern const void* const* const gClothMeshParamClassMethods;
-void* castNode_809b90b0(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gClothParamClassGuard;
-extern game::cls::ClassDescriptor gClothParamClass;
-extern const void* const* const gClothParamClassMethods;
-void* castNode_809b90b0(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gNode_8392a1f0ClassGuard;
-extern game::cls::ClassDescriptor gNode_8392a1f0Class;
-extern const void* const* const gNode_8392a1f0ClassMethods;
-void* castNode_80fdf980(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gNode_8392a860ClassGuard;
-extern game::cls::ClassDescriptor gNode_8392a860Class;
-extern const void* const* const gNode_8392a860ClassMethods;
-void* castNode_808ee210(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gNode_8393b440ClassGuard;
-extern game::cls::ClassDescriptor gNode_8393b440Class;
-extern const void* const* const gNode_8393b440ClassMethods;
-void* castNode_80fdf980(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gNode_83950b80ClassGuard;
-extern game::cls::ClassDescriptor gNode_83950b80Class;
-extern const void* const* const gNode_83950b80ClassMethods;
-void* castNode_80fdf980(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gPoseFeatureRecognizerParamClassGuard;
-extern game::cls::ClassDescriptor gPoseFeatureRecognizerParamClass;
-extern const void* const* const gPoseFeatureRecognizerParamClassMethods;
-void* castNode_809b90b0(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gRigidBodyEntitySelectParamClassGuard;
-extern game::cls::ClassDescriptor gRigidBodyEntitySelectParamClass;
-extern const void* const* const gRigidBodyEntitySelectParamClassMethods;
-void* castNode_809b90b0(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gNode_83958440ClassGuard;
-extern game::cls::ClassDescriptor gNode_83958440Class;
-extern const void* const* const gNode_83958440ClassMethods;
-void* castNode_80fdf980(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gNode_83958800ClassGuard;
-extern game::cls::ClassDescriptor gNode_83958800Class;
-extern const void* const* const gNode_83958800ClassMethods;
-void* castNode_80fdf980(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gNode_8395a5b0ClassGuard;
-extern game::cls::ClassDescriptor gNode_8395a5b0Class;
-extern const void* const* const gNode_8395a5b0ClassMethods;
-void* castNode_80fdf980(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gNode_8395a8d0ClassGuard;
-extern game::cls::ClassDescriptor gNode_8395a8d0Class;
-extern const void* const* const gNode_8395a8d0ClassMethods;
-void* castNode_80fdf980(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gTailBoneResourceHeaderSimPointInfoParamClassGuard;
-extern game::cls::ClassDescriptor gTailBoneResourceHeaderSimPointInfoParamClass;
-extern const void* const* const gTailBoneResourceHeaderSimPointInfoParamClassMethods;
-void* castNode_809b90b0(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gNode_8395d2a0ClassGuard;
-extern game::cls::ClassDescriptor gNode_8395d2a0Class;
-extern const void* const* const gNode_8395d2a0ClassMethods;
-void* castNode_808ee210(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gRagdollAdditionalBodyStructureParamClassGuard;
-extern game::cls::ClassDescriptor gRagdollAdditionalBodyStructureParamClass;
-extern const void* const* const gRagdollAdditionalBodyStructureParamClassMethods;
-void* castNode_809b90b0(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gRagdollJointParamClassGuard;
-extern game::cls::ClassDescriptor gRagdollJointParamClass;
-extern const void* const* const gRagdollJointParamClassMethods;
-void* castNode_809b90b0(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gRagdollBodyParamClassGuard;
-extern game::cls::ClassDescriptor gRagdollBodyParamClass;
-extern const void* const* const gRagdollBodyParamClassMethods;
-void* castNode_809b90b0(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gRagdollJointGroupParamClassGuard;
-extern game::cls::ClassDescriptor gRagdollJointGroupParamClass;
-extern const void* const* const gRagdollJointGroupParamClassMethods;
-void* castNode_809b90b0(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gRagdollOperationAngularClassGuard;
-extern game::cls::ClassDescriptor gRagdollOperationAngularClass;
-extern const void* const* const gRagdollOperationAngularClassMethods;
-void* castNode_809b90b0(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gRagdollOperationLinearClassGuard;
-extern game::cls::ClassDescriptor gRagdollOperationLinearClass;
-extern const void* const* const gRagdollOperationLinearClassMethods;
-void* castNode_809b90b0(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gRagdollReactionListParamClassGuard;
-extern game::cls::ClassDescriptor gRagdollReactionListParamClass;
-extern const void* const* const gRagdollReactionListParamClassMethods;
-void* castNode_809b90b0(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gNode_839c8af0ClassGuard;
-extern game::cls::ClassDescriptor gNode_839c8af0Class;
-extern const void* const* const gNode_839c8af0ClassMethods;
-void* castNode_808ee210(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gNode_839c9ac0ClassGuard;
-extern game::cls::ClassDescriptor gNode_839c9ac0Class;
-extern const void* const* const gNode_839c9ac0ClassMethods;
-void* castNode_808ee210(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gShapeUnitModelHeightFieldParamClassGuard;
-extern game::cls::ClassDescriptor gShapeUnitModelHeightFieldParamClass;
-extern const void* const* const gShapeUnitModelHeightFieldParamClassMethods;
-void* castNode_809b90b0(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gNode_839cdfd0ClassGuard;
-extern game::cls::ClassDescriptor gNode_839cdfd0Class;
-extern const void* const* const gNode_839cdfd0ClassMethods;
-void* castNode_808ee210(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gNode_839ce2e0ClassGuard;
-extern game::cls::ClassDescriptor gNode_839ce2e0Class;
-extern const void* const* const gNode_839ce2e0ClassMethods;
-void* castNode_80fdf980(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gNode_839ce600ClassGuard;
-extern game::cls::ClassDescriptor gNode_839ce600Class;
-extern const void* const* const gNode_839ce600ClassMethods;
-void* castNode_80fdf980(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gLocomotionBehaviorControllerParamClassGuard;
-extern game::cls::ClassDescriptor gLocomotionBehaviorControllerParamClass;
-extern const void* const* const gLocomotionBehaviorControllerParamClassMethods;
-void* castNode_809b90b0(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gNode_839d45c0ClassGuard;
-extern game::cls::ClassDescriptor gNode_839d45c0Class;
-extern const void* const* const gNode_839d45c0ClassMethods;
-void* castNode_80fdf980(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gNode_839d48e0ClassGuard;
-extern game::cls::ClassDescriptor gNode_839d48e0Class;
-extern const void* const* const gNode_839d48e0ClassMethods;
-void* castNode_80fdf980(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gNode_839d8c20ClassGuard;
-extern game::cls::ClassDescriptor gNode_839d8c20Class;
-extern const void* const* const gNode_839d8c20ClassMethods;
-void* castNode_80fdf980(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gNode_839dcd50ClassGuard;
-extern game::cls::ClassDescriptor gNode_839dcd50Class;
-extern const void* const* const gNode_839dcd50ClassMethods;
-void* castNode_80fdf980(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gNode_839dd440ClassGuard;
-extern game::cls::ClassDescriptor gNode_839dd440Class;
-extern const void* const* const gNode_839dd440ClassMethods;
-void* castNode_80fdf980(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gNode_839dd770ClassGuard;
-extern game::cls::ClassDescriptor gNode_839dd770Class;
-extern const void* const* const gNode_839dd770ClassMethods;
-void* castNode_80fdf980(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gNode_839ddaa0ClassGuard;
-extern game::cls::ClassDescriptor gNode_839ddaa0Class;
-extern const void* const* const gNode_839ddaa0ClassMethods;
-void* castNode_80fdf980(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gNode_839dddd0ClassGuard;
-extern game::cls::ClassDescriptor gNode_839dddd0Class;
-extern const void* const* const gNode_839dddd0ClassMethods;
-void* castNode_80fdf980(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gNode_839de100ClassGuard;
-extern game::cls::ClassDescriptor gNode_839de100Class;
-extern const void* const* const gNode_839de100ClassMethods;
-void* castNode_80fdf980(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gNode_839de430ClassGuard;
-extern game::cls::ClassDescriptor gNode_839de430Class;
-extern const void* const* const gNode_839de430ClassMethods;
-void* castNode_80fdf980(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gNode_839de760ClassGuard;
-extern game::cls::ClassDescriptor gNode_839de760Class;
-extern const void* const* const gNode_839de760ClassMethods;
-void* castNode_80fdf980(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gNode_839dfec0ClassGuard;
-extern game::cls::ClassDescriptor gNode_839dfec0Class;
-extern const void* const* const gNode_839dfec0ClassMethods;
-void* castNode_80fdf980(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gNode_839e4240ClassGuard;
-extern game::cls::ClassDescriptor gNode_839e4240Class;
-extern const void* const* const gNode_839e4240ClassMethods;
-void* castNode_80fdf980(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gNode_839e7ec0ClassGuard;
-extern game::cls::ClassDescriptor gNode_839e7ec0Class;
-extern const void* const* const gNode_839e7ec0ClassMethods;
-void* castNode_80fdf980(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gNode_839ec7b0ClassGuard;
-extern game::cls::ClassDescriptor gNode_839ec7b0Class;
-extern const void* const* const gNode_839ec7b0ClassMethods;
-void* castNode_80fdf980(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gNode_839ecad0ClassGuard;
-extern game::cls::ClassDescriptor gNode_839ecad0Class;
-extern const void* const* const gNode_839ecad0ClassMethods;
-void* castNode_808ee210(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gMotionMatchingParamClassGuard;
-extern game::cls::ClassDescriptor gMotionMatchingParamClass;
-extern const void* const* const gMotionMatchingParamClassMethods;
-void* castNode_809b90b0(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gNode_839f13d0ClassGuard;
-extern game::cls::ClassDescriptor gNode_839f13d0Class;
-extern const void* const* const gNode_839f13d0ClassMethods;
-void* castNode_80fdf980(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gNode_839f16c0ClassGuard;
-extern game::cls::ClassDescriptor gNode_839f16c0Class;
-extern const void* const* const gNode_839f16c0ClassMethods;
-void* castNode_80fdf980(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gMotionMatchingQueryParamClassGuard;
-extern game::cls::ClassDescriptor gMotionMatchingQueryParamClass;
-extern const void* const* const gMotionMatchingQueryParamClassMethods;
-void* castNode_809b90b0(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gNode_839fb260ClassGuard;
-extern game::cls::ClassDescriptor gNode_839fb260Class;
-extern const void* const* const gNode_839fb260ClassMethods;
-void* castNode_82be08a0(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gWaterMapResourceClassGuard;
-extern game::cls::ClassDescriptor gWaterMapResourceClass;
-extern const void* const* const gWaterMapResourceClassMethods;
-void* castNode_83a73140(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gNode_83ad53d0ClassGuard;
-extern game::cls::ClassDescriptor gNode_83ad53d0Class;
-extern const void* const* const gNode_83ad53d0ClassMethods;
-void* castNode_82be08a0(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gNode_83ad68c0ClassGuard;
-extern game::cls::ClassDescriptor gNode_83ad68c0Class;
-extern const void* const* const gNode_83ad68c0ClassMethods;
-void* castNode_82be08a0(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gNode_83ad6e80ClassGuard;
-extern game::cls::ClassDescriptor gNode_83ad6e80Class;
-extern const void* const* const gNode_83ad6e80ClassMethods;
-void* castNode_82be08a0(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gNode_83ad8c50ClassGuard;
-extern game::cls::ClassDescriptor gNode_83ad8c50Class;
-extern const void* const* const gNode_83ad8c50ClassMethods;
-void* castNode_809a2e00(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gNode_83adaf70ClassGuard;
-extern game::cls::ClassDescriptor gNode_83adaf70Class;
-extern const void* const* const gNode_83adaf70ClassMethods;
-void* castNode_82c39710(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gNode_83af5570ClassGuard;
-extern game::cls::ClassDescriptor gNode_83af5570Class;
-extern const void* const* const gNode_83af5570ClassMethods;
-void* castNode_82c49ab0(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gNode_83af56d0ClassGuard;
-extern game::cls::ClassDescriptor gNode_83af56d0Class;
-extern const void* const* const gNode_83af56d0ClassMethods;
-void* castNode_82c49ab0(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gNode_83af5870ClassGuard;
-extern game::cls::ClassDescriptor gNode_83af5870Class;
-extern const void* const* const gNode_83af5870ClassMethods;
-void* castNode_82c49ab0(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gNode_83b85dc0ClassGuard;
-extern game::cls::ClassDescriptor gNode_83b85dc0Class;
-extern const void* const* const gNode_83b85dc0ClassMethods;
-void* castNode_80747c50(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gNode_83bb2150ClassGuard;
-extern game::cls::ClassDescriptor gNode_83bb2150Class;
-extern const void* const* const gNode_83bb2150ClassMethods;
-void* castNode_810a80c0(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gNode_83bb3da0ClassGuard;
-extern game::cls::ClassDescriptor gNode_83bb3da0Class;
-extern const void* const* const gNode_83bb3da0ClassMethods;
-void* castNode_810a80c0(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gNode_83bb8a10ClassGuard;
-extern game::cls::ClassDescriptor gNode_83bb8a10Class;
-extern const void* const* const gNode_83bb8a10ClassMethods;
-void* castNode_82be08a0(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gNode_83bb8ed0ClassGuard;
-extern game::cls::ClassDescriptor gNode_83bb8ed0Class;
-extern const void* const* const gNode_83bb8ed0ClassMethods;
-void* castNode_83489fb0(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gNode_83bb90a0ClassGuard;
-extern game::cls::ClassDescriptor gNode_83bb90a0Class;
-extern const void* const* const gNode_83bb90a0ClassMethods;
-void* castNode_811c98a0(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gNode_83bb9da0ClassGuard;
-extern game::cls::ClassDescriptor gNode_83bb9da0Class;
-extern const void* const* const gNode_83bb9da0ClassMethods;
-void* castNode_83489fb0(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gNode_83be7aa0ClassGuard;
-extern game::cls::ClassDescriptor gNode_83be7aa0Class;
-extern const void* const* const gNode_83be7aa0ClassMethods;
-void* castNode_82fe5ec0(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gLifeConditionClassGuard;
-extern game::cls::ClassDescriptor gLifeConditionClass;
-extern const void* const* const gLifeConditionClassMethods;
-void* castNode_809b90b0(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gNode_83bfc500ClassGuard;
-extern game::cls::ClassDescriptor gNode_83bfc500Class;
-extern const void* const* const gNode_83bfc500ClassMethods;
-void* castNode_808ee210(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gAnimationMetaDataClassGuard;
-extern game::cls::ClassDescriptor gAnimationMetaDataClass;
-extern const void* const* const gAnimationMetaDataClassMethods;
-void* castNode_809b90b0(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gMotionMatchingParam_83c11f10ClassGuard;
-extern game::cls::ClassDescriptor gMotionMatchingParam_83c11f10Class;
-extern const void* const* const gMotionMatchingParam_83c11f10ClassMethods;
-void* castNode_80f97cb0(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gNode_83c13e30ClassGuard;
-extern game::cls::ClassDescriptor gNode_83c13e30Class;
-extern const void* const* const gNode_83c13e30ClassMethods;
-void* castNode_80fdf980(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gObstacleParamClassGuard;
-extern game::cls::ClassDescriptor gObstacleParamClass;
-extern const void* const* const gObstacleParamClassMethods;
-void* castNode_80f97cb0(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gPathfindingParamClassGuard;
-extern game::cls::ClassDescriptor gPathfindingParamClass;
-extern const void* const* const gPathfindingParamClassMethods;
-void* castNode_80f97cb0(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gNode_83c1da00ClassGuard;
-extern game::cls::ClassDescriptor gNode_83c1da00Class;
-extern const void* const* const gNode_83c1da00ClassMethods;
-void* castNode_808ee210(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gRetargetScaleClassGuard;
-extern game::cls::ClassDescriptor gRetargetScaleClass;
-extern const void* const* const gRetargetScaleClassMethods;
-void* castNode_809b90b0(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gSimpleNavMeshLoaderParamClassGuard;
-extern game::cls::ClassDescriptor gSimpleNavMeshLoaderParamClass;
-extern const void* const* const gSimpleNavMeshLoaderParamClassMethods;
-void* castNode_809b90b0(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gNode_83c24240ClassGuard;
-extern game::cls::ClassDescriptor gNode_83c24240Class;
-extern const void* const* const gNode_83c24240ClassMethods;
-void* castNode_809b90b0(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gNode_83c248e0ClassGuard;
-extern game::cls::ClassDescriptor gNode_83c248e0Class;
-extern const void* const* const gNode_83c248e0ClassMethods;
-void* castNode_80fdf980(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gNode_83c247c0ClassGuard;
-extern game::cls::ClassDescriptor gNode_83c247c0Class;
-extern const void* const* const gNode_83c247c0ClassMethods;
-void* castNode_809b90b0(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gEventXLinkSettingClassGuard;
-extern game::cls::ClassDescriptor gEventXLinkSettingClass;
-extern const void* const* const gEventXLinkSettingClassMethods;
-void* castNode_809b90b0(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gNode_83c2a250ClassGuard;
-extern game::cls::ClassDescriptor gNode_83c2a250Class;
-extern const void* const* const gNode_83c2a250ClassMethods;
-void* castNode_80fdf980(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gNode_83c2ac10ClassGuard;
-extern game::cls::ClassDescriptor gNode_83c2ac10Class;
-extern const void* const* const gNode_83c2ac10ClassMethods;
-void* castNode_809b90b0(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gNode_83c2b3a0ClassGuard;
-extern game::cls::ClassDescriptor gNode_83c2b3a0Class;
-extern const void* const* const gNode_83c2b3a0ClassMethods;
-void* castNode_80fdf980(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gNode_83c34b50ClassGuard;
-extern game::cls::ClassDescriptor gNode_83c34b50Class;
-extern const void* const* const gNode_83c34b50ClassMethods;
-void* castNode_80fdf980(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gNode_83c34a30ClassGuard;
-extern game::cls::ClassDescriptor gNode_83c34a30Class;
-extern const void* const* const gNode_83c34a30ClassMethods;
-void* castNode_809b90b0(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gAllowStartScriptListClassGuard;
-extern game::cls::ClassDescriptor gAllowStartScriptListClass;
-extern const void* const* const gAllowStartScriptListClassMethods;
-void* castNode_809b90b0(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gLuaConfigClassGuard;
-extern game::cls::ClassDescriptor gLuaConfigClass;
-extern const void* const* const gLuaConfigClassMethods;
-void* castNode_809b90b0(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gMonkeyTestControlParamClassGuard;
-extern game::cls::ClassDescriptor gMonkeyTestControlParamClass;
-extern const void* const* const gMonkeyTestControlParamClassMethods;
-void* castNode_809b90b0(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gNode_83c37360ClassGuard;
-extern game::cls::ClassDescriptor gNode_83c37360Class;
-extern const void* const* const gNode_83c37360ClassMethods;
-void* castNode_82d3c520(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gMonkeyTestExclusiveInputParamClassGuard;
-extern game::cls::ClassDescriptor gMonkeyTestExclusiveInputParamClass;
-extern const void* const* const gMonkeyTestExclusiveInputParamClassMethods;
-void* castNode_809b90b0(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gEntityInfoClassGuard;
-extern game::cls::ClassDescriptor gEntityInfoClass;
-extern const void* const* const gEntityInfoClassMethods;
-void* castNode_809b90b0(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gSensorInfoClassGuard;
-extern game::cls::ClassDescriptor gSensorInfoClass;
-extern const void* const* const gSensorInfoClassMethods;
-void* castNode_809b90b0(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gNode_83c41c40ClassGuard;
-extern game::cls::ClassDescriptor gNode_83c41c40Class;
-extern const void* const* const gNode_83c41c40ClassMethods;
-void* castNode_80fdf980(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gNode_83c41b20ClassGuard;
-extern game::cls::ClassDescriptor gNode_83c41b20Class;
-extern const void* const* const gNode_83c41b20ClassMethods;
-void* castNode_809b90b0(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gNode_83c43e70ClassGuard;
-extern game::cls::ClassDescriptor gNode_83c43e70Class;
-extern const void* const* const gNode_83c43e70ClassMethods;
-void* castNode_80fdf980(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gNode_83c45ad0ClassGuard;
-extern game::cls::ClassDescriptor gNode_83c45ad0Class;
-extern const void* const* const gNode_83c45ad0ClassMethods;
-void* castNode_80fdf980(void* node, const game::cls::ClassDescriptor* requested);
+extern long long ggame_cls__Class_84ea35e8ClassGuard;
+extern ::game::cls::ClassDescriptor ggame_cls__Class_84ea35e8Class;
+extern const void* const* const ggame_cls__Class_84ea35e8ClassMethods;
+void* castNode_836f6c60(void* node, const ::game::cls::ClassDescriptor* requested);
+extern long long ggame_cls__Class_84ea35f8ClassGuard;
+extern ::game::cls::ClassDescriptor ggame_cls__Class_84ea35f8Class;
+extern const void* const* const ggame_cls__Class_84ea35f8ClassMethods;
+extern long long ggame_cls__Class_84ea3608ClassGuard;
+extern ::game::cls::ClassDescriptor ggame_cls__Class_84ea3608Class;
+extern const void* const* const ggame_cls__Class_84ea3608ClassMethods;
+extern long long ggame_cls__Class_84ea4410ClassGuard;
+extern ::game::cls::ClassDescriptor ggame_cls__Class_84ea4410Class;
+extern const void* const* const ggame_cls__Class_84ea4410ClassMethods;
+void* castNode_834929a0(void* node, const ::game::cls::ClassDescriptor* requested);
+extern long long ggame_cls__NumberAnimControlClassGuard;
+extern ::game::cls::ClassDescriptor ggame_cls__NumberAnimControlClass;
+extern const void* const* const ggame_cls__NumberAnimControlClassMethods;
+void* castNode_80f9f710(void* node, const ::game::cls::ClassDescriptor* requested);
+extern long long ggame_cls__KeyDecideIconControlClassGuard;
+extern ::game::cls::ClassDescriptor ggame_cls__KeyDecideIconControlClass;
+extern const void* const* const ggame_cls__KeyDecideIconControlClassMethods;
+extern long long ggame_cls__KeyHoldIconControlClassGuard;
+extern ::game::cls::ClassDescriptor ggame_cls__KeyHoldIconControlClass;
+extern const void* const* const ggame_cls__KeyHoldIconControlClassMethods;
+extern long long ggame_cls__Class_84ea4ad0ClassGuard;
+extern ::game::cls::ClassDescriptor ggame_cls__Class_84ea4ad0Class;
+extern const void* const* const ggame_cls__Class_84ea4ad0ClassMethods;
+void* castNode_837a5b50(void* node, const ::game::cls::ClassDescriptor* requested);
+extern long long ggame_cls__Class_84ea4ae0ClassGuard;
+extern ::game::cls::ClassDescriptor ggame_cls__Class_84ea4ae0Class;
+extern const void* const* const ggame_cls__Class_84ea4ae0ClassMethods;
+extern long long ggame_cls__Class_84ea4af0ClassGuard;
+extern ::game::cls::ClassDescriptor ggame_cls__Class_84ea4af0Class;
+extern const void* const* const ggame_cls__Class_84ea4af0ClassMethods;
+extern long long ggame_cls__Class_84ea4b00ClassGuard;
+extern ::game::cls::ClassDescriptor ggame_cls__Class_84ea4b00Class;
+extern const void* const* const ggame_cls__Class_84ea4b00ClassMethods;
+extern long long ggame_cls__Class_84ea4b10ClassGuard;
+extern ::game::cls::ClassDescriptor ggame_cls__Class_84ea4b10Class;
+extern const void* const* const ggame_cls__Class_84ea4b10ClassMethods;
+extern long long ggame_ai__Element_AlertClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__Element_AlertClass;
+extern const void* const* const ggame_ai__Element_AlertClassMethods;
+void* castNode_837cca50(void* node, const ::game::cls::ClassDescriptor* requested);
+extern long long ggame_cls__Class_84ea5810ClassGuard;
+extern ::game::cls::ClassDescriptor ggame_cls__Class_84ea5810Class;
+extern const void* const* const ggame_cls__Class_84ea5810ClassMethods;
+void* castNode_837e4d50(void* node, const ::game::cls::ClassDescriptor* requested);
+extern long long ggame_cls__Class_84ea5830ClassGuard;
+extern ::game::cls::ClassDescriptor ggame_cls__Class_84ea5830Class;
+extern const void* const* const ggame_cls__Class_84ea5830ClassMethods;
+extern long long ggame_cls__Class_84ea5850ClassGuard;
+extern ::game::cls::ClassDescriptor ggame_cls__Class_84ea5850Class;
+extern const void* const* const ggame_cls__Class_84ea5850ClassMethods;
+extern long long ggame_cls__Class_84ea5880ClassGuard;
+extern ::game::cls::ClassDescriptor ggame_cls__Class_84ea5880Class;
+extern const void* const* const ggame_cls__Class_84ea5880ClassMethods;
+void* castNode_837e30c0(void* node, const ::game::cls::ClassDescriptor* requested);
+extern long long ggame_param__PoseFeatureMapperFootContactParam__vfn_0ClassGuard;
+extern ::game::cls::ClassDescriptor ggame_param__PoseFeatureMapperFootContactParam__vfn_0Class;
+extern const void* const* const ggame_param__PoseFeatureMapperFootContactParam__vfn_0ClassMethods;
+void* castNode_809b90b0(void* node, const ::game::cls::ClassDescriptor* requested);
+extern long long gphive__PoseFeatureMapperRootOffsetParamClassGuard;
+extern ::game::cls::ClassDescriptor gphive__PoseFeatureMapperRootOffsetParamClass;
+extern const void* const* const gphive__PoseFeatureMapperRootOffsetParamClassMethods;
+extern long long ggame_cls__Class_84ea8510ClassGuard;
+extern ::game::cls::ClassDescriptor ggame_cls__Class_84ea8510Class;
+extern const void* const* const ggame_cls__Class_84ea8510ClassMethods;
+void* castNode_82be08a0(void* node, const ::game::cls::ClassDescriptor* requested);
+extern long long ggame_cls__Class_84ea8520ClassGuard;
+extern ::game::cls::ClassDescriptor ggame_cls__Class_84ea8520Class;
+extern const void* const* const ggame_cls__Class_84ea8520ClassMethods;
+void* castNode_83881940(void* node, const ::game::cls::ClassDescriptor* requested);
+extern long long ggame_cls__Class_84ea87c8ClassGuard;
+extern ::game::cls::ClassDescriptor ggame_cls__Class_84ea87c8Class;
+extern const void* const* const ggame_cls__Class_84ea87c8ClassMethods;
+void* castNode_8322a770(void* node, const ::game::cls::ClassDescriptor* requested);
+extern long long ggame_cls__CharacterParameterCoreClassGuard;
+extern ::game::cls::ClassDescriptor ggame_cls__CharacterParameterCoreClass;
+extern const void* const* const ggame_cls__CharacterParameterCoreClassMethods;
+extern long long ggame_cls__CharacterPropertyClassGuard;
+extern ::game::cls::ClassDescriptor ggame_cls__CharacterPropertyClass;
+extern const void* const* const ggame_cls__CharacterPropertyClassMethods;
+extern long long ggame_cls__Class_84ea92b8ClassGuard;
+extern ::game::cls::ClassDescriptor ggame_cls__Class_84ea92b8Class;
+extern const void* const* const ggame_cls__Class_84ea92b8ClassMethods;
+extern long long ggame_cls__Class_84ea9c08ClassGuard;
+extern ::game::cls::ClassDescriptor ggame_cls__Class_84ea9c08Class;
+extern const void* const* const ggame_cls__Class_84ea9c08ClassMethods;
+void* castNode_80fdf980(void* node, const ::game::cls::ClassDescriptor* requested);
+extern long long ggame_cls__Class_84ea9c18ClassGuard;
+extern ::game::cls::ClassDescriptor ggame_cls__Class_84ea9c18Class;
+extern const void* const* const ggame_cls__Class_84ea9c18ClassMethods;
+extern long long gphive__ClothCollidableParamClassGuard;
+extern ::game::cls::ClassDescriptor gphive__ClothCollidableParamClass;
+extern const void* const* const gphive__ClothCollidableParamClassMethods;
+extern long long gphive__ClothMeshParamClassGuard;
+extern ::game::cls::ClassDescriptor gphive__ClothMeshParamClass;
+extern const void* const* const gphive__ClothMeshParamClassMethods;
+extern long long gphive__ClothParamClassGuard;
+extern ::game::cls::ClassDescriptor gphive__ClothParamClass;
+extern const void* const* const gphive__ClothParamClassMethods;
+extern long long ggame_cls__Class_84ea9f40ClassGuard;
+extern ::game::cls::ClassDescriptor ggame_cls__Class_84ea9f40Class;
+extern const void* const* const ggame_cls__Class_84ea9f40ClassMethods;
+extern long long ggame_cls__Class_84ea9f60ClassGuard;
+extern ::game::cls::ClassDescriptor ggame_cls__Class_84ea9f60Class;
+extern const void* const* const ggame_cls__Class_84ea9f60ClassMethods;
+void* castNode_808ee210(void* node, const ::game::cls::ClassDescriptor* requested);
+extern long long ggame_cls__Class_84eaa440ClassGuard;
+extern ::game::cls::ClassDescriptor ggame_cls__Class_84eaa440Class;
+extern const void* const* const ggame_cls__Class_84eaa440ClassMethods;
+extern long long ggame_cls__Class_84eaaa80ClassGuard;
+extern ::game::cls::ClassDescriptor ggame_cls__Class_84eaaa80Class;
+extern const void* const* const ggame_cls__Class_84eaaa80ClassMethods;
+extern long long ggame_param__PoseFeatureRecognizerParam__vfn_0ClassGuard;
+extern ::game::cls::ClassDescriptor ggame_param__PoseFeatureRecognizerParam__vfn_0Class;
+extern const void* const* const ggame_param__PoseFeatureRecognizerParam__vfn_0ClassMethods;
+extern long long gphive__RigidBodyEntitySelectParamClassGuard;
+extern ::game::cls::ClassDescriptor gphive__RigidBodyEntitySelectParamClass;
+extern const void* const* const gphive__RigidBodyEntitySelectParamClassMethods;
+extern long long ggame_cls__Class_84eaae18ClassGuard;
+extern ::game::cls::ClassDescriptor ggame_cls__Class_84eaae18Class;
+extern const void* const* const ggame_cls__Class_84eaae18ClassMethods;
+extern long long ggame_cls__Class_84eaae28ClassGuard;
+extern ::game::cls::ClassDescriptor ggame_cls__Class_84eaae28Class;
+extern const void* const* const ggame_cls__Class_84eaae28ClassMethods;
+extern long long ggame_cls__Class_84eaaee0ClassGuard;
+extern ::game::cls::ClassDescriptor ggame_cls__Class_84eaaee0Class;
+extern const void* const* const ggame_cls__Class_84eaaee0ClassMethods;
+extern long long ggame_cls__Class_84eaaef0ClassGuard;
+extern ::game::cls::ClassDescriptor ggame_cls__Class_84eaaef0Class;
+extern const void* const* const ggame_cls__Class_84eaaef0ClassMethods;
+extern long long gphive__TailBoneResourceHeaderSimPointInfoParamClassGuard;
+extern ::game::cls::ClassDescriptor gphive__TailBoneResourceHeaderSimPointInfoParamClass;
+extern const void* const* const gphive__TailBoneResourceHeaderSimPointInfoParamClassMethods;
+extern long long ggame_cls__Class_84eaaff0ClassGuard;
+extern ::game::cls::ClassDescriptor ggame_cls__Class_84eaaff0Class;
+extern const void* const* const ggame_cls__Class_84eaaff0ClassMethods;
+extern long long gphive__RagdollAdditionalBodyStructureParamClassGuard;
+extern ::game::cls::ClassDescriptor gphive__RagdollAdditionalBodyStructureParamClass;
+extern const void* const* const gphive__RagdollAdditionalBodyStructureParamClassMethods;
+extern long long gphive__RagdollJointParamClassGuard;
+extern ::game::cls::ClassDescriptor gphive__RagdollJointParamClass;
+extern const void* const* const gphive__RagdollJointParamClassMethods;
+extern long long gphive__RagdollBodyParamClassGuard;
+extern ::game::cls::ClassDescriptor gphive__RagdollBodyParamClass;
+extern const void* const* const gphive__RagdollBodyParamClassMethods;
+extern long long ggame_param__RagdollJointGroupParam__vfn_0ClassGuard;
+extern ::game::cls::ClassDescriptor ggame_param__RagdollJointGroupParam__vfn_0Class;
+extern const void* const* const ggame_param__RagdollJointGroupParam__vfn_0ClassMethods;
+extern long long gphive__RagdollOperationAngularClassGuard;
+extern ::game::cls::ClassDescriptor gphive__RagdollOperationAngularClass;
+extern const void* const* const gphive__RagdollOperationAngularClassMethods;
+extern long long gphive__RagdollOperationLinearClassGuard;
+extern ::game::cls::ClassDescriptor gphive__RagdollOperationLinearClass;
+extern const void* const* const gphive__RagdollOperationLinearClassMethods;
+extern long long ggame_param__RagdollReactionListParam__vfn_0ClassGuard;
+extern ::game::cls::ClassDescriptor ggame_param__RagdollReactionListParam__vfn_0Class;
+extern const void* const* const ggame_param__RagdollReactionListParam__vfn_0ClassMethods;
+extern long long ggame_cls__Class_84ead490ClassGuard;
+extern ::game::cls::ClassDescriptor ggame_cls__Class_84ead490Class;
+extern const void* const* const ggame_cls__Class_84ead490ClassMethods;
+extern long long ggame_cls__Class_84ead510ClassGuard;
+extern ::game::cls::ClassDescriptor ggame_cls__Class_84ead510Class;
+extern const void* const* const ggame_cls__Class_84ead510ClassMethods;
+extern long long gphive__ShapeUnitModelHeightFieldParamClassGuard;
+extern ::game::cls::ClassDescriptor gphive__ShapeUnitModelHeightFieldParamClass;
+extern const void* const* const gphive__ShapeUnitModelHeightFieldParamClassMethods;
+extern long long ggame_cls__Class_84ead6a0ClassGuard;
+extern ::game::cls::ClassDescriptor ggame_cls__Class_84ead6a0Class;
+extern const void* const* const ggame_cls__Class_84ead6a0ClassMethods;
+extern long long ggame_cls__Class_84ead6b0ClassGuard;
+extern ::game::cls::ClassDescriptor ggame_cls__Class_84ead6b0Class;
+extern const void* const* const ggame_cls__Class_84ead6b0ClassMethods;
+extern long long ggame_cls__Class_84ead6c0ClassGuard;
+extern ::game::cls::ClassDescriptor ggame_cls__Class_84ead6c0Class;
+extern const void* const* const ggame_cls__Class_84ead6c0ClassMethods;
+extern long long ggame_param__LocomotionBehaviorControllerParam__vfn_0ClassGuard;
+extern ::game::cls::ClassDescriptor ggame_param__LocomotionBehaviorControllerParam__vfn_0Class;
+extern const void* const* const ggame_param__LocomotionBehaviorControllerParam__vfn_0ClassMethods;
+extern long long ggame_cls__Class_84eadb80ClassGuard;
+extern ::game::cls::ClassDescriptor ggame_cls__Class_84eadb80Class;
+extern const void* const* const ggame_cls__Class_84eadb80ClassMethods;
+extern long long ggame_cls__Class_84eadb90ClassGuard;
+extern ::game::cls::ClassDescriptor ggame_cls__Class_84eadb90Class;
+extern const void* const* const ggame_cls__Class_84eadb90ClassMethods;
+extern long long ggame_cls__Class_84eade10ClassGuard;
+extern ::game::cls::ClassDescriptor ggame_cls__Class_84eade10Class;
+extern const void* const* const ggame_cls__Class_84eade10ClassMethods;
+extern long long ggame_cls__Class_84eadff8ClassGuard;
+extern ::game::cls::ClassDescriptor ggame_cls__Class_84eadff8Class;
+extern const void* const* const ggame_cls__Class_84eadff8ClassMethods;
+extern long long ggame_cls__Class_84eae008ClassGuard;
+extern ::game::cls::ClassDescriptor ggame_cls__Class_84eae008Class;
+extern const void* const* const ggame_cls__Class_84eae008ClassMethods;
+extern long long ggame_cls__Class_84eae018ClassGuard;
+extern ::game::cls::ClassDescriptor ggame_cls__Class_84eae018Class;
+extern const void* const* const ggame_cls__Class_84eae018ClassMethods;
+extern long long ggame_cls__Class_84eae028ClassGuard;
+extern ::game::cls::ClassDescriptor ggame_cls__Class_84eae028Class;
+extern const void* const* const ggame_cls__Class_84eae028ClassMethods;
+extern long long ggame_cls__Class_84eae038ClassGuard;
+extern ::game::cls::ClassDescriptor ggame_cls__Class_84eae038Class;
+extern const void* const* const ggame_cls__Class_84eae038ClassMethods;
+extern long long ggame_cls__Class_84eae048ClassGuard;
+extern ::game::cls::ClassDescriptor ggame_cls__Class_84eae048Class;
+extern const void* const* const ggame_cls__Class_84eae048ClassMethods;
+extern long long ggame_cls__Class_84eae058ClassGuard;
+extern ::game::cls::ClassDescriptor ggame_cls__Class_84eae058Class;
+extern const void* const* const ggame_cls__Class_84eae058ClassMethods;
+extern long long ggame_cls__Class_84eae068ClassGuard;
+extern ::game::cls::ClassDescriptor ggame_cls__Class_84eae068Class;
+extern const void* const* const ggame_cls__Class_84eae068ClassMethods;
+extern long long ggame_cls__Class_84eae1f0ClassGuard;
+extern ::game::cls::ClassDescriptor ggame_cls__Class_84eae1f0Class;
+extern const void* const* const ggame_cls__Class_84eae1f0ClassMethods;
+extern long long ggame_cls__Class_84eae4d0ClassGuard;
+extern ::game::cls::ClassDescriptor ggame_cls__Class_84eae4d0Class;
+extern const void* const* const ggame_cls__Class_84eae4d0ClassMethods;
+extern long long ggame_cls__Class_84eae690ClassGuard;
+extern ::game::cls::ClassDescriptor ggame_cls__Class_84eae690Class;
+extern const void* const* const ggame_cls__Class_84eae690ClassMethods;
+extern long long ggame_cls__Class_84eae900ClassGuard;
+extern ::game::cls::ClassDescriptor ggame_cls__Class_84eae900Class;
+extern const void* const* const ggame_cls__Class_84eae900ClassMethods;
+extern long long ggame_cls__Class_84eae910ClassGuard;
+extern ::game::cls::ClassDescriptor ggame_cls__Class_84eae910Class;
+extern const void* const* const ggame_cls__Class_84eae910ClassMethods;
+extern long long gphive__MotionMatchingParamClassGuard;
+extern ::game::cls::ClassDescriptor gphive__MotionMatchingParamClass;
+extern const void* const* const gphive__MotionMatchingParamClassMethods;
+extern long long ggame_cls__Class_84eaeae0ClassGuard;
+extern ::game::cls::ClassDescriptor ggame_cls__Class_84eaeae0Class;
+extern const void* const* const ggame_cls__Class_84eaeae0ClassMethods;
+extern long long ggame_cls__Class_84eaeaf0ClassGuard;
+extern ::game::cls::ClassDescriptor ggame_cls__Class_84eaeaf0Class;
+extern const void* const* const ggame_cls__Class_84eaeaf0ClassMethods;
+extern long long gphive__MotionMatchingQueryParamClassGuard;
+extern ::game::cls::ClassDescriptor gphive__MotionMatchingQueryParamClass;
+extern const void* const* const gphive__MotionMatchingQueryParamClassMethods;
+extern long long ggame_cls__Class_84eaecd8ClassGuard;
+extern ::game::cls::ClassDescriptor ggame_cls__Class_84eaecd8Class;
+extern const void* const* const ggame_cls__Class_84eaecd8ClassMethods;
+extern long long ggame_cls__WaterMapResourceClassGuard;
+extern ::game::cls::ClassDescriptor ggame_cls__WaterMapResourceClass;
+extern const void* const* const ggame_cls__WaterMapResourceClassMethods;
+void* castNode_83a73140(void* node, const ::game::cls::ClassDescriptor* requested);
+extern long long ggame_cls__Class_84eb0ef0ClassGuard;
+extern ::game::cls::ClassDescriptor ggame_cls__Class_84eb0ef0Class;
+extern const void* const* const ggame_cls__Class_84eb0ef0ClassMethods;
+extern long long ggame_cls__Class_84eb0f88ClassGuard;
+extern ::game::cls::ClassDescriptor ggame_cls__Class_84eb0f88Class;
+extern const void* const* const ggame_cls__Class_84eb0f88ClassMethods;
+extern long long ggame_cls__Class_84eb0fa8ClassGuard;
+extern ::game::cls::ClassDescriptor ggame_cls__Class_84eb0fa8Class;
+extern const void* const* const ggame_cls__Class_84eb0fa8ClassMethods;
+extern long long ggame_ai__DrawSphereClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__DrawSphereClass;
+extern const void* const* const ggame_ai__DrawSphereClassMethods;
+void* castNode_809a2e00(void* node, const ::game::cls::ClassDescriptor* requested);
+extern long long ggame_cls__Class_84eb1028ClassGuard;
+extern ::game::cls::ClassDescriptor ggame_cls__Class_84eb1028Class;
+extern const void* const* const ggame_cls__Class_84eb1028ClassMethods;
+void* castNode_82c39710(void* node, const ::game::cls::ClassDescriptor* requested);
+extern long long ggame_cls__Class_84eb1608ClassGuard;
+extern ::game::cls::ClassDescriptor ggame_cls__Class_84eb1608Class;
+extern const void* const* const ggame_cls__Class_84eb1608ClassMethods;
+void* castNode_82c49ab0(void* node, const ::game::cls::ClassDescriptor* requested);
+extern long long ggame_cls__Class_84eb1618ClassGuard;
+extern ::game::cls::ClassDescriptor ggame_cls__Class_84eb1618Class;
+extern const void* const* const ggame_cls__Class_84eb1618ClassMethods;
+extern long long ggame_cls__Class_84eb1628ClassGuard;
+extern ::game::cls::ClassDescriptor ggame_cls__Class_84eb1628Class;
+extern const void* const* const ggame_cls__Class_84eb1628ClassMethods;
+extern long long ggame_ai__QueryMathF32MinClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__QueryMathF32MinClass;
+extern const void* const* const ggame_ai__QueryMathF32MinClassMethods;
+void* castNode_80747c50(void* node, const ::game::cls::ClassDescriptor* requested);
+extern long long ggame_cls__Class_84eb6420ClassGuard;
+extern ::game::cls::ClassDescriptor ggame_cls__Class_84eb6420Class;
+extern const void* const* const ggame_cls__Class_84eb6420ClassMethods;
+void* castNode_810a80c0(void* node, const ::game::cls::ClassDescriptor* requested);
+extern long long ggame_cls__Class_84eb6440ClassGuard;
+extern ::game::cls::ClassDescriptor ggame_cls__Class_84eb6440Class;
+extern const void* const* const ggame_cls__Class_84eb6440ClassMethods;
+extern long long ggame_cls__Class_84eb6530ClassGuard;
+extern ::game::cls::ClassDescriptor ggame_cls__Class_84eb6530Class;
+extern const void* const* const ggame_cls__Class_84eb6530ClassMethods;
+extern long long ggame_cls__Class_84eb6560ClassGuard;
+extern ::game::cls::ClassDescriptor ggame_cls__Class_84eb6560Class;
+extern const void* const* const ggame_cls__Class_84eb6560ClassMethods;
+void* castNode_83489fb0(void* node, const ::game::cls::ClassDescriptor* requested);
+extern long long ggame_cls__Class_84eb6570ClassGuard;
+extern ::game::cls::ClassDescriptor ggame_cls__Class_84eb6570Class;
+extern const void* const* const ggame_cls__Class_84eb6570ClassMethods;
+void* castNode_811c98a0(void* node, const ::game::cls::ClassDescriptor* requested);
+extern long long ggame_cls__Class_84eb6598ClassGuard;
+extern ::game::cls::ClassDescriptor ggame_cls__Class_84eb6598Class;
+extern const void* const* const ggame_cls__Class_84eb6598ClassMethods;
+extern long long ggame_cls__Class_84eb82e8ClassGuard;
+extern ::game::cls::ClassDescriptor ggame_cls__Class_84eb82e8Class;
+extern const void* const* const ggame_cls__Class_84eb82e8ClassMethods;
+void* castNode_82fe5ec0(void* node, const ::game::cls::ClassDescriptor* requested);
+extern long long gengine_actor__LifeConditionClassGuard;
+extern ::game::cls::ClassDescriptor gengine_actor__LifeConditionClass;
+extern const void* const* const gengine_actor__LifeConditionClassMethods;
+extern long long ggame_cls__Class_84eb86f8ClassGuard;
+extern ::game::cls::ClassDescriptor ggame_cls__Class_84eb86f8Class;
+extern const void* const* const ggame_cls__Class_84eb86f8ClassMethods;
+extern long long ggame_param__AnimationMetaData__vfn_0ClassGuard;
+extern ::game::cls::ClassDescriptor ggame_param__AnimationMetaData__vfn_0Class;
+extern const void* const* const ggame_param__AnimationMetaData__vfn_0ClassMethods;
+extern long long gengine_component__MotionMatchingParamClassGuard;
+extern ::game::cls::ClassDescriptor gengine_component__MotionMatchingParamClass;
+extern const void* const* const gengine_component__MotionMatchingParamClassMethods;
+void* castNode_80f97cb0(void* node, const ::game::cls::ClassDescriptor* requested);
+extern long long ggame_cls__Class_84eb8f80ClassGuard;
+extern ::game::cls::ClassDescriptor ggame_cls__Class_84eb8f80Class;
+extern const void* const* const ggame_cls__Class_84eb8f80ClassMethods;
+extern long long ggame_cls__ObstacleParam__vfn_0ClassGuard;
+extern ::game::cls::ClassDescriptor ggame_cls__ObstacleParam__vfn_0Class;
+extern const void* const* const ggame_cls__ObstacleParam__vfn_0ClassMethods;
+extern long long gengine_component__PathfindingParamClassGuard;
+extern ::game::cls::ClassDescriptor gengine_component__PathfindingParamClass;
+extern const void* const* const gengine_component__PathfindingParamClassMethods;
+extern long long ggame_cls__Class_84eb9208ClassGuard;
+extern ::game::cls::ClassDescriptor ggame_cls__Class_84eb9208Class;
+extern const void* const* const ggame_cls__Class_84eb9208ClassMethods;
+extern long long ggame_param__RetargetScale__vfn_0ClassGuard;
+extern ::game::cls::ClassDescriptor ggame_param__RetargetScale__vfn_0Class;
+extern const void* const* const ggame_param__RetargetScale__vfn_0ClassMethods;
+extern long long gengine_component__SimpleNavMeshLoaderParamClassGuard;
+extern ::game::cls::ClassDescriptor gengine_component__SimpleNavMeshLoaderParamClass;
+extern const void* const* const gengine_component__SimpleNavMeshLoaderParamClassMethods;
+extern long long ggame_param__Class_84eb94a0ClassGuard;
+extern ::game::cls::ClassDescriptor ggame_param__Class_84eb94a0Class;
+extern const void* const* const ggame_param__Class_84eb94a0ClassMethods;
+extern long long ggame_cls__Class_84eb94e8ClassGuard;
+extern ::game::cls::ClassDescriptor ggame_cls__Class_84eb94e8Class;
+extern const void* const* const ggame_cls__Class_84eb94e8ClassMethods;
+extern long long ggame_param__Class_84eb94f8ClassGuard;
+extern ::game::cls::ClassDescriptor ggame_param__Class_84eb94f8Class;
+extern const void* const* const ggame_param__Class_84eb94f8ClassMethods;
+extern long long gengine_event__EventXLinkSettingClassGuard;
+extern ::game::cls::ClassDescriptor gengine_event__EventXLinkSettingClass;
+extern const void* const* const gengine_event__EventXLinkSettingClassMethods;
+extern long long ggame_cls__Class_84eb97a0ClassGuard;
+extern ::game::cls::ClassDescriptor ggame_cls__Class_84eb97a0Class;
+extern const void* const* const ggame_cls__Class_84eb97a0ClassMethods;
+extern long long ggame_param__Class_84eb97e8ClassGuard;
+extern ::game::cls::ClassDescriptor ggame_param__Class_84eb97e8Class;
+extern const void* const* const ggame_param__Class_84eb97e8ClassMethods;
+extern long long ggame_cls__Class_84eb9830ClassGuard;
+extern ::game::cls::ClassDescriptor ggame_cls__Class_84eb9830Class;
+extern const void* const* const ggame_cls__Class_84eb9830ClassMethods;
+extern long long ggame_cls__Class_84eb9c00ClassGuard;
+extern ::game::cls::ClassDescriptor ggame_cls__Class_84eb9c00Class;
+extern const void* const* const ggame_cls__Class_84eb9c00ClassMethods;
+extern long long ggame_param__Class_84eb9c10ClassGuard;
+extern ::game::cls::ClassDescriptor ggame_param__Class_84eb9c10Class;
+extern const void* const* const ggame_param__Class_84eb9c10ClassMethods;
+extern long long ggame_param__AllowStartScriptList__vfn_0ClassGuard;
+extern ::game::cls::ClassDescriptor ggame_param__AllowStartScriptList__vfn_0Class;
+extern const void* const* const ggame_param__AllowStartScriptList__vfn_0ClassMethods;
+extern long long ggame_param__LuaConfig__vfn_0ClassGuard;
+extern ::game::cls::ClassDescriptor ggame_param__LuaConfig__vfn_0Class;
+extern const void* const* const ggame_param__LuaConfig__vfn_0ClassMethods;
+extern long long gengine__MonkeyTestControlParamClassGuard;
+extern ::game::cls::ClassDescriptor gengine__MonkeyTestControlParamClass;
+extern const void* const* const gengine__MonkeyTestControlParamClassMethods;
+extern long long ggame_cls__Class_84eb9d98ClassGuard;
+extern ::game::cls::ClassDescriptor ggame_cls__Class_84eb9d98Class;
+extern const void* const* const ggame_cls__Class_84eb9d98ClassMethods;
+void* castNode_82d3c520(void* node, const ::game::cls::ClassDescriptor* requested);
+extern long long ggame_param__MonkeyTestExclusiveInputParam__vfn_0ClassGuard;
+extern ::game::cls::ClassDescriptor ggame_param__MonkeyTestExclusiveInputParam__vfn_0Class;
+extern const void* const* const ggame_param__MonkeyTestExclusiveInputParam__vfn_0ClassMethods;
+extern long long gengine_physics__EntityInfoClassGuard;
+extern ::game::cls::ClassDescriptor gengine_physics__EntityInfoClass;
+extern const void* const* const gengine_physics__EntityInfoClassMethods;
+extern long long gengine_physics__SensorInfoClassGuard;
+extern ::game::cls::ClassDescriptor gengine_physics__SensorInfoClass;
+extern const void* const* const gengine_physics__SensorInfoClassMethods;
+extern long long ggame_cls__Class_84eba078ClassGuard;
+extern ::game::cls::ClassDescriptor ggame_cls__Class_84eba078Class;
+extern const void* const* const ggame_cls__Class_84eba078ClassMethods;
+extern long long gengine_sound__VolumeCheckerConfigClassGuard;
+extern ::game::cls::ClassDescriptor gengine_sound__VolumeCheckerConfigClass;
+extern const void* const* const gengine_sound__VolumeCheckerConfigClassMethods;
+extern long long ggame_cls__Class_84eba198ClassGuard;
+extern ::game::cls::ClassDescriptor ggame_cls__Class_84eba198Class;
+extern const void* const* const ggame_cls__Class_84eba198ClassMethods;
+extern long long ggame_cls__Class_84eba260ClassGuard;
+extern ::game::cls::ClassDescriptor ggame_cls__Class_84eba260Class;
+extern const void* const* const ggame_cls__Class_84eba260ClassMethods;
 }
 
 namespace game::cls {
-
-[[gnu::noinline]] void* Node_83707780::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gNode_83707780ClassGuard);
+[[gnu::noinline]] void* Class_84ea35e8::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_cls__Class_84ea35e8ClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gNode_83707780ClassGuard)) {
-            gNode_83707780Class.methods = gNode_83707780ClassMethods + 2;
-            __cxa_guard_release(&gNode_83707780ClassGuard);
+        if (__cxa_guard_acquire(&ggame_cls__Class_84ea35e8ClassGuard)) {
+            ggame_cls__Class_84ea35e8Class.methods = ggame_cls__Class_84ea35e8ClassMethods + 2;
+            __cxa_guard_release(&ggame_cls__Class_84ea35e8ClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gNode_83707780Class, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_cls__Class_84ea35e8Class, true, 0.01))
         return node;
     return castNode_836f6c60(node, requested);
 }
+}  // namespace game::cls
 
-[[gnu::noinline]] void* Node_83707a50::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gNode_83707a50ClassGuard);
+namespace game::cls {
+[[gnu::noinline]] void* Class_84ea35f8::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_cls__Class_84ea35f8ClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gNode_83707a50ClassGuard)) {
-            gNode_83707a50Class.methods = gNode_83707a50ClassMethods + 2;
-            __cxa_guard_release(&gNode_83707a50ClassGuard);
+        if (__cxa_guard_acquire(&ggame_cls__Class_84ea35f8ClassGuard)) {
+            ggame_cls__Class_84ea35f8Class.methods = ggame_cls__Class_84ea35f8ClassMethods + 2;
+            __cxa_guard_release(&ggame_cls__Class_84ea35f8ClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gNode_83707a50Class, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_cls__Class_84ea35f8Class, true, 0.01))
         return node;
     return castNode_836f6c60(node, requested);
 }
+}  // namespace game::cls
 
-[[gnu::noinline]] void* Node_83707c00::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gNode_83707c00ClassGuard);
+namespace game::cls {
+[[gnu::noinline]] void* Class_84ea3608::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_cls__Class_84ea3608ClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gNode_83707c00ClassGuard)) {
-            gNode_83707c00Class.methods = gNode_83707c00ClassMethods + 2;
-            __cxa_guard_release(&gNode_83707c00ClassGuard);
+        if (__cxa_guard_acquire(&ggame_cls__Class_84ea3608ClassGuard)) {
+            ggame_cls__Class_84ea3608Class.methods = ggame_cls__Class_84ea3608ClassMethods + 2;
+            __cxa_guard_release(&ggame_cls__Class_84ea3608ClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gNode_83707c00Class, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_cls__Class_84ea3608Class, true, 0.01))
         return node;
     return castNode_836f6c60(node, requested);
 }
+}  // namespace game::cls
 
-[[gnu::noinline]] void* Node_83799f50::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gNode_83799f50ClassGuard);
+namespace game::cls {
+[[gnu::noinline]] void* Class_84ea4410::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_cls__Class_84ea4410ClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gNode_83799f50ClassGuard)) {
-            gNode_83799f50Class.methods = gNode_83799f50ClassMethods + 2;
-            __cxa_guard_release(&gNode_83799f50ClassGuard);
+        if (__cxa_guard_acquire(&ggame_cls__Class_84ea4410ClassGuard)) {
+            ggame_cls__Class_84ea4410Class.methods = ggame_cls__Class_84ea4410ClassMethods + 2;
+            __cxa_guard_release(&ggame_cls__Class_84ea4410ClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gNode_83799f50Class, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_cls__Class_84ea4410Class, true, 0.01))
         return node;
     return castNode_834929a0(node, requested);
 }
+}  // namespace game::cls
 
-[[gnu::noinline]] void* NumberAnimControl::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gNumberAnimControlClassGuard);
+namespace game::cls {
+[[gnu::noinline]] void* NumberAnimControl::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_cls__NumberAnimControlClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gNumberAnimControlClassGuard)) {
-            gNumberAnimControlClass.methods = gNumberAnimControlClassMethods + 2;
-            __cxa_guard_release(&gNumberAnimControlClassGuard);
+        if (__cxa_guard_acquire(&ggame_cls__NumberAnimControlClassGuard)) {
+            ggame_cls__NumberAnimControlClass.methods = ggame_cls__NumberAnimControlClassMethods + 2;
+            __cxa_guard_release(&ggame_cls__NumberAnimControlClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gNumberAnimControlClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_cls__NumberAnimControlClass, true, 0.01))
         return node;
     return castNode_80f9f710(node, requested);
 }
+}  // namespace game::cls
 
-[[gnu::noinline]] void* KeyDecideIconControl::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gKeyDecideIconControlClassGuard);
+namespace game::cls {
+[[gnu::noinline]] void* KeyDecideIconControl::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_cls__KeyDecideIconControlClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gKeyDecideIconControlClassGuard)) {
-            gKeyDecideIconControlClass.methods = gKeyDecideIconControlClassMethods + 2;
-            __cxa_guard_release(&gKeyDecideIconControlClassGuard);
+        if (__cxa_guard_acquire(&ggame_cls__KeyDecideIconControlClassGuard)) {
+            ggame_cls__KeyDecideIconControlClass.methods = ggame_cls__KeyDecideIconControlClassMethods + 2;
+            __cxa_guard_release(&ggame_cls__KeyDecideIconControlClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gKeyDecideIconControlClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_cls__KeyDecideIconControlClass, true, 0.01))
         return node;
     return castNode_80f9f710(node, requested);
 }
+}  // namespace game::cls
 
-[[gnu::noinline]] void* KeyHoldIconControl::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gKeyHoldIconControlClassGuard);
+namespace game::cls {
+[[gnu::noinline]] void* KeyHoldIconControl::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_cls__KeyHoldIconControlClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gKeyHoldIconControlClassGuard)) {
-            gKeyHoldIconControlClass.methods = gKeyHoldIconControlClassMethods + 2;
-            __cxa_guard_release(&gKeyHoldIconControlClassGuard);
+        if (__cxa_guard_acquire(&ggame_cls__KeyHoldIconControlClassGuard)) {
+            ggame_cls__KeyHoldIconControlClass.methods = ggame_cls__KeyHoldIconControlClassMethods + 2;
+            __cxa_guard_release(&ggame_cls__KeyHoldIconControlClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gKeyHoldIconControlClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_cls__KeyHoldIconControlClass, true, 0.01))
         return node;
     return castNode_80f9f710(node, requested);
 }
+}  // namespace game::cls
 
-[[gnu::noinline]] void* Node_837acd20::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gNode_837acd20ClassGuard);
+namespace game::cls {
+[[gnu::noinline]] void* Class_84ea4ad0::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_cls__Class_84ea4ad0ClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gNode_837acd20ClassGuard)) {
-            gNode_837acd20Class.methods = gNode_837acd20ClassMethods + 2;
-            __cxa_guard_release(&gNode_837acd20ClassGuard);
+        if (__cxa_guard_acquire(&ggame_cls__Class_84ea4ad0ClassGuard)) {
+            ggame_cls__Class_84ea4ad0Class.methods = ggame_cls__Class_84ea4ad0ClassMethods + 2;
+            __cxa_guard_release(&ggame_cls__Class_84ea4ad0ClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gNode_837acd20Class, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_cls__Class_84ea4ad0Class, true, 0.01))
         return node;
     return castNode_837a5b50(node, requested);
 }
+}  // namespace game::cls
 
-[[gnu::noinline]] void* Node_837ad3b0::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gNode_837ad3b0ClassGuard);
+namespace game::cls {
+[[gnu::noinline]] void* Class_84ea4ae0::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_cls__Class_84ea4ae0ClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gNode_837ad3b0ClassGuard)) {
-            gNode_837ad3b0Class.methods = gNode_837ad3b0ClassMethods + 2;
-            __cxa_guard_release(&gNode_837ad3b0ClassGuard);
+        if (__cxa_guard_acquire(&ggame_cls__Class_84ea4ae0ClassGuard)) {
+            ggame_cls__Class_84ea4ae0Class.methods = ggame_cls__Class_84ea4ae0ClassMethods + 2;
+            __cxa_guard_release(&ggame_cls__Class_84ea4ae0ClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gNode_837ad3b0Class, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_cls__Class_84ea4ae0Class, true, 0.01))
         return node;
     return castNode_837a5b50(node, requested);
 }
+}  // namespace game::cls
 
-[[gnu::noinline]] void* Node_837ad970::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gNode_837ad970ClassGuard);
+namespace game::cls {
+[[gnu::noinline]] void* Class_84ea4af0::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_cls__Class_84ea4af0ClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gNode_837ad970ClassGuard)) {
-            gNode_837ad970Class.methods = gNode_837ad970ClassMethods + 2;
-            __cxa_guard_release(&gNode_837ad970ClassGuard);
+        if (__cxa_guard_acquire(&ggame_cls__Class_84ea4af0ClassGuard)) {
+            ggame_cls__Class_84ea4af0Class.methods = ggame_cls__Class_84ea4af0ClassMethods + 2;
+            __cxa_guard_release(&ggame_cls__Class_84ea4af0ClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gNode_837ad970Class, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_cls__Class_84ea4af0Class, true, 0.01))
         return node;
     return castNode_837a5b50(node, requested);
 }
+}  // namespace game::cls
 
-[[gnu::noinline]] void* Node_837adc90::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gNode_837adc90ClassGuard);
+namespace game::cls {
+[[gnu::noinline]] void* Class_84ea4b00::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_cls__Class_84ea4b00ClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gNode_837adc90ClassGuard)) {
-            gNode_837adc90Class.methods = gNode_837adc90ClassMethods + 2;
-            __cxa_guard_release(&gNode_837adc90ClassGuard);
+        if (__cxa_guard_acquire(&ggame_cls__Class_84ea4b00ClassGuard)) {
+            ggame_cls__Class_84ea4b00Class.methods = ggame_cls__Class_84ea4b00ClassMethods + 2;
+            __cxa_guard_release(&ggame_cls__Class_84ea4b00ClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gNode_837adc90Class, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_cls__Class_84ea4b00Class, true, 0.01))
         return node;
     return castNode_837a5b50(node, requested);
 }
+}  // namespace game::cls
 
-[[gnu::noinline]] void* Node_837ade50::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gNode_837ade50ClassGuard);
+namespace game::cls {
+[[gnu::noinline]] void* Class_84ea4b10::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_cls__Class_84ea4b10ClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gNode_837ade50ClassGuard)) {
-            gNode_837ade50Class.methods = gNode_837ade50ClassMethods + 2;
-            __cxa_guard_release(&gNode_837ade50ClassGuard);
+        if (__cxa_guard_acquire(&ggame_cls__Class_84ea4b10ClassGuard)) {
+            ggame_cls__Class_84ea4b10Class.methods = ggame_cls__Class_84ea4b10ClassMethods + 2;
+            __cxa_guard_release(&ggame_cls__Class_84ea4b10ClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gNode_837ade50Class, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_cls__Class_84ea4b10Class, true, 0.01))
         return node;
     return castNode_837a5b50(node, requested);
 }
+}  // namespace game::cls
 
-[[gnu::noinline]] void* Element_Alert::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gElement_AlertClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* Element_Alert::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__Element_AlertClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gElement_AlertClassGuard)) {
-            gElement_AlertClass.methods = gElement_AlertClassMethods + 2;
-            __cxa_guard_release(&gElement_AlertClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__Element_AlertClassGuard)) {
+            ggame_ai__Element_AlertClass.methods = ggame_ai__Element_AlertClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__Element_AlertClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gElement_AlertClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__Element_AlertClass, true, 0.01))
         return node;
     return castNode_837cca50(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* Node_837e78d0::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gNode_837e78d0ClassGuard);
+namespace game::cls {
+[[gnu::noinline]] void* Class_84ea5810::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_cls__Class_84ea5810ClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gNode_837e78d0ClassGuard)) {
-            gNode_837e78d0Class.methods = gNode_837e78d0ClassMethods + 2;
-            __cxa_guard_release(&gNode_837e78d0ClassGuard);
+        if (__cxa_guard_acquire(&ggame_cls__Class_84ea5810ClassGuard)) {
+            ggame_cls__Class_84ea5810Class.methods = ggame_cls__Class_84ea5810ClassMethods + 2;
+            __cxa_guard_release(&ggame_cls__Class_84ea5810ClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gNode_837e78d0Class, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_cls__Class_84ea5810Class, true, 0.01))
         return node;
     return castNode_837e4d50(node, requested);
 }
+}  // namespace game::cls
 
-[[gnu::noinline]] void* Node_837e7de0::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gNode_837e7de0ClassGuard);
+namespace game::cls {
+[[gnu::noinline]] void* Class_84ea5830::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_cls__Class_84ea5830ClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gNode_837e7de0ClassGuard)) {
-            gNode_837e7de0Class.methods = gNode_837e7de0ClassMethods + 2;
-            __cxa_guard_release(&gNode_837e7de0ClassGuard);
+        if (__cxa_guard_acquire(&ggame_cls__Class_84ea5830ClassGuard)) {
+            ggame_cls__Class_84ea5830Class.methods = ggame_cls__Class_84ea5830ClassMethods + 2;
+            __cxa_guard_release(&ggame_cls__Class_84ea5830ClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gNode_837e7de0Class, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_cls__Class_84ea5830Class, true, 0.01))
         return node;
     return castNode_837e4d50(node, requested);
 }
+}  // namespace game::cls
 
-[[gnu::noinline]] void* Node_837e8540::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gNode_837e8540ClassGuard);
+namespace game::cls {
+[[gnu::noinline]] void* Class_84ea5850::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_cls__Class_84ea5850ClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gNode_837e8540ClassGuard)) {
-            gNode_837e8540Class.methods = gNode_837e8540ClassMethods + 2;
-            __cxa_guard_release(&gNode_837e8540ClassGuard);
+        if (__cxa_guard_acquire(&ggame_cls__Class_84ea5850ClassGuard)) {
+            ggame_cls__Class_84ea5850Class.methods = ggame_cls__Class_84ea5850ClassMethods + 2;
+            __cxa_guard_release(&ggame_cls__Class_84ea5850ClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gNode_837e8540Class, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_cls__Class_84ea5850Class, true, 0.01))
         return node;
     return castNode_837e4d50(node, requested);
 }
+}  // namespace game::cls
 
-[[gnu::noinline]] void* Node_837ea5c0::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gNode_837ea5c0ClassGuard);
+namespace game::cls {
+[[gnu::noinline]] void* Class_84ea5880::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_cls__Class_84ea5880ClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gNode_837ea5c0ClassGuard)) {
-            gNode_837ea5c0Class.methods = gNode_837ea5c0ClassMethods + 2;
-            __cxa_guard_release(&gNode_837ea5c0ClassGuard);
+        if (__cxa_guard_acquire(&ggame_cls__Class_84ea5880ClassGuard)) {
+            ggame_cls__Class_84ea5880Class.methods = ggame_cls__Class_84ea5880ClassMethods + 2;
+            __cxa_guard_release(&ggame_cls__Class_84ea5880ClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gNode_837ea5c0Class, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_cls__Class_84ea5880Class, true, 0.01))
         return node;
     return castNode_837e30c0(node, requested);
 }
+}  // namespace game::cls
 
-[[gnu::noinline]] void* PoseFeatureMapperFootContactParam::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gPoseFeatureMapperFootContactParamClassGuard);
+namespace game::param {
+[[gnu::noinline]] void* PoseFeatureMapperFootContactParam__vfn_0::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_param__PoseFeatureMapperFootContactParam__vfn_0ClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gPoseFeatureMapperFootContactParamClassGuard)) {
-            gPoseFeatureMapperFootContactParamClass.methods = gPoseFeatureMapperFootContactParamClassMethods + 2;
-            __cxa_guard_release(&gPoseFeatureMapperFootContactParamClassGuard);
+        if (__cxa_guard_acquire(&ggame_param__PoseFeatureMapperFootContactParam__vfn_0ClassGuard)) {
+            ggame_param__PoseFeatureMapperFootContactParam__vfn_0Class.methods = ggame_param__PoseFeatureMapperFootContactParam__vfn_0ClassMethods + 2;
+            __cxa_guard_release(&ggame_param__PoseFeatureMapperFootContactParam__vfn_0ClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gPoseFeatureMapperFootContactParamClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_param__PoseFeatureMapperFootContactParam__vfn_0Class, true, 0.01))
         return node;
     return castNode_809b90b0(node, requested);
 }
+}  // namespace game::param
 
-[[gnu::noinline]] void* PoseFeatureMapperRootOffsetParam::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gPoseFeatureMapperRootOffsetParamClassGuard);
+namespace phive {
+[[gnu::noinline]] void* PoseFeatureMapperRootOffsetParam::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&gphive__PoseFeatureMapperRootOffsetParamClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gPoseFeatureMapperRootOffsetParamClassGuard)) {
-            gPoseFeatureMapperRootOffsetParamClass.methods = gPoseFeatureMapperRootOffsetParamClassMethods + 2;
-            __cxa_guard_release(&gPoseFeatureMapperRootOffsetParamClassGuard);
+        if (__cxa_guard_acquire(&gphive__PoseFeatureMapperRootOffsetParamClassGuard)) {
+            gphive__PoseFeatureMapperRootOffsetParamClass.methods = gphive__PoseFeatureMapperRootOffsetParamClassMethods + 2;
+            __cxa_guard_release(&gphive__PoseFeatureMapperRootOffsetParamClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gPoseFeatureMapperRootOffsetParamClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &gphive__PoseFeatureMapperRootOffsetParamClass, true, 0.01))
         return node;
     return castNode_809b90b0(node, requested);
 }
+}  // namespace phive
 
-[[gnu::noinline]] void* Node_83884600::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gNode_83884600ClassGuard);
+namespace game::cls {
+[[gnu::noinline]] void* Class_84ea8510::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_cls__Class_84ea8510ClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gNode_83884600ClassGuard)) {
-            gNode_83884600Class.methods = gNode_83884600ClassMethods + 2;
-            __cxa_guard_release(&gNode_83884600ClassGuard);
+        if (__cxa_guard_acquire(&ggame_cls__Class_84ea8510ClassGuard)) {
+            ggame_cls__Class_84ea8510Class.methods = ggame_cls__Class_84ea8510ClassMethods + 2;
+            __cxa_guard_release(&ggame_cls__Class_84ea8510ClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gNode_83884600Class, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_cls__Class_84ea8510Class, true, 0.01))
         return node;
     return castNode_82be08a0(node, requested);
 }
+}  // namespace game::cls
 
-[[gnu::noinline]] void* Node_83885580::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gNode_83885580ClassGuard);
+namespace game::cls {
+[[gnu::noinline]] void* Class_84ea8520::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_cls__Class_84ea8520ClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gNode_83885580ClassGuard)) {
-            gNode_83885580Class.methods = gNode_83885580ClassMethods + 2;
-            __cxa_guard_release(&gNode_83885580ClassGuard);
+        if (__cxa_guard_acquire(&ggame_cls__Class_84ea8520ClassGuard)) {
+            ggame_cls__Class_84ea8520Class.methods = ggame_cls__Class_84ea8520ClassMethods + 2;
+            __cxa_guard_release(&ggame_cls__Class_84ea8520ClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gNode_83885580Class, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_cls__Class_84ea8520Class, true, 0.01))
         return node;
     return castNode_83881940(node, requested);
 }
+}  // namespace game::cls
 
-[[gnu::noinline]] void* Node_838b1210::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gNode_838b1210ClassGuard);
+namespace game::cls {
+[[gnu::noinline]] void* Class_84ea87c8::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_cls__Class_84ea87c8ClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gNode_838b1210ClassGuard)) {
-            gNode_838b1210Class.methods = gNode_838b1210ClassMethods + 2;
-            __cxa_guard_release(&gNode_838b1210ClassGuard);
+        if (__cxa_guard_acquire(&ggame_cls__Class_84ea87c8ClassGuard)) {
+            ggame_cls__Class_84ea87c8Class.methods = ggame_cls__Class_84ea87c8ClassMethods + 2;
+            __cxa_guard_release(&ggame_cls__Class_84ea87c8ClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gNode_838b1210Class, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_cls__Class_84ea87c8Class, true, 0.01))
         return node;
     return castNode_8322a770(node, requested);
 }
+}  // namespace game::cls
 
-[[gnu::noinline]] void* CharacterParameterCore::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gCharacterParameterCoreClassGuard);
+namespace game::cls {
+[[gnu::noinline]] void* CharacterParameterCore::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_cls__CharacterParameterCoreClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gCharacterParameterCoreClassGuard)) {
-            gCharacterParameterCoreClass.methods = gCharacterParameterCoreClassMethods + 2;
-            __cxa_guard_release(&gCharacterParameterCoreClassGuard);
+        if (__cxa_guard_acquire(&ggame_cls__CharacterParameterCoreClassGuard)) {
+            ggame_cls__CharacterParameterCoreClass.methods = ggame_cls__CharacterParameterCoreClassMethods + 2;
+            __cxa_guard_release(&ggame_cls__CharacterParameterCoreClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gCharacterParameterCoreClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_cls__CharacterParameterCoreClass, true, 0.01))
         return node;
     return castNode_8322a770(node, requested);
 }
+}  // namespace game::cls
 
-[[gnu::noinline]] void* Node_838b4a30::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gNode_838b4a30ClassGuard);
+namespace game::cls {
+[[gnu::noinline]] void* CharacterProperty::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_cls__CharacterPropertyClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gNode_838b4a30ClassGuard)) {
-            gNode_838b4a30Class.methods = gNode_838b4a30ClassMethods + 2;
-            __cxa_guard_release(&gNode_838b4a30ClassGuard);
+        if (__cxa_guard_acquire(&ggame_cls__CharacterPropertyClassGuard)) {
+            ggame_cls__CharacterPropertyClass.methods = ggame_cls__CharacterPropertyClassMethods + 2;
+            __cxa_guard_release(&ggame_cls__CharacterPropertyClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gNode_838b4a30Class, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_cls__CharacterPropertyClass, true, 0.01))
         return node;
     return castNode_8322a770(node, requested);
 }
+}  // namespace game::cls
 
-[[gnu::noinline]] void* Node_83903c00::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gNode_83903c00ClassGuard);
+namespace game::cls {
+[[gnu::noinline]] void* Class_84ea92b8::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_cls__Class_84ea92b8ClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gNode_83903c00ClassGuard)) {
-            gNode_83903c00Class.methods = gNode_83903c00ClassMethods + 2;
-            __cxa_guard_release(&gNode_83903c00ClassGuard);
+        if (__cxa_guard_acquire(&ggame_cls__Class_84ea92b8ClassGuard)) {
+            ggame_cls__Class_84ea92b8Class.methods = ggame_cls__Class_84ea92b8ClassMethods + 2;
+            __cxa_guard_release(&ggame_cls__Class_84ea92b8ClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gNode_83903c00Class, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_cls__Class_84ea92b8Class, true, 0.01))
         return node;
     return castNode_82be08a0(node, requested);
 }
+}  // namespace game::cls
 
-[[gnu::noinline]] void* Node_83921110::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gNode_83921110ClassGuard);
+namespace game::cls {
+[[gnu::noinline]] void* Class_84ea9c08::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_cls__Class_84ea9c08ClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gNode_83921110ClassGuard)) {
-            gNode_83921110Class.methods = gNode_83921110ClassMethods + 2;
-            __cxa_guard_release(&gNode_83921110ClassGuard);
+        if (__cxa_guard_acquire(&ggame_cls__Class_84ea9c08ClassGuard)) {
+            ggame_cls__Class_84ea9c08Class.methods = ggame_cls__Class_84ea9c08ClassMethods + 2;
+            __cxa_guard_release(&ggame_cls__Class_84ea9c08ClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gNode_83921110Class, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_cls__Class_84ea9c08Class, true, 0.01))
         return node;
     return castNode_80fdf980(node, requested);
 }
+}  // namespace game::cls
 
-[[gnu::noinline]] void* Node_83921430::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gNode_83921430ClassGuard);
+namespace game::cls {
+[[gnu::noinline]] void* Class_84ea9c18::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_cls__Class_84ea9c18ClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gNode_83921430ClassGuard)) {
-            gNode_83921430Class.methods = gNode_83921430ClassMethods + 2;
-            __cxa_guard_release(&gNode_83921430ClassGuard);
+        if (__cxa_guard_acquire(&ggame_cls__Class_84ea9c18ClassGuard)) {
+            ggame_cls__Class_84ea9c18Class.methods = ggame_cls__Class_84ea9c18ClassMethods + 2;
+            __cxa_guard_release(&ggame_cls__Class_84ea9c18ClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gNode_83921430Class, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_cls__Class_84ea9c18Class, true, 0.01))
         return node;
     return castNode_80fdf980(node, requested);
 }
+}  // namespace game::cls
 
-[[gnu::noinline]] void* ClothCollidableParam::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gClothCollidableParamClassGuard);
+namespace phive {
+[[gnu::noinline]] void* ClothCollidableParam::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&gphive__ClothCollidableParamClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gClothCollidableParamClassGuard)) {
-            gClothCollidableParamClass.methods = gClothCollidableParamClassMethods + 2;
-            __cxa_guard_release(&gClothCollidableParamClassGuard);
+        if (__cxa_guard_acquire(&gphive__ClothCollidableParamClassGuard)) {
+            gphive__ClothCollidableParamClass.methods = gphive__ClothCollidableParamClassMethods + 2;
+            __cxa_guard_release(&gphive__ClothCollidableParamClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gClothCollidableParamClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &gphive__ClothCollidableParamClass, true, 0.01))
         return node;
     return castNode_809b90b0(node, requested);
 }
+}  // namespace phive
 
-[[gnu::noinline]] void* ClothMeshParam::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gClothMeshParamClassGuard);
+namespace phive {
+[[gnu::noinline]] void* ClothMeshParam::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&gphive__ClothMeshParamClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gClothMeshParamClassGuard)) {
-            gClothMeshParamClass.methods = gClothMeshParamClassMethods + 2;
-            __cxa_guard_release(&gClothMeshParamClassGuard);
+        if (__cxa_guard_acquire(&gphive__ClothMeshParamClassGuard)) {
+            gphive__ClothMeshParamClass.methods = gphive__ClothMeshParamClassMethods + 2;
+            __cxa_guard_release(&gphive__ClothMeshParamClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gClothMeshParamClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &gphive__ClothMeshParamClass, true, 0.01))
         return node;
     return castNode_809b90b0(node, requested);
 }
+}  // namespace phive
 
-[[gnu::noinline]] void* ClothParam::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gClothParamClassGuard);
+namespace phive {
+[[gnu::noinline]] void* ClothParam::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&gphive__ClothParamClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gClothParamClassGuard)) {
-            gClothParamClass.methods = gClothParamClassMethods + 2;
-            __cxa_guard_release(&gClothParamClassGuard);
+        if (__cxa_guard_acquire(&gphive__ClothParamClassGuard)) {
+            gphive__ClothParamClass.methods = gphive__ClothParamClassMethods + 2;
+            __cxa_guard_release(&gphive__ClothParamClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gClothParamClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &gphive__ClothParamClass, true, 0.01))
         return node;
     return castNode_809b90b0(node, requested);
 }
+}  // namespace phive
 
-[[gnu::noinline]] void* Node_8392a1f0::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gNode_8392a1f0ClassGuard);
+namespace game::cls {
+[[gnu::noinline]] void* Class_84ea9f40::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_cls__Class_84ea9f40ClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gNode_8392a1f0ClassGuard)) {
-            gNode_8392a1f0Class.methods = gNode_8392a1f0ClassMethods + 2;
-            __cxa_guard_release(&gNode_8392a1f0ClassGuard);
+        if (__cxa_guard_acquire(&ggame_cls__Class_84ea9f40ClassGuard)) {
+            ggame_cls__Class_84ea9f40Class.methods = ggame_cls__Class_84ea9f40ClassMethods + 2;
+            __cxa_guard_release(&ggame_cls__Class_84ea9f40ClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gNode_8392a1f0Class, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_cls__Class_84ea9f40Class, true, 0.01))
         return node;
     return castNode_80fdf980(node, requested);
 }
+}  // namespace game::cls
 
-[[gnu::noinline]] void* Node_8392a860::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gNode_8392a860ClassGuard);
+namespace game::cls {
+[[gnu::noinline]] void* Class_84ea9f60::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_cls__Class_84ea9f60ClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gNode_8392a860ClassGuard)) {
-            gNode_8392a860Class.methods = gNode_8392a860ClassMethods + 2;
-            __cxa_guard_release(&gNode_8392a860ClassGuard);
+        if (__cxa_guard_acquire(&ggame_cls__Class_84ea9f60ClassGuard)) {
+            ggame_cls__Class_84ea9f60Class.methods = ggame_cls__Class_84ea9f60ClassMethods + 2;
+            __cxa_guard_release(&ggame_cls__Class_84ea9f60ClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gNode_8392a860Class, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_cls__Class_84ea9f60Class, true, 0.01))
         return node;
     return castNode_808ee210(node, requested);
 }
+}  // namespace game::cls
 
-[[gnu::noinline]] void* Node_8393b440::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gNode_8393b440ClassGuard);
+namespace game::cls {
+[[gnu::noinline]] void* Class_84eaa440::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_cls__Class_84eaa440ClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gNode_8393b440ClassGuard)) {
-            gNode_8393b440Class.methods = gNode_8393b440ClassMethods + 2;
-            __cxa_guard_release(&gNode_8393b440ClassGuard);
+        if (__cxa_guard_acquire(&ggame_cls__Class_84eaa440ClassGuard)) {
+            ggame_cls__Class_84eaa440Class.methods = ggame_cls__Class_84eaa440ClassMethods + 2;
+            __cxa_guard_release(&ggame_cls__Class_84eaa440ClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gNode_8393b440Class, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_cls__Class_84eaa440Class, true, 0.01))
         return node;
     return castNode_80fdf980(node, requested);
 }
+}  // namespace game::cls
 
-[[gnu::noinline]] void* Node_83950b80::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gNode_83950b80ClassGuard);
+namespace game::cls {
+[[gnu::noinline]] void* Class_84eaaa80::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_cls__Class_84eaaa80ClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gNode_83950b80ClassGuard)) {
-            gNode_83950b80Class.methods = gNode_83950b80ClassMethods + 2;
-            __cxa_guard_release(&gNode_83950b80ClassGuard);
+        if (__cxa_guard_acquire(&ggame_cls__Class_84eaaa80ClassGuard)) {
+            ggame_cls__Class_84eaaa80Class.methods = ggame_cls__Class_84eaaa80ClassMethods + 2;
+            __cxa_guard_release(&ggame_cls__Class_84eaaa80ClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gNode_83950b80Class, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_cls__Class_84eaaa80Class, true, 0.01))
         return node;
     return castNode_80fdf980(node, requested);
 }
+}  // namespace game::cls
 
-[[gnu::noinline]] void* PoseFeatureRecognizerParam::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gPoseFeatureRecognizerParamClassGuard);
+namespace game::param {
+[[gnu::noinline]] void* PoseFeatureRecognizerParam__vfn_0::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_param__PoseFeatureRecognizerParam__vfn_0ClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gPoseFeatureRecognizerParamClassGuard)) {
-            gPoseFeatureRecognizerParamClass.methods = gPoseFeatureRecognizerParamClassMethods + 2;
-            __cxa_guard_release(&gPoseFeatureRecognizerParamClassGuard);
+        if (__cxa_guard_acquire(&ggame_param__PoseFeatureRecognizerParam__vfn_0ClassGuard)) {
+            ggame_param__PoseFeatureRecognizerParam__vfn_0Class.methods = ggame_param__PoseFeatureRecognizerParam__vfn_0ClassMethods + 2;
+            __cxa_guard_release(&ggame_param__PoseFeatureRecognizerParam__vfn_0ClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gPoseFeatureRecognizerParamClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_param__PoseFeatureRecognizerParam__vfn_0Class, true, 0.01))
         return node;
     return castNode_809b90b0(node, requested);
 }
+}  // namespace game::param
 
-[[gnu::noinline]] void* RigidBodyEntitySelectParam::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gRigidBodyEntitySelectParamClassGuard);
+namespace phive {
+[[gnu::noinline]] void* RigidBodyEntitySelectParam::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&gphive__RigidBodyEntitySelectParamClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gRigidBodyEntitySelectParamClassGuard)) {
-            gRigidBodyEntitySelectParamClass.methods = gRigidBodyEntitySelectParamClassMethods + 2;
-            __cxa_guard_release(&gRigidBodyEntitySelectParamClassGuard);
+        if (__cxa_guard_acquire(&gphive__RigidBodyEntitySelectParamClassGuard)) {
+            gphive__RigidBodyEntitySelectParamClass.methods = gphive__RigidBodyEntitySelectParamClassMethods + 2;
+            __cxa_guard_release(&gphive__RigidBodyEntitySelectParamClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gRigidBodyEntitySelectParamClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &gphive__RigidBodyEntitySelectParamClass, true, 0.01))
         return node;
     return castNode_809b90b0(node, requested);
 }
+}  // namespace phive
 
-[[gnu::noinline]] void* Node_83958440::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gNode_83958440ClassGuard);
+namespace game::cls {
+[[gnu::noinline]] void* Class_84eaae18::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_cls__Class_84eaae18ClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gNode_83958440ClassGuard)) {
-            gNode_83958440Class.methods = gNode_83958440ClassMethods + 2;
-            __cxa_guard_release(&gNode_83958440ClassGuard);
+        if (__cxa_guard_acquire(&ggame_cls__Class_84eaae18ClassGuard)) {
+            ggame_cls__Class_84eaae18Class.methods = ggame_cls__Class_84eaae18ClassMethods + 2;
+            __cxa_guard_release(&ggame_cls__Class_84eaae18ClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gNode_83958440Class, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_cls__Class_84eaae18Class, true, 0.01))
         return node;
     return castNode_80fdf980(node, requested);
 }
+}  // namespace game::cls
 
-[[gnu::noinline]] void* Node_83958800::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gNode_83958800ClassGuard);
+namespace game::cls {
+[[gnu::noinline]] void* Class_84eaae28::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_cls__Class_84eaae28ClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gNode_83958800ClassGuard)) {
-            gNode_83958800Class.methods = gNode_83958800ClassMethods + 2;
-            __cxa_guard_release(&gNode_83958800ClassGuard);
+        if (__cxa_guard_acquire(&ggame_cls__Class_84eaae28ClassGuard)) {
+            ggame_cls__Class_84eaae28Class.methods = ggame_cls__Class_84eaae28ClassMethods + 2;
+            __cxa_guard_release(&ggame_cls__Class_84eaae28ClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gNode_83958800Class, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_cls__Class_84eaae28Class, true, 0.01))
         return node;
     return castNode_80fdf980(node, requested);
 }
+}  // namespace game::cls
 
-[[gnu::noinline]] void* Node_8395a5b0::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gNode_8395a5b0ClassGuard);
+namespace game::cls {
+[[gnu::noinline]] void* Class_84eaaee0::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_cls__Class_84eaaee0ClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gNode_8395a5b0ClassGuard)) {
-            gNode_8395a5b0Class.methods = gNode_8395a5b0ClassMethods + 2;
-            __cxa_guard_release(&gNode_8395a5b0ClassGuard);
+        if (__cxa_guard_acquire(&ggame_cls__Class_84eaaee0ClassGuard)) {
+            ggame_cls__Class_84eaaee0Class.methods = ggame_cls__Class_84eaaee0ClassMethods + 2;
+            __cxa_guard_release(&ggame_cls__Class_84eaaee0ClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gNode_8395a5b0Class, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_cls__Class_84eaaee0Class, true, 0.01))
         return node;
     return castNode_80fdf980(node, requested);
 }
+}  // namespace game::cls
 
-[[gnu::noinline]] void* Node_8395a8d0::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gNode_8395a8d0ClassGuard);
+namespace game::cls {
+[[gnu::noinline]] void* Class_84eaaef0::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_cls__Class_84eaaef0ClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gNode_8395a8d0ClassGuard)) {
-            gNode_8395a8d0Class.methods = gNode_8395a8d0ClassMethods + 2;
-            __cxa_guard_release(&gNode_8395a8d0ClassGuard);
+        if (__cxa_guard_acquire(&ggame_cls__Class_84eaaef0ClassGuard)) {
+            ggame_cls__Class_84eaaef0Class.methods = ggame_cls__Class_84eaaef0ClassMethods + 2;
+            __cxa_guard_release(&ggame_cls__Class_84eaaef0ClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gNode_8395a8d0Class, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_cls__Class_84eaaef0Class, true, 0.01))
         return node;
     return castNode_80fdf980(node, requested);
 }
+}  // namespace game::cls
 
-[[gnu::noinline]] void* TailBoneResourceHeaderSimPointInfoParam::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gTailBoneResourceHeaderSimPointInfoParamClassGuard);
+namespace phive {
+[[gnu::noinline]] void* TailBoneResourceHeaderSimPointInfoParam::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&gphive__TailBoneResourceHeaderSimPointInfoParamClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gTailBoneResourceHeaderSimPointInfoParamClassGuard)) {
-            gTailBoneResourceHeaderSimPointInfoParamClass.methods = gTailBoneResourceHeaderSimPointInfoParamClassMethods + 2;
-            __cxa_guard_release(&gTailBoneResourceHeaderSimPointInfoParamClassGuard);
+        if (__cxa_guard_acquire(&gphive__TailBoneResourceHeaderSimPointInfoParamClassGuard)) {
+            gphive__TailBoneResourceHeaderSimPointInfoParamClass.methods = gphive__TailBoneResourceHeaderSimPointInfoParamClassMethods + 2;
+            __cxa_guard_release(&gphive__TailBoneResourceHeaderSimPointInfoParamClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gTailBoneResourceHeaderSimPointInfoParamClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &gphive__TailBoneResourceHeaderSimPointInfoParamClass, true, 0.01))
         return node;
     return castNode_809b90b0(node, requested);
 }
+}  // namespace phive
 
-[[gnu::noinline]] void* Node_8395d2a0::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gNode_8395d2a0ClassGuard);
+namespace game::cls {
+[[gnu::noinline]] void* Class_84eaaff0::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_cls__Class_84eaaff0ClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gNode_8395d2a0ClassGuard)) {
-            gNode_8395d2a0Class.methods = gNode_8395d2a0ClassMethods + 2;
-            __cxa_guard_release(&gNode_8395d2a0ClassGuard);
+        if (__cxa_guard_acquire(&ggame_cls__Class_84eaaff0ClassGuard)) {
+            ggame_cls__Class_84eaaff0Class.methods = ggame_cls__Class_84eaaff0ClassMethods + 2;
+            __cxa_guard_release(&ggame_cls__Class_84eaaff0ClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gNode_8395d2a0Class, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_cls__Class_84eaaff0Class, true, 0.01))
         return node;
     return castNode_808ee210(node, requested);
 }
+}  // namespace game::cls
 
-[[gnu::noinline]] void* RagdollAdditionalBodyStructureParam::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gRagdollAdditionalBodyStructureParamClassGuard);
+namespace phive {
+[[gnu::noinline]] void* RagdollAdditionalBodyStructureParam::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&gphive__RagdollAdditionalBodyStructureParamClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gRagdollAdditionalBodyStructureParamClassGuard)) {
-            gRagdollAdditionalBodyStructureParamClass.methods = gRagdollAdditionalBodyStructureParamClassMethods + 2;
-            __cxa_guard_release(&gRagdollAdditionalBodyStructureParamClassGuard);
+        if (__cxa_guard_acquire(&gphive__RagdollAdditionalBodyStructureParamClassGuard)) {
+            gphive__RagdollAdditionalBodyStructureParamClass.methods = gphive__RagdollAdditionalBodyStructureParamClassMethods + 2;
+            __cxa_guard_release(&gphive__RagdollAdditionalBodyStructureParamClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gRagdollAdditionalBodyStructureParamClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &gphive__RagdollAdditionalBodyStructureParamClass, true, 0.01))
         return node;
     return castNode_809b90b0(node, requested);
 }
+}  // namespace phive
 
-[[gnu::noinline]] void* RagdollJointParam::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gRagdollJointParamClassGuard);
+namespace phive {
+[[gnu::noinline]] void* RagdollJointParam::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&gphive__RagdollJointParamClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gRagdollJointParamClassGuard)) {
-            gRagdollJointParamClass.methods = gRagdollJointParamClassMethods + 2;
-            __cxa_guard_release(&gRagdollJointParamClassGuard);
+        if (__cxa_guard_acquire(&gphive__RagdollJointParamClassGuard)) {
+            gphive__RagdollJointParamClass.methods = gphive__RagdollJointParamClassMethods + 2;
+            __cxa_guard_release(&gphive__RagdollJointParamClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gRagdollJointParamClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &gphive__RagdollJointParamClass, true, 0.01))
         return node;
     return castNode_809b90b0(node, requested);
 }
+}  // namespace phive
 
-[[gnu::noinline]] void* RagdollBodyParam::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gRagdollBodyParamClassGuard);
+namespace phive {
+[[gnu::noinline]] void* RagdollBodyParam::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&gphive__RagdollBodyParamClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gRagdollBodyParamClassGuard)) {
-            gRagdollBodyParamClass.methods = gRagdollBodyParamClassMethods + 2;
-            __cxa_guard_release(&gRagdollBodyParamClassGuard);
+        if (__cxa_guard_acquire(&gphive__RagdollBodyParamClassGuard)) {
+            gphive__RagdollBodyParamClass.methods = gphive__RagdollBodyParamClassMethods + 2;
+            __cxa_guard_release(&gphive__RagdollBodyParamClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gRagdollBodyParamClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &gphive__RagdollBodyParamClass, true, 0.01))
         return node;
     return castNode_809b90b0(node, requested);
 }
+}  // namespace phive
 
-[[gnu::noinline]] void* RagdollJointGroupParam::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gRagdollJointGroupParamClassGuard);
+namespace game::param {
+[[gnu::noinline]] void* RagdollJointGroupParam__vfn_0::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_param__RagdollJointGroupParam__vfn_0ClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gRagdollJointGroupParamClassGuard)) {
-            gRagdollJointGroupParamClass.methods = gRagdollJointGroupParamClassMethods + 2;
-            __cxa_guard_release(&gRagdollJointGroupParamClassGuard);
+        if (__cxa_guard_acquire(&ggame_param__RagdollJointGroupParam__vfn_0ClassGuard)) {
+            ggame_param__RagdollJointGroupParam__vfn_0Class.methods = ggame_param__RagdollJointGroupParam__vfn_0ClassMethods + 2;
+            __cxa_guard_release(&ggame_param__RagdollJointGroupParam__vfn_0ClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gRagdollJointGroupParamClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_param__RagdollJointGroupParam__vfn_0Class, true, 0.01))
         return node;
     return castNode_809b90b0(node, requested);
 }
+}  // namespace game::param
 
-[[gnu::noinline]] void* RagdollOperationAngular::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gRagdollOperationAngularClassGuard);
+namespace phive {
+[[gnu::noinline]] void* RagdollOperationAngular::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&gphive__RagdollOperationAngularClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gRagdollOperationAngularClassGuard)) {
-            gRagdollOperationAngularClass.methods = gRagdollOperationAngularClassMethods + 2;
-            __cxa_guard_release(&gRagdollOperationAngularClassGuard);
+        if (__cxa_guard_acquire(&gphive__RagdollOperationAngularClassGuard)) {
+            gphive__RagdollOperationAngularClass.methods = gphive__RagdollOperationAngularClassMethods + 2;
+            __cxa_guard_release(&gphive__RagdollOperationAngularClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gRagdollOperationAngularClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &gphive__RagdollOperationAngularClass, true, 0.01))
         return node;
     return castNode_809b90b0(node, requested);
 }
+}  // namespace phive
 
-[[gnu::noinline]] void* RagdollOperationLinear::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gRagdollOperationLinearClassGuard);
+namespace phive {
+[[gnu::noinline]] void* RagdollOperationLinear::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&gphive__RagdollOperationLinearClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gRagdollOperationLinearClassGuard)) {
-            gRagdollOperationLinearClass.methods = gRagdollOperationLinearClassMethods + 2;
-            __cxa_guard_release(&gRagdollOperationLinearClassGuard);
+        if (__cxa_guard_acquire(&gphive__RagdollOperationLinearClassGuard)) {
+            gphive__RagdollOperationLinearClass.methods = gphive__RagdollOperationLinearClassMethods + 2;
+            __cxa_guard_release(&gphive__RagdollOperationLinearClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gRagdollOperationLinearClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &gphive__RagdollOperationLinearClass, true, 0.01))
         return node;
     return castNode_809b90b0(node, requested);
 }
+}  // namespace phive
 
-[[gnu::noinline]] void* RagdollReactionListParam::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gRagdollReactionListParamClassGuard);
+namespace game::param {
+[[gnu::noinline]] void* RagdollReactionListParam__vfn_0::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_param__RagdollReactionListParam__vfn_0ClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gRagdollReactionListParamClassGuard)) {
-            gRagdollReactionListParamClass.methods = gRagdollReactionListParamClassMethods + 2;
-            __cxa_guard_release(&gRagdollReactionListParamClassGuard);
+        if (__cxa_guard_acquire(&ggame_param__RagdollReactionListParam__vfn_0ClassGuard)) {
+            ggame_param__RagdollReactionListParam__vfn_0Class.methods = ggame_param__RagdollReactionListParam__vfn_0ClassMethods + 2;
+            __cxa_guard_release(&ggame_param__RagdollReactionListParam__vfn_0ClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gRagdollReactionListParamClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_param__RagdollReactionListParam__vfn_0Class, true, 0.01))
         return node;
     return castNode_809b90b0(node, requested);
 }
+}  // namespace game::param
 
-[[gnu::noinline]] void* Node_839c8af0::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gNode_839c8af0ClassGuard);
+namespace game::cls {
+[[gnu::noinline]] void* Class_84ead490::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_cls__Class_84ead490ClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gNode_839c8af0ClassGuard)) {
-            gNode_839c8af0Class.methods = gNode_839c8af0ClassMethods + 2;
-            __cxa_guard_release(&gNode_839c8af0ClassGuard);
+        if (__cxa_guard_acquire(&ggame_cls__Class_84ead490ClassGuard)) {
+            ggame_cls__Class_84ead490Class.methods = ggame_cls__Class_84ead490ClassMethods + 2;
+            __cxa_guard_release(&ggame_cls__Class_84ead490ClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gNode_839c8af0Class, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_cls__Class_84ead490Class, true, 0.01))
         return node;
     return castNode_808ee210(node, requested);
 }
+}  // namespace game::cls
 
-[[gnu::noinline]] void* Node_839c9ac0::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gNode_839c9ac0ClassGuard);
+namespace game::cls {
+[[gnu::noinline]] void* Class_84ead510::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_cls__Class_84ead510ClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gNode_839c9ac0ClassGuard)) {
-            gNode_839c9ac0Class.methods = gNode_839c9ac0ClassMethods + 2;
-            __cxa_guard_release(&gNode_839c9ac0ClassGuard);
+        if (__cxa_guard_acquire(&ggame_cls__Class_84ead510ClassGuard)) {
+            ggame_cls__Class_84ead510Class.methods = ggame_cls__Class_84ead510ClassMethods + 2;
+            __cxa_guard_release(&ggame_cls__Class_84ead510ClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gNode_839c9ac0Class, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_cls__Class_84ead510Class, true, 0.01))
         return node;
     return castNode_808ee210(node, requested);
 }
+}  // namespace game::cls
 
-[[gnu::noinline]] void* ShapeUnitModelHeightFieldParam::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gShapeUnitModelHeightFieldParamClassGuard);
+namespace phive {
+[[gnu::noinline]] void* ShapeUnitModelHeightFieldParam::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&gphive__ShapeUnitModelHeightFieldParamClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gShapeUnitModelHeightFieldParamClassGuard)) {
-            gShapeUnitModelHeightFieldParamClass.methods = gShapeUnitModelHeightFieldParamClassMethods + 2;
-            __cxa_guard_release(&gShapeUnitModelHeightFieldParamClassGuard);
+        if (__cxa_guard_acquire(&gphive__ShapeUnitModelHeightFieldParamClassGuard)) {
+            gphive__ShapeUnitModelHeightFieldParamClass.methods = gphive__ShapeUnitModelHeightFieldParamClassMethods + 2;
+            __cxa_guard_release(&gphive__ShapeUnitModelHeightFieldParamClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gShapeUnitModelHeightFieldParamClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &gphive__ShapeUnitModelHeightFieldParamClass, true, 0.01))
         return node;
     return castNode_809b90b0(node, requested);
 }
+}  // namespace phive
 
-[[gnu::noinline]] void* Node_839cdfd0::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gNode_839cdfd0ClassGuard);
+namespace game::cls {
+[[gnu::noinline]] void* Class_84ead6a0::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_cls__Class_84ead6a0ClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gNode_839cdfd0ClassGuard)) {
-            gNode_839cdfd0Class.methods = gNode_839cdfd0ClassMethods + 2;
-            __cxa_guard_release(&gNode_839cdfd0ClassGuard);
+        if (__cxa_guard_acquire(&ggame_cls__Class_84ead6a0ClassGuard)) {
+            ggame_cls__Class_84ead6a0Class.methods = ggame_cls__Class_84ead6a0ClassMethods + 2;
+            __cxa_guard_release(&ggame_cls__Class_84ead6a0ClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gNode_839cdfd0Class, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_cls__Class_84ead6a0Class, true, 0.01))
         return node;
     return castNode_808ee210(node, requested);
 }
+}  // namespace game::cls
 
-[[gnu::noinline]] void* Node_839ce2e0::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gNode_839ce2e0ClassGuard);
+namespace game::cls {
+[[gnu::noinline]] void* Class_84ead6b0::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_cls__Class_84ead6b0ClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gNode_839ce2e0ClassGuard)) {
-            gNode_839ce2e0Class.methods = gNode_839ce2e0ClassMethods + 2;
-            __cxa_guard_release(&gNode_839ce2e0ClassGuard);
+        if (__cxa_guard_acquire(&ggame_cls__Class_84ead6b0ClassGuard)) {
+            ggame_cls__Class_84ead6b0Class.methods = ggame_cls__Class_84ead6b0ClassMethods + 2;
+            __cxa_guard_release(&ggame_cls__Class_84ead6b0ClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gNode_839ce2e0Class, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_cls__Class_84ead6b0Class, true, 0.01))
         return node;
     return castNode_80fdf980(node, requested);
 }
+}  // namespace game::cls
 
-[[gnu::noinline]] void* Node_839ce600::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gNode_839ce600ClassGuard);
+namespace game::cls {
+[[gnu::noinline]] void* Class_84ead6c0::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_cls__Class_84ead6c0ClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gNode_839ce600ClassGuard)) {
-            gNode_839ce600Class.methods = gNode_839ce600ClassMethods + 2;
-            __cxa_guard_release(&gNode_839ce600ClassGuard);
+        if (__cxa_guard_acquire(&ggame_cls__Class_84ead6c0ClassGuard)) {
+            ggame_cls__Class_84ead6c0Class.methods = ggame_cls__Class_84ead6c0ClassMethods + 2;
+            __cxa_guard_release(&ggame_cls__Class_84ead6c0ClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gNode_839ce600Class, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_cls__Class_84ead6c0Class, true, 0.01))
         return node;
     return castNode_80fdf980(node, requested);
 }
+}  // namespace game::cls
 
-[[gnu::noinline]] void* LocomotionBehaviorControllerParam::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gLocomotionBehaviorControllerParamClassGuard);
+namespace game::param {
+[[gnu::noinline]] void* LocomotionBehaviorControllerParam__vfn_0::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_param__LocomotionBehaviorControllerParam__vfn_0ClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gLocomotionBehaviorControllerParamClassGuard)) {
-            gLocomotionBehaviorControllerParamClass.methods = gLocomotionBehaviorControllerParamClassMethods + 2;
-            __cxa_guard_release(&gLocomotionBehaviorControllerParamClassGuard);
+        if (__cxa_guard_acquire(&ggame_param__LocomotionBehaviorControllerParam__vfn_0ClassGuard)) {
+            ggame_param__LocomotionBehaviorControllerParam__vfn_0Class.methods = ggame_param__LocomotionBehaviorControllerParam__vfn_0ClassMethods + 2;
+            __cxa_guard_release(&ggame_param__LocomotionBehaviorControllerParam__vfn_0ClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gLocomotionBehaviorControllerParamClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_param__LocomotionBehaviorControllerParam__vfn_0Class, true, 0.01))
         return node;
     return castNode_809b90b0(node, requested);
 }
+}  // namespace game::param
 
-[[gnu::noinline]] void* Node_839d45c0::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gNode_839d45c0ClassGuard);
+namespace game::cls {
+[[gnu::noinline]] void* Class_84eadb80::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_cls__Class_84eadb80ClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gNode_839d45c0ClassGuard)) {
-            gNode_839d45c0Class.methods = gNode_839d45c0ClassMethods + 2;
-            __cxa_guard_release(&gNode_839d45c0ClassGuard);
+        if (__cxa_guard_acquire(&ggame_cls__Class_84eadb80ClassGuard)) {
+            ggame_cls__Class_84eadb80Class.methods = ggame_cls__Class_84eadb80ClassMethods + 2;
+            __cxa_guard_release(&ggame_cls__Class_84eadb80ClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gNode_839d45c0Class, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_cls__Class_84eadb80Class, true, 0.01))
         return node;
     return castNode_80fdf980(node, requested);
 }
+}  // namespace game::cls
 
-[[gnu::noinline]] void* Node_839d48e0::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gNode_839d48e0ClassGuard);
+namespace game::cls {
+[[gnu::noinline]] void* Class_84eadb90::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_cls__Class_84eadb90ClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gNode_839d48e0ClassGuard)) {
-            gNode_839d48e0Class.methods = gNode_839d48e0ClassMethods + 2;
-            __cxa_guard_release(&gNode_839d48e0ClassGuard);
+        if (__cxa_guard_acquire(&ggame_cls__Class_84eadb90ClassGuard)) {
+            ggame_cls__Class_84eadb90Class.methods = ggame_cls__Class_84eadb90ClassMethods + 2;
+            __cxa_guard_release(&ggame_cls__Class_84eadb90ClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gNode_839d48e0Class, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_cls__Class_84eadb90Class, true, 0.01))
         return node;
     return castNode_80fdf980(node, requested);
 }
+}  // namespace game::cls
 
-[[gnu::noinline]] void* Node_839d8c20::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gNode_839d8c20ClassGuard);
+namespace game::cls {
+[[gnu::noinline]] void* Class_84eade10::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_cls__Class_84eade10ClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gNode_839d8c20ClassGuard)) {
-            gNode_839d8c20Class.methods = gNode_839d8c20ClassMethods + 2;
-            __cxa_guard_release(&gNode_839d8c20ClassGuard);
+        if (__cxa_guard_acquire(&ggame_cls__Class_84eade10ClassGuard)) {
+            ggame_cls__Class_84eade10Class.methods = ggame_cls__Class_84eade10ClassMethods + 2;
+            __cxa_guard_release(&ggame_cls__Class_84eade10ClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gNode_839d8c20Class, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_cls__Class_84eade10Class, true, 0.01))
         return node;
     return castNode_80fdf980(node, requested);
 }
+}  // namespace game::cls
 
-[[gnu::noinline]] void* Node_839dcd50::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gNode_839dcd50ClassGuard);
+namespace game::cls {
+[[gnu::noinline]] void* Class_84eadff8::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_cls__Class_84eadff8ClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gNode_839dcd50ClassGuard)) {
-            gNode_839dcd50Class.methods = gNode_839dcd50ClassMethods + 2;
-            __cxa_guard_release(&gNode_839dcd50ClassGuard);
+        if (__cxa_guard_acquire(&ggame_cls__Class_84eadff8ClassGuard)) {
+            ggame_cls__Class_84eadff8Class.methods = ggame_cls__Class_84eadff8ClassMethods + 2;
+            __cxa_guard_release(&ggame_cls__Class_84eadff8ClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gNode_839dcd50Class, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_cls__Class_84eadff8Class, true, 0.01))
         return node;
     return castNode_80fdf980(node, requested);
 }
+}  // namespace game::cls
 
-[[gnu::noinline]] void* Node_839dd440::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gNode_839dd440ClassGuard);
+namespace game::cls {
+[[gnu::noinline]] void* Class_84eae008::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_cls__Class_84eae008ClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gNode_839dd440ClassGuard)) {
-            gNode_839dd440Class.methods = gNode_839dd440ClassMethods + 2;
-            __cxa_guard_release(&gNode_839dd440ClassGuard);
+        if (__cxa_guard_acquire(&ggame_cls__Class_84eae008ClassGuard)) {
+            ggame_cls__Class_84eae008Class.methods = ggame_cls__Class_84eae008ClassMethods + 2;
+            __cxa_guard_release(&ggame_cls__Class_84eae008ClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gNode_839dd440Class, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_cls__Class_84eae008Class, true, 0.01))
         return node;
     return castNode_80fdf980(node, requested);
 }
+}  // namespace game::cls
 
-[[gnu::noinline]] void* Node_839dd770::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gNode_839dd770ClassGuard);
+namespace game::cls {
+[[gnu::noinline]] void* Class_84eae018::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_cls__Class_84eae018ClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gNode_839dd770ClassGuard)) {
-            gNode_839dd770Class.methods = gNode_839dd770ClassMethods + 2;
-            __cxa_guard_release(&gNode_839dd770ClassGuard);
+        if (__cxa_guard_acquire(&ggame_cls__Class_84eae018ClassGuard)) {
+            ggame_cls__Class_84eae018Class.methods = ggame_cls__Class_84eae018ClassMethods + 2;
+            __cxa_guard_release(&ggame_cls__Class_84eae018ClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gNode_839dd770Class, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_cls__Class_84eae018Class, true, 0.01))
         return node;
     return castNode_80fdf980(node, requested);
 }
+}  // namespace game::cls
 
-[[gnu::noinline]] void* Node_839ddaa0::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gNode_839ddaa0ClassGuard);
+namespace game::cls {
+[[gnu::noinline]] void* Class_84eae028::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_cls__Class_84eae028ClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gNode_839ddaa0ClassGuard)) {
-            gNode_839ddaa0Class.methods = gNode_839ddaa0ClassMethods + 2;
-            __cxa_guard_release(&gNode_839ddaa0ClassGuard);
+        if (__cxa_guard_acquire(&ggame_cls__Class_84eae028ClassGuard)) {
+            ggame_cls__Class_84eae028Class.methods = ggame_cls__Class_84eae028ClassMethods + 2;
+            __cxa_guard_release(&ggame_cls__Class_84eae028ClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gNode_839ddaa0Class, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_cls__Class_84eae028Class, true, 0.01))
         return node;
     return castNode_80fdf980(node, requested);
 }
+}  // namespace game::cls
 
-[[gnu::noinline]] void* Node_839dddd0::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gNode_839dddd0ClassGuard);
+namespace game::cls {
+[[gnu::noinline]] void* Class_84eae038::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_cls__Class_84eae038ClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gNode_839dddd0ClassGuard)) {
-            gNode_839dddd0Class.methods = gNode_839dddd0ClassMethods + 2;
-            __cxa_guard_release(&gNode_839dddd0ClassGuard);
+        if (__cxa_guard_acquire(&ggame_cls__Class_84eae038ClassGuard)) {
+            ggame_cls__Class_84eae038Class.methods = ggame_cls__Class_84eae038ClassMethods + 2;
+            __cxa_guard_release(&ggame_cls__Class_84eae038ClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gNode_839dddd0Class, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_cls__Class_84eae038Class, true, 0.01))
         return node;
     return castNode_80fdf980(node, requested);
 }
+}  // namespace game::cls
 
-[[gnu::noinline]] void* Node_839de100::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gNode_839de100ClassGuard);
+namespace game::cls {
+[[gnu::noinline]] void* Class_84eae048::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_cls__Class_84eae048ClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gNode_839de100ClassGuard)) {
-            gNode_839de100Class.methods = gNode_839de100ClassMethods + 2;
-            __cxa_guard_release(&gNode_839de100ClassGuard);
+        if (__cxa_guard_acquire(&ggame_cls__Class_84eae048ClassGuard)) {
+            ggame_cls__Class_84eae048Class.methods = ggame_cls__Class_84eae048ClassMethods + 2;
+            __cxa_guard_release(&ggame_cls__Class_84eae048ClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gNode_839de100Class, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_cls__Class_84eae048Class, true, 0.01))
         return node;
     return castNode_80fdf980(node, requested);
 }
+}  // namespace game::cls
 
-[[gnu::noinline]] void* Node_839de430::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gNode_839de430ClassGuard);
+namespace game::cls {
+[[gnu::noinline]] void* Class_84eae058::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_cls__Class_84eae058ClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gNode_839de430ClassGuard)) {
-            gNode_839de430Class.methods = gNode_839de430ClassMethods + 2;
-            __cxa_guard_release(&gNode_839de430ClassGuard);
+        if (__cxa_guard_acquire(&ggame_cls__Class_84eae058ClassGuard)) {
+            ggame_cls__Class_84eae058Class.methods = ggame_cls__Class_84eae058ClassMethods + 2;
+            __cxa_guard_release(&ggame_cls__Class_84eae058ClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gNode_839de430Class, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_cls__Class_84eae058Class, true, 0.01))
         return node;
     return castNode_80fdf980(node, requested);
 }
+}  // namespace game::cls
 
-[[gnu::noinline]] void* Node_839de760::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gNode_839de760ClassGuard);
+namespace game::cls {
+[[gnu::noinline]] void* Class_84eae068::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_cls__Class_84eae068ClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gNode_839de760ClassGuard)) {
-            gNode_839de760Class.methods = gNode_839de760ClassMethods + 2;
-            __cxa_guard_release(&gNode_839de760ClassGuard);
+        if (__cxa_guard_acquire(&ggame_cls__Class_84eae068ClassGuard)) {
+            ggame_cls__Class_84eae068Class.methods = ggame_cls__Class_84eae068ClassMethods + 2;
+            __cxa_guard_release(&ggame_cls__Class_84eae068ClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gNode_839de760Class, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_cls__Class_84eae068Class, true, 0.01))
         return node;
     return castNode_80fdf980(node, requested);
 }
+}  // namespace game::cls
 
-[[gnu::noinline]] void* Node_839dfec0::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gNode_839dfec0ClassGuard);
+namespace game::cls {
+[[gnu::noinline]] void* Class_84eae1f0::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_cls__Class_84eae1f0ClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gNode_839dfec0ClassGuard)) {
-            gNode_839dfec0Class.methods = gNode_839dfec0ClassMethods + 2;
-            __cxa_guard_release(&gNode_839dfec0ClassGuard);
+        if (__cxa_guard_acquire(&ggame_cls__Class_84eae1f0ClassGuard)) {
+            ggame_cls__Class_84eae1f0Class.methods = ggame_cls__Class_84eae1f0ClassMethods + 2;
+            __cxa_guard_release(&ggame_cls__Class_84eae1f0ClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gNode_839dfec0Class, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_cls__Class_84eae1f0Class, true, 0.01))
         return node;
     return castNode_80fdf980(node, requested);
 }
+}  // namespace game::cls
 
-[[gnu::noinline]] void* Node_839e4240::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gNode_839e4240ClassGuard);
+namespace game::cls {
+[[gnu::noinline]] void* Class_84eae4d0::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_cls__Class_84eae4d0ClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gNode_839e4240ClassGuard)) {
-            gNode_839e4240Class.methods = gNode_839e4240ClassMethods + 2;
-            __cxa_guard_release(&gNode_839e4240ClassGuard);
+        if (__cxa_guard_acquire(&ggame_cls__Class_84eae4d0ClassGuard)) {
+            ggame_cls__Class_84eae4d0Class.methods = ggame_cls__Class_84eae4d0ClassMethods + 2;
+            __cxa_guard_release(&ggame_cls__Class_84eae4d0ClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gNode_839e4240Class, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_cls__Class_84eae4d0Class, true, 0.01))
         return node;
     return castNode_80fdf980(node, requested);
 }
+}  // namespace game::cls
 
-[[gnu::noinline]] void* Node_839e7ec0::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gNode_839e7ec0ClassGuard);
+namespace game::cls {
+[[gnu::noinline]] void* Class_84eae690::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_cls__Class_84eae690ClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gNode_839e7ec0ClassGuard)) {
-            gNode_839e7ec0Class.methods = gNode_839e7ec0ClassMethods + 2;
-            __cxa_guard_release(&gNode_839e7ec0ClassGuard);
+        if (__cxa_guard_acquire(&ggame_cls__Class_84eae690ClassGuard)) {
+            ggame_cls__Class_84eae690Class.methods = ggame_cls__Class_84eae690ClassMethods + 2;
+            __cxa_guard_release(&ggame_cls__Class_84eae690ClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gNode_839e7ec0Class, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_cls__Class_84eae690Class, true, 0.01))
         return node;
     return castNode_80fdf980(node, requested);
 }
+}  // namespace game::cls
 
-[[gnu::noinline]] void* Node_839ec7b0::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gNode_839ec7b0ClassGuard);
+namespace game::cls {
+[[gnu::noinline]] void* Class_84eae900::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_cls__Class_84eae900ClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gNode_839ec7b0ClassGuard)) {
-            gNode_839ec7b0Class.methods = gNode_839ec7b0ClassMethods + 2;
-            __cxa_guard_release(&gNode_839ec7b0ClassGuard);
+        if (__cxa_guard_acquire(&ggame_cls__Class_84eae900ClassGuard)) {
+            ggame_cls__Class_84eae900Class.methods = ggame_cls__Class_84eae900ClassMethods + 2;
+            __cxa_guard_release(&ggame_cls__Class_84eae900ClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gNode_839ec7b0Class, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_cls__Class_84eae900Class, true, 0.01))
         return node;
     return castNode_80fdf980(node, requested);
 }
+}  // namespace game::cls
 
-[[gnu::noinline]] void* Node_839ecad0::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gNode_839ecad0ClassGuard);
+namespace game::cls {
+[[gnu::noinline]] void* Class_84eae910::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_cls__Class_84eae910ClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gNode_839ecad0ClassGuard)) {
-            gNode_839ecad0Class.methods = gNode_839ecad0ClassMethods + 2;
-            __cxa_guard_release(&gNode_839ecad0ClassGuard);
+        if (__cxa_guard_acquire(&ggame_cls__Class_84eae910ClassGuard)) {
+            ggame_cls__Class_84eae910Class.methods = ggame_cls__Class_84eae910ClassMethods + 2;
+            __cxa_guard_release(&ggame_cls__Class_84eae910ClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gNode_839ecad0Class, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_cls__Class_84eae910Class, true, 0.01))
         return node;
     return castNode_808ee210(node, requested);
 }
+}  // namespace game::cls
 
-[[gnu::noinline]] void* MotionMatchingParam::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gMotionMatchingParamClassGuard);
+namespace phive {
+[[gnu::noinline]] void* MotionMatchingParam::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&gphive__MotionMatchingParamClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gMotionMatchingParamClassGuard)) {
-            gMotionMatchingParamClass.methods = gMotionMatchingParamClassMethods + 2;
-            __cxa_guard_release(&gMotionMatchingParamClassGuard);
+        if (__cxa_guard_acquire(&gphive__MotionMatchingParamClassGuard)) {
+            gphive__MotionMatchingParamClass.methods = gphive__MotionMatchingParamClassMethods + 2;
+            __cxa_guard_release(&gphive__MotionMatchingParamClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gMotionMatchingParamClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &gphive__MotionMatchingParamClass, true, 0.01))
         return node;
     return castNode_809b90b0(node, requested);
 }
+}  // namespace phive
 
-[[gnu::noinline]] void* Node_839f13d0::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gNode_839f13d0ClassGuard);
+namespace game::cls {
+[[gnu::noinline]] void* Class_84eaeae0::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_cls__Class_84eaeae0ClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gNode_839f13d0ClassGuard)) {
-            gNode_839f13d0Class.methods = gNode_839f13d0ClassMethods + 2;
-            __cxa_guard_release(&gNode_839f13d0ClassGuard);
+        if (__cxa_guard_acquire(&ggame_cls__Class_84eaeae0ClassGuard)) {
+            ggame_cls__Class_84eaeae0Class.methods = ggame_cls__Class_84eaeae0ClassMethods + 2;
+            __cxa_guard_release(&ggame_cls__Class_84eaeae0ClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gNode_839f13d0Class, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_cls__Class_84eaeae0Class, true, 0.01))
         return node;
     return castNode_80fdf980(node, requested);
 }
+}  // namespace game::cls
 
-[[gnu::noinline]] void* Node_839f16c0::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gNode_839f16c0ClassGuard);
+namespace game::cls {
+[[gnu::noinline]] void* Class_84eaeaf0::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_cls__Class_84eaeaf0ClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gNode_839f16c0ClassGuard)) {
-            gNode_839f16c0Class.methods = gNode_839f16c0ClassMethods + 2;
-            __cxa_guard_release(&gNode_839f16c0ClassGuard);
+        if (__cxa_guard_acquire(&ggame_cls__Class_84eaeaf0ClassGuard)) {
+            ggame_cls__Class_84eaeaf0Class.methods = ggame_cls__Class_84eaeaf0ClassMethods + 2;
+            __cxa_guard_release(&ggame_cls__Class_84eaeaf0ClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gNode_839f16c0Class, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_cls__Class_84eaeaf0Class, true, 0.01))
         return node;
     return castNode_80fdf980(node, requested);
 }
+}  // namespace game::cls
 
-[[gnu::noinline]] void* MotionMatchingQueryParam::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gMotionMatchingQueryParamClassGuard);
+namespace phive {
+[[gnu::noinline]] void* MotionMatchingQueryParam::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&gphive__MotionMatchingQueryParamClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gMotionMatchingQueryParamClassGuard)) {
-            gMotionMatchingQueryParamClass.methods = gMotionMatchingQueryParamClassMethods + 2;
-            __cxa_guard_release(&gMotionMatchingQueryParamClassGuard);
+        if (__cxa_guard_acquire(&gphive__MotionMatchingQueryParamClassGuard)) {
+            gphive__MotionMatchingQueryParamClass.methods = gphive__MotionMatchingQueryParamClassMethods + 2;
+            __cxa_guard_release(&gphive__MotionMatchingQueryParamClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gMotionMatchingQueryParamClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &gphive__MotionMatchingQueryParamClass, true, 0.01))
         return node;
     return castNode_809b90b0(node, requested);
 }
+}  // namespace phive
 
-[[gnu::noinline]] void* Node_839fb260::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gNode_839fb260ClassGuard);
+namespace game::cls {
+[[gnu::noinline]] void* Class_84eaecd8::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_cls__Class_84eaecd8ClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gNode_839fb260ClassGuard)) {
-            gNode_839fb260Class.methods = gNode_839fb260ClassMethods + 2;
-            __cxa_guard_release(&gNode_839fb260ClassGuard);
+        if (__cxa_guard_acquire(&ggame_cls__Class_84eaecd8ClassGuard)) {
+            ggame_cls__Class_84eaecd8Class.methods = ggame_cls__Class_84eaecd8ClassMethods + 2;
+            __cxa_guard_release(&ggame_cls__Class_84eaecd8ClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gNode_839fb260Class, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_cls__Class_84eaecd8Class, true, 0.01))
         return node;
     return castNode_82be08a0(node, requested);
 }
+}  // namespace game::cls
 
-[[gnu::noinline]] void* WaterMapResource::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gWaterMapResourceClassGuard);
+namespace game::cls {
+[[gnu::noinline]] void* WaterMapResource::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_cls__WaterMapResourceClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gWaterMapResourceClassGuard)) {
-            gWaterMapResourceClass.methods = gWaterMapResourceClassMethods + 2;
-            __cxa_guard_release(&gWaterMapResourceClassGuard);
+        if (__cxa_guard_acquire(&ggame_cls__WaterMapResourceClassGuard)) {
+            ggame_cls__WaterMapResourceClass.methods = ggame_cls__WaterMapResourceClassMethods + 2;
+            __cxa_guard_release(&ggame_cls__WaterMapResourceClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gWaterMapResourceClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_cls__WaterMapResourceClass, true, 0.01))
         return node;
     return castNode_83a73140(node, requested);
 }
+}  // namespace game::cls
 
-[[gnu::noinline]] void* Node_83ad53d0::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gNode_83ad53d0ClassGuard);
+namespace game::cls {
+[[gnu::noinline]] void* Class_84eb0ef0::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_cls__Class_84eb0ef0ClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gNode_83ad53d0ClassGuard)) {
-            gNode_83ad53d0Class.methods = gNode_83ad53d0ClassMethods + 2;
-            __cxa_guard_release(&gNode_83ad53d0ClassGuard);
+        if (__cxa_guard_acquire(&ggame_cls__Class_84eb0ef0ClassGuard)) {
+            ggame_cls__Class_84eb0ef0Class.methods = ggame_cls__Class_84eb0ef0ClassMethods + 2;
+            __cxa_guard_release(&ggame_cls__Class_84eb0ef0ClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gNode_83ad53d0Class, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_cls__Class_84eb0ef0Class, true, 0.01))
         return node;
     return castNode_82be08a0(node, requested);
 }
+}  // namespace game::cls
 
-[[gnu::noinline]] void* Node_83ad68c0::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gNode_83ad68c0ClassGuard);
+namespace game::cls {
+[[gnu::noinline]] void* Class_84eb0f88::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_cls__Class_84eb0f88ClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gNode_83ad68c0ClassGuard)) {
-            gNode_83ad68c0Class.methods = gNode_83ad68c0ClassMethods + 2;
-            __cxa_guard_release(&gNode_83ad68c0ClassGuard);
+        if (__cxa_guard_acquire(&ggame_cls__Class_84eb0f88ClassGuard)) {
+            ggame_cls__Class_84eb0f88Class.methods = ggame_cls__Class_84eb0f88ClassMethods + 2;
+            __cxa_guard_release(&ggame_cls__Class_84eb0f88ClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gNode_83ad68c0Class, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_cls__Class_84eb0f88Class, true, 0.01))
         return node;
     return castNode_82be08a0(node, requested);
 }
+}  // namespace game::cls
 
-[[gnu::noinline]] void* Node_83ad6e80::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gNode_83ad6e80ClassGuard);
+namespace game::cls {
+[[gnu::noinline]] void* Class_84eb0fa8::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_cls__Class_84eb0fa8ClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gNode_83ad6e80ClassGuard)) {
-            gNode_83ad6e80Class.methods = gNode_83ad6e80ClassMethods + 2;
-            __cxa_guard_release(&gNode_83ad6e80ClassGuard);
+        if (__cxa_guard_acquire(&ggame_cls__Class_84eb0fa8ClassGuard)) {
+            ggame_cls__Class_84eb0fa8Class.methods = ggame_cls__Class_84eb0fa8ClassMethods + 2;
+            __cxa_guard_release(&ggame_cls__Class_84eb0fa8ClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gNode_83ad6e80Class, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_cls__Class_84eb0fa8Class, true, 0.01))
         return node;
     return castNode_82be08a0(node, requested);
 }
+}  // namespace game::cls
 
-[[gnu::noinline]] void* Node_83ad8c50::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gNode_83ad8c50ClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* DrawSphere::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__DrawSphereClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gNode_83ad8c50ClassGuard)) {
-            gNode_83ad8c50Class.methods = gNode_83ad8c50ClassMethods + 2;
-            __cxa_guard_release(&gNode_83ad8c50ClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__DrawSphereClassGuard)) {
+            ggame_ai__DrawSphereClass.methods = ggame_ai__DrawSphereClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__DrawSphereClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gNode_83ad8c50Class, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__DrawSphereClass, true, 0.01))
         return node;
     return castNode_809a2e00(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* Node_83adaf70::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gNode_83adaf70ClassGuard);
+namespace game::cls {
+[[gnu::noinline]] void* Class_84eb1028::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_cls__Class_84eb1028ClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gNode_83adaf70ClassGuard)) {
-            gNode_83adaf70Class.methods = gNode_83adaf70ClassMethods + 2;
-            __cxa_guard_release(&gNode_83adaf70ClassGuard);
+        if (__cxa_guard_acquire(&ggame_cls__Class_84eb1028ClassGuard)) {
+            ggame_cls__Class_84eb1028Class.methods = ggame_cls__Class_84eb1028ClassMethods + 2;
+            __cxa_guard_release(&ggame_cls__Class_84eb1028ClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gNode_83adaf70Class, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_cls__Class_84eb1028Class, true, 0.01))
         return node;
     return castNode_82c39710(node, requested);
 }
+}  // namespace game::cls
 
-[[gnu::noinline]] void* Node_83af5570::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gNode_83af5570ClassGuard);
+namespace game::cls {
+[[gnu::noinline]] void* Class_84eb1608::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_cls__Class_84eb1608ClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gNode_83af5570ClassGuard)) {
-            gNode_83af5570Class.methods = gNode_83af5570ClassMethods + 2;
-            __cxa_guard_release(&gNode_83af5570ClassGuard);
+        if (__cxa_guard_acquire(&ggame_cls__Class_84eb1608ClassGuard)) {
+            ggame_cls__Class_84eb1608Class.methods = ggame_cls__Class_84eb1608ClassMethods + 2;
+            __cxa_guard_release(&ggame_cls__Class_84eb1608ClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gNode_83af5570Class, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_cls__Class_84eb1608Class, true, 0.01))
         return node;
     return castNode_82c49ab0(node, requested);
 }
+}  // namespace game::cls
 
-[[gnu::noinline]] void* Node_83af56d0::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gNode_83af56d0ClassGuard);
+namespace game::cls {
+[[gnu::noinline]] void* Class_84eb1618::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_cls__Class_84eb1618ClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gNode_83af56d0ClassGuard)) {
-            gNode_83af56d0Class.methods = gNode_83af56d0ClassMethods + 2;
-            __cxa_guard_release(&gNode_83af56d0ClassGuard);
+        if (__cxa_guard_acquire(&ggame_cls__Class_84eb1618ClassGuard)) {
+            ggame_cls__Class_84eb1618Class.methods = ggame_cls__Class_84eb1618ClassMethods + 2;
+            __cxa_guard_release(&ggame_cls__Class_84eb1618ClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gNode_83af56d0Class, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_cls__Class_84eb1618Class, true, 0.01))
         return node;
     return castNode_82c49ab0(node, requested);
 }
+}  // namespace game::cls
 
-[[gnu::noinline]] void* Node_83af5870::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gNode_83af5870ClassGuard);
+namespace game::cls {
+[[gnu::noinline]] void* Class_84eb1628::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_cls__Class_84eb1628ClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gNode_83af5870ClassGuard)) {
-            gNode_83af5870Class.methods = gNode_83af5870ClassMethods + 2;
-            __cxa_guard_release(&gNode_83af5870ClassGuard);
+        if (__cxa_guard_acquire(&ggame_cls__Class_84eb1628ClassGuard)) {
+            ggame_cls__Class_84eb1628Class.methods = ggame_cls__Class_84eb1628ClassMethods + 2;
+            __cxa_guard_release(&ggame_cls__Class_84eb1628ClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gNode_83af5870Class, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_cls__Class_84eb1628Class, true, 0.01))
         return node;
     return castNode_82c49ab0(node, requested);
 }
+}  // namespace game::cls
 
-[[gnu::noinline]] void* Node_83b85dc0::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gNode_83b85dc0ClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* QueryMathF32Min::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__QueryMathF32MinClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gNode_83b85dc0ClassGuard)) {
-            gNode_83b85dc0Class.methods = gNode_83b85dc0ClassMethods + 2;
-            __cxa_guard_release(&gNode_83b85dc0ClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__QueryMathF32MinClassGuard)) {
+            ggame_ai__QueryMathF32MinClass.methods = ggame_ai__QueryMathF32MinClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__QueryMathF32MinClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gNode_83b85dc0Class, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__QueryMathF32MinClass, true, 0.01))
         return node;
     return castNode_80747c50(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* Node_83bb2150::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gNode_83bb2150ClassGuard);
+namespace game::cls {
+[[gnu::noinline]] void* Class_84eb6420::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_cls__Class_84eb6420ClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gNode_83bb2150ClassGuard)) {
-            gNode_83bb2150Class.methods = gNode_83bb2150ClassMethods + 2;
-            __cxa_guard_release(&gNode_83bb2150ClassGuard);
+        if (__cxa_guard_acquire(&ggame_cls__Class_84eb6420ClassGuard)) {
+            ggame_cls__Class_84eb6420Class.methods = ggame_cls__Class_84eb6420ClassMethods + 2;
+            __cxa_guard_release(&ggame_cls__Class_84eb6420ClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gNode_83bb2150Class, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_cls__Class_84eb6420Class, true, 0.01))
         return node;
     return castNode_810a80c0(node, requested);
 }
+}  // namespace game::cls
 
-[[gnu::noinline]] void* Node_83bb3da0::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gNode_83bb3da0ClassGuard);
+namespace game::cls {
+[[gnu::noinline]] void* Class_84eb6440::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_cls__Class_84eb6440ClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gNode_83bb3da0ClassGuard)) {
-            gNode_83bb3da0Class.methods = gNode_83bb3da0ClassMethods + 2;
-            __cxa_guard_release(&gNode_83bb3da0ClassGuard);
+        if (__cxa_guard_acquire(&ggame_cls__Class_84eb6440ClassGuard)) {
+            ggame_cls__Class_84eb6440Class.methods = ggame_cls__Class_84eb6440ClassMethods + 2;
+            __cxa_guard_release(&ggame_cls__Class_84eb6440ClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gNode_83bb3da0Class, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_cls__Class_84eb6440Class, true, 0.01))
         return node;
     return castNode_810a80c0(node, requested);
 }
+}  // namespace game::cls
 
-[[gnu::noinline]] void* Node_83bb8a10::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gNode_83bb8a10ClassGuard);
+namespace game::cls {
+[[gnu::noinline]] void* Class_84eb6530::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_cls__Class_84eb6530ClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gNode_83bb8a10ClassGuard)) {
-            gNode_83bb8a10Class.methods = gNode_83bb8a10ClassMethods + 2;
-            __cxa_guard_release(&gNode_83bb8a10ClassGuard);
+        if (__cxa_guard_acquire(&ggame_cls__Class_84eb6530ClassGuard)) {
+            ggame_cls__Class_84eb6530Class.methods = ggame_cls__Class_84eb6530ClassMethods + 2;
+            __cxa_guard_release(&ggame_cls__Class_84eb6530ClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gNode_83bb8a10Class, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_cls__Class_84eb6530Class, true, 0.01))
         return node;
     return castNode_82be08a0(node, requested);
 }
+}  // namespace game::cls
 
-[[gnu::noinline]] void* Node_83bb8ed0::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gNode_83bb8ed0ClassGuard);
+namespace game::cls {
+[[gnu::noinline]] void* Class_84eb6560::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_cls__Class_84eb6560ClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gNode_83bb8ed0ClassGuard)) {
-            gNode_83bb8ed0Class.methods = gNode_83bb8ed0ClassMethods + 2;
-            __cxa_guard_release(&gNode_83bb8ed0ClassGuard);
+        if (__cxa_guard_acquire(&ggame_cls__Class_84eb6560ClassGuard)) {
+            ggame_cls__Class_84eb6560Class.methods = ggame_cls__Class_84eb6560ClassMethods + 2;
+            __cxa_guard_release(&ggame_cls__Class_84eb6560ClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gNode_83bb8ed0Class, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_cls__Class_84eb6560Class, true, 0.01))
         return node;
     return castNode_83489fb0(node, requested);
 }
+}  // namespace game::cls
 
-[[gnu::noinline]] void* Node_83bb90a0::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gNode_83bb90a0ClassGuard);
+namespace game::cls {
+[[gnu::noinline]] void* Class_84eb6570::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_cls__Class_84eb6570ClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gNode_83bb90a0ClassGuard)) {
-            gNode_83bb90a0Class.methods = gNode_83bb90a0ClassMethods + 2;
-            __cxa_guard_release(&gNode_83bb90a0ClassGuard);
+        if (__cxa_guard_acquire(&ggame_cls__Class_84eb6570ClassGuard)) {
+            ggame_cls__Class_84eb6570Class.methods = ggame_cls__Class_84eb6570ClassMethods + 2;
+            __cxa_guard_release(&ggame_cls__Class_84eb6570ClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gNode_83bb90a0Class, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_cls__Class_84eb6570Class, true, 0.01))
         return node;
     return castNode_811c98a0(node, requested);
 }
+}  // namespace game::cls
 
-[[gnu::noinline]] void* Node_83bb9da0::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gNode_83bb9da0ClassGuard);
+namespace game::cls {
+[[gnu::noinline]] void* Class_84eb6598::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_cls__Class_84eb6598ClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gNode_83bb9da0ClassGuard)) {
-            gNode_83bb9da0Class.methods = gNode_83bb9da0ClassMethods + 2;
-            __cxa_guard_release(&gNode_83bb9da0ClassGuard);
+        if (__cxa_guard_acquire(&ggame_cls__Class_84eb6598ClassGuard)) {
+            ggame_cls__Class_84eb6598Class.methods = ggame_cls__Class_84eb6598ClassMethods + 2;
+            __cxa_guard_release(&ggame_cls__Class_84eb6598ClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gNode_83bb9da0Class, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_cls__Class_84eb6598Class, true, 0.01))
         return node;
     return castNode_83489fb0(node, requested);
 }
+}  // namespace game::cls
 
-[[gnu::noinline]] void* Node_83be7aa0::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gNode_83be7aa0ClassGuard);
+namespace game::cls {
+[[gnu::noinline]] void* Class_84eb82e8::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_cls__Class_84eb82e8ClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gNode_83be7aa0ClassGuard)) {
-            gNode_83be7aa0Class.methods = gNode_83be7aa0ClassMethods + 2;
-            __cxa_guard_release(&gNode_83be7aa0ClassGuard);
+        if (__cxa_guard_acquire(&ggame_cls__Class_84eb82e8ClassGuard)) {
+            ggame_cls__Class_84eb82e8Class.methods = ggame_cls__Class_84eb82e8ClassMethods + 2;
+            __cxa_guard_release(&ggame_cls__Class_84eb82e8ClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gNode_83be7aa0Class, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_cls__Class_84eb82e8Class, true, 0.01))
         return node;
     return castNode_82fe5ec0(node, requested);
 }
+}  // namespace game::cls
 
-[[gnu::noinline]] void* LifeCondition::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gLifeConditionClassGuard);
+namespace engine::actor {
+[[gnu::noinline]] void* LifeCondition::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&gengine_actor__LifeConditionClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gLifeConditionClassGuard)) {
-            gLifeConditionClass.methods = gLifeConditionClassMethods + 2;
-            __cxa_guard_release(&gLifeConditionClassGuard);
+        if (__cxa_guard_acquire(&gengine_actor__LifeConditionClassGuard)) {
+            gengine_actor__LifeConditionClass.methods = gengine_actor__LifeConditionClassMethods + 2;
+            __cxa_guard_release(&gengine_actor__LifeConditionClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gLifeConditionClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &gengine_actor__LifeConditionClass, true, 0.01))
         return node;
     return castNode_809b90b0(node, requested);
 }
+}  // namespace engine::actor
 
-[[gnu::noinline]] void* Node_83bfc500::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gNode_83bfc500ClassGuard);
+namespace game::cls {
+[[gnu::noinline]] void* Class_84eb86f8::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_cls__Class_84eb86f8ClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gNode_83bfc500ClassGuard)) {
-            gNode_83bfc500Class.methods = gNode_83bfc500ClassMethods + 2;
-            __cxa_guard_release(&gNode_83bfc500ClassGuard);
+        if (__cxa_guard_acquire(&ggame_cls__Class_84eb86f8ClassGuard)) {
+            ggame_cls__Class_84eb86f8Class.methods = ggame_cls__Class_84eb86f8ClassMethods + 2;
+            __cxa_guard_release(&ggame_cls__Class_84eb86f8ClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gNode_83bfc500Class, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_cls__Class_84eb86f8Class, true, 0.01))
         return node;
     return castNode_808ee210(node, requested);
 }
+}  // namespace game::cls
 
-[[gnu::noinline]] void* AnimationMetaData::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gAnimationMetaDataClassGuard);
+namespace game::param {
+[[gnu::noinline]] void* AnimationMetaData__vfn_0::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_param__AnimationMetaData__vfn_0ClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gAnimationMetaDataClassGuard)) {
-            gAnimationMetaDataClass.methods = gAnimationMetaDataClassMethods + 2;
-            __cxa_guard_release(&gAnimationMetaDataClassGuard);
+        if (__cxa_guard_acquire(&ggame_param__AnimationMetaData__vfn_0ClassGuard)) {
+            ggame_param__AnimationMetaData__vfn_0Class.methods = ggame_param__AnimationMetaData__vfn_0ClassMethods + 2;
+            __cxa_guard_release(&ggame_param__AnimationMetaData__vfn_0ClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gAnimationMetaDataClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_param__AnimationMetaData__vfn_0Class, true, 0.01))
         return node;
     return castNode_809b90b0(node, requested);
 }
+}  // namespace game::param
 
-[[gnu::noinline]] void* MotionMatchingParam_83c11f10::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gMotionMatchingParam_83c11f10ClassGuard);
+namespace engine::component {
+[[gnu::noinline]] void* MotionMatchingParam::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&gengine_component__MotionMatchingParamClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gMotionMatchingParam_83c11f10ClassGuard)) {
-            gMotionMatchingParam_83c11f10Class.methods = gMotionMatchingParam_83c11f10ClassMethods + 2;
-            __cxa_guard_release(&gMotionMatchingParam_83c11f10ClassGuard);
+        if (__cxa_guard_acquire(&gengine_component__MotionMatchingParamClassGuard)) {
+            gengine_component__MotionMatchingParamClass.methods = gengine_component__MotionMatchingParamClassMethods + 2;
+            __cxa_guard_release(&gengine_component__MotionMatchingParamClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gMotionMatchingParam_83c11f10Class, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &gengine_component__MotionMatchingParamClass, true, 0.01))
         return node;
     return castNode_80f97cb0(node, requested);
 }
+}  // namespace engine::component
 
-[[gnu::noinline]] void* Node_83c13e30::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gNode_83c13e30ClassGuard);
+namespace game::cls {
+[[gnu::noinline]] void* Class_84eb8f80::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_cls__Class_84eb8f80ClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gNode_83c13e30ClassGuard)) {
-            gNode_83c13e30Class.methods = gNode_83c13e30ClassMethods + 2;
-            __cxa_guard_release(&gNode_83c13e30ClassGuard);
+        if (__cxa_guard_acquire(&ggame_cls__Class_84eb8f80ClassGuard)) {
+            ggame_cls__Class_84eb8f80Class.methods = ggame_cls__Class_84eb8f80ClassMethods + 2;
+            __cxa_guard_release(&ggame_cls__Class_84eb8f80ClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gNode_83c13e30Class, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_cls__Class_84eb8f80Class, true, 0.01))
         return node;
     return castNode_80fdf980(node, requested);
 }
+}  // namespace game::cls
 
-[[gnu::noinline]] void* ObstacleParam::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gObstacleParamClassGuard);
+namespace game::cls {
+[[gnu::noinline]] void* ObstacleParam__vfn_0::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_cls__ObstacleParam__vfn_0ClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gObstacleParamClassGuard)) {
-            gObstacleParamClass.methods = gObstacleParamClassMethods + 2;
-            __cxa_guard_release(&gObstacleParamClassGuard);
+        if (__cxa_guard_acquire(&ggame_cls__ObstacleParam__vfn_0ClassGuard)) {
+            ggame_cls__ObstacleParam__vfn_0Class.methods = ggame_cls__ObstacleParam__vfn_0ClassMethods + 2;
+            __cxa_guard_release(&ggame_cls__ObstacleParam__vfn_0ClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gObstacleParamClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_cls__ObstacleParam__vfn_0Class, true, 0.01))
         return node;
     return castNode_80f97cb0(node, requested);
 }
+}  // namespace game::cls
 
-[[gnu::noinline]] void* PathfindingParam::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gPathfindingParamClassGuard);
+namespace engine::component {
+[[gnu::noinline]] void* PathfindingParam::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&gengine_component__PathfindingParamClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gPathfindingParamClassGuard)) {
-            gPathfindingParamClass.methods = gPathfindingParamClassMethods + 2;
-            __cxa_guard_release(&gPathfindingParamClassGuard);
+        if (__cxa_guard_acquire(&gengine_component__PathfindingParamClassGuard)) {
+            gengine_component__PathfindingParamClass.methods = gengine_component__PathfindingParamClassMethods + 2;
+            __cxa_guard_release(&gengine_component__PathfindingParamClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gPathfindingParamClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &gengine_component__PathfindingParamClass, true, 0.01))
         return node;
     return castNode_80f97cb0(node, requested);
 }
+}  // namespace engine::component
 
-[[gnu::noinline]] void* Node_83c1da00::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gNode_83c1da00ClassGuard);
+namespace game::cls {
+[[gnu::noinline]] void* Class_84eb9208::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_cls__Class_84eb9208ClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gNode_83c1da00ClassGuard)) {
-            gNode_83c1da00Class.methods = gNode_83c1da00ClassMethods + 2;
-            __cxa_guard_release(&gNode_83c1da00ClassGuard);
+        if (__cxa_guard_acquire(&ggame_cls__Class_84eb9208ClassGuard)) {
+            ggame_cls__Class_84eb9208Class.methods = ggame_cls__Class_84eb9208ClassMethods + 2;
+            __cxa_guard_release(&ggame_cls__Class_84eb9208ClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gNode_83c1da00Class, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_cls__Class_84eb9208Class, true, 0.01))
         return node;
     return castNode_808ee210(node, requested);
 }
+}  // namespace game::cls
 
-[[gnu::noinline]] void* RetargetScale::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gRetargetScaleClassGuard);
+namespace game::param {
+[[gnu::noinline]] void* RetargetScale__vfn_0::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_param__RetargetScale__vfn_0ClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gRetargetScaleClassGuard)) {
-            gRetargetScaleClass.methods = gRetargetScaleClassMethods + 2;
-            __cxa_guard_release(&gRetargetScaleClassGuard);
+        if (__cxa_guard_acquire(&ggame_param__RetargetScale__vfn_0ClassGuard)) {
+            ggame_param__RetargetScale__vfn_0Class.methods = ggame_param__RetargetScale__vfn_0ClassMethods + 2;
+            __cxa_guard_release(&ggame_param__RetargetScale__vfn_0ClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gRetargetScaleClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_param__RetargetScale__vfn_0Class, true, 0.01))
         return node;
     return castNode_809b90b0(node, requested);
 }
+}  // namespace game::param
 
-[[gnu::noinline]] void* SimpleNavMeshLoaderParam::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gSimpleNavMeshLoaderParamClassGuard);
+namespace engine::component {
+[[gnu::noinline]] void* SimpleNavMeshLoaderParam::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&gengine_component__SimpleNavMeshLoaderParamClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gSimpleNavMeshLoaderParamClassGuard)) {
-            gSimpleNavMeshLoaderParamClass.methods = gSimpleNavMeshLoaderParamClassMethods + 2;
-            __cxa_guard_release(&gSimpleNavMeshLoaderParamClassGuard);
+        if (__cxa_guard_acquire(&gengine_component__SimpleNavMeshLoaderParamClassGuard)) {
+            gengine_component__SimpleNavMeshLoaderParamClass.methods = gengine_component__SimpleNavMeshLoaderParamClassMethods + 2;
+            __cxa_guard_release(&gengine_component__SimpleNavMeshLoaderParamClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gSimpleNavMeshLoaderParamClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &gengine_component__SimpleNavMeshLoaderParamClass, true, 0.01))
         return node;
     return castNode_809b90b0(node, requested);
 }
+}  // namespace engine::component
 
-[[gnu::noinline]] void* Node_83c24240::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gNode_83c24240ClassGuard);
+namespace game::param {
+[[gnu::noinline]] void* Class_84eb94a0::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_param__Class_84eb94a0ClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gNode_83c24240ClassGuard)) {
-            gNode_83c24240Class.methods = gNode_83c24240ClassMethods + 2;
-            __cxa_guard_release(&gNode_83c24240ClassGuard);
+        if (__cxa_guard_acquire(&ggame_param__Class_84eb94a0ClassGuard)) {
+            ggame_param__Class_84eb94a0Class.methods = ggame_param__Class_84eb94a0ClassMethods + 2;
+            __cxa_guard_release(&ggame_param__Class_84eb94a0ClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gNode_83c24240Class, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_param__Class_84eb94a0Class, true, 0.01))
         return node;
     return castNode_809b90b0(node, requested);
 }
+}  // namespace game::param
 
-[[gnu::noinline]] void* Node_83c248e0::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gNode_83c248e0ClassGuard);
+namespace game::cls {
+[[gnu::noinline]] void* Class_84eb94e8::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_cls__Class_84eb94e8ClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gNode_83c248e0ClassGuard)) {
-            gNode_83c248e0Class.methods = gNode_83c248e0ClassMethods + 2;
-            __cxa_guard_release(&gNode_83c248e0ClassGuard);
+        if (__cxa_guard_acquire(&ggame_cls__Class_84eb94e8ClassGuard)) {
+            ggame_cls__Class_84eb94e8Class.methods = ggame_cls__Class_84eb94e8ClassMethods + 2;
+            __cxa_guard_release(&ggame_cls__Class_84eb94e8ClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gNode_83c248e0Class, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_cls__Class_84eb94e8Class, true, 0.01))
         return node;
     return castNode_80fdf980(node, requested);
 }
+}  // namespace game::cls
 
-[[gnu::noinline]] void* Node_83c247c0::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gNode_83c247c0ClassGuard);
+namespace game::param {
+[[gnu::noinline]] void* Class_84eb94f8::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_param__Class_84eb94f8ClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gNode_83c247c0ClassGuard)) {
-            gNode_83c247c0Class.methods = gNode_83c247c0ClassMethods + 2;
-            __cxa_guard_release(&gNode_83c247c0ClassGuard);
+        if (__cxa_guard_acquire(&ggame_param__Class_84eb94f8ClassGuard)) {
+            ggame_param__Class_84eb94f8Class.methods = ggame_param__Class_84eb94f8ClassMethods + 2;
+            __cxa_guard_release(&ggame_param__Class_84eb94f8ClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gNode_83c247c0Class, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_param__Class_84eb94f8Class, true, 0.01))
         return node;
     return castNode_809b90b0(node, requested);
 }
+}  // namespace game::param
 
-[[gnu::noinline]] void* EventXLinkSetting::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gEventXLinkSettingClassGuard);
+namespace engine::event {
+[[gnu::noinline]] void* EventXLinkSetting::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&gengine_event__EventXLinkSettingClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gEventXLinkSettingClassGuard)) {
-            gEventXLinkSettingClass.methods = gEventXLinkSettingClassMethods + 2;
-            __cxa_guard_release(&gEventXLinkSettingClassGuard);
+        if (__cxa_guard_acquire(&gengine_event__EventXLinkSettingClassGuard)) {
+            gengine_event__EventXLinkSettingClass.methods = gengine_event__EventXLinkSettingClassMethods + 2;
+            __cxa_guard_release(&gengine_event__EventXLinkSettingClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gEventXLinkSettingClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &gengine_event__EventXLinkSettingClass, true, 0.01))
         return node;
     return castNode_809b90b0(node, requested);
 }
+}  // namespace engine::event
 
-[[gnu::noinline]] void* Node_83c2a250::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gNode_83c2a250ClassGuard);
+namespace game::cls {
+[[gnu::noinline]] void* Class_84eb97a0::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_cls__Class_84eb97a0ClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gNode_83c2a250ClassGuard)) {
-            gNode_83c2a250Class.methods = gNode_83c2a250ClassMethods + 2;
-            __cxa_guard_release(&gNode_83c2a250ClassGuard);
+        if (__cxa_guard_acquire(&ggame_cls__Class_84eb97a0ClassGuard)) {
+            ggame_cls__Class_84eb97a0Class.methods = ggame_cls__Class_84eb97a0ClassMethods + 2;
+            __cxa_guard_release(&ggame_cls__Class_84eb97a0ClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gNode_83c2a250Class, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_cls__Class_84eb97a0Class, true, 0.01))
         return node;
     return castNode_80fdf980(node, requested);
 }
+}  // namespace game::cls
 
-[[gnu::noinline]] void* Node_83c2ac10::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gNode_83c2ac10ClassGuard);
+namespace game::param {
+[[gnu::noinline]] void* Class_84eb97e8::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_param__Class_84eb97e8ClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gNode_83c2ac10ClassGuard)) {
-            gNode_83c2ac10Class.methods = gNode_83c2ac10ClassMethods + 2;
-            __cxa_guard_release(&gNode_83c2ac10ClassGuard);
+        if (__cxa_guard_acquire(&ggame_param__Class_84eb97e8ClassGuard)) {
+            ggame_param__Class_84eb97e8Class.methods = ggame_param__Class_84eb97e8ClassMethods + 2;
+            __cxa_guard_release(&ggame_param__Class_84eb97e8ClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gNode_83c2ac10Class, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_param__Class_84eb97e8Class, true, 0.01))
         return node;
     return castNode_809b90b0(node, requested);
 }
+}  // namespace game::param
 
-[[gnu::noinline]] void* Node_83c2b3a0::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gNode_83c2b3a0ClassGuard);
+namespace game::cls {
+[[gnu::noinline]] void* Class_84eb9830::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_cls__Class_84eb9830ClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gNode_83c2b3a0ClassGuard)) {
-            gNode_83c2b3a0Class.methods = gNode_83c2b3a0ClassMethods + 2;
-            __cxa_guard_release(&gNode_83c2b3a0ClassGuard);
+        if (__cxa_guard_acquire(&ggame_cls__Class_84eb9830ClassGuard)) {
+            ggame_cls__Class_84eb9830Class.methods = ggame_cls__Class_84eb9830ClassMethods + 2;
+            __cxa_guard_release(&ggame_cls__Class_84eb9830ClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gNode_83c2b3a0Class, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_cls__Class_84eb9830Class, true, 0.01))
         return node;
     return castNode_80fdf980(node, requested);
 }
+}  // namespace game::cls
 
-[[gnu::noinline]] void* Node_83c34b50::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gNode_83c34b50ClassGuard);
+namespace game::cls {
+[[gnu::noinline]] void* Class_84eb9c00::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_cls__Class_84eb9c00ClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gNode_83c34b50ClassGuard)) {
-            gNode_83c34b50Class.methods = gNode_83c34b50ClassMethods + 2;
-            __cxa_guard_release(&gNode_83c34b50ClassGuard);
+        if (__cxa_guard_acquire(&ggame_cls__Class_84eb9c00ClassGuard)) {
+            ggame_cls__Class_84eb9c00Class.methods = ggame_cls__Class_84eb9c00ClassMethods + 2;
+            __cxa_guard_release(&ggame_cls__Class_84eb9c00ClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gNode_83c34b50Class, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_cls__Class_84eb9c00Class, true, 0.01))
         return node;
     return castNode_80fdf980(node, requested);
 }
+}  // namespace game::cls
 
-[[gnu::noinline]] void* Node_83c34a30::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gNode_83c34a30ClassGuard);
+namespace game::param {
+[[gnu::noinline]] void* Class_84eb9c10::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_param__Class_84eb9c10ClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gNode_83c34a30ClassGuard)) {
-            gNode_83c34a30Class.methods = gNode_83c34a30ClassMethods + 2;
-            __cxa_guard_release(&gNode_83c34a30ClassGuard);
+        if (__cxa_guard_acquire(&ggame_param__Class_84eb9c10ClassGuard)) {
+            ggame_param__Class_84eb9c10Class.methods = ggame_param__Class_84eb9c10ClassMethods + 2;
+            __cxa_guard_release(&ggame_param__Class_84eb9c10ClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gNode_83c34a30Class, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_param__Class_84eb9c10Class, true, 0.01))
         return node;
     return castNode_809b90b0(node, requested);
 }
+}  // namespace game::param
 
-[[gnu::noinline]] void* AllowStartScriptList::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gAllowStartScriptListClassGuard);
+namespace game::param {
+[[gnu::noinline]] void* AllowStartScriptList__vfn_0::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_param__AllowStartScriptList__vfn_0ClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gAllowStartScriptListClassGuard)) {
-            gAllowStartScriptListClass.methods = gAllowStartScriptListClassMethods + 2;
-            __cxa_guard_release(&gAllowStartScriptListClassGuard);
+        if (__cxa_guard_acquire(&ggame_param__AllowStartScriptList__vfn_0ClassGuard)) {
+            ggame_param__AllowStartScriptList__vfn_0Class.methods = ggame_param__AllowStartScriptList__vfn_0ClassMethods + 2;
+            __cxa_guard_release(&ggame_param__AllowStartScriptList__vfn_0ClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gAllowStartScriptListClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_param__AllowStartScriptList__vfn_0Class, true, 0.01))
         return node;
     return castNode_809b90b0(node, requested);
 }
+}  // namespace game::param
 
-[[gnu::noinline]] void* LuaConfig::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gLuaConfigClassGuard);
+namespace game::param {
+[[gnu::noinline]] void* LuaConfig__vfn_0::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_param__LuaConfig__vfn_0ClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gLuaConfigClassGuard)) {
-            gLuaConfigClass.methods = gLuaConfigClassMethods + 2;
-            __cxa_guard_release(&gLuaConfigClassGuard);
+        if (__cxa_guard_acquire(&ggame_param__LuaConfig__vfn_0ClassGuard)) {
+            ggame_param__LuaConfig__vfn_0Class.methods = ggame_param__LuaConfig__vfn_0ClassMethods + 2;
+            __cxa_guard_release(&ggame_param__LuaConfig__vfn_0ClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gLuaConfigClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_param__LuaConfig__vfn_0Class, true, 0.01))
         return node;
     return castNode_809b90b0(node, requested);
 }
+}  // namespace game::param
 
-[[gnu::noinline]] void* MonkeyTestControlParam::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gMonkeyTestControlParamClassGuard);
+namespace engine {
+[[gnu::noinline]] void* MonkeyTestControlParam::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&gengine__MonkeyTestControlParamClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gMonkeyTestControlParamClassGuard)) {
-            gMonkeyTestControlParamClass.methods = gMonkeyTestControlParamClassMethods + 2;
-            __cxa_guard_release(&gMonkeyTestControlParamClassGuard);
+        if (__cxa_guard_acquire(&gengine__MonkeyTestControlParamClassGuard)) {
+            gengine__MonkeyTestControlParamClass.methods = gengine__MonkeyTestControlParamClassMethods + 2;
+            __cxa_guard_release(&gengine__MonkeyTestControlParamClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gMonkeyTestControlParamClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &gengine__MonkeyTestControlParamClass, true, 0.01))
         return node;
     return castNode_809b90b0(node, requested);
 }
+}  // namespace engine
 
-[[gnu::noinline]] void* Node_83c37360::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gNode_83c37360ClassGuard);
+namespace game::cls {
+[[gnu::noinline]] void* Class_84eb9d98::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_cls__Class_84eb9d98ClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gNode_83c37360ClassGuard)) {
-            gNode_83c37360Class.methods = gNode_83c37360ClassMethods + 2;
-            __cxa_guard_release(&gNode_83c37360ClassGuard);
+        if (__cxa_guard_acquire(&ggame_cls__Class_84eb9d98ClassGuard)) {
+            ggame_cls__Class_84eb9d98Class.methods = ggame_cls__Class_84eb9d98ClassMethods + 2;
+            __cxa_guard_release(&ggame_cls__Class_84eb9d98ClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gNode_83c37360Class, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_cls__Class_84eb9d98Class, true, 0.01))
         return node;
     return castNode_82d3c520(node, requested);
 }
+}  // namespace game::cls
 
-[[gnu::noinline]] void* MonkeyTestExclusiveInputParam::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gMonkeyTestExclusiveInputParamClassGuard);
+namespace game::param {
+[[gnu::noinline]] void* MonkeyTestExclusiveInputParam__vfn_0::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_param__MonkeyTestExclusiveInputParam__vfn_0ClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gMonkeyTestExclusiveInputParamClassGuard)) {
-            gMonkeyTestExclusiveInputParamClass.methods = gMonkeyTestExclusiveInputParamClassMethods + 2;
-            __cxa_guard_release(&gMonkeyTestExclusiveInputParamClassGuard);
+        if (__cxa_guard_acquire(&ggame_param__MonkeyTestExclusiveInputParam__vfn_0ClassGuard)) {
+            ggame_param__MonkeyTestExclusiveInputParam__vfn_0Class.methods = ggame_param__MonkeyTestExclusiveInputParam__vfn_0ClassMethods + 2;
+            __cxa_guard_release(&ggame_param__MonkeyTestExclusiveInputParam__vfn_0ClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gMonkeyTestExclusiveInputParamClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_param__MonkeyTestExclusiveInputParam__vfn_0Class, true, 0.01))
         return node;
     return castNode_809b90b0(node, requested);
 }
+}  // namespace game::param
 
-[[gnu::noinline]] void* EntityInfo::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gEntityInfoClassGuard);
+namespace engine::physics {
+[[gnu::noinline]] void* EntityInfo::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&gengine_physics__EntityInfoClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gEntityInfoClassGuard)) {
-            gEntityInfoClass.methods = gEntityInfoClassMethods + 2;
-            __cxa_guard_release(&gEntityInfoClassGuard);
+        if (__cxa_guard_acquire(&gengine_physics__EntityInfoClassGuard)) {
+            gengine_physics__EntityInfoClass.methods = gengine_physics__EntityInfoClassMethods + 2;
+            __cxa_guard_release(&gengine_physics__EntityInfoClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gEntityInfoClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &gengine_physics__EntityInfoClass, true, 0.01))
         return node;
     return castNode_809b90b0(node, requested);
 }
+}  // namespace engine::physics
 
-[[gnu::noinline]] void* SensorInfo::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gSensorInfoClassGuard);
+namespace engine::physics {
+[[gnu::noinline]] void* SensorInfo::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&gengine_physics__SensorInfoClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gSensorInfoClassGuard)) {
-            gSensorInfoClass.methods = gSensorInfoClassMethods + 2;
-            __cxa_guard_release(&gSensorInfoClassGuard);
+        if (__cxa_guard_acquire(&gengine_physics__SensorInfoClassGuard)) {
+            gengine_physics__SensorInfoClass.methods = gengine_physics__SensorInfoClassMethods + 2;
+            __cxa_guard_release(&gengine_physics__SensorInfoClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gSensorInfoClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &gengine_physics__SensorInfoClass, true, 0.01))
         return node;
     return castNode_809b90b0(node, requested);
 }
+}  // namespace engine::physics
 
-[[gnu::noinline]] void* Node_83c41c40::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gNode_83c41c40ClassGuard);
+namespace game::cls {
+[[gnu::noinline]] void* Class_84eba078::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_cls__Class_84eba078ClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gNode_83c41c40ClassGuard)) {
-            gNode_83c41c40Class.methods = gNode_83c41c40ClassMethods + 2;
-            __cxa_guard_release(&gNode_83c41c40ClassGuard);
+        if (__cxa_guard_acquire(&ggame_cls__Class_84eba078ClassGuard)) {
+            ggame_cls__Class_84eba078Class.methods = ggame_cls__Class_84eba078ClassMethods + 2;
+            __cxa_guard_release(&ggame_cls__Class_84eba078ClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gNode_83c41c40Class, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_cls__Class_84eba078Class, true, 0.01))
         return node;
     return castNode_80fdf980(node, requested);
 }
+}  // namespace game::cls
 
-[[gnu::noinline]] void* Node_83c41b20::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gNode_83c41b20ClassGuard);
+namespace engine::sound {
+[[gnu::noinline]] void* VolumeCheckerConfig::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&gengine_sound__VolumeCheckerConfigClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gNode_83c41b20ClassGuard)) {
-            gNode_83c41b20Class.methods = gNode_83c41b20ClassMethods + 2;
-            __cxa_guard_release(&gNode_83c41b20ClassGuard);
+        if (__cxa_guard_acquire(&gengine_sound__VolumeCheckerConfigClassGuard)) {
+            gengine_sound__VolumeCheckerConfigClass.methods = gengine_sound__VolumeCheckerConfigClassMethods + 2;
+            __cxa_guard_release(&gengine_sound__VolumeCheckerConfigClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gNode_83c41b20Class, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &gengine_sound__VolumeCheckerConfigClass, true, 0.01))
         return node;
     return castNode_809b90b0(node, requested);
 }
+}  // namespace engine::sound
 
-[[gnu::noinline]] void* Node_83c43e70::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gNode_83c43e70ClassGuard);
+namespace game::cls {
+[[gnu::noinline]] void* Class_84eba198::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_cls__Class_84eba198ClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gNode_83c43e70ClassGuard)) {
-            gNode_83c43e70Class.methods = gNode_83c43e70ClassMethods + 2;
-            __cxa_guard_release(&gNode_83c43e70ClassGuard);
+        if (__cxa_guard_acquire(&ggame_cls__Class_84eba198ClassGuard)) {
+            ggame_cls__Class_84eba198Class.methods = ggame_cls__Class_84eba198ClassMethods + 2;
+            __cxa_guard_release(&ggame_cls__Class_84eba198ClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gNode_83c43e70Class, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_cls__Class_84eba198Class, true, 0.01))
         return node;
     return castNode_80fdf980(node, requested);
 }
+}  // namespace game::cls
 
-[[gnu::noinline]] void* Node_83c45ad0::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gNode_83c45ad0ClassGuard);
+namespace game::cls {
+[[gnu::noinline]] void* Class_84eba260::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_cls__Class_84eba260ClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gNode_83c45ad0ClassGuard)) {
-            gNode_83c45ad0Class.methods = gNode_83c45ad0ClassMethods + 2;
-            __cxa_guard_release(&gNode_83c45ad0ClassGuard);
+        if (__cxa_guard_acquire(&ggame_cls__Class_84eba260ClassGuard)) {
+            ggame_cls__Class_84eba260Class.methods = ggame_cls__Class_84eba260ClassMethods + 2;
+            __cxa_guard_release(&ggame_cls__Class_84eba260ClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gNode_83c45ad0Class, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_cls__Class_84eba260Class, true, 0.01))
         return node;
     return castNode_80fdf980(node, requested);
 }
-
 }  // namespace game::cls

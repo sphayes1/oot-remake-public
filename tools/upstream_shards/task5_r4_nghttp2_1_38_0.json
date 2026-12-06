@@ -1,0 +1,585 @@
+{
+  "format": "upstream-shard-v1",
+  "lane": "task5-zero-quota",
+  "library": "nghttp2-1.38.0",
+  "archives": {},
+  "external_include_trees": {},
+  "freestanding_headers_sha256": {},
+  "matches": [
+    {
+      "library": "nghttp2-1.38.0",
+      "source": "lib/nghttp2_frame.c",
+      "symbol": "nghttp2_nv_array_del",
+      "va": "0x8211a240",
+      "size": 16,
+      "source_sha256": "b5dcc90ffd782291ca1f90ec61d3704d25b7e1cac90416a71d8f09d041aefe54",
+      "compiler_override": "22.1.8-switch2",
+      "extra_flags": [
+        "-O2",
+        "-fno-omit-frame-pointer",
+        "-fno-unwind-tables",
+        "-fhosted",
+        "-fPIC"
+      ],
+      "link": true,
+      "symbols": {
+        "nghttp2_mem_free": 2182232240
+      },
+      "callsite_bindings": {
+        "0xc": "0x8211a24c"
+      }
+    },
+    {
+      "library": "nghttp2-1.38.0",
+      "source": "lib/nghttp2_frame.c",
+      "symbol": "nghttp2_nv_array_del",
+      "va": "0x82139c00",
+      "size": 16,
+      "source_sha256": "b5dcc90ffd782291ca1f90ec61d3704d25b7e1cac90416a71d8f09d041aefe54",
+      "compiler_override": "22.1.8-switch2",
+      "extra_flags": [
+        "-O2",
+        "-fno-omit-frame-pointer",
+        "-fno-unwind-tables",
+        "-fhosted",
+        "-fPIC"
+      ],
+      "link": true,
+      "symbols": {
+        "nghttp2_mem_free": 2185464640
+      },
+      "callsite_bindings": {
+        "0xc": "0x82139c0c"
+      }
+    },
+    {
+      "library": "nghttp2-1.38.0",
+      "source": "lib/nghttp2_frame.c",
+      "symbol": "nghttp2_nv_array_del",
+      "va": "0x82155110",
+      "size": 16,
+      "source_sha256": "b5dcc90ffd782291ca1f90ec61d3704d25b7e1cac90416a71d8f09d041aefe54",
+      "compiler_override": "22.1.8-switch2",
+      "extra_flags": [
+        "-O2",
+        "-fno-omit-frame-pointer",
+        "-fno-unwind-tables",
+        "-fhosted",
+        "-fPIC"
+      ],
+      "link": true,
+      "symbols": {
+        "nghttp2_mem_free": 2147871904
+      },
+      "callsite_bindings": {
+        "0xc": "0x8215511c"
+      }
+    },
+    {
+      "library": "nghttp2-1.38.0",
+      "source": "lib/nghttp2_frame.c",
+      "symbol": "nghttp2_nv_array_del",
+      "va": "0x8218eff0",
+      "size": 16,
+      "source_sha256": "b5dcc90ffd782291ca1f90ec61d3704d25b7e1cac90416a71d8f09d041aefe54",
+      "compiler_override": "22.1.8-switch2",
+      "extra_flags": [
+        "-O2",
+        "-fno-omit-frame-pointer",
+        "-fno-unwind-tables",
+        "-fhosted",
+        "-fPIC"
+      ],
+      "link": true,
+      "symbols": {
+        "nghttp2_mem_free": 2182795184
+      },
+      "callsite_bindings": {
+        "0xc": "0x8218effc"
+      }
+    },
+    {
+      "library": "nghttp2-1.38.0",
+      "source": "lib/nghttp2_frame.c",
+      "symbol": "nghttp2_nv_array_del",
+      "va": "0x821b10b0",
+      "size": 16,
+      "source_sha256": "b5dcc90ffd782291ca1f90ec61d3704d25b7e1cac90416a71d8f09d041aefe54",
+      "compiler_override": "22.1.8-switch2",
+      "extra_flags": [
+        "-O2",
+        "-fno-omit-frame-pointer",
+        "-fno-unwind-tables",
+        "-fhosted",
+        "-fPIC"
+      ],
+      "link": true,
+      "symbols": {
+        "nghttp2_mem_free": 2182690976
+      },
+      "callsite_bindings": {
+        "0xc": "0x821b10bc"
+      }
+    },
+    {
+      "library": "nghttp2-1.38.0",
+      "source": "lib/nghttp2_frame.c",
+      "symbol": "nghttp2_nv_array_del",
+      "va": "0x821b12d0",
+      "size": 16,
+      "source_sha256": "b5dcc90ffd782291ca1f90ec61d3704d25b7e1cac90416a71d8f09d041aefe54",
+      "compiler_override": "22.1.8-switch2",
+      "extra_flags": [
+        "-O2",
+        "-fno-omit-frame-pointer",
+        "-fno-unwind-tables",
+        "-fhosted",
+        "-fPIC"
+      ],
+      "link": true,
+      "symbols": {
+        "nghttp2_mem_free": 2182711808
+      },
+      "callsite_bindings": {
+        "0xc": "0x821b12dc"
+      }
+    },
+    {
+      "library": "nghttp2-1.38.0",
+      "source": "lib/nghttp2_frame.c",
+      "symbol": "nghttp2_nv_array_del",
+      "va": "0x821b12e0",
+      "size": 16,
+      "source_sha256": "b5dcc90ffd782291ca1f90ec61d3704d25b7e1cac90416a71d8f09d041aefe54",
+      "compiler_override": "22.1.8-switch2",
+      "extra_flags": [
+        "-O2",
+        "-fno-omit-frame-pointer",
+        "-fno-unwind-tables",
+        "-fhosted",
+        "-fPIC"
+      ],
+      "link": true,
+      "symbols": {
+        "nghttp2_mem_free": 2182737216
+      },
+      "callsite_bindings": {
+        "0xc": "0x821b12ec"
+      }
+    },
+    {
+      "library": "nghttp2-1.38.0",
+      "source": "lib/nghttp2_frame.c",
+      "symbol": "nghttp2_nv_array_del",
+      "va": "0x821b12f0",
+      "size": 16,
+      "source_sha256": "b5dcc90ffd782291ca1f90ec61d3704d25b7e1cac90416a71d8f09d041aefe54",
+      "compiler_override": "22.1.8-switch2",
+      "extra_flags": [
+        "-O2",
+        "-fno-omit-frame-pointer",
+        "-fno-unwind-tables",
+        "-fhosted",
+        "-fPIC"
+      ],
+      "link": true,
+      "symbols": {
+        "nghttp2_mem_free": 2182747040
+      },
+      "callsite_bindings": {
+        "0xc": "0x821b12fc"
+      }
+    },
+    {
+      "library": "nghttp2-1.38.0",
+      "source": "lib/nghttp2_frame.c",
+      "symbol": "nghttp2_nv_array_del",
+      "va": "0x821b1300",
+      "size": 16,
+      "source_sha256": "b5dcc90ffd782291ca1f90ec61d3704d25b7e1cac90416a71d8f09d041aefe54",
+      "compiler_override": "22.1.8-switch2",
+      "extra_flags": [
+        "-O2",
+        "-fno-omit-frame-pointer",
+        "-fno-unwind-tables",
+        "-fhosted",
+        "-fPIC"
+      ],
+      "link": true,
+      "symbols": {
+        "nghttp2_mem_free": 2182723728
+      },
+      "callsite_bindings": {
+        "0xc": "0x821b130c"
+      }
+    },
+    {
+      "library": "nghttp2-1.38.0",
+      "source": "lib/nghttp2_frame.c",
+      "symbol": "nghttp2_nv_array_del",
+      "va": "0x821b1310",
+      "size": 16,
+      "source_sha256": "b5dcc90ffd782291ca1f90ec61d3704d25b7e1cac90416a71d8f09d041aefe54",
+      "compiler_override": "22.1.8-switch2",
+      "extra_flags": [
+        "-O2",
+        "-fno-omit-frame-pointer",
+        "-fno-unwind-tables",
+        "-fhosted",
+        "-fPIC"
+      ],
+      "link": true,
+      "symbols": {
+        "nghttp2_mem_free": 2182699024
+      },
+      "callsite_bindings": {
+        "0xc": "0x821b131c"
+      }
+    },
+    {
+      "library": "nghttp2-1.38.0",
+      "source": "lib/nghttp2_frame.c",
+      "symbol": "nghttp2_nv_array_del",
+      "va": "0x821b1320",
+      "size": 16,
+      "source_sha256": "b5dcc90ffd782291ca1f90ec61d3704d25b7e1cac90416a71d8f09d041aefe54",
+      "compiler_override": "22.1.8-switch2",
+      "extra_flags": [
+        "-O2",
+        "-fno-omit-frame-pointer",
+        "-fno-unwind-tables",
+        "-fhosted",
+        "-fPIC"
+      ],
+      "link": true,
+      "symbols": {
+        "nghttp2_mem_free": 2182728416
+      },
+      "callsite_bindings": {
+        "0xc": "0x821b132c"
+      }
+    },
+    {
+      "library": "nghttp2-1.38.0",
+      "source": "lib/nghttp2_frame.c",
+      "symbol": "nghttp2_nv_array_del",
+      "va": "0x821b13b0",
+      "size": 16,
+      "source_sha256": "b5dcc90ffd782291ca1f90ec61d3704d25b7e1cac90416a71d8f09d041aefe54",
+      "compiler_override": "22.1.8-switch2",
+      "extra_flags": [
+        "-O2",
+        "-fno-omit-frame-pointer",
+        "-fno-unwind-tables",
+        "-fhosted",
+        "-fPIC"
+      ],
+      "link": true,
+      "symbols": {
+        "nghttp2_mem_free": 2182789920
+      },
+      "callsite_bindings": {
+        "0xc": "0x821b13bc"
+      }
+    },
+    {
+      "library": "nghttp2-1.38.0",
+      "source": "lib/nghttp2_frame.c",
+      "symbol": "nghttp2_nv_array_del",
+      "va": "0x821b13c0",
+      "size": 16,
+      "source_sha256": "b5dcc90ffd782291ca1f90ec61d3704d25b7e1cac90416a71d8f09d041aefe54",
+      "compiler_override": "22.1.8-switch2",
+      "extra_flags": [
+        "-O2",
+        "-fno-omit-frame-pointer",
+        "-fno-unwind-tables",
+        "-fhosted",
+        "-fPIC"
+      ],
+      "link": true,
+      "symbols": {
+        "nghttp2_mem_free": 2182742208
+      },
+      "callsite_bindings": {
+        "0xc": "0x821b13cc"
+      }
+    },
+    {
+      "library": "nghttp2-1.38.0",
+      "source": "lib/nghttp2_frame.c",
+      "symbol": "nghttp2_nv_array_del",
+      "va": "0x821b1450",
+      "size": 16,
+      "source_sha256": "b5dcc90ffd782291ca1f90ec61d3704d25b7e1cac90416a71d8f09d041aefe54",
+      "compiler_override": "22.1.8-switch2",
+      "extra_flags": [
+        "-O2",
+        "-fno-omit-frame-pointer",
+        "-fno-unwind-tables",
+        "-fhosted",
+        "-fPIC"
+      ],
+      "link": true,
+      "symbols": {
+        "nghttp2_mem_free": 2182752480
+      },
+      "callsite_bindings": {
+        "0xc": "0x821b145c"
+      }
+    },
+    {
+      "library": "nghttp2-1.38.0",
+      "source": "lib/nghttp2_frame.c",
+      "symbol": "nghttp2_nv_array_del",
+      "va": "0x821b1460",
+      "size": 16,
+      "source_sha256": "b5dcc90ffd782291ca1f90ec61d3704d25b7e1cac90416a71d8f09d041aefe54",
+      "compiler_override": "22.1.8-switch2",
+      "extra_flags": [
+        "-O2",
+        "-fno-omit-frame-pointer",
+        "-fno-unwind-tables",
+        "-fhosted",
+        "-fPIC"
+      ],
+      "link": true,
+      "symbols": {
+        "nghttp2_mem_free": 2182784768
+      },
+      "callsite_bindings": {
+        "0xc": "0x821b146c"
+      }
+    },
+    {
+      "library": "nghttp2-1.38.0",
+      "source": "lib/nghttp2_frame.c",
+      "symbol": "nghttp2_nv_array_del",
+      "va": "0x821b1470",
+      "size": 16,
+      "source_sha256": "b5dcc90ffd782291ca1f90ec61d3704d25b7e1cac90416a71d8f09d041aefe54",
+      "compiler_override": "22.1.8-switch2",
+      "extra_flags": [
+        "-O2",
+        "-fno-omit-frame-pointer",
+        "-fno-unwind-tables",
+        "-fhosted",
+        "-fPIC"
+      ],
+      "link": true,
+      "symbols": {
+        "nghttp2_mem_free": 2182801280
+      },
+      "callsite_bindings": {
+        "0xc": "0x821b147c"
+      }
+    },
+    {
+      "library": "nghttp2-1.38.0",
+      "source": "lib/nghttp2_frame.c",
+      "symbol": "nghttp2_nv_array_del",
+      "va": "0x8251f210",
+      "size": 16,
+      "source_sha256": "b5dcc90ffd782291ca1f90ec61d3704d25b7e1cac90416a71d8f09d041aefe54",
+      "compiler_override": "22.1.8-switch2",
+      "extra_flags": [
+        "-O2",
+        "-fno-omit-frame-pointer",
+        "-fno-unwind-tables",
+        "-fhosted",
+        "-fPIC"
+      ],
+      "link": true,
+      "symbols": {
+        "nghttp2_mem_free": 2186399856
+      },
+      "callsite_bindings": {
+        "0xc": "0x8251f21c"
+      }
+    },
+    {
+      "library": "nghttp2-1.38.0",
+      "source": "lib/nghttp2_frame.c",
+      "symbol": "nghttp2_nv_array_del",
+      "va": "0x825c6d40",
+      "size": 16,
+      "source_sha256": "b5dcc90ffd782291ca1f90ec61d3704d25b7e1cac90416a71d8f09d041aefe54",
+      "compiler_override": "22.1.8-switch2",
+      "extra_flags": [
+        "-O2",
+        "-fno-omit-frame-pointer",
+        "-fno-unwind-tables",
+        "-fhosted",
+        "-fPIC"
+      ],
+      "link": true,
+      "symbols": {
+        "nghttp2_mem_free": 2187144672
+      },
+      "callsite_bindings": {
+        "0xc": "0x825c6d4c"
+      }
+    },
+    {
+      "library": "nghttp2-1.38.0",
+      "source": "lib/nghttp2_frame.c",
+      "symbol": "nghttp2_nv_array_del",
+      "va": "0x825c6d50",
+      "size": 16,
+      "source_sha256": "b5dcc90ffd782291ca1f90ec61d3704d25b7e1cac90416a71d8f09d041aefe54",
+      "compiler_override": "22.1.8-switch2",
+      "extra_flags": [
+        "-O2",
+        "-fno-omit-frame-pointer",
+        "-fno-unwind-tables",
+        "-fhosted",
+        "-fPIC"
+      ],
+      "link": true,
+      "symbols": {
+        "nghttp2_mem_free": 2187166560
+      },
+      "callsite_bindings": {
+        "0xc": "0x825c6d5c"
+      }
+    },
+    {
+      "library": "nghttp2-1.38.0",
+      "source": "lib/nghttp2_frame.c",
+      "symbol": "nghttp2_nv_array_del",
+      "va": "0x825d0870",
+      "size": 16,
+      "source_sha256": "b5dcc90ffd782291ca1f90ec61d3704d25b7e1cac90416a71d8f09d041aefe54",
+      "compiler_override": "22.1.8-switch2",
+      "extra_flags": [
+        "-O2",
+        "-fno-omit-frame-pointer",
+        "-fno-unwind-tables",
+        "-fhosted",
+        "-fPIC"
+      ],
+      "link": true,
+      "symbols": {
+        "nghttp2_mem_free": 2187108096
+      },
+      "callsite_bindings": {
+        "0xc": "0x825d087c"
+      }
+    },
+    {
+      "library": "nghttp2-1.38.0",
+      "source": "lib/nghttp2_frame.c",
+      "symbol": "nghttp2_nv_array_del",
+      "va": "0x825d0880",
+      "size": 16,
+      "source_sha256": "b5dcc90ffd782291ca1f90ec61d3704d25b7e1cac90416a71d8f09d041aefe54",
+      "compiler_override": "22.1.8-switch2",
+      "extra_flags": [
+        "-O2",
+        "-fno-omit-frame-pointer",
+        "-fno-unwind-tables",
+        "-fhosted",
+        "-fPIC"
+      ],
+      "link": true,
+      "symbols": {
+        "nghttp2_mem_free": 2187113824
+      },
+      "callsite_bindings": {
+        "0xc": "0x825d088c"
+      }
+    },
+    {
+      "library": "nghttp2-1.38.0",
+      "source": "lib/nghttp2_frame.c",
+      "symbol": "nghttp2_nv_array_del",
+      "va": "0x825d0890",
+      "size": 16,
+      "source_sha256": "b5dcc90ffd782291ca1f90ec61d3704d25b7e1cac90416a71d8f09d041aefe54",
+      "compiler_override": "22.1.8-switch2",
+      "extra_flags": [
+        "-O2",
+        "-fno-omit-frame-pointer",
+        "-fno-unwind-tables",
+        "-fhosted",
+        "-fPIC"
+      ],
+      "link": true,
+      "symbols": {
+        "nghttp2_mem_free": 2187103392
+      },
+      "callsite_bindings": {
+        "0xc": "0x825d089c"
+      }
+    },
+    {
+      "library": "nghttp2-1.38.0",
+      "source": "lib/nghttp2_frame.c",
+      "symbol": "nghttp2_nv_array_del",
+      "va": "0x825d08a0",
+      "size": 16,
+      "source_sha256": "b5dcc90ffd782291ca1f90ec61d3704d25b7e1cac90416a71d8f09d041aefe54",
+      "compiler_override": "22.1.8-switch2",
+      "extra_flags": [
+        "-O2",
+        "-fno-omit-frame-pointer",
+        "-fno-unwind-tables",
+        "-fhosted",
+        "-fPIC"
+      ],
+      "link": true,
+      "symbols": {
+        "nghttp2_mem_free": 2187118256
+      },
+      "callsite_bindings": {
+        "0xc": "0x825d08ac"
+      }
+    },
+    {
+      "library": "nghttp2-1.38.0",
+      "source": "lib/nghttp2_frame.c",
+      "symbol": "nghttp2_nv_array_del",
+      "va": "0x825daca0",
+      "size": 16,
+      "source_sha256": "b5dcc90ffd782291ca1f90ec61d3704d25b7e1cac90416a71d8f09d041aefe54",
+      "compiler_override": "22.1.8-switch2",
+      "extra_flags": [
+        "-O2",
+        "-fno-omit-frame-pointer",
+        "-fno-unwind-tables",
+        "-fhosted",
+        "-fPIC"
+      ],
+      "link": true,
+      "symbols": {
+        "nghttp2_mem_free": 2187158432
+      },
+      "callsite_bindings": {
+        "0xc": "0x825dacac"
+      }
+    },
+    {
+      "library": "nghttp2-1.38.0",
+      "source": "lib/nghttp2_frame.c",
+      "symbol": "nghttp2_nv_array_del",
+      "va": "0x825dacb0",
+      "size": 16,
+      "source_sha256": "b5dcc90ffd782291ca1f90ec61d3704d25b7e1cac90416a71d8f09d041aefe54",
+      "compiler_override": "22.1.8-switch2",
+      "extra_flags": [
+        "-O2",
+        "-fno-omit-frame-pointer",
+        "-fno-unwind-tables",
+        "-fhosted",
+        "-fPIC"
+      ],
+      "link": true,
+      "symbols": {
+        "nghttp2_mem_free": 2187163520
+      },
+      "callsite_bindings": {
+        "0xc": "0x825dacbc"
+      }
+    }
+  ]
+}

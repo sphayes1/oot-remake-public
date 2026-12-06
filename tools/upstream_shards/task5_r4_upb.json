@@ -1,0 +1,62 @@
+{
+  "format": "upstream-shard-v1",
+  "lane": "task5-zero-quota",
+  "library": "upb",
+  "archives": {},
+  "external_include_trees": {},
+  "freestanding_headers_sha256": {},
+  "matches": [
+    {
+      "library": "upb",
+      "source": "upb/table.c",
+      "symbol": "upb_strtable_iter_key",
+      "va": "0x823820b0",
+      "size": 28,
+      "source_sha256": "4ab09f4f3e2852fe80ca4ce8a44f5341f283d3e8fd9d53a086a346dc3f773e22",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/grpc++grpc_local_deps+upb",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted"
+      ]
+    },
+    {
+      "library": "upb",
+      "source": "upb/table.c",
+      "symbol": "upb_strtable_iter_value",
+      "va": "0x823822a0",
+      "size": 24,
+      "source_sha256": "4ab09f4f3e2852fe80ca4ce8a44f5341f283d3e8fd9d53a086a346dc3f773e22",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/grpc++grpc_local_deps+upb",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted"
+      ]
+    },
+    {
+      "library": "upb",
+      "source": "upb/decode.c",
+      "symbol": "decode_err",
+      "va": "0x82385c90",
+      "size": 20,
+      "source_sha256": "02b601b650c45c50cd7f8c7d5c28120af617ec0234ce4424416fd8d33942945f",
+      "compiler_override": "22.1.8-switch2",
+      "file_prefix": "external/grpc++grpc_local_deps+upb",
+      "extra_flags": [
+        "-fomit-frame-pointer",
+        "-funwind-tables",
+        "-fhosted"
+      ],
+      "link": true,
+      "symbols": {
+        "longjmp": 2210808064
+      },
+      "callsite_bindings": {
+        "0x10": "0x82385ca0"
+      }
+    }
+  ]
+}

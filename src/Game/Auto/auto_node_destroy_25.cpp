@@ -1,1508 +1,2004 @@
 #include "game/cls/autoNodeDestroy25.h"
 
 extern "C" {
-void finalizeNode_838da5f0(void* node);
-void finalizeNode_838e1130(void* node);
-void finalizeNode_838e1890(void* node);
-void finalizeNode_838f1320(void* node);
-void finalizeNode_838f2490(void* node);
-void finalizeNode_838f2920(void* node);
-void finalizeNode_838f3630(void* node);
-void finalizeNode_838f3670(void* node);
-void finalizeNode_838f3d70(void* node);
-void finalizeNode_83901b60(void* node);
-void finalizeNode_83901c00(void* node);
-void finalizeNode_839031a0(void* node);
-void finalizeNode_83903bc0(void* node);
-void finalizeBoneModifierBase(void* node);
-void finalizeBoneRotateInertialBase(void* node);
-void finalizeBonePositionLimitModifierParams(void* node);
-void finalizeBonePositionStabilizerModifierParams(void* node);
-void finalizeBoneRotationStabilizerModifierParams(void* node);
-void finalizeBoneVelocityStabilizerModifierParams(void* node);
-void finalizeLocatorParamBase(void* node);
-void finalizeClothCollidableParam_839205f0(void* node);
-void finalizeClothMeshParam_83920710(void* node);
-void finalizeClothParam_83920ac0(void* node);
-void finalizeExtensionBaseParam(void* node);
-void finalizeEyeTextureKinematicsControllerVariationInfoParam(void* node);
-void finalizeEyeTextureKinematicsControllerNamePathUnitParam(void* node);
-void finalizeEyeTextureKinematicsControllerUnitParam(void* node);
-void finalizeEyeTextureKinematicsControllerParam(void* node);
-void finalizeEyeTextureKinematicsControllerVariationUnitParam(void* node);
-void finalizeNode_8392b940(void* node);
-void finalizeNode_8392c670(void* node);
-void finalizeFishBoneControllerNamePathUnitParam(void* node);
-void finalizeFishBoneControllerParam(void* node);
-void finalizeHandMultiBoneIKSolverParam(void* node);
-void finalizeHelperBoneConstraintSourceParam(void* node);
-void finalizeHelperBoneParentConstraintParam(void* node);
-void finalizeInteractiveFloorKinematicWaveParam(void* node);
-void finalizeInteractiveFloorSimulationWaveParam(void* node);
-void finalizeInteractiveWaterSurfaceDynamicsParam(void* node);
-void finalizeLookIKResourceHeaderExtraBoneInfoParam(void* node);
-void finalizeMultiBoneIKBoneParam(void* node);
-void finalizePhiveEntityControlExtensionParam(void* node);
-void finalizePoseFeatureMappingControllerParam(void* node);
-void finalizePoseFeatureRecognizeInputRefinerParam(void* node);
-void finalizePoseFeatureRecognizerParam_83953170(void* node);
-void finalizePoseFeatureRecognizeInputRefinerSmoothingLandmarksParam(void* node);
-void finalizePoseFeatureRecognizerFootContactParam(void* node);
-void finalizePoseFeatureRecognizerRootOffsetParam(void* node);
-void finalizePoseFeatureRecognizingSetBaseParam(void* node);
-void finalizePoseFeatureRecognizingSet_H36M_MPH_Param(void* node);
-void finalizePoseFeatureRefinerClampParam(void* node);
-void finalizePoseFeatureRefinerExaggerationParam(void* node);
-void finalizePoseFeatureRefinerSmoothingFilterParam(void* node);
-void finalizePoseFeatureRefinerParam(void* node);
-void finalizeRigidBodyEntitySelectParam_83957190(void* node);
-void finalizeSnakeMultiBoneIKSolverParam(void* node);
-void finalizeSnakeIKParam(void* node);
-void finalizeTailBoneControllerNamePathUnitParam(void* node);
-void finalizeTailBoneResourceHeaderBoneInfoParam(void* node);
-void finalizeTailBoneResourceHeaderParam(void* node);
-void finalizeTailBoneResourceHeaderVariationInfoParam(void* node);
-void finalizeTailBoneResourceHeaderSimPointInfoParam_8395b7c0(void* node);
-void finalizeTailBoneResourceVariationSimPointParam(void* node);
-void finalizeTailBoneResourceVariationUnitParam(void* node);
-void finalizeCharacterControllerComponentBaseParam(void* node);
-void finalizeCharacterUpdateFollowSurfaceParam(void* node);
-void finalizeCharacterUpdateDynamicFollowSurfaceParam(void* node);
-void finalizeContactCollectionSuperParam(void* node);
-void finalizeRigidBodyControllerUnitSuperParam(void* node);
-void finalizeRagdollAdditionalBodyStructureParam_8398b2a0(void* node);
-void finalizeRagdollJointParam_8398b4a0(void* node);
-void finalizeRagdollBodyParam_8398b770(void* node);
-void finalizeRagdollJointGroupParam_8398b890(void* node);
-void finalizeRagdollOperationAngular_83995650(void* node);
-void finalizeRagdollOperationLinear_83995760(void* node);
-void finalizeRagdollReactionListParam_83995960(void* node);
-void finalizeRigidBodySuperParam(void* node);
-void finalizeShapeUnitPrimitiveSuperParam(void* node);
-void finalizeShapeUnitTmbMeshParam(void* node);
-void finalizeAggregationModeSettingUnitSensorParam(void* node);
-void finalizeConstraintManualJointBaseParam(void* node);
-void finalizeConstraintManualJointFixedParam(void* node);
-void finalizeConstraintManualJointSpringDamperParam(void* node);
-void finalizeConstraintManualJointHingeParam(void* node);
-void finalizeConstraintBoneJointBallAndSocketParam(void* node);
-void finalizeConstraintBoneJointBaseParam(void* node);
-void finalizeNode_839b5c00(void* node);
-void finalizeConstraintSpringDamperParam(void* node);
-void finalizeConstraintManualJointRangeParam(void* node);
-void finalizeConstraintRangeParam(void* node);
-void finalizeBulletBodyUnitSuperParam(void* node);
-void finalizeNode_839c1290(void* node);
-void finalizeBonePrecomputingParam(void* node);
-void finalizeShapeUnitSDFSurfaceOfRevolutionParam(void* node);
-void finalizeInstancingPrimitivesPlacementParam(void* node);
-void finalizeInteractiveWaterControllerExtensionParam(void* node);
-void finalizeDestructionControllerExtensionParam(void* node);
-void finalizeBreakableGraphEdge(void* node);
-void finalizeGravityFieldExtensionParam(void* node);
-void finalizeRigidBodyEntityTrackingParam(void* node);
-void finalizeRigidBodyEntityTrackingParamList(void* node);
-void finalizeRigidBodySensorTrackingParam(void* node);
-void finalizeRigidBodySensorTrackingParamList(void* node);
-void finalizeRigidBodyTrackingParamBase(void* node);
-void finalizeShapeUnitModelHeightFieldParam_839caee0(void* node);
-void finalizeElasticBodyMaterialPresets(void* node);
-void finalizeWobbleControllerExtensionParam(void* node);
-void finalizeLocomotionBehaviorControllerParam_839cdeb0(void* node);
-void finalizeLBAnimationControllerBasicParam(void* node);
-void finalizeLocomotionBehaviorAnimationControllerParamBase(void* node);
-void finalizeLocomotionBehaviorComponentParamBase(void* node);
-void finalizeLBActuatorBasicParam(void* node);
-void finalizeLBInterruptorTurnParam(void* node);
-void finalizeLBModifierAvoidBoundaryParam(void* node);
-void finalizeLBModifierCurveDecelerationParam_839d0de0(void* node);
-void finalizeLBPlannerBasicParam(void* node);
-void finalizeLBPlannerLocalSteeringParam_839d1c30(void* node);
-void finalizeLBPlannerNavigationParam_839d27f0(void* node);
-void finalizeLBPlannerMotionWarpParam_839d2ee0(void* node);
-void finalizeLocomotionBehaviorActuatorParamBase(void* node);
-void finalizeLocomotionBehaviorInterruptorParamBase(void* node);
-void finalizeLocomotionBehaviorModifierParamBase(void* node);
-void finalizeLocomotionBehaviorPlannerParamBase(void* node);
-void finalizeLBDeterminerApproachParam(void* node);
-void finalizeLocomotionBehaviorDeterminerParamBase(void* node);
-void finalizeLBConditionPathfindingStateParam(void* node);
-void finalizeLocomotionBehaviorConditionParamBase(void* node);
-void finalizeLBDeterminerSpeedApproachRateVariationUnitParam(void* node);
-void finalizeLBResultSteadyParam(void* node);
-void finalizeLocomotionBehaviorResultParamBase(void* node);
-void finalizeLBResultAnimationBasicParam_839d7f50(void* node);
-void finalizeLBResultFailureStuckParam_839d8b10(void* node);
-void finalizeLBResultMotionBasicParam_839d99c0(void* node);
-void finalizeLBResultNavigationBasicParam_839da310(void* node);
-void finalizeLBLayerHitMaskUnitParam(void* node);
-void finalizeLBDeterminerApproachTurnParam(void* node);
-void finalizeLocomotionBehaviorBaseParam(void* node);
-void finalizeLocomotionBehaviorPipelineNamePathUnitParam(void* node);
-void finalizeLocomotionBehaviorPipelineParam(void* node);
-void finalizeLocomotionBehaviorSequenceNamePathUnitParam(void* node);
-void finalizeLocomotionBehaviorSequenceNodeParam(void* node);
-void finalizeLocomotionBehaviorSequenceParam_839dfe20(void* node);
-void finalizeLocomotionBehaviorActuatorUnitParam(void* node);
-void finalizeLocomotionBehaviorAnimationControllerUnitParam(void* node);
-void finalizeLocomotionBehaviorComponentUnitParamBase(void* node);
-void finalizeLocomotionBehaviorDeterminerUnitParam(void* node);
-void finalizeLocomotionBehaviorInterruptorUnitParam(void* node);
-void finalizeLocomotionBehaviorModifierUnitParam(void* node);
-void finalizeLocomotionBehaviorPlannerUnitParam(void* node);
-void finalizeLocomotionBehaviorResultUnitParam(void* node);
-void finalizeLocomotionBehaviorConditionUnitParam(void* node);
-void finalizeLBActuatorJumpParam_839e3880(void* node);
-void finalizeLBDeterminerBasicParam_839e3b30(void* node);
-void finalizeLBInterruptorEnteringUserEdgeParam_839e41a0(void* node);
-void finalizeLBInterruptorEnteringUserEdgeSettingUnitParam(void* node);
-void finalizeLBPlannerParabolicJumpParam_839e58d0(void* node);
-void finalizeLBDeterminerApproachTurnVariationParam(void* node);
-void finalizeLBModifierFarthestLOSParam_839e7170(void* node);
-void finalizeLBActuatorAnimeDrivenParam_839e7950(void* node);
-void finalizeLBAnimationControllerBipedalLocomotionParam_839e7e20(void* node);
-void finalizeLBAnimationControllerMMVelocityGoalParam_839e8a90(void* node);
-void finalizeLBACBipedalLocomotionAnimInfoParam(void* node);
-void finalizeLocomotionBehaviorMotionWarpAnchorParam(void* node);
-void finalizeLBProcessorChangeGravityParam(void* node);
-void finalizeLocomotionBehaviorProcessorParamBase(void* node);
-void finalizeLocomotionBehaviorProcessorUnitParam(void* node);
-void finalizeMotionMatchingDataBaseParam(void* node);
-void finalizeMotionMatchingParam_839ec690(void* node);
-void finalizeMotionMatchingAnmBiasParam(void* node);
-void finalizeMotionMatchingAnmContinuationBias_839edbb0(void* node);
-void finalizeMotionMatchingAnmFrameSettingParamBase(void* node);
-void finalizeMotionMatchingAnmParam(void* node);
-void finalizeMotionMatchingPoseQueryParam(void* node);
-void finalizeMotionMatchingQueryParam_839f12c0(void* node);
-void finalizeNode_839f2b20(void* node);
-void finalizeMotionMatchingForbidComingInParam_839f2f10(void* node);
-void finalizeMotionMatchingForbidPlayingParam_839f31c0(void* node);
-void finalizeMMTargetAnimationParam(void* node);
-void finalizeNode_839f3ef0(void* node);
-void finalizeNode_839f41b0(void* node);
-void finalizeNode_839f42f0(void* node);
-void finalizeNode_839fb220(void* node);
-void finalizeNode_839fbd10(void* node);
-void finalizeNode_839feff0(void* node);
-void finalizeNode_83a2eee0(void* node);
-void finalizeNode_83a2f200(void* node);
-void finalizeNode_83a33ed0(void* node);
-void finalizeNode_83a34230(void* node);
-void finalizeNode_83a40b00(void* node);
-void finalizeNode_83a41ce0(void* node);
-void finalizeNode_83a421a0(void* node);
-void finalizeNode_83a425c0(void* node);
-void finalizeNode_83a44320(void* node);
-void finalizeNode_83a4f820(void* node);
-void finalizeNode_83a68fc0(void* node);
-void finalizeNode_83a695a0(void* node);
-void finalizeNode_83a69860(void* node);
-void finalizeNode_83a699b0(void* node);
-void finalizeNode_83a69d70(void* node);
-void finalizeNode_83a6a400(void* node);
-void finalizeNode_83a79c10(void* node);
-void finalizeNode_83ab6bf0(void* node);
-void finalizeNode_83ac98d0(void* node);
-void finalizeNode_83ac99e0(void* node);
-void finalizeNode_83aca2a0(void* node);
-void finalizeNode_83acda50(void* node);
-void finalizeNode_83acdd30(void* node);
-void finalizeNode_83acea20(void* node);
-void finalizeNode_83acf360(void* node);
-void finalizeNode_83ad06a0(void* node);
-void finalizeNode_83ad2550(void* node);
-void finalizeNode_83ad42e0(void* node);
-void finalizeNode_83ad44c0(void* node);
-void finalizeNode_83ad4550(void* node);
-void finalizeNode_83ad4930(void* node);
-void finalizeNode_83ad4960(void* node);
-void finalizeNode_83ad4c40(void* node);
-void finalizeNode_83ad5390(void* node);
-void finalizeNode_83ad5f40(void* node);
-void finalizeNode_83ad6020(void* node);
-void finalizeNode_83ad61a0(void* node);
-void finalizeNode_83ad6480(void* node);
-void finalizeNode_83ad6880(void* node);
-void finalizeNode_83ad6a80(void* node);
-void finalizeNode_83ad6e40(void* node);
-void finalizeNode_83ad7080(void* node);
-void finalizeNode_83ad7870(void* node);
-void finalizeNode_83ad8170(void* node);
-void finalizeNode_83ad8cc0(void* node);
-void finalizeNode_83adb3c0(void* node);
-void finalizeNode_83adb4f0(void* node);
-void finalizeNode_83ade210(void* node);
-void finalizeNode_83adf3f0(void* node);
-void finalizeNode_83aeaa00(void* node);
-void finalizeNode_83aec990(void* node);
-void finalizeNode_83aed1c0(void* node);
-void finalizeGameParameterBase(void* node);
-void finalizeHostIONodeCategorySetting(void* node);
-void finalizeHostIONodeCategory(void* node);
-void finalizeNode_83af0350(void* node);
-void finalizeNode_83af4b80(void* node);
-void finalizeNode_83af5060(void* node);
-void finalizeNode_83af88a0(void* node);
-void finalizeNode_83afb680(void* node);
-void finalizeNode_83afd0d0(void* node);
-void finalizeNode_83afee00(void* node);
-void finalizeNode_83afef20(void* node);
-void finalizeNode_83b005c0(void* node);
-void finalizeNode_83b005f0(void* node);
-void finalizeNode_83b00620(void* node);
+void finalize_game_cls__Class_84ea8d78(void* node);
+void finalize_game_cls__Class_84ea8d88(void* node);
+void finalize_game_cls__Class_84c57aa8(void* node);
+void finalize_game_cls__Class_84ea8f90(void* node);
+void finalize_game_cls__Class_84ea8f70(void* node);
+void finalize_game_cls__Class_84ea8f60(void* node);
+void finalize_game_cls__Class_84c58478(void* node);
+void finalize_game_cls__Class_84c58498(void* node);
+void finalize_game_cls__Class_84ea9050(void* node);
+void finalize_game_cls__Class_84ea9288(void* node);
+void finalize_game_cls__Class_84ea9298(void* node);
+void finalize_game_cls__Class_84c58b10(void* node);
+void finalize_game_cls__Class_84ea92b8(void* node);
+void finalize_phive__BoneModifierBaseFields(void* node);
+void finalize_phive__BoneRotateInertialBase(void* node);
+void finalize_phive__BonePositionLimitModifierParams(void* node);
+void finalize_phive__BonePositionStabilizerModifierParams(void* node);
+void finalize_phive__BoneRotationStabilizerModifierParams(void* node);
+void finalize_phive__BoneVelocityStabilizerModifierParams(void* node);
+void finalize_game_param__LocatorParamBase__vfn_0(void* node);
+void finalize_phive__ClothCollidableParam(void* node);
+void finalize_phive__ClothMeshParam(void* node);
+void finalize_phive__ClothParam(void* node);
+void finalize_game_cls__ExtensionBaseParam__vfn_0(void* node);
+void finalize_phive__EyeTextureKinematicsControllerVariationInfoParam(void* node);
+void finalize_phive__EyeTextureKinematicsControllerNamePathUnitParam(void* node);
+void finalize_phive__EyeTextureKinematicsControllerUnitParam(void* node);
+void finalize_phive__EyeTextureKinematicsControllerParam(void* node);
+void finalize_phive__EyeTextureKinematicsControllerVariationUnitParam(void* node);
+void finalize_game_param__Class_84ea7a40(void* node);
+void finalize_game_param__Class_84ea7388(void* node);
+void finalize_phive__FishBoneControllerNamePathUnitParam(void* node);
+void finalize_phive__FishBoneControllerParam(void* node);
+void finalize_phive__HandMultiBoneIKSolverParam__vfn_0(void* node);
+void finalize_phive__HelperBoneConstraintSourceParam(void* node);
+void finalize_game_param__HelperBoneParentConstraintParam__vfn_0(void* node);
+void finalize_phive__InteractiveFloorKinematicWaveParam(void* node);
+void finalize_phive__InteractiveFloorSimulationWaveParam(void* node);
+void finalize_phive__InteractiveWaterSurfaceDynamicsParamFields(void* node);
+void finalize_phive__LookIKResourceHeaderExtraBoneInfoParam(void* node);
+void finalize_phive__MultiBoneIKBoneParam(void* node);
+void finalize_game_cls__PhiveEntityControlExtensionParam__vfn_0(void* node);
+void finalize_phive__PoseFeatureMappingControllerParam(void* node);
+void finalize_game_param__PoseFeatureRecognizeInputRefinerParam__vfn_0(void* node);
+void finalize_game_param__PoseFeatureRecognizerParam__vfn_0(void* node);
+void finalize_phive__PoseFeatureRecognizeInputRefinerSmoothingLandmarksParam(void* node);
+void finalize_game_cls__PoseFeatureRecognizerFootContactParam__vfn_0(void* node);
+void finalize_phive__PoseFeatureRecognizerRootOffsetParam(void* node);
+void finalize_game_param__PoseFeatureRecognizingSetBaseParam__vfn_0(void* node);
+void finalize_game_param__PoseFeatureRecognizingSet_H36M_MPH_Param__vfn_0(void* node);
+void finalize_phive__PoseFeatureRefinerClampParam(void* node);
+void finalize_phive__PoseFeatureRefinerExaggerationParam(void* node);
+void finalize_phive__PoseFeatureRefinerSmoothingFilterParam(void* node);
+void finalize_game_param__PoseFeatureRefinerParam__vfn_0(void* node);
+void finalize_phive__RigidBodyEntitySelectParam(void* node);
+void finalize_phive__SnakeMultiBoneIKSolverParam(void* node);
+void finalize_game_param__SnakeIKParam__vfn_0(void* node);
+void finalize_phive__TailBoneControllerNamePathUnitParam(void* node);
+void finalize_phive__TailBoneResourceHeaderBoneInfoParam(void* node);
+void finalize_phive__TailBoneResourceHeaderParamObjectMembers(void* node);
+void finalize_phive__TailBoneResourceHeaderVariationInfoParam(void* node);
+void finalize_phive__TailBoneResourceHeaderSimPointInfoParam(void* node);
+void finalize_phive__TailBoneResourceVariationSimPointParam(void* node);
+void finalize_phive__TailBoneResourceVariationUnitParam(void* node);
+void finalize_game_param__CharacterControllerComponentBaseParam__vfn_0(void* node);
+void finalize_phive__CharacterUpdateFollowSurfaceParam(void* node);
+void finalize_game_cls__CharacterUpdateDynamicFollowSurfaceParam__vfn_0(void* node);
+void finalize_phive__ContactCollectionSuperParamRegistration(void* node);
+void finalize_phive__RigidBodyControllerUnitSuperParam(void* node);
+void finalize_phive__RagdollAdditionalBodyStructureParam(void* node);
+void finalize_phive__RagdollJointParam(void* node);
+void finalize_phive__RagdollBodyParam(void* node);
+void finalize_game_param__RagdollJointGroupParam__vfn_0(void* node);
+void finalize_phive__RagdollOperationAngular(void* node);
+void finalize_phive__RagdollOperationLinear(void* node);
+void finalize_game_param__RagdollReactionListParam__vfn_0(void* node);
+void finalize_phive__RigidBodySuperParam(void* node);
+void finalize_phive__ShapeUnitPrimitiveSuperParam(void* node);
+void finalize_phive__ShapeUnitTmbMeshParam(void* node);
+void finalize_phive__AggregationModeSettingUnitSensorParam(void* node);
+void finalize_phive__ConstraintManualJointBaseParam(void* node);
+void finalize_phive__ConstraintManualJointFixedParam__vfn_0(void* node);
+void finalize_phive__ConstraintManualJointSpringDamperParam__vfn_0(void* node);
+void finalize_phive__ConstraintManualJointHingeParam__vfn_0(void* node);
+void finalize_phive__ConstraintBoneJointBallAndSocketParam__vfn_0(void* node);
+void finalize_phive__ConstraintBoneJointBaseObjectFields(void* node);
+void finalize_phive__Class_84ea8af8(void* node);
+void finalize_phive__ConstraintSpringDamperParam(void* node);
+void finalize_phive__ConstraintManualJointRangeParam__vfn_0(void* node);
+void finalize_phive__ConstraintRangeParamFields(void* node);
+void finalize_phive__BulletBodyUnitSuperParam(void* node);
+void finalize_phive__RopeExtensionSensorUnitParam(void* node);
+void finalize_phive__BonePrecomputingParamFields(void* node);
+void finalize_phive__ShapeUnitSDFSurfaceOfRevolutionParam(void* node);
+void finalize_phive__InstancingPrimitivesPlacementParamFields(void* node);
+void finalize_phive__InteractiveWaterControllerExtensionParam(void* node);
+void finalize_phive__DestructionControllerExtensionParam(void* node);
+void finalize_phive__BreakableGraphEdgeRegistration(void* node);
+void finalize_phive__GravityFieldExtensionParamFields(void* node);
+void finalize_phive__RigidBodyEntityTrackingParam(void* node);
+void finalize_game_param__RigidBodyEntityTrackingParamList__vfn_0(void* node);
+void finalize_phive__RigidBodySensorTrackingParam(void* node);
+void finalize_game_param__RigidBodySensorTrackingParamList__vfn_0(void* node);
+void finalize_phive__RigidBodyTrackingParamBase(void* node);
+void finalize_phive__ShapeUnitModelHeightFieldParam(void* node);
+void finalize_game_param__ElasticBodyMaterialPresets__vfn_0(void* node);
+void finalize_phive__WobbleControllerExtensionParam(void* node);
+void finalize_game_param__LocomotionBehaviorControllerParam__vfn_0(void* node);
+void finalize_phive__LBAnimationControllerBasicParam(void* node);
+void finalize_game_cls__LocomotionBehaviorAnimationControllerParamBase__vfn_0(void* node);
+void finalize_game_param__LocomotionBehaviorComponentParamBase__vfn_0(void* node);
+void finalize_game_cls__LBActuatorBasicParam__vfn_0(void* node);
+void finalize_phive__LBInterruptorTurnParam(void* node);
+void finalize_phive__LBModifierAvoidBoundaryParam(void* node);
+void finalize_game_param__LBModifierCurveDecelerationParam__vfn_0(void* node);
+void finalize_phive__LBPlannerBasicParam(void* node);
+void finalize_phive__LBPlannerLocalSteeringParam(void* node);
+void finalize_phive__LBPlannerNavigationParam(void* node);
+void finalize_phive__LBPlannerMotionWarpParam(void* node);
+void finalize_game_param__LocomotionBehaviorActuatorParamBase__vfn_0(void* node);
+void finalize_game_param__LocomotionBehaviorInterruptorParamBase__vfn_0(void* node);
+void finalize_game_param__LocomotionBehaviorModifierParamBase__vfn_0(void* node);
+void finalize_game_param__LocomotionBehaviorPlannerParamBase__vfn_0(void* node);
+void finalize_phive__LBDeterminerApproachParam(void* node);
+void finalize_game_param__LocomotionBehaviorDeterminerParamBase__vfn_0(void* node);
+void finalize_phive__LBConditionPathfindingStateParam(void* node);
+void finalize_game_param__LocomotionBehaviorConditionParamBase__vfn_0(void* node);
+void finalize_phive__LBDeterminerSpeedApproachRateVariationUnitParam(void* node);
+void finalize_phive__LBResultSteadyParam(void* node);
+void finalize_game_param__LocomotionBehaviorResultParamBase__vfn_0(void* node);
+void finalize_phive__LBResultAnimationBasicParam(void* node);
+void finalize_phive__LBResultFailureStuckParam(void* node);
+void finalize_phive__LBResultMotionBasicParam(void* node);
+void finalize_phive__LBResultNavigationBasicParam(void* node);
+void finalize_phive__LBLayerHitMaskUnitParam(void* node);
+void finalize_phive__LBDeterminerApproachTurnParamFields(void* node);
+void finalize_game_param__LocomotionBehaviorBaseParam__vfn_0(void* node);
+void finalize_phive__LocomotionBehaviorPipelineNamePathUnitParam(void* node);
+void finalize_game_cls__LocomotionBehaviorPipelineParam__vfn_0(void* node);
+void finalize_phive__LocomotionBehaviorSequenceNamePathUnitParam(void* node);
+void finalize_phive__LocomotionBehaviorSequenceNodeParam(void* node);
+void finalize_game_param__LocomotionBehaviorSequenceParam__vfn_0(void* node);
+void finalize_phive__LocomotionBehaviorActuatorUnitParam(void* node);
+void finalize_phive__LocomotionBehaviorAnimationControllerUnitParam(void* node);
+void finalize_game_param__LocomotionBehaviorComponentUnitParamBase__vfn_0(void* node);
+void finalize_phive__LocomotionBehaviorDeterminerUnitParam(void* node);
+void finalize_phive__LocomotionBehaviorInterruptorUnitParam(void* node);
+void finalize_phive__LocomotionBehaviorModifierUnitParam(void* node);
+void finalize_phive__LocomotionBehaviorPlannerUnitParam(void* node);
+void finalize_phive__LocomotionBehaviorResultUnitParam(void* node);
+void finalize_phive__LocomotionBehaviorConditionUnitParam(void* node);
+void finalize_game_param__LBActuatorJumpParam__vfn_0(void* node);
+void finalize_game_param__LBDeterminerBasicParam__vfn_0(void* node);
+void finalize_phive__LBInterruptorEnteringUserEdgeParam(void* node);
+void finalize_phive__LBInterruptorEnteringUserEdgeSettingUnitParam(void* node);
+void finalize_phive__LBPlannerParabolicJumpParam(void* node);
+void finalize_phive__LBDeterminerApproachTurnVariationParam(void* node);
+void finalize_phive__LBModifierFarthestLOSParam(void* node);
+void finalize_game_param__LBActuatorAnimeDrivenParam__vfn_0(void* node);
+void finalize_game_cls__LBAnimationControllerBipedalLocomotionParam__vfn_0(void* node);
+void finalize_phive__LBAnimationControllerMMVelocityGoalParam(void* node);
+void finalize_phive__LBACBipedalLocomotionAnimInfoParamFields(void* node);
+void finalize_game_param__LocomotionBehaviorMotionWarpAnchorParam__vfn_0(void* node);
+void finalize_phive__LBProcessorChangeGravityParam(void* node);
+void finalize_game_param__LocomotionBehaviorProcessorParamBase__vfn_0(void* node);
+void finalize_phive__LocomotionBehaviorProcessorUnitParam(void* node);
+void finalize_phive__MotionMatchingDataBaseParam(void* node);
+void finalize_phive__MotionMatchingParam(void* node);
+void finalize_phive__MotionMatchingAnmBiasParam(void* node);
+void finalize_phive__MotionMatchingAnmContinuationBias(void* node);
+void finalize_phive__MotionMatchingAnmFrameSettingParamBase(void* node);
+void finalize_phive__MotionMatchingAnmParam(void* node);
+void finalize_phive__MotionMatchingPoseQueryParam(void* node);
+void finalize_phive__MotionMatchingQueryParam(void* node);
+void finalize_game_param__Class_84eaeb30(void* node);
+void finalize_phive__MotionMatchingForbidComingInParam__vfn_0(void* node);
+void finalize_phive__MotionMatchingForbidPlayingParam__vfn_0(void* node);
+void finalize_phive__MMTargetAnimationParam(void* node);
+void finalize_game_cls__Class_84eaec78(void* node);
+void finalize_game_cls__Class_84eaec88(void* node);
+void finalize_game_cls__Class_84c702f0(void* node);
+void finalize_game_cls__Class_84eaecd8(void* node);
+void finalize_game_cls__Class_84c70ea0(void* node);
+void finalize_game_cls__Class_84c71348(void* node);
+void finalize_game_cls__Class_84c724c8(void* node);
+void finalize_game_cls__Class_84c724e8(void* node);
+void finalize_game_cls__Class_84c72b78(void* node);
+void finalize_game_cls__Class_84eaff90(void* node);
+void finalize_game_cls__Class_84ea8c48(void* node);
+void finalize_game_cls__Class_84ea8c68(void* node);
+void finalize_game_cls__Class_84ea8ca8(void* node);
+void finalize_game_cls__Class_84ea8c88(void* node);
+void finalize_game_cls__Class_84ea8ce8(void* node);
+void finalize_game_cls__Class_84eaffe0(void* node);
+void finalize_game_cls__Class_84c76c70(void* node);
+void finalize_game_cls__Class_84c76c90(void* node);
+void finalize_game_cls__Class_84c76d00(void* node);
+void finalize_game_cls__Class_84c76d20(void* node);
+void finalize_game_cls__ZN2nn3hid14VibrationMixerD2Ev_at_3a49d60(void* node);
+void finalize_game_cls__Class_84c76ec0(void* node);
+void finalize_game_cls__Class_84c77660(void* node);
+void finalize_game_cls__Class_84eb0b80(void* node);
+void finalize_game_cls__Class_84c78270(void* node);
+void finalize_game_cls__Class_84c78290(void* node);
+void finalize_game_cls__Class_84c78328(void* node);
+void finalize_game_cls__Class_84c79200(void* node);
+void finalize_game_cls__Class_84df1218(void* node);
+void finalize_game_cls__Class_84c79420(void* node);
+void finalize_game_cls__Class_84c79498(void* node);
+void finalize_game_cls__Class_84c79530(void* node);
+void finalize_game_cls__Class_84c79710(void* node);
+void finalize_game_cls__Class_84c79868(void* node);
+void finalize_game_cls__Class_84c79888(void* node);
+void finalize_game_cls__Class_84c798a8(void* node);
+void finalize_game_cls__Class_84c798c8(void* node);
+void finalize_game_cls__Class_84eb0ec0(void* node);
+void finalize_game_cls__Class_84eb0ed0(void* node);
+void finalize_game_cls__Class_84eb0ef0(void* node);
+void finalize_game_cls__Class_84c79d18(void* node);
+void finalize_game_cls__Class_84c79d88(void* node);
+void finalize_game_cls__Class_84eb0f60(void* node);
+void finalize_game_cls__Class_84eb0f70(void* node);
+void finalize_game_cls__Class_84eb0f88(void* node);
+void finalize_game_cls__Class_84eb0f98(void* node);
+void finalize_game_cls__Class_84eb0fa8(void* node);
+void finalize_game_cls__Class_84c7a0b8(void* node);
+void finalize_game_cls__Class_84c7a298(void* node);
+void finalize_game_cls__Class_84eb0f00(void* node);
+void finalize_game_ai__DrawSphere(void* node);
+void finalize_game_cls__Class_84c7a7a8(void* node);
+void finalize_game_cls__Class_84c7a7c8(void* node);
+void finalize_game_cls__Class_84c7ab18(void* node);
+void finalize_game_cls__Class_84e42888(void* node);
+void finalize_game_cls__Class_84c7aef0(void* node);
+void finalize_game_cls__Class_84e428e8(void* node);
+void finalize_game_ai__Element_ModuleCaller_84c7b148(void* node);
+void finalize_game_cls__GameParameterBase__vfn_0(void* node);
+void finalize_engine_actor__HostIONodeCategorySetting(void* node);
+void finalize_engine_actor__HostIONodeCategory(void* node);
+void finalize_game_cls__Class_84df11e8(void* node);
+void finalize_game_cls__Class_84c7bab8(void* node);
+void finalize_game_cls__Class_84eb1658(void* node);
+void finalize_game_cls__Class_84c7c428(void* node);
+void finalize_game_cls__Class_84c7c620(void* node);
+void finalize_game_cls__Class_84c7c640(void* node);
+void finalize_game_cls__Class_84c7c8c8(void* node);
+void finalize_game_cls__Class_84c7c9b8(void* node);
+void finalize_game_cls__Class_84c7c918(void* node);
+void finalize_game_cls__Class_84c7c940(void* node);
+void finalize_game_cls__Class_84c7c968(void* node);
 }
 
 namespace game::cls {
-
-void Node_838da5f0::destroy() {
-    finalizeNode_838da5f0(this);
+void Class_84ea8d78::destroy() {
+    finalize_game_cls__Class_84ea8d78(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_838e1130::destroy() {
-    finalizeNode_838e1130(this);
+namespace game::cls {
+void Class_84ea8d88::destroy() {
+    finalize_game_cls__Class_84ea8d88(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_838e1890::destroy() {
-    finalizeNode_838e1890(this);
+namespace game::cls {
+void Class_84c57aa8::destroy() {
+    finalize_game_cls__Class_84c57aa8(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_838f1320::destroy() {
-    finalizeNode_838f1320(this);
+namespace game::cls {
+void Class_84ea8f90::destroy() {
+    finalize_game_cls__Class_84ea8f90(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_838f2490::destroy() {
-    finalizeNode_838f2490(this);
+namespace game::cls {
+void Class_84ea8f70::destroy() {
+    finalize_game_cls__Class_84ea8f70(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_838f2920::destroy() {
-    finalizeNode_838f2920(this);
+namespace game::cls {
+void Class_84ea8f60::destroy() {
+    finalize_game_cls__Class_84ea8f60(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_838f3630::destroy() {
-    finalizeNode_838f3630(this);
+namespace game::cls {
+void Class_84c58478::destroy() {
+    finalize_game_cls__Class_84c58478(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_838f3670::destroy() {
-    finalizeNode_838f3670(this);
+namespace game::cls {
+void Class_84c58498::destroy() {
+    finalize_game_cls__Class_84c58498(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_838f3d70::destroy() {
-    finalizeNode_838f3d70(this);
+namespace game::cls {
+void Class_84ea9050::destroy() {
+    finalize_game_cls__Class_84ea9050(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_83901b60::destroy() {
-    finalizeNode_83901b60(this);
+namespace game::cls {
+void Class_84ea9288::destroy() {
+    finalize_game_cls__Class_84ea9288(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_83901c00::destroy() {
-    finalizeNode_83901c00(this);
+namespace game::cls {
+void Class_84ea9298::destroy() {
+    finalize_game_cls__Class_84ea9298(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_839031a0::destroy() {
-    finalizeNode_839031a0(this);
+namespace game::cls {
+void Class_84c58b10::destroy() {
+    finalize_game_cls__Class_84c58b10(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_83903bc0::destroy() {
-    finalizeNode_83903bc0(this);
+namespace game::cls {
+void Class_84ea92b8::destroy() {
+    finalize_game_cls__Class_84ea92b8(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void BoneModifierBase::destroy() {
-    finalizeBoneModifierBase(this);
+namespace phive {
+void BoneModifierBaseFields::destroy() {
+    finalize_phive__BoneModifierBaseFields(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace phive
 
+namespace phive {
 void BoneRotateInertialBase::destroy() {
-    finalizeBoneRotateInertialBase(this);
+    finalize_phive__BoneRotateInertialBase(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace phive
 
+namespace phive {
 void BonePositionLimitModifierParams::destroy() {
-    finalizeBonePositionLimitModifierParams(this);
+    finalize_phive__BonePositionLimitModifierParams(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace phive
 
+namespace phive {
 void BonePositionStabilizerModifierParams::destroy() {
-    finalizeBonePositionStabilizerModifierParams(this);
+    finalize_phive__BonePositionStabilizerModifierParams(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace phive
 
+namespace phive {
 void BoneRotationStabilizerModifierParams::destroy() {
-    finalizeBoneRotationStabilizerModifierParams(this);
+    finalize_phive__BoneRotationStabilizerModifierParams(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace phive
 
+namespace phive {
 void BoneVelocityStabilizerModifierParams::destroy() {
-    finalizeBoneVelocityStabilizerModifierParams(this);
+    finalize_phive__BoneVelocityStabilizerModifierParams(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace phive
 
-void LocatorParamBase::destroy() {
-    finalizeLocatorParamBase(this);
+namespace game::param {
+void LocatorParamBase__vfn_0::destroy() {
+    finalize_game_param__LocatorParamBase__vfn_0(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::param
 
-void ClothCollidableParam_839205f0::destroy() {
-    finalizeClothCollidableParam_839205f0(this);
+namespace phive {
+void ClothCollidableParam::destroy() {
+    finalize_phive__ClothCollidableParam(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace phive
 
-void ClothMeshParam_83920710::destroy() {
-    finalizeClothMeshParam_83920710(this);
+namespace phive {
+void ClothMeshParam::destroy() {
+    finalize_phive__ClothMeshParam(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace phive
 
-void ClothParam_83920ac0::destroy() {
-    finalizeClothParam_83920ac0(this);
+namespace phive {
+void ClothParam::destroy() {
+    finalize_phive__ClothParam(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace phive
 
-void ExtensionBaseParam::destroy() {
-    finalizeExtensionBaseParam(this);
+namespace game::cls {
+void ExtensionBaseParam__vfn_0::destroy() {
+    finalize_game_cls__ExtensionBaseParam__vfn_0(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
+namespace phive {
 void EyeTextureKinematicsControllerVariationInfoParam::destroy() {
-    finalizeEyeTextureKinematicsControllerVariationInfoParam(this);
+    finalize_phive__EyeTextureKinematicsControllerVariationInfoParam(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace phive
 
+namespace phive {
 void EyeTextureKinematicsControllerNamePathUnitParam::destroy() {
-    finalizeEyeTextureKinematicsControllerNamePathUnitParam(this);
+    finalize_phive__EyeTextureKinematicsControllerNamePathUnitParam(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace phive
 
+namespace phive {
 void EyeTextureKinematicsControllerUnitParam::destroy() {
-    finalizeEyeTextureKinematicsControllerUnitParam(this);
+    finalize_phive__EyeTextureKinematicsControllerUnitParam(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace phive
 
+namespace phive {
 void EyeTextureKinematicsControllerParam::destroy() {
-    finalizeEyeTextureKinematicsControllerParam(this);
+    finalize_phive__EyeTextureKinematicsControllerParam(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace phive
 
+namespace phive {
 void EyeTextureKinematicsControllerVariationUnitParam::destroy() {
-    finalizeEyeTextureKinematicsControllerVariationUnitParam(this);
+    finalize_phive__EyeTextureKinematicsControllerVariationUnitParam(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace phive
 
-void Node_8392b940::destroy() {
-    finalizeNode_8392b940(this);
+namespace game::param {
+void Class_84ea7a40::destroy() {
+    finalize_game_param__Class_84ea7a40(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::param
 
-void Node_8392c670::destroy() {
-    finalizeNode_8392c670(this);
+namespace game::param {
+void Class_84ea7388::destroy() {
+    finalize_game_param__Class_84ea7388(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::param
 
+namespace phive {
 void FishBoneControllerNamePathUnitParam::destroy() {
-    finalizeFishBoneControllerNamePathUnitParam(this);
+    finalize_phive__FishBoneControllerNamePathUnitParam(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace phive
 
+namespace phive {
 void FishBoneControllerParam::destroy() {
-    finalizeFishBoneControllerParam(this);
+    finalize_phive__FishBoneControllerParam(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace phive
 
-void HandMultiBoneIKSolverParam::destroy() {
-    finalizeHandMultiBoneIKSolverParam(this);
+namespace phive {
+void HandMultiBoneIKSolverParam__vfn_0::destroy() {
+    finalize_phive__HandMultiBoneIKSolverParam__vfn_0(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace phive
 
+namespace phive {
 void HelperBoneConstraintSourceParam::destroy() {
-    finalizeHelperBoneConstraintSourceParam(this);
+    finalize_phive__HelperBoneConstraintSourceParam(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace phive
 
-void HelperBoneParentConstraintParam::destroy() {
-    finalizeHelperBoneParentConstraintParam(this);
+namespace game::param {
+void HelperBoneParentConstraintParam__vfn_0::destroy() {
+    finalize_game_param__HelperBoneParentConstraintParam__vfn_0(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::param
 
+namespace phive {
 void InteractiveFloorKinematicWaveParam::destroy() {
-    finalizeInteractiveFloorKinematicWaveParam(this);
+    finalize_phive__InteractiveFloorKinematicWaveParam(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace phive
 
+namespace phive {
 void InteractiveFloorSimulationWaveParam::destroy() {
-    finalizeInteractiveFloorSimulationWaveParam(this);
+    finalize_phive__InteractiveFloorSimulationWaveParam(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace phive
 
-void InteractiveWaterSurfaceDynamicsParam::destroy() {
-    finalizeInteractiveWaterSurfaceDynamicsParam(this);
+namespace phive {
+void InteractiveWaterSurfaceDynamicsParamFields::destroy() {
+    finalize_phive__InteractiveWaterSurfaceDynamicsParamFields(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace phive
 
+namespace phive {
 void LookIKResourceHeaderExtraBoneInfoParam::destroy() {
-    finalizeLookIKResourceHeaderExtraBoneInfoParam(this);
+    finalize_phive__LookIKResourceHeaderExtraBoneInfoParam(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace phive
 
+namespace phive {
 void MultiBoneIKBoneParam::destroy() {
-    finalizeMultiBoneIKBoneParam(this);
+    finalize_phive__MultiBoneIKBoneParam(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace phive
 
-void PhiveEntityControlExtensionParam::destroy() {
-    finalizePhiveEntityControlExtensionParam(this);
+namespace game::cls {
+void PhiveEntityControlExtensionParam__vfn_0::destroy() {
+    finalize_game_cls__PhiveEntityControlExtensionParam__vfn_0(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
+namespace phive {
 void PoseFeatureMappingControllerParam::destroy() {
-    finalizePoseFeatureMappingControllerParam(this);
+    finalize_phive__PoseFeatureMappingControllerParam(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace phive
 
-void PoseFeatureRecognizeInputRefinerParam::destroy() {
-    finalizePoseFeatureRecognizeInputRefinerParam(this);
+namespace game::param {
+void PoseFeatureRecognizeInputRefinerParam__vfn_0::destroy() {
+    finalize_game_param__PoseFeatureRecognizeInputRefinerParam__vfn_0(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::param
 
-void PoseFeatureRecognizerParam_83953170::destroy() {
-    finalizePoseFeatureRecognizerParam_83953170(this);
+namespace game::param {
+void PoseFeatureRecognizerParam__vfn_0::destroy() {
+    finalize_game_param__PoseFeatureRecognizerParam__vfn_0(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::param
 
+namespace phive {
 void PoseFeatureRecognizeInputRefinerSmoothingLandmarksParam::destroy() {
-    finalizePoseFeatureRecognizeInputRefinerSmoothingLandmarksParam(this);
+    finalize_phive__PoseFeatureRecognizeInputRefinerSmoothingLandmarksParam(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace phive
 
-void PoseFeatureRecognizerFootContactParam::destroy() {
-    finalizePoseFeatureRecognizerFootContactParam(this);
+namespace game::cls {
+void PoseFeatureRecognizerFootContactParam__vfn_0::destroy() {
+    finalize_game_cls__PoseFeatureRecognizerFootContactParam__vfn_0(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
+namespace phive {
 void PoseFeatureRecognizerRootOffsetParam::destroy() {
-    finalizePoseFeatureRecognizerRootOffsetParam(this);
+    finalize_phive__PoseFeatureRecognizerRootOffsetParam(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace phive
 
-void PoseFeatureRecognizingSetBaseParam::destroy() {
-    finalizePoseFeatureRecognizingSetBaseParam(this);
+namespace game::param {
+void PoseFeatureRecognizingSetBaseParam__vfn_0::destroy() {
+    finalize_game_param__PoseFeatureRecognizingSetBaseParam__vfn_0(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::param
 
-void PoseFeatureRecognizingSet_H36M_MPH_Param::destroy() {
-    finalizePoseFeatureRecognizingSet_H36M_MPH_Param(this);
+namespace game::param {
+void PoseFeatureRecognizingSet_H36M_MPH_Param__vfn_0::destroy() {
+    finalize_game_param__PoseFeatureRecognizingSet_H36M_MPH_Param__vfn_0(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::param
 
+namespace phive {
 void PoseFeatureRefinerClampParam::destroy() {
-    finalizePoseFeatureRefinerClampParam(this);
+    finalize_phive__PoseFeatureRefinerClampParam(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace phive
 
+namespace phive {
 void PoseFeatureRefinerExaggerationParam::destroy() {
-    finalizePoseFeatureRefinerExaggerationParam(this);
+    finalize_phive__PoseFeatureRefinerExaggerationParam(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace phive
 
+namespace phive {
 void PoseFeatureRefinerSmoothingFilterParam::destroy() {
-    finalizePoseFeatureRefinerSmoothingFilterParam(this);
+    finalize_phive__PoseFeatureRefinerSmoothingFilterParam(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace phive
 
-void PoseFeatureRefinerParam::destroy() {
-    finalizePoseFeatureRefinerParam(this);
+namespace game::param {
+void PoseFeatureRefinerParam__vfn_0::destroy() {
+    finalize_game_param__PoseFeatureRefinerParam__vfn_0(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::param
 
-void RigidBodyEntitySelectParam_83957190::destroy() {
-    finalizeRigidBodyEntitySelectParam_83957190(this);
+namespace phive {
+void RigidBodyEntitySelectParam::destroy() {
+    finalize_phive__RigidBodyEntitySelectParam(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace phive
 
+namespace phive {
 void SnakeMultiBoneIKSolverParam::destroy() {
-    finalizeSnakeMultiBoneIKSolverParam(this);
+    finalize_phive__SnakeMultiBoneIKSolverParam(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace phive
 
-void SnakeIKParam::destroy() {
-    finalizeSnakeIKParam(this);
+namespace game::param {
+void SnakeIKParam__vfn_0::destroy() {
+    finalize_game_param__SnakeIKParam__vfn_0(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::param
 
+namespace phive {
 void TailBoneControllerNamePathUnitParam::destroy() {
-    finalizeTailBoneControllerNamePathUnitParam(this);
+    finalize_phive__TailBoneControllerNamePathUnitParam(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace phive
 
+namespace phive {
 void TailBoneResourceHeaderBoneInfoParam::destroy() {
-    finalizeTailBoneResourceHeaderBoneInfoParam(this);
+    finalize_phive__TailBoneResourceHeaderBoneInfoParam(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace phive
 
-void TailBoneResourceHeaderParam::destroy() {
-    finalizeTailBoneResourceHeaderParam(this);
+namespace phive {
+void TailBoneResourceHeaderParamObjectMembers::destroy() {
+    finalize_phive__TailBoneResourceHeaderParamObjectMembers(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace phive
 
+namespace phive {
 void TailBoneResourceHeaderVariationInfoParam::destroy() {
-    finalizeTailBoneResourceHeaderVariationInfoParam(this);
+    finalize_phive__TailBoneResourceHeaderVariationInfoParam(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace phive
 
-void TailBoneResourceHeaderSimPointInfoParam_8395b7c0::destroy() {
-    finalizeTailBoneResourceHeaderSimPointInfoParam_8395b7c0(this);
+namespace phive {
+void TailBoneResourceHeaderSimPointInfoParam::destroy() {
+    finalize_phive__TailBoneResourceHeaderSimPointInfoParam(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace phive
 
+namespace phive {
 void TailBoneResourceVariationSimPointParam::destroy() {
-    finalizeTailBoneResourceVariationSimPointParam(this);
+    finalize_phive__TailBoneResourceVariationSimPointParam(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace phive
 
+namespace phive {
 void TailBoneResourceVariationUnitParam::destroy() {
-    finalizeTailBoneResourceVariationUnitParam(this);
+    finalize_phive__TailBoneResourceVariationUnitParam(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace phive
 
-void CharacterControllerComponentBaseParam::destroy() {
-    finalizeCharacterControllerComponentBaseParam(this);
+namespace game::param {
+void CharacterControllerComponentBaseParam__vfn_0::destroy() {
+    finalize_game_param__CharacterControllerComponentBaseParam__vfn_0(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::param
 
+namespace phive {
 void CharacterUpdateFollowSurfaceParam::destroy() {
-    finalizeCharacterUpdateFollowSurfaceParam(this);
+    finalize_phive__CharacterUpdateFollowSurfaceParam(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace phive
 
-void CharacterUpdateDynamicFollowSurfaceParam::destroy() {
-    finalizeCharacterUpdateDynamicFollowSurfaceParam(this);
+namespace game::cls {
+void CharacterUpdateDynamicFollowSurfaceParam__vfn_0::destroy() {
+    finalize_game_cls__CharacterUpdateDynamicFollowSurfaceParam__vfn_0(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void ContactCollectionSuperParam::destroy() {
-    finalizeContactCollectionSuperParam(this);
+namespace phive {
+void ContactCollectionSuperParamRegistration::destroy() {
+    finalize_phive__ContactCollectionSuperParamRegistration(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace phive
 
+namespace phive {
 void RigidBodyControllerUnitSuperParam::destroy() {
-    finalizeRigidBodyControllerUnitSuperParam(this);
+    finalize_phive__RigidBodyControllerUnitSuperParam(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace phive
 
-void RagdollAdditionalBodyStructureParam_8398b2a0::destroy() {
-    finalizeRagdollAdditionalBodyStructureParam_8398b2a0(this);
+namespace phive {
+void RagdollAdditionalBodyStructureParam::destroy() {
+    finalize_phive__RagdollAdditionalBodyStructureParam(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace phive
 
-void RagdollJointParam_8398b4a0::destroy() {
-    finalizeRagdollJointParam_8398b4a0(this);
+namespace phive {
+void RagdollJointParam::destroy() {
+    finalize_phive__RagdollJointParam(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace phive
 
-void RagdollBodyParam_8398b770::destroy() {
-    finalizeRagdollBodyParam_8398b770(this);
+namespace phive {
+void RagdollBodyParam::destroy() {
+    finalize_phive__RagdollBodyParam(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace phive
 
-void RagdollJointGroupParam_8398b890::destroy() {
-    finalizeRagdollJointGroupParam_8398b890(this);
+namespace game::param {
+void RagdollJointGroupParam__vfn_0::destroy() {
+    finalize_game_param__RagdollJointGroupParam__vfn_0(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::param
 
-void RagdollOperationAngular_83995650::destroy() {
-    finalizeRagdollOperationAngular_83995650(this);
+namespace phive {
+void RagdollOperationAngular::destroy() {
+    finalize_phive__RagdollOperationAngular(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace phive
 
-void RagdollOperationLinear_83995760::destroy() {
-    finalizeRagdollOperationLinear_83995760(this);
+namespace phive {
+void RagdollOperationLinear::destroy() {
+    finalize_phive__RagdollOperationLinear(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace phive
 
-void RagdollReactionListParam_83995960::destroy() {
-    finalizeRagdollReactionListParam_83995960(this);
+namespace game::param {
+void RagdollReactionListParam__vfn_0::destroy() {
+    finalize_game_param__RagdollReactionListParam__vfn_0(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::param
 
+namespace phive {
 void RigidBodySuperParam::destroy() {
-    finalizeRigidBodySuperParam(this);
+    finalize_phive__RigidBodySuperParam(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace phive
 
+namespace phive {
 void ShapeUnitPrimitiveSuperParam::destroy() {
-    finalizeShapeUnitPrimitiveSuperParam(this);
+    finalize_phive__ShapeUnitPrimitiveSuperParam(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace phive
 
+namespace phive {
 void ShapeUnitTmbMeshParam::destroy() {
-    finalizeShapeUnitTmbMeshParam(this);
+    finalize_phive__ShapeUnitTmbMeshParam(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace phive
 
+namespace phive {
 void AggregationModeSettingUnitSensorParam::destroy() {
-    finalizeAggregationModeSettingUnitSensorParam(this);
+    finalize_phive__AggregationModeSettingUnitSensorParam(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace phive
 
+namespace phive {
 void ConstraintManualJointBaseParam::destroy() {
-    finalizeConstraintManualJointBaseParam(this);
+    finalize_phive__ConstraintManualJointBaseParam(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace phive
 
-void ConstraintManualJointFixedParam::destroy() {
-    finalizeConstraintManualJointFixedParam(this);
+namespace phive {
+void ConstraintManualJointFixedParam__vfn_0::destroy() {
+    finalize_phive__ConstraintManualJointFixedParam__vfn_0(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace phive
 
-void ConstraintManualJointSpringDamperParam::destroy() {
-    finalizeConstraintManualJointSpringDamperParam(this);
+namespace phive {
+void ConstraintManualJointSpringDamperParam__vfn_0::destroy() {
+    finalize_phive__ConstraintManualJointSpringDamperParam__vfn_0(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace phive
 
-void ConstraintManualJointHingeParam::destroy() {
-    finalizeConstraintManualJointHingeParam(this);
+namespace phive {
+void ConstraintManualJointHingeParam__vfn_0::destroy() {
+    finalize_phive__ConstraintManualJointHingeParam__vfn_0(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace phive
 
-void ConstraintBoneJointBallAndSocketParam::destroy() {
-    finalizeConstraintBoneJointBallAndSocketParam(this);
+namespace phive {
+void ConstraintBoneJointBallAndSocketParam__vfn_0::destroy() {
+    finalize_phive__ConstraintBoneJointBallAndSocketParam__vfn_0(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace phive
 
-void ConstraintBoneJointBaseParam::destroy() {
-    finalizeConstraintBoneJointBaseParam(this);
+namespace phive {
+void ConstraintBoneJointBaseObjectFields::destroy() {
+    finalize_phive__ConstraintBoneJointBaseObjectFields(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace phive
 
-void Node_839b5c00::destroy() {
-    finalizeNode_839b5c00(this);
+namespace phive {
+void Class_84ea8af8::destroy() {
+    finalize_phive__Class_84ea8af8(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace phive
 
+namespace phive {
 void ConstraintSpringDamperParam::destroy() {
-    finalizeConstraintSpringDamperParam(this);
+    finalize_phive__ConstraintSpringDamperParam(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace phive
 
-void ConstraintManualJointRangeParam::destroy() {
-    finalizeConstraintManualJointRangeParam(this);
+namespace phive {
+void ConstraintManualJointRangeParam__vfn_0::destroy() {
+    finalize_phive__ConstraintManualJointRangeParam__vfn_0(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace phive
 
-void ConstraintRangeParam::destroy() {
-    finalizeConstraintRangeParam(this);
+namespace phive {
+void ConstraintRangeParamFields::destroy() {
+    finalize_phive__ConstraintRangeParamFields(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace phive
 
+namespace phive {
 void BulletBodyUnitSuperParam::destroy() {
-    finalizeBulletBodyUnitSuperParam(this);
+    finalize_phive__BulletBodyUnitSuperParam(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace phive
 
-void Node_839c1290::destroy() {
-    finalizeNode_839c1290(this);
+namespace phive {
+void RopeExtensionSensorUnitParam::destroy() {
+    finalize_phive__RopeExtensionSensorUnitParam(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace phive
 
-void BonePrecomputingParam::destroy() {
-    finalizeBonePrecomputingParam(this);
+namespace phive {
+void BonePrecomputingParamFields::destroy() {
+    finalize_phive__BonePrecomputingParamFields(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace phive
 
+namespace phive {
 void ShapeUnitSDFSurfaceOfRevolutionParam::destroy() {
-    finalizeShapeUnitSDFSurfaceOfRevolutionParam(this);
+    finalize_phive__ShapeUnitSDFSurfaceOfRevolutionParam(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace phive
 
-void InstancingPrimitivesPlacementParam::destroy() {
-    finalizeInstancingPrimitivesPlacementParam(this);
+namespace phive {
+void InstancingPrimitivesPlacementParamFields::destroy() {
+    finalize_phive__InstancingPrimitivesPlacementParamFields(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace phive
 
+namespace phive {
 void InteractiveWaterControllerExtensionParam::destroy() {
-    finalizeInteractiveWaterControllerExtensionParam(this);
+    finalize_phive__InteractiveWaterControllerExtensionParam(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace phive
 
+namespace phive {
 void DestructionControllerExtensionParam::destroy() {
-    finalizeDestructionControllerExtensionParam(this);
+    finalize_phive__DestructionControllerExtensionParam(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace phive
 
-void BreakableGraphEdge::destroy() {
-    finalizeBreakableGraphEdge(this);
+namespace phive {
+void BreakableGraphEdgeRegistration::destroy() {
+    finalize_phive__BreakableGraphEdgeRegistration(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace phive
 
-void GravityFieldExtensionParam::destroy() {
-    finalizeGravityFieldExtensionParam(this);
+namespace phive {
+void GravityFieldExtensionParamFields::destroy() {
+    finalize_phive__GravityFieldExtensionParamFields(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace phive
 
+namespace phive {
 void RigidBodyEntityTrackingParam::destroy() {
-    finalizeRigidBodyEntityTrackingParam(this);
+    finalize_phive__RigidBodyEntityTrackingParam(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace phive
 
-void RigidBodyEntityTrackingParamList::destroy() {
-    finalizeRigidBodyEntityTrackingParamList(this);
+namespace game::param {
+void RigidBodyEntityTrackingParamList__vfn_0::destroy() {
+    finalize_game_param__RigidBodyEntityTrackingParamList__vfn_0(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::param
 
+namespace phive {
 void RigidBodySensorTrackingParam::destroy() {
-    finalizeRigidBodySensorTrackingParam(this);
+    finalize_phive__RigidBodySensorTrackingParam(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace phive
 
-void RigidBodySensorTrackingParamList::destroy() {
-    finalizeRigidBodySensorTrackingParamList(this);
+namespace game::param {
+void RigidBodySensorTrackingParamList__vfn_0::destroy() {
+    finalize_game_param__RigidBodySensorTrackingParamList__vfn_0(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::param
 
+namespace phive {
 void RigidBodyTrackingParamBase::destroy() {
-    finalizeRigidBodyTrackingParamBase(this);
+    finalize_phive__RigidBodyTrackingParamBase(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace phive
 
-void ShapeUnitModelHeightFieldParam_839caee0::destroy() {
-    finalizeShapeUnitModelHeightFieldParam_839caee0(this);
+namespace phive {
+void ShapeUnitModelHeightFieldParam::destroy() {
+    finalize_phive__ShapeUnitModelHeightFieldParam(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace phive
 
-void ElasticBodyMaterialPresets::destroy() {
-    finalizeElasticBodyMaterialPresets(this);
+namespace game::param {
+void ElasticBodyMaterialPresets__vfn_0::destroy() {
+    finalize_game_param__ElasticBodyMaterialPresets__vfn_0(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::param
 
+namespace phive {
 void WobbleControllerExtensionParam::destroy() {
-    finalizeWobbleControllerExtensionParam(this);
+    finalize_phive__WobbleControllerExtensionParam(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace phive
 
-void LocomotionBehaviorControllerParam_839cdeb0::destroy() {
-    finalizeLocomotionBehaviorControllerParam_839cdeb0(this);
+namespace game::param {
+void LocomotionBehaviorControllerParam__vfn_0::destroy() {
+    finalize_game_param__LocomotionBehaviorControllerParam__vfn_0(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::param
 
+namespace phive {
 void LBAnimationControllerBasicParam::destroy() {
-    finalizeLBAnimationControllerBasicParam(this);
+    finalize_phive__LBAnimationControllerBasicParam(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace phive
 
-void LocomotionBehaviorAnimationControllerParamBase::destroy() {
-    finalizeLocomotionBehaviorAnimationControllerParamBase(this);
+namespace game::cls {
+void LocomotionBehaviorAnimationControllerParamBase__vfn_0::destroy() {
+    finalize_game_cls__LocomotionBehaviorAnimationControllerParamBase__vfn_0(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void LocomotionBehaviorComponentParamBase::destroy() {
-    finalizeLocomotionBehaviorComponentParamBase(this);
+namespace game::param {
+void LocomotionBehaviorComponentParamBase__vfn_0::destroy() {
+    finalize_game_param__LocomotionBehaviorComponentParamBase__vfn_0(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::param
 
-void LBActuatorBasicParam::destroy() {
-    finalizeLBActuatorBasicParam(this);
+namespace game::cls {
+void LBActuatorBasicParam__vfn_0::destroy() {
+    finalize_game_cls__LBActuatorBasicParam__vfn_0(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
+namespace phive {
 void LBInterruptorTurnParam::destroy() {
-    finalizeLBInterruptorTurnParam(this);
+    finalize_phive__LBInterruptorTurnParam(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace phive
 
+namespace phive {
 void LBModifierAvoidBoundaryParam::destroy() {
-    finalizeLBModifierAvoidBoundaryParam(this);
+    finalize_phive__LBModifierAvoidBoundaryParam(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace phive
 
-void LBModifierCurveDecelerationParam_839d0de0::destroy() {
-    finalizeLBModifierCurveDecelerationParam_839d0de0(this);
+namespace game::param {
+void LBModifierCurveDecelerationParam__vfn_0::destroy() {
+    finalize_game_param__LBModifierCurveDecelerationParam__vfn_0(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::param
 
+namespace phive {
 void LBPlannerBasicParam::destroy() {
-    finalizeLBPlannerBasicParam(this);
+    finalize_phive__LBPlannerBasicParam(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace phive
 
-void LBPlannerLocalSteeringParam_839d1c30::destroy() {
-    finalizeLBPlannerLocalSteeringParam_839d1c30(this);
+namespace phive {
+void LBPlannerLocalSteeringParam::destroy() {
+    finalize_phive__LBPlannerLocalSteeringParam(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace phive
 
-void LBPlannerNavigationParam_839d27f0::destroy() {
-    finalizeLBPlannerNavigationParam_839d27f0(this);
+namespace phive {
+void LBPlannerNavigationParam::destroy() {
+    finalize_phive__LBPlannerNavigationParam(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace phive
 
-void LBPlannerMotionWarpParam_839d2ee0::destroy() {
-    finalizeLBPlannerMotionWarpParam_839d2ee0(this);
+namespace phive {
+void LBPlannerMotionWarpParam::destroy() {
+    finalize_phive__LBPlannerMotionWarpParam(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace phive
 
-void LocomotionBehaviorActuatorParamBase::destroy() {
-    finalizeLocomotionBehaviorActuatorParamBase(this);
+namespace game::param {
+void LocomotionBehaviorActuatorParamBase__vfn_0::destroy() {
+    finalize_game_param__LocomotionBehaviorActuatorParamBase__vfn_0(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::param
 
-void LocomotionBehaviorInterruptorParamBase::destroy() {
-    finalizeLocomotionBehaviorInterruptorParamBase(this);
+namespace game::param {
+void LocomotionBehaviorInterruptorParamBase__vfn_0::destroy() {
+    finalize_game_param__LocomotionBehaviorInterruptorParamBase__vfn_0(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::param
 
-void LocomotionBehaviorModifierParamBase::destroy() {
-    finalizeLocomotionBehaviorModifierParamBase(this);
+namespace game::param {
+void LocomotionBehaviorModifierParamBase__vfn_0::destroy() {
+    finalize_game_param__LocomotionBehaviorModifierParamBase__vfn_0(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::param
 
-void LocomotionBehaviorPlannerParamBase::destroy() {
-    finalizeLocomotionBehaviorPlannerParamBase(this);
+namespace game::param {
+void LocomotionBehaviorPlannerParamBase__vfn_0::destroy() {
+    finalize_game_param__LocomotionBehaviorPlannerParamBase__vfn_0(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::param
 
+namespace phive {
 void LBDeterminerApproachParam::destroy() {
-    finalizeLBDeterminerApproachParam(this);
+    finalize_phive__LBDeterminerApproachParam(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace phive
 
-void LocomotionBehaviorDeterminerParamBase::destroy() {
-    finalizeLocomotionBehaviorDeterminerParamBase(this);
+namespace game::param {
+void LocomotionBehaviorDeterminerParamBase__vfn_0::destroy() {
+    finalize_game_param__LocomotionBehaviorDeterminerParamBase__vfn_0(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::param
 
+namespace phive {
 void LBConditionPathfindingStateParam::destroy() {
-    finalizeLBConditionPathfindingStateParam(this);
+    finalize_phive__LBConditionPathfindingStateParam(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace phive
 
-void LocomotionBehaviorConditionParamBase::destroy() {
-    finalizeLocomotionBehaviorConditionParamBase(this);
+namespace game::param {
+void LocomotionBehaviorConditionParamBase__vfn_0::destroy() {
+    finalize_game_param__LocomotionBehaviorConditionParamBase__vfn_0(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::param
 
+namespace phive {
 void LBDeterminerSpeedApproachRateVariationUnitParam::destroy() {
-    finalizeLBDeterminerSpeedApproachRateVariationUnitParam(this);
+    finalize_phive__LBDeterminerSpeedApproachRateVariationUnitParam(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace phive
 
+namespace phive {
 void LBResultSteadyParam::destroy() {
-    finalizeLBResultSteadyParam(this);
+    finalize_phive__LBResultSteadyParam(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace phive
 
-void LocomotionBehaviorResultParamBase::destroy() {
-    finalizeLocomotionBehaviorResultParamBase(this);
+namespace game::param {
+void LocomotionBehaviorResultParamBase__vfn_0::destroy() {
+    finalize_game_param__LocomotionBehaviorResultParamBase__vfn_0(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::param
 
-void LBResultAnimationBasicParam_839d7f50::destroy() {
-    finalizeLBResultAnimationBasicParam_839d7f50(this);
+namespace phive {
+void LBResultAnimationBasicParam::destroy() {
+    finalize_phive__LBResultAnimationBasicParam(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace phive
 
-void LBResultFailureStuckParam_839d8b10::destroy() {
-    finalizeLBResultFailureStuckParam_839d8b10(this);
+namespace phive {
+void LBResultFailureStuckParam::destroy() {
+    finalize_phive__LBResultFailureStuckParam(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace phive
 
-void LBResultMotionBasicParam_839d99c0::destroy() {
-    finalizeLBResultMotionBasicParam_839d99c0(this);
+namespace phive {
+void LBResultMotionBasicParam::destroy() {
+    finalize_phive__LBResultMotionBasicParam(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace phive
 
-void LBResultNavigationBasicParam_839da310::destroy() {
-    finalizeLBResultNavigationBasicParam_839da310(this);
+namespace phive {
+void LBResultNavigationBasicParam::destroy() {
+    finalize_phive__LBResultNavigationBasicParam(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace phive
 
+namespace phive {
 void LBLayerHitMaskUnitParam::destroy() {
-    finalizeLBLayerHitMaskUnitParam(this);
+    finalize_phive__LBLayerHitMaskUnitParam(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace phive
 
-void LBDeterminerApproachTurnParam::destroy() {
-    finalizeLBDeterminerApproachTurnParam(this);
+namespace phive {
+void LBDeterminerApproachTurnParamFields::destroy() {
+    finalize_phive__LBDeterminerApproachTurnParamFields(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace phive
 
-void LocomotionBehaviorBaseParam::destroy() {
-    finalizeLocomotionBehaviorBaseParam(this);
+namespace game::param {
+void LocomotionBehaviorBaseParam__vfn_0::destroy() {
+    finalize_game_param__LocomotionBehaviorBaseParam__vfn_0(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::param
 
+namespace phive {
 void LocomotionBehaviorPipelineNamePathUnitParam::destroy() {
-    finalizeLocomotionBehaviorPipelineNamePathUnitParam(this);
+    finalize_phive__LocomotionBehaviorPipelineNamePathUnitParam(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace phive
 
-void LocomotionBehaviorPipelineParam::destroy() {
-    finalizeLocomotionBehaviorPipelineParam(this);
+namespace game::cls {
+void LocomotionBehaviorPipelineParam__vfn_0::destroy() {
+    finalize_game_cls__LocomotionBehaviorPipelineParam__vfn_0(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
+namespace phive {
 void LocomotionBehaviorSequenceNamePathUnitParam::destroy() {
-    finalizeLocomotionBehaviorSequenceNamePathUnitParam(this);
+    finalize_phive__LocomotionBehaviorSequenceNamePathUnitParam(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace phive
 
+namespace phive {
 void LocomotionBehaviorSequenceNodeParam::destroy() {
-    finalizeLocomotionBehaviorSequenceNodeParam(this);
+    finalize_phive__LocomotionBehaviorSequenceNodeParam(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace phive
 
-void LocomotionBehaviorSequenceParam_839dfe20::destroy() {
-    finalizeLocomotionBehaviorSequenceParam_839dfe20(this);
+namespace game::param {
+void LocomotionBehaviorSequenceParam__vfn_0::destroy() {
+    finalize_game_param__LocomotionBehaviorSequenceParam__vfn_0(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::param
 
+namespace phive {
 void LocomotionBehaviorActuatorUnitParam::destroy() {
-    finalizeLocomotionBehaviorActuatorUnitParam(this);
+    finalize_phive__LocomotionBehaviorActuatorUnitParam(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace phive
 
+namespace phive {
 void LocomotionBehaviorAnimationControllerUnitParam::destroy() {
-    finalizeLocomotionBehaviorAnimationControllerUnitParam(this);
+    finalize_phive__LocomotionBehaviorAnimationControllerUnitParam(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace phive
 
-void LocomotionBehaviorComponentUnitParamBase::destroy() {
-    finalizeLocomotionBehaviorComponentUnitParamBase(this);
+namespace game::param {
+void LocomotionBehaviorComponentUnitParamBase__vfn_0::destroy() {
+    finalize_game_param__LocomotionBehaviorComponentUnitParamBase__vfn_0(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::param
 
+namespace phive {
 void LocomotionBehaviorDeterminerUnitParam::destroy() {
-    finalizeLocomotionBehaviorDeterminerUnitParam(this);
+    finalize_phive__LocomotionBehaviorDeterminerUnitParam(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace phive
 
+namespace phive {
 void LocomotionBehaviorInterruptorUnitParam::destroy() {
-    finalizeLocomotionBehaviorInterruptorUnitParam(this);
+    finalize_phive__LocomotionBehaviorInterruptorUnitParam(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace phive
 
+namespace phive {
 void LocomotionBehaviorModifierUnitParam::destroy() {
-    finalizeLocomotionBehaviorModifierUnitParam(this);
+    finalize_phive__LocomotionBehaviorModifierUnitParam(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace phive
 
+namespace phive {
 void LocomotionBehaviorPlannerUnitParam::destroy() {
-    finalizeLocomotionBehaviorPlannerUnitParam(this);
+    finalize_phive__LocomotionBehaviorPlannerUnitParam(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace phive
 
+namespace phive {
 void LocomotionBehaviorResultUnitParam::destroy() {
-    finalizeLocomotionBehaviorResultUnitParam(this);
+    finalize_phive__LocomotionBehaviorResultUnitParam(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace phive
 
+namespace phive {
 void LocomotionBehaviorConditionUnitParam::destroy() {
-    finalizeLocomotionBehaviorConditionUnitParam(this);
+    finalize_phive__LocomotionBehaviorConditionUnitParam(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace phive
 
-void LBActuatorJumpParam_839e3880::destroy() {
-    finalizeLBActuatorJumpParam_839e3880(this);
+namespace game::param {
+void LBActuatorJumpParam__vfn_0::destroy() {
+    finalize_game_param__LBActuatorJumpParam__vfn_0(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::param
 
-void LBDeterminerBasicParam_839e3b30::destroy() {
-    finalizeLBDeterminerBasicParam_839e3b30(this);
+namespace game::param {
+void LBDeterminerBasicParam__vfn_0::destroy() {
+    finalize_game_param__LBDeterminerBasicParam__vfn_0(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::param
 
-void LBInterruptorEnteringUserEdgeParam_839e41a0::destroy() {
-    finalizeLBInterruptorEnteringUserEdgeParam_839e41a0(this);
+namespace phive {
+void LBInterruptorEnteringUserEdgeParam::destroy() {
+    finalize_phive__LBInterruptorEnteringUserEdgeParam(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace phive
 
+namespace phive {
 void LBInterruptorEnteringUserEdgeSettingUnitParam::destroy() {
-    finalizeLBInterruptorEnteringUserEdgeSettingUnitParam(this);
+    finalize_phive__LBInterruptorEnteringUserEdgeSettingUnitParam(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace phive
 
-void LBPlannerParabolicJumpParam_839e58d0::destroy() {
-    finalizeLBPlannerParabolicJumpParam_839e58d0(this);
+namespace phive {
+void LBPlannerParabolicJumpParam::destroy() {
+    finalize_phive__LBPlannerParabolicJumpParam(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace phive
 
+namespace phive {
 void LBDeterminerApproachTurnVariationParam::destroy() {
-    finalizeLBDeterminerApproachTurnVariationParam(this);
+    finalize_phive__LBDeterminerApproachTurnVariationParam(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace phive
 
-void LBModifierFarthestLOSParam_839e7170::destroy() {
-    finalizeLBModifierFarthestLOSParam_839e7170(this);
+namespace phive {
+void LBModifierFarthestLOSParam::destroy() {
+    finalize_phive__LBModifierFarthestLOSParam(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace phive
 
-void LBActuatorAnimeDrivenParam_839e7950::destroy() {
-    finalizeLBActuatorAnimeDrivenParam_839e7950(this);
+namespace game::param {
+void LBActuatorAnimeDrivenParam__vfn_0::destroy() {
+    finalize_game_param__LBActuatorAnimeDrivenParam__vfn_0(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::param
 
-void LBAnimationControllerBipedalLocomotionParam_839e7e20::destroy() {
-    finalizeLBAnimationControllerBipedalLocomotionParam_839e7e20(this);
+namespace game::cls {
+void LBAnimationControllerBipedalLocomotionParam__vfn_0::destroy() {
+    finalize_game_cls__LBAnimationControllerBipedalLocomotionParam__vfn_0(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void LBAnimationControllerMMVelocityGoalParam_839e8a90::destroy() {
-    finalizeLBAnimationControllerMMVelocityGoalParam_839e8a90(this);
+namespace phive {
+void LBAnimationControllerMMVelocityGoalParam::destroy() {
+    finalize_phive__LBAnimationControllerMMVelocityGoalParam(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace phive
 
-void LBACBipedalLocomotionAnimInfoParam::destroy() {
-    finalizeLBACBipedalLocomotionAnimInfoParam(this);
+namespace phive {
+void LBACBipedalLocomotionAnimInfoParamFields::destroy() {
+    finalize_phive__LBACBipedalLocomotionAnimInfoParamFields(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace phive
 
-void LocomotionBehaviorMotionWarpAnchorParam::destroy() {
-    finalizeLocomotionBehaviorMotionWarpAnchorParam(this);
+namespace game::param {
+void LocomotionBehaviorMotionWarpAnchorParam__vfn_0::destroy() {
+    finalize_game_param__LocomotionBehaviorMotionWarpAnchorParam__vfn_0(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::param
 
+namespace phive {
 void LBProcessorChangeGravityParam::destroy() {
-    finalizeLBProcessorChangeGravityParam(this);
+    finalize_phive__LBProcessorChangeGravityParam(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace phive
 
-void LocomotionBehaviorProcessorParamBase::destroy() {
-    finalizeLocomotionBehaviorProcessorParamBase(this);
+namespace game::param {
+void LocomotionBehaviorProcessorParamBase__vfn_0::destroy() {
+    finalize_game_param__LocomotionBehaviorProcessorParamBase__vfn_0(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::param
 
+namespace phive {
 void LocomotionBehaviorProcessorUnitParam::destroy() {
-    finalizeLocomotionBehaviorProcessorUnitParam(this);
+    finalize_phive__LocomotionBehaviorProcessorUnitParam(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace phive
 
+namespace phive {
 void MotionMatchingDataBaseParam::destroy() {
-    finalizeMotionMatchingDataBaseParam(this);
+    finalize_phive__MotionMatchingDataBaseParam(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace phive
 
-void MotionMatchingParam_839ec690::destroy() {
-    finalizeMotionMatchingParam_839ec690(this);
+namespace phive {
+void MotionMatchingParam::destroy() {
+    finalize_phive__MotionMatchingParam(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace phive
 
+namespace phive {
 void MotionMatchingAnmBiasParam::destroy() {
-    finalizeMotionMatchingAnmBiasParam(this);
+    finalize_phive__MotionMatchingAnmBiasParam(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace phive
 
-void MotionMatchingAnmContinuationBias_839edbb0::destroy() {
-    finalizeMotionMatchingAnmContinuationBias_839edbb0(this);
+namespace phive {
+void MotionMatchingAnmContinuationBias::destroy() {
+    finalize_phive__MotionMatchingAnmContinuationBias(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace phive
 
+namespace phive {
 void MotionMatchingAnmFrameSettingParamBase::destroy() {
-    finalizeMotionMatchingAnmFrameSettingParamBase(this);
+    finalize_phive__MotionMatchingAnmFrameSettingParamBase(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace phive
 
+namespace phive {
 void MotionMatchingAnmParam::destroy() {
-    finalizeMotionMatchingAnmParam(this);
+    finalize_phive__MotionMatchingAnmParam(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace phive
 
+namespace phive {
 void MotionMatchingPoseQueryParam::destroy() {
-    finalizeMotionMatchingPoseQueryParam(this);
+    finalize_phive__MotionMatchingPoseQueryParam(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace phive
 
-void MotionMatchingQueryParam_839f12c0::destroy() {
-    finalizeMotionMatchingQueryParam_839f12c0(this);
+namespace phive {
+void MotionMatchingQueryParam::destroy() {
+    finalize_phive__MotionMatchingQueryParam(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace phive
 
-void Node_839f2b20::destroy() {
-    finalizeNode_839f2b20(this);
+namespace game::param {
+void Class_84eaeb30::destroy() {
+    finalize_game_param__Class_84eaeb30(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::param
 
-void MotionMatchingForbidComingInParam_839f2f10::destroy() {
-    finalizeMotionMatchingForbidComingInParam_839f2f10(this);
+namespace phive {
+void MotionMatchingForbidComingInParam__vfn_0::destroy() {
+    finalize_phive__MotionMatchingForbidComingInParam__vfn_0(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace phive
 
-void MotionMatchingForbidPlayingParam_839f31c0::destroy() {
-    finalizeMotionMatchingForbidPlayingParam_839f31c0(this);
+namespace phive {
+void MotionMatchingForbidPlayingParam__vfn_0::destroy() {
+    finalize_phive__MotionMatchingForbidPlayingParam__vfn_0(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace phive
 
+namespace phive {
 void MMTargetAnimationParam::destroy() {
-    finalizeMMTargetAnimationParam(this);
+    finalize_phive__MMTargetAnimationParam(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace phive
 
-void Node_839f3ef0::destroy() {
-    finalizeNode_839f3ef0(this);
+namespace game::cls {
+void Class_84eaec78::destroy() {
+    finalize_game_cls__Class_84eaec78(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_839f41b0::destroy() {
-    finalizeNode_839f41b0(this);
+namespace game::cls {
+void Class_84eaec88::destroy() {
+    finalize_game_cls__Class_84eaec88(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_839f42f0::destroy() {
-    finalizeNode_839f42f0(this);
+namespace game::cls {
+void Class_84c702f0::destroy() {
+    finalize_game_cls__Class_84c702f0(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_839fb220::destroy() {
-    finalizeNode_839fb220(this);
+namespace game::cls {
+void Class_84eaecd8::destroy() {
+    finalize_game_cls__Class_84eaecd8(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_839fbd10::destroy() {
-    finalizeNode_839fbd10(this);
+namespace game::cls {
+void Class_84c70ea0::destroy() {
+    finalize_game_cls__Class_84c70ea0(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_839feff0::destroy() {
-    finalizeNode_839feff0(this);
+namespace game::cls {
+void Class_84c71348::destroy() {
+    finalize_game_cls__Class_84c71348(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_83a2eee0::destroy() {
-    finalizeNode_83a2eee0(this);
+namespace game::cls {
+void Class_84c724c8::destroy() {
+    finalize_game_cls__Class_84c724c8(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_83a2f200::destroy() {
-    finalizeNode_83a2f200(this);
+namespace game::cls {
+void Class_84c724e8::destroy() {
+    finalize_game_cls__Class_84c724e8(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_83a33ed0::destroy() {
-    finalizeNode_83a33ed0(this);
+namespace game::cls {
+void Class_84c72b78::destroy() {
+    finalize_game_cls__Class_84c72b78(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_83a34230::destroy() {
-    finalizeNode_83a34230(this);
+namespace game::cls {
+void Class_84eaff90::destroy() {
+    finalize_game_cls__Class_84eaff90(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_83a40b00::destroy() {
-    finalizeNode_83a40b00(this);
+namespace game::cls {
+void Class_84ea8c48::destroy() {
+    finalize_game_cls__Class_84ea8c48(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_83a41ce0::destroy() {
-    finalizeNode_83a41ce0(this);
+namespace game::cls {
+void Class_84ea8c68::destroy() {
+    finalize_game_cls__Class_84ea8c68(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_83a421a0::destroy() {
-    finalizeNode_83a421a0(this);
+namespace game::cls {
+void Class_84ea8ca8::destroy() {
+    finalize_game_cls__Class_84ea8ca8(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_83a425c0::destroy() {
-    finalizeNode_83a425c0(this);
+namespace game::cls {
+void Class_84ea8c88::destroy() {
+    finalize_game_cls__Class_84ea8c88(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_83a44320::destroy() {
-    finalizeNode_83a44320(this);
+namespace game::cls {
+void Class_84ea8ce8::destroy() {
+    finalize_game_cls__Class_84ea8ce8(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_83a4f820::destroy() {
-    finalizeNode_83a4f820(this);
+namespace game::cls {
+void Class_84eaffe0::destroy() {
+    finalize_game_cls__Class_84eaffe0(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_83a68fc0::destroy() {
-    finalizeNode_83a68fc0(this);
+namespace game::cls {
+void Class_84c76c70::destroy() {
+    finalize_game_cls__Class_84c76c70(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_83a695a0::destroy() {
-    finalizeNode_83a695a0(this);
+namespace game::cls {
+void Class_84c76c90::destroy() {
+    finalize_game_cls__Class_84c76c90(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_83a69860::destroy() {
-    finalizeNode_83a69860(this);
+namespace game::cls {
+void Class_84c76d00::destroy() {
+    finalize_game_cls__Class_84c76d00(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_83a699b0::destroy() {
-    finalizeNode_83a699b0(this);
+namespace game::cls {
+void Class_84c76d20::destroy() {
+    finalize_game_cls__Class_84c76d20(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_83a69d70::destroy() {
-    finalizeNode_83a69d70(this);
+namespace game::cls {
+void ZN2nn3hid14VibrationMixerD2Ev_at_3a49d60::destroy() {
+    finalize_game_cls__ZN2nn3hid14VibrationMixerD2Ev_at_3a49d60(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_83a6a400::destroy() {
-    finalizeNode_83a6a400(this);
+namespace game::cls {
+void Class_84c76ec0::destroy() {
+    finalize_game_cls__Class_84c76ec0(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_83a79c10::destroy() {
-    finalizeNode_83a79c10(this);
+namespace game::cls {
+void Class_84c77660::destroy() {
+    finalize_game_cls__Class_84c77660(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_83ab6bf0::destroy() {
-    finalizeNode_83ab6bf0(this);
+namespace game::cls {
+void Class_84eb0b80::destroy() {
+    finalize_game_cls__Class_84eb0b80(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_83ac98d0::destroy() {
-    finalizeNode_83ac98d0(this);
+namespace game::cls {
+void Class_84c78270::destroy() {
+    finalize_game_cls__Class_84c78270(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_83ac99e0::destroy() {
-    finalizeNode_83ac99e0(this);
+namespace game::cls {
+void Class_84c78290::destroy() {
+    finalize_game_cls__Class_84c78290(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_83aca2a0::destroy() {
-    finalizeNode_83aca2a0(this);
+namespace game::cls {
+void Class_84c78328::destroy() {
+    finalize_game_cls__Class_84c78328(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_83acda50::destroy() {
-    finalizeNode_83acda50(this);
+namespace game::cls {
+void Class_84c79200::destroy() {
+    finalize_game_cls__Class_84c79200(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_83acdd30::destroy() {
-    finalizeNode_83acdd30(this);
+namespace game::cls {
+void Class_84df1218::destroy() {
+    finalize_game_cls__Class_84df1218(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_83acea20::destroy() {
-    finalizeNode_83acea20(this);
+namespace game::cls {
+void Class_84c79420::destroy() {
+    finalize_game_cls__Class_84c79420(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_83acf360::destroy() {
-    finalizeNode_83acf360(this);
+namespace game::cls {
+void Class_84c79498::destroy() {
+    finalize_game_cls__Class_84c79498(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_83ad06a0::destroy() {
-    finalizeNode_83ad06a0(this);
+namespace game::cls {
+void Class_84c79530::destroy() {
+    finalize_game_cls__Class_84c79530(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_83ad2550::destroy() {
-    finalizeNode_83ad2550(this);
+namespace game::cls {
+void Class_84c79710::destroy() {
+    finalize_game_cls__Class_84c79710(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_83ad42e0::destroy() {
-    finalizeNode_83ad42e0(this);
+namespace game::cls {
+void Class_84c79868::destroy() {
+    finalize_game_cls__Class_84c79868(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_83ad44c0::destroy() {
-    finalizeNode_83ad44c0(this);
+namespace game::cls {
+void Class_84c79888::destroy() {
+    finalize_game_cls__Class_84c79888(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_83ad4550::destroy() {
-    finalizeNode_83ad4550(this);
+namespace game::cls {
+void Class_84c798a8::destroy() {
+    finalize_game_cls__Class_84c798a8(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_83ad4930::destroy() {
-    finalizeNode_83ad4930(this);
+namespace game::cls {
+void Class_84c798c8::destroy() {
+    finalize_game_cls__Class_84c798c8(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_83ad4960::destroy() {
-    finalizeNode_83ad4960(this);
+namespace game::cls {
+void Class_84eb0ec0::destroy() {
+    finalize_game_cls__Class_84eb0ec0(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_83ad4c40::destroy() {
-    finalizeNode_83ad4c40(this);
+namespace game::cls {
+void Class_84eb0ed0::destroy() {
+    finalize_game_cls__Class_84eb0ed0(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_83ad5390::destroy() {
-    finalizeNode_83ad5390(this);
+namespace game::cls {
+void Class_84eb0ef0::destroy() {
+    finalize_game_cls__Class_84eb0ef0(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_83ad5f40::destroy() {
-    finalizeNode_83ad5f40(this);
+namespace game::cls {
+void Class_84c79d18::destroy() {
+    finalize_game_cls__Class_84c79d18(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_83ad6020::destroy() {
-    finalizeNode_83ad6020(this);
+namespace game::cls {
+void Class_84c79d88::destroy() {
+    finalize_game_cls__Class_84c79d88(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_83ad61a0::destroy() {
-    finalizeNode_83ad61a0(this);
+namespace game::cls {
+void Class_84eb0f60::destroy() {
+    finalize_game_cls__Class_84eb0f60(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_83ad6480::destroy() {
-    finalizeNode_83ad6480(this);
+namespace game::cls {
+void Class_84eb0f70::destroy() {
+    finalize_game_cls__Class_84eb0f70(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_83ad6880::destroy() {
-    finalizeNode_83ad6880(this);
+namespace game::cls {
+void Class_84eb0f88::destroy() {
+    finalize_game_cls__Class_84eb0f88(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_83ad6a80::destroy() {
-    finalizeNode_83ad6a80(this);
+namespace game::cls {
+void Class_84eb0f98::destroy() {
+    finalize_game_cls__Class_84eb0f98(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_83ad6e40::destroy() {
-    finalizeNode_83ad6e40(this);
+namespace game::cls {
+void Class_84eb0fa8::destroy() {
+    finalize_game_cls__Class_84eb0fa8(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_83ad7080::destroy() {
-    finalizeNode_83ad7080(this);
+namespace game::cls {
+void Class_84c7a0b8::destroy() {
+    finalize_game_cls__Class_84c7a0b8(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_83ad7870::destroy() {
-    finalizeNode_83ad7870(this);
+namespace game::cls {
+void Class_84c7a298::destroy() {
+    finalize_game_cls__Class_84c7a298(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_83ad8170::destroy() {
-    finalizeNode_83ad8170(this);
+namespace game::cls {
+void Class_84eb0f00::destroy() {
+    finalize_game_cls__Class_84eb0f00(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_83ad8cc0::destroy() {
-    finalizeNode_83ad8cc0(this);
+namespace game::ai {
+void DrawSphere::destroy() {
+    finalize_game_ai__DrawSphere(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::ai
 
-void Node_83adb3c0::destroy() {
-    finalizeNode_83adb3c0(this);
+namespace game::cls {
+void Class_84c7a7a8::destroy() {
+    finalize_game_cls__Class_84c7a7a8(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_83adb4f0::destroy() {
-    finalizeNode_83adb4f0(this);
+namespace game::cls {
+void Class_84c7a7c8::destroy() {
+    finalize_game_cls__Class_84c7a7c8(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_83ade210::destroy() {
-    finalizeNode_83ade210(this);
+namespace game::cls {
+void Class_84c7ab18::destroy() {
+    finalize_game_cls__Class_84c7ab18(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_83adf3f0::destroy() {
-    finalizeNode_83adf3f0(this);
+namespace game::cls {
+void Class_84e42888::destroy() {
+    finalize_game_cls__Class_84e42888(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_83aeaa00::destroy() {
-    finalizeNode_83aeaa00(this);
+namespace game::cls {
+void Class_84c7aef0::destroy() {
+    finalize_game_cls__Class_84c7aef0(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_83aec990::destroy() {
-    finalizeNode_83aec990(this);
+namespace game::cls {
+void Class_84e428e8::destroy() {
+    finalize_game_cls__Class_84e428e8(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_83aed1c0::destroy() {
-    finalizeNode_83aed1c0(this);
+namespace game::ai {
+void Element_ModuleCaller_84c7b148::destroy() {
+    finalize_game_ai__Element_ModuleCaller_84c7b148(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::ai
 
-void GameParameterBase::destroy() {
-    finalizeGameParameterBase(this);
+namespace game::cls {
+void GameParameterBase__vfn_0::destroy() {
+    finalize_game_cls__GameParameterBase__vfn_0(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
+namespace engine::actor {
 void HostIONodeCategorySetting::destroy() {
-    finalizeHostIONodeCategorySetting(this);
+    finalize_engine_actor__HostIONodeCategorySetting(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace engine::actor
 
+namespace engine::actor {
 void HostIONodeCategory::destroy() {
-    finalizeHostIONodeCategory(this);
+    finalize_engine_actor__HostIONodeCategory(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace engine::actor
 
-void Node_83af0350::destroy() {
-    finalizeNode_83af0350(this);
+namespace game::cls {
+void Class_84df11e8::destroy() {
+    finalize_game_cls__Class_84df11e8(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_83af4b80::destroy() {
-    finalizeNode_83af4b80(this);
+namespace game::cls {
+void Class_84c7bab8::destroy() {
+    finalize_game_cls__Class_84c7bab8(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_83af5060::destroy() {
-    finalizeNode_83af5060(this);
+namespace game::cls {
+void Class_84eb1658::destroy() {
+    finalize_game_cls__Class_84eb1658(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_83af88a0::destroy() {
-    finalizeNode_83af88a0(this);
+namespace game::cls {
+void Class_84c7c428::destroy() {
+    finalize_game_cls__Class_84c7c428(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_83afb680::destroy() {
-    finalizeNode_83afb680(this);
+namespace game::cls {
+void Class_84c7c620::destroy() {
+    finalize_game_cls__Class_84c7c620(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_83afd0d0::destroy() {
-    finalizeNode_83afd0d0(this);
+namespace game::cls {
+void Class_84c7c640::destroy() {
+    finalize_game_cls__Class_84c7c640(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_83afee00::destroy() {
-    finalizeNode_83afee00(this);
+namespace game::cls {
+void Class_84c7c8c8::destroy() {
+    finalize_game_cls__Class_84c7c8c8(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_83afef20::destroy() {
-    finalizeNode_83afef20(this);
+namespace game::cls {
+void Class_84c7c9b8::destroy() {
+    finalize_game_cls__Class_84c7c9b8(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_83b005c0::destroy() {
-    finalizeNode_83b005c0(this);
+namespace game::cls {
+void Class_84c7c918::destroy() {
+    finalize_game_cls__Class_84c7c918(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_83b005f0::destroy() {
-    finalizeNode_83b005f0(this);
+namespace game::cls {
+void Class_84c7c940::destroy() {
+    finalize_game_cls__Class_84c7c940(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_83b00620::destroy() {
-    finalizeNode_83b00620(this);
+namespace game::cls {
+void Class_84c7c968::destroy() {
+    finalize_game_cls__Class_84c7c968(this);
     ::operator delete(this, sizeof(*this));
 }
-
 }  // namespace game::cls

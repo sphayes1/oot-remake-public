@@ -1,4261 +1,4505 @@
 #include "game/cls/autoClassCasts07.h"
-#include "game/cls/autoClassDescriptors08.h"
-#include "game/cls/autoClassDescriptors09.h"
-#include "game/cls/autoClassDescriptors10.h"
 
 extern "C" {
-extern long long gOneShotPhysicsChangeRigidBodyEnableLayerMaskByLayerHitMaskSensorClassGuard;
-extern game::cls::ClassDescriptor gOneShotPhysicsChangeRigidBodyEnableLayerMaskByLayerHitMaskSensorClass;
-extern const void* const* const gOneShotPhysicsChangeRigidBodyEnableLayerMaskByLayerHitMaskSensorClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotPhysicsChangeRigidBodyLayerBitFlagSensorClassGuard;
-extern game::cls::ClassDescriptor gOneShotPhysicsChangeRigidBodyLayerBitFlagSensorClass;
-extern const void* const* const gOneShotPhysicsChangeRigidBodyLayerBitFlagSensorClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotPhysicsChangeRigidBodyLayerEntityClassGuard;
-extern game::cls::ClassDescriptor gOneShotPhysicsChangeRigidBodyLayerEntityClass;
-extern const void* const* const gOneShotPhysicsChangeRigidBodyLayerEntityClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotPhysicsChangeRigidBodyMotionTypeEntityClassGuard;
-extern game::cls::ClassDescriptor gOneShotPhysicsChangeRigidBodyMotionTypeEntityClass;
-extern const void* const* const gOneShotPhysicsChangeRigidBodyMotionTypeEntityClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotPhysicsChangeShapeSphereClassGuard;
-extern game::cls::ClassDescriptor gOneShotPhysicsChangeShapeSphereClass;
-extern const void* const* const gOneShotPhysicsChangeShapeSphereClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotPhysicsConstraintSetEnableMotorClassGuard;
-extern game::cls::ClassDescriptor gOneShotPhysicsConstraintSetEnableMotorClass;
-extern const void* const* const gOneShotPhysicsConstraintSetEnableMotorClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotPhysicsConstraintSetMotorForceClassGuard;
-extern game::cls::ClassDescriptor gOneShotPhysicsConstraintSetMotorForceClass;
-extern const void* const* const gOneShotPhysicsConstraintSetMotorForceClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotPhysicsConstraintSetMotorVelocityClassGuard;
-extern game::cls::ClassDescriptor gOneShotPhysicsConstraintSetMotorVelocityClass;
-extern const void* const* const gOneShotPhysicsConstraintSetMotorVelocityClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotPhysicsElasticBodyOperationApplySphereForceImmediateClassGuard;
-extern game::cls::ClassDescriptor gOneShotPhysicsElasticBodyOperationApplySphereForceImmediateClass;
-extern const void* const* const gOneShotPhysicsElasticBodyOperationApplySphereForceImmediateClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotPhysicsFootIKForceApplyClassGuard;
-extern game::cls::ClassDescriptor gOneShotPhysicsFootIKForceApplyClass;
-extern const void* const* const gOneShotPhysicsFootIKForceApplyClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotPhysicsIsRigidBodyModeClassGuard;
-extern game::cls::ClassDescriptor gOneShotPhysicsIsRigidBodyModeClass;
-extern const void* const* const gOneShotPhysicsIsRigidBodyModeClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotPhysicsMainRigidBodyForceActivateClassGuard;
-extern game::cls::ClassDescriptor gOneShotPhysicsMainRigidBodyForceActivateClass;
-extern const void* const* const gOneShotPhysicsMainRigidBodyForceActivateClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotPhysicsMatterRigidBodyChangeSubLayerEntityClassGuard;
-extern game::cls::ClassDescriptor gOneShotPhysicsMatterRigidBodyChangeSubLayerEntityClass;
-extern const void* const* const gOneShotPhysicsMatterRigidBodyChangeSubLayerEntityClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotPhysicsMatterRigidBodySetContactMassScaleClassGuard;
-extern game::cls::ClassDescriptor gOneShotPhysicsMatterRigidBodySetContactMassScaleClass;
-extern const void* const* const gOneShotPhysicsMatterRigidBodySetContactMassScaleClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotPhysicsRemoveBulletBodyClassGuard;
-extern game::cls::ClassDescriptor gOneShotPhysicsRemoveBulletBodyClass;
-extern const void* const* const gOneShotPhysicsRemoveBulletBodyClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotPhysicsRemoveConstraintFromWorldClassGuard;
-extern game::cls::ClassDescriptor gOneShotPhysicsRemoveConstraintFromWorldClass;
-extern const void* const* const gOneShotPhysicsRemoveConstraintFromWorldClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotPhysicsRequestClothWarpClassGuard;
-extern game::cls::ClassDescriptor gOneShotPhysicsRequestClothWarpClass;
-extern const void* const* const gOneShotPhysicsRequestClothWarpClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotPhysicsRequestRemoveControllerSensorClassGuard;
-extern game::cls::ClassDescriptor gOneShotPhysicsRequestRemoveControllerSensorClass;
-extern const void* const* const gOneShotPhysicsRequestRemoveControllerSensorClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotPhysicsResetSystemGroupIDClassGuard;
-extern game::cls::ClassDescriptor gOneShotPhysicsResetSystemGroupIDClass;
-extern const void* const* const gOneShotPhysicsResetSystemGroupIDClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotPhysicsResetSystemGroupIDEntityClassGuard;
-extern game::cls::ClassDescriptor gOneShotPhysicsResetSystemGroupIDEntityClass;
-extern const void* const* const gOneShotPhysicsResetSystemGroupIDEntityClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotPhysicsRigidBodyChangeEnableLayerMaskClassGuard;
-extern game::cls::ClassDescriptor gOneShotPhysicsRigidBodyChangeEnableLayerMaskClass;
-extern const void* const* const gOneShotPhysicsRigidBodyChangeEnableLayerMaskClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotPhysicsRigidBodyChangeEnableSubLayerMaskClassGuard;
-extern game::cls::ClassDescriptor gOneShotPhysicsRigidBodyChangeEnableSubLayerMaskClass;
-extern const void* const* const gOneShotPhysicsRigidBodyChangeEnableSubLayerMaskClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotPhysicsRigidBodyChangeMotionPropertiesClassGuard;
-extern game::cls::ClassDescriptor gOneShotPhysicsRigidBodyChangeMotionPropertiesClass;
-extern const void* const* const gOneShotPhysicsRigidBodyChangeMotionPropertiesClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotPhysicsRigidBodyChangePositionAndRotationClassGuard;
-extern game::cls::ClassDescriptor gOneShotPhysicsRigidBodyChangePositionAndRotationClass;
-extern const void* const* const gOneShotPhysicsRigidBodyChangePositionAndRotationClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotPhysicsRigidBodyChangeShapeClassGuard;
-extern game::cls::ClassDescriptor gOneShotPhysicsRigidBodyChangeShapeClass;
-extern const void* const* const gOneShotPhysicsRigidBodyChangeShapeClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotPhysicsRigidBodyChangeShapeSpecificClassGuard;
-extern game::cls::ClassDescriptor gOneShotPhysicsRigidBodyChangeShapeSpecificClass;
-extern const void* const* const gOneShotPhysicsRigidBodyChangeShapeSpecificClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotPhysicsRigidBodyEntityApplyLinearImpulseClassGuard;
-extern game::cls::ClassDescriptor gOneShotPhysicsRigidBodyEntityApplyLinearImpulseClass;
-extern const void* const* const gOneShotPhysicsRigidBodyEntityApplyLinearImpulseClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotPhysicsRigidBodyEntityApplyPointImpulseClassGuard;
-extern game::cls::ClassDescriptor gOneShotPhysicsRigidBodyEntityApplyPointImpulseClass;
-extern const void* const* const gOneShotPhysicsRigidBodyEntityApplyPointImpulseClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotPhysicsRigidBodyEntitySetMassClassGuard;
-extern game::cls::ClassDescriptor gOneShotPhysicsRigidBodyEntitySetMassClass;
-extern const void* const* const gOneShotPhysicsRigidBodyEntitySetMassClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotPhysicsRigidBodyRequestAddToWorldByInputClassGuard;
-extern game::cls::ClassDescriptor gOneShotPhysicsRigidBodyRequestAddToWorldByInputClass;
-extern const void* const* const gOneShotPhysicsRigidBodyRequestAddToWorldByInputClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotPhysicsRigidBodyRequestRemoveFromWorldByInputClassGuard;
-extern game::cls::ClassDescriptor gOneShotPhysicsRigidBodyRequestRemoveFromWorldByInputClass;
-extern const void* const* const gOneShotPhysicsRigidBodyRequestRemoveFromWorldByInputClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotPhysicsRigidBodySensorChangeEnableLayerMaskClassGuard;
-extern game::cls::ClassDescriptor gOneShotPhysicsRigidBodySensorChangeEnableLayerMaskClass;
-extern const void* const* const gOneShotPhysicsRigidBodySensorChangeEnableLayerMaskClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotPhysicsRigidBodySetLinearVelocityToMoveToClassGuard;
-extern game::cls::ClassDescriptor gOneShotPhysicsRigidBodySetLinearVelocityToMoveToClass;
-extern const void* const* const gOneShotPhysicsRigidBodySetLinearVelocityToMoveToClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotPhysicsRigidBodySetVelocityMpsClassGuard;
-extern game::cls::ClassDescriptor gOneShotPhysicsRigidBodySetVelocityMpsClass;
-extern const void* const* const gOneShotPhysicsRigidBodySetVelocityMpsClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotPhysicsSetActivateTailBoneControllerClassGuard;
-extern game::cls::ClassDescriptor gOneShotPhysicsSetActivateTailBoneControllerClass;
-extern const void* const* const gOneShotPhysicsSetActivateTailBoneControllerClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotPhysicsSetAxisRotationBoneModifierAxisClassGuard;
-extern game::cls::ClassDescriptor gOneShotPhysicsSetAxisRotationBoneModifierAxisClass;
-extern const void* const* const gOneShotPhysicsSetAxisRotationBoneModifierAxisClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotPhysicsSetBoneModifierPauseClassGuard;
-extern game::cls::ClassDescriptor gOneShotPhysicsSetBoneModifierPauseClass;
-extern const void* const* const gOneShotPhysicsSetBoneModifierPauseClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotPhysicsSetBoneRotationLimitModificationClassGuard;
-extern game::cls::ClassDescriptor gOneShotPhysicsSetBoneRotationLimitModificationClass;
-extern const void* const* const gOneShotPhysicsSetBoneRotationLimitModificationClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotPhysicsSetCharacterControllerUpdateRotateTypeClassGuard;
-extern game::cls::ClassDescriptor gOneShotPhysicsSetCharacterControllerUpdateRotateTypeClass;
-extern const void* const* const gOneShotPhysicsSetCharacterControllerUpdateRotateTypeClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotPhysicsSetEnableHandIKClassGuard;
-extern game::cls::ClassDescriptor gOneShotPhysicsSetEnableHandIKClass;
-extern const void* const* const gOneShotPhysicsSetEnableHandIKClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotPhysicsSetFootIKDisableClassGuard;
-extern game::cls::ClassDescriptor gOneShotPhysicsSetFootIKDisableClass;
-extern const void* const* const gOneShotPhysicsSetFootIKDisableClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotPhysicsSetForceFieldParamClassGuard;
-extern game::cls::ClassDescriptor gOneShotPhysicsSetForceFieldParamClass;
-extern const void* const* const gOneShotPhysicsSetForceFieldParamClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotPhysicsSetFrictionScaleClassGuard;
-extern game::cls::ClassDescriptor gOneShotPhysicsSetFrictionScaleClass;
-extern const void* const* const gOneShotPhysicsSetFrictionScaleClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotPhysicsSetLinearVelocityClassGuard;
-extern game::cls::ClassDescriptor gOneShotPhysicsSetLinearVelocityClass;
-extern const void* const* const gOneShotPhysicsSetLinearVelocityClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotPhysicsSetSystemGroupIDAllByActorClassGuard;
-extern game::cls::ClassDescriptor gOneShotPhysicsSetSystemGroupIDAllByActorClass;
-extern const void* const* const gOneShotPhysicsSetSystemGroupIDAllByActorClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotPhysicsSetSystemGroupIDEntityByActorClassGuard;
-extern game::cls::ClassDescriptor gOneShotPhysicsSetSystemGroupIDEntityByActorClass;
-extern const void* const* const gOneShotPhysicsSetSystemGroupIDEntityByActorClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotPhysicsSliderConstraintSetSliderLimitClassGuard;
-extern game::cls::ClassDescriptor gOneShotPhysicsSliderConstraintSetSliderLimitClass;
-extern const void* const* const gOneShotPhysicsSliderConstraintSetSliderLimitClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotPhysicsSpecificRigidBodyChangeShapeClassGuard;
-extern game::cls::ClassDescriptor gOneShotPhysicsSpecificRigidBodyChangeShapeClass;
-extern const void* const* const gOneShotPhysicsSpecificRigidBodyChangeShapeClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotPhysicsTailBoneChangeCurrentParamVariationByNameClassGuard;
-extern game::cls::ClassDescriptor gOneShotPhysicsTailBoneChangeCurrentParamVariationByNameClass;
-extern const void* const* const gOneShotPhysicsTailBoneChangeCurrentParamVariationByNameClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotPlayAutoFixedTuneClassGuard;
-extern game::cls::ClassDescriptor gOneShotPlayAutoFixedTuneClass;
-extern const void* const* const gOneShotPlayAutoFixedTuneClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotPlayExampleClassGuard;
-extern game::cls::ClassDescriptor gOneShotPlayExampleClass;
-extern const void* const* const gOneShotPlayExampleClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotPlayScarecrowSongForEndingClassGuard;
-extern game::cls::ClassDescriptor gOneShotPlayScarecrowSongForEndingClass;
-extern const void* const* const gOneShotPlayScarecrowSongForEndingClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotPlayedNaviEventClassGuard;
-extern game::cls::ClassDescriptor gOneShotPlayedNaviEventClass;
-extern const void* const* const gOneShotPlayedNaviEventClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotPlayerCameraChangeConnectionTimingAfterEventClassGuard;
-extern game::cls::ClassDescriptor gOneShotPlayerCameraChangeConnectionTimingAfterEventClass;
-extern const void* const* const gOneShotPlayerCameraChangeConnectionTimingAfterEventClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotPlayerCameraDelayEventAfterConnectClassGuard;
-extern game::cls::ClassDescriptor gOneShotPlayerCameraDelayEventAfterConnectClass;
-extern const void* const* const gOneShotPlayerCameraDelayEventAfterConnectClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotPlayerClearNeyruLoveClassGuard;
-extern game::cls::ClassDescriptor gOneShotPlayerClearNeyruLoveClass;
-extern const void* const* const gOneShotPlayerClearNeyruLoveClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotPlayerEquipDynamicEquipmentFromGameDataClassGuard;
-extern game::cls::ClassDescriptor gOneShotPlayerEquipDynamicEquipmentFromGameDataClass;
-extern const void* const* const gOneShotPlayerEquipDynamicEquipmentFromGameDataClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotPlayerEquipmentMasterSwordShineClassGuard;
-extern game::cls::ClassDescriptor gOneShotPlayerEquipmentMasterSwordShineClass;
-extern const void* const* const gOneShotPlayerEquipmentMasterSwordShineClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotPlayerForceLookIKVariationDefaultClassGuard;
-extern game::cls::ClassDescriptor gOneShotPlayerForceLookIKVariationDefaultClass;
-extern const void* const* const gOneShotPlayerForceLookIKVariationDefaultClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotPlayerOverwriteRequestModelMorphBufferClassGuard;
-extern game::cls::ClassDescriptor gOneShotPlayerOverwriteRequestModelMorphBufferClass;
-extern const void* const* const gOneShotPlayerOverwriteRequestModelMorphBufferClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotPlayerRagdollPauseClassGuard;
-extern game::cls::ClassDescriptor gOneShotPlayerRagdollPauseClass;
-extern const void* const* const gOneShotPlayerRagdollPauseClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotPlayerRagdollUnpauseClassGuard;
-extern game::cls::ClassDescriptor gOneShotPlayerRagdollUnpauseClass;
-extern const void* const* const gOneShotPlayerRagdollUnpauseClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotPlayerRequestAllEquipmentSheathedClassGuard;
-extern game::cls::ClassDescriptor gOneShotPlayerRequestAllEquipmentSheathedClass;
-extern const void* const* const gOneShotPlayerRequestAllEquipmentSheathedClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotPlayerRequestEquipmentDrawnClassGuard;
-extern game::cls::ClassDescriptor gOneShotPlayerRequestEquipmentDrawnClass;
-extern const void* const* const gOneShotPlayerRequestEquipmentDrawnClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotPlayerRequestEquipmentSheathedOnlyClassGuard;
-extern game::cls::ClassDescriptor gOneShotPlayerRequestEquipmentSheathedOnlyClass;
-extern const void* const* const gOneShotPlayerRequestEquipmentSheathedOnlyClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotPlayerResetGrabTargetActorClassGuard;
-extern game::cls::ClassDescriptor gOneShotPlayerResetGrabTargetActorClass;
-extern const void* const* const gOneShotPlayerResetGrabTargetActorClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotPlayerResetRequestASInfoClassGuard;
-extern game::cls::ClassDescriptor gOneShotPlayerResetRequestASInfoClass;
-extern const void* const* const gOneShotPlayerResetRequestASInfoClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotPlayerSetBoolASBBClassGuard;
-extern game::cls::ClassDescriptor gOneShotPlayerSetBoolASBBClass;
-extern const void* const* const gOneShotPlayerSetBoolASBBClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotPlayerSetF32ASBBClassGuard;
-extern game::cls::ClassDescriptor gOneShotPlayerSetF32ASBBClass;
-extern const void* const* const gOneShotPlayerSetF32ASBBClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotPlayerSetGrabTargetActorClassGuard;
-extern game::cls::ClassDescriptor gOneShotPlayerSetGrabTargetActorClass;
-extern const void* const* const gOneShotPlayerSetGrabTargetActorClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotPlayerSetInvincibleAfterFaroreWindClassGuard;
-extern game::cls::ClassDescriptor gOneShotPlayerSetInvincibleAfterFaroreWindClass;
-extern const void* const* const gOneShotPlayerSetInvincibleAfterFaroreWindClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotPlayerSetRequestASInfoClassGuard;
-extern game::cls::ClassDescriptor gOneShotPlayerSetRequestASInfoClass;
-extern const void* const* const gOneShotPlayerSetRequestASInfoClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotPlayerSetSelectedItemClassGuard;
-extern game::cls::ClassDescriptor gOneShotPlayerSetSelectedItemClass;
-extern const void* const* const gOneShotPlayerSetSelectedItemClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotPlayerSetSelectedItemToUsingItemClassGuard;
-extern game::cls::ClassDescriptor gOneShotPlayerSetSelectedItemToUsingItemClass;
-extern const void* const* const gOneShotPlayerSetSelectedItemToUsingItemClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotPlayerSetTimerInvalidDoActionClassGuard;
-extern game::cls::ClassDescriptor gOneShotPlayerSetTimerInvalidDoActionClass;
-extern const void* const* const gOneShotPlayerSetTimerInvalidDoActionClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotPoeBigInitGameDataProcClassGuard;
-extern game::cls::ClassDescriptor gOneShotPoeBigInitGameDataProcClass;
-extern const void* const* const gOneShotPoeBigInitGameDataProcClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotPoeBigRequestSetIsRespawnFlagClassGuard;
-extern game::cls::ClassDescriptor gOneShotPoeBigRequestSetIsRespawnFlagClass;
-extern const void* const* const gOneShotPoeBigRequestSetIsRespawnFlagClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotPoeBigSelectCurveParamKeyClassGuard;
-extern game::cls::ClassDescriptor gOneShotPoeBigSelectCurveParamKeyClass;
-extern const void* const* const gOneShotPoeBigSelectCurveParamKeyClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotPoeBigSetCanAppearClassGuard;
-extern game::cls::ClassDescriptor gOneShotPoeBigSetCanAppearClass;
-extern const void* const* const gOneShotPoeBigSetCanAppearClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotPoeHyruleRaffleCurveParamKeyClassGuard;
-extern game::cls::ClassDescriptor gOneShotPoeHyruleRaffleCurveParamKeyClass;
-extern const void* const* const gOneShotPoeHyruleRaffleCurveParamKeyClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotPoeMegSendSameMassgeToAllDummyClassGuard;
-extern game::cls::ClassDescriptor gOneShotPoeMegSendSameMassgeToAllDummyClass;
-extern const void* const* const gOneShotPoeMegSendSameMassgeToAllDummyClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotPoeMusicianCanteraSetDropTombStoneTransceiverIdClassGuard;
-extern game::cls::ClassDescriptor gOneShotPoeMusicianCanteraSetDropTombStoneTransceiverIdClass;
-extern const void* const* const gOneShotPoeMusicianCanteraSetDropTombStoneTransceiverIdClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotPoeMusicianSendToTombStoneOwnActorLinkClassGuard;
-extern game::cls::ClassDescriptor gOneShotPoeMusicianSendToTombStoneOwnActorLinkClass;
-extern const void* const* const gOneShotPoeMusicianSendToTombStoneOwnActorLinkClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotPoeSistersEmitXLinkEquipTorchClassGuard;
-extern game::cls::ClassDescriptor gOneShotPoeSistersEmitXLinkEquipTorchClass;
-extern const void* const* const gOneShotPoeSistersEmitXLinkEquipTorchClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotPoeSistersXLinkFadeByKeyEquipTorchClassGuard;
-extern game::cls::ClassDescriptor gOneShotPoeSistersXLinkFadeByKeyEquipTorchClass;
-extern const void* const* const gOneShotPoeSistersXLinkFadeByKeyEquipTorchClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotPoeWarpToClassGuard;
-extern game::cls::ClassDescriptor gOneShotPoeWarpToClass;
-extern const void* const* const gOneShotPoeWarpToClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotPouchContentPushToPouchOwnInEventClassGuard;
-extern game::cls::ClassDescriptor gOneShotPouchContentPushToPouchOwnInEventClass;
-extern const void* const* const gOneShotPouchContentPushToPouchOwnInEventClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotPouchContentRequestAttentionOffInEventClassGuard;
-extern game::cls::ClassDescriptor gOneShotPouchContentRequestAttentionOffInEventClass;
-extern const void* const* const gOneShotPouchContentRequestAttentionOffInEventClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotPouchContentReserveNotPushToPouchProcessInEventClassGuard;
-extern game::cls::ClassDescriptor gOneShotPouchContentReserveNotPushToPouchProcessInEventClass;
-extern const void* const* const gOneShotPouchContentReserveNotPushToPouchProcessInEventClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotPrapreShooterSleepClassGuard;
-extern game::cls::ClassDescriptor gOneShotPrapreShooterSleepClass;
-extern const void* const* const gOneShotPrapreShooterSleepClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotPreActorSetIsForbitDeleteForObjectSafeCheckClassGuard;
-extern game::cls::ClassDescriptor gOneShotPreActorSetIsForbitDeleteForObjectSafeCheckClass;
-extern const void* const* const gOneShotPreActorSetIsForbitDeleteForObjectSafeCheckClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotPreComputedCullingDisableUntilEventEndClassGuard;
-extern game::cls::ClassDescriptor gOneShotPreComputedCullingDisableUntilEventEndClass;
-extern const void* const* const gOneShotPreComputedCullingDisableUntilEventEndClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotPreparePlayExampleClassGuard;
-extern game::cls::ClassDescriptor gOneShotPreparePlayExampleClass;
-extern const void* const* const gOneShotPreparePlayExampleClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotPreparePlayExampleForSessionClassGuard;
-extern game::cls::ClassDescriptor gOneShotPreparePlayExampleForSessionClass;
-extern const void* const* const gOneShotPreparePlayExampleForSessionClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotPrepareScoreForFrogClassGuard;
-extern game::cls::ClassDescriptor gOneShotPrepareScoreForFrogClass;
-extern const void* const* const gOneShotPrepareScoreForFrogClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotPushAirWallSetupClassGuard;
-extern game::cls::ClassDescriptor gOneShotPushAirWallSetupClass;
-extern const void* const* const gOneShotPushAirWallSetupClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotPushToEmptyBottleClassGuard;
-extern game::cls::ClassDescriptor gOneShotPushToEmptyBottleClass;
-extern const void* const* const gOneShotPushToEmptyBottleClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotPushbackToLimiterActorCountMgrClassGuard;
-extern game::cls::ClassDescriptor gOneShotPushbackToLimiterActorCountMgrClass;
-extern const void* const* const gOneShotPushbackToLimiterActorCountMgrClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotQuadrupedChangeCanRodeoClassGuard;
-extern game::cls::ClassDescriptor gOneShotQuadrupedChangeCanRodeoClass;
-extern const void* const* const gOneShotQuadrupedChangeCanRodeoClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotQuadrupedChangeEnableAttackBehaviorClassGuard;
-extern game::cls::ClassDescriptor gOneShotQuadrupedChangeEnableAttackBehaviorClass;
-extern const void* const* const gOneShotQuadrupedChangeEnableAttackBehaviorClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotQuadrupedChangePartialSplitNeckClassGuard;
-extern game::cls::ClassDescriptor gOneShotQuadrupedChangePartialSplitNeckClass;
-extern const void* const* const gOneShotQuadrupedChangePartialSplitNeckClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotQuadrupedChangePartialToWholeBodyClassGuard;
-extern game::cls::ClassDescriptor gOneShotQuadrupedChangePartialToWholeBodyClass;
-extern const void* const* const gOneShotQuadrupedChangePartialToWholeBodyClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotQuadrupedOverwriteCurrentGearClassGuard;
-extern game::cls::ClassDescriptor gOneShotQuadrupedOverwriteCurrentGearClass;
-extern const void* const* const gOneShotQuadrupedOverwriteCurrentGearClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotQuadrupedOverwriteCurrentGearAndGearTypeClassGuard;
-extern game::cls::ClassDescriptor gOneShotQuadrupedOverwriteCurrentGearAndGearTypeClass;
-extern const void* const* const gOneShotQuadrupedOverwriteCurrentGearAndGearTypeClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotQuadrupedRequestEventClassGuard;
-extern game::cls::ClassDescriptor gOneShotQuadrupedRequestEventClass;
-extern const void* const* const gOneShotQuadrupedRequestEventClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotQuadrupedResetCurveRateClassGuard;
-extern game::cls::ClassDescriptor gOneShotQuadrupedResetCurveRateClass;
-extern const void* const* const gOneShotQuadrupedResetCurveRateClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotQuadrupedResetEventClassGuard;
-extern game::cls::ClassDescriptor gOneShotQuadrupedResetEventClass;
-extern const void* const* const gOneShotQuadrupedResetEventClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotQuadrupedSetIsObeyClassGuard;
-extern game::cls::ClassDescriptor gOneShotQuadrupedSetIsObeyClass;
-extern const void* const* const gOneShotQuadrupedSetIsObeyClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotRagdollReactionChangeStateToIdleClassGuard;
-extern game::cls::ClassDescriptor gOneShotRagdollReactionChangeStateToIdleClass;
-extern const void* const* const gOneShotRagdollReactionChangeStateToIdleClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotRagdollReactionEndClassGuard;
-extern game::cls::ClassDescriptor gOneShotRagdollReactionEndClass;
-extern const void* const* const gOneShotRagdollReactionEndClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotRagdollReactionRequestDisableAutoReactionNextClassGuard;
-extern game::cls::ClassDescriptor gOneShotRagdollReactionRequestDisableAutoReactionNextClass;
-extern const void* const* const gOneShotRagdollReactionRequestDisableAutoReactionNextClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotReactionControllerActivateClassGuard;
-extern game::cls::ClassDescriptor gOneShotReactionControllerActivateClass;
-extern const void* const* const gOneShotReactionControllerActivateClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotReactionControllerDeactivateClassGuard;
-extern game::cls::ClassDescriptor gOneShotReactionControllerDeactivateClass;
-extern const void* const* const gOneShotReactionControllerDeactivateClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotReactionControllerSetDamageHitThisFrameClassGuard;
-extern game::cls::ClassDescriptor gOneShotReactionControllerSetDamageHitThisFrameClass;
-extern const void* const* const gOneShotReactionControllerSetDamageHitThisFrameClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotReactionControllerSetHitEffectiveThisFrameClassGuard;
-extern game::cls::ClassDescriptor gOneShotReactionControllerSetHitEffectiveThisFrameClass;
-extern const void* const* const gOneShotReactionControllerSetHitEffectiveThisFrameClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotRebuildConditionEnvTimePaletteClassGuard;
-extern game::cls::ClassDescriptor gOneShotRebuildConditionEnvTimePaletteClass;
-extern const void* const* const gOneShotRebuildConditionEnvTimePaletteClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotRecordBestTimeForDreamWorldClassGuard;
-extern game::cls::ClassDescriptor gOneShotRecordBestTimeForDreamWorldClass;
-extern const void* const* const gOneShotRecordBestTimeForDreamWorldClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotRecoverByCureItemClassGuard;
-extern game::cls::ClassDescriptor gOneShotRecoverByCureItemClass;
-extern const void* const* const gOneShotRecoverByCureItemClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotRegisterChangeBancPointClassGuard;
-extern game::cls::ClassDescriptor gOneShotRegisterChangeBancPointClass;
-extern const void* const* const gOneShotRegisterChangeBancPointClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotRegisteredEnemyDictionaryClassGuard;
-extern game::cls::ClassDescriptor gOneShotRegisteredEnemyDictionaryClass;
-extern const void* const* const gOneShotRegisteredEnemyDictionaryClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotRemoveAllDroppedItemActorsClassGuard;
-extern game::cls::ClassDescriptor gOneShotRemoveAllDroppedItemActorsClass;
-extern const void* const* const gOneShotRemoveAllDroppedItemActorsClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotRemoveFromBottleClassGuard;
-extern game::cls::ClassDescriptor gOneShotRemoveFromBottleClass;
-extern const void* const* const gOneShotRemoveFromBottleClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotRemoveFromPouchWeaponKeepSheathClassGuard;
-extern game::cls::ClassDescriptor gOneShotRemoveFromPouchWeaponKeepSheathClass;
-extern const void* const* const gOneShotRemoveFromPouchWeaponKeepSheathClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotRemoveFromSpecificBottleClassGuard;
-extern game::cls::ClassDescriptor gOneShotRemoveFromSpecificBottleClass;
-extern const void* const* const gOneShotRemoveFromSpecificBottleClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotRemoveOwnedMaskClassGuard;
-extern game::cls::ClassDescriptor gOneShotRemoveOwnedMaskClass;
-extern const void* const* const gOneShotRemoveOwnedMaskClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotRemovePouchContentInEquipClassGuard;
-extern game::cls::ClassDescriptor gOneShotRemovePouchContentInEquipClass;
-extern const void* const* const gOneShotRemovePouchContentInEquipClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotRemoveSwordBigGoronChallengeActorClassGuard;
-extern game::cls::ClassDescriptor gOneShotRemoveSwordBigGoronChallengeActorClass;
-extern const void* const* const gOneShotRemoveSwordBigGoronChallengeActorClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotReplaceTextureDoReplaceClassGuard;
-extern game::cls::ClassDescriptor gOneShotReplaceTextureDoReplaceClass;
-extern const void* const* const gOneShotReplaceTextureDoReplaceClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotReplaceTextureUndoReplaceClassGuard;
-extern game::cls::ClassDescriptor gOneShotReplaceTextureUndoReplaceClass;
-extern const void* const* const gOneShotReplaceTextureUndoReplaceClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotReqeustCheckAndSetBestTimeForTimeTrialClassGuard;
-extern game::cls::ClassDescriptor gOneShotReqeustCheckAndSetBestTimeForTimeTrialClass;
-extern const void* const* const gOneShotReqeustCheckAndSetBestTimeForTimeTrialClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotRequestAllDynamicEquipmentCancelNoHitClassGuard;
-extern game::cls::ClassDescriptor gOneShotRequestAllDynamicEquipmentCancelNoHitClass;
-extern const void* const* const gOneShotRequestAllDynamicEquipmentCancelNoHitClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotRequestAllDynamicEquipmentNoHitClassGuard;
-extern game::cls::ClassDescriptor gOneShotRequestAllDynamicEquipmentNoHitClass;
-extern const void* const* const gOneShotRequestAllDynamicEquipmentNoHitClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotRequestBadConditionClassGuard;
-extern game::cls::ClassDescriptor gOneShotRequestBadConditionClass;
-extern const void* const* const gOneShotRequestBadConditionClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotRequestBalloonMessageWithoutAIScheduleClassGuard;
-extern game::cls::ClassDescriptor gOneShotRequestBalloonMessageWithoutAIScheduleClass;
-extern const void* const* const gOneShotRequestBalloonMessageWithoutAIScheduleClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotRequestCancelPauseOwnClassGuard;
-extern game::cls::ClassDescriptor gOneShotRequestCancelPauseOwnClass;
-extern const void* const* const gOneShotRequestCancelPauseOwnClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotRequestChangeStateStationaryClassGuard;
-extern game::cls::ClassDescriptor gOneShotRequestChangeStateStationaryClass;
-extern const void* const* const gOneShotRequestChangeStateStationaryClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotRequestCreateConditionSensorClassGuard;
-extern game::cls::ClassDescriptor gOneShotRequestCreateConditionSensorClass;
-extern const void* const* const gOneShotRequestCreateConditionSensorClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotRequestDeleteChallengeMenuTapestryClassGuard;
-extern game::cls::ClassDescriptor gOneShotRequestDeleteChallengeMenuTapestryClass;
-extern const void* const* const gOneShotRequestDeleteChallengeMenuTapestryClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotRequestDeleteConditionSensorClassGuard;
-extern game::cls::ClassDescriptor gOneShotRequestDeleteConditionSensorClass;
-extern const void* const* const gOneShotRequestDeleteConditionSensorClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotRequestDeletePlayerEquipmentFromPouchClassGuard;
-extern game::cls::ClassDescriptor gOneShotRequestDeletePlayerEquipmentFromPouchClass;
-extern const void* const* const gOneShotRequestDeletePlayerEquipmentFromPouchClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotRequestDestructionClassGuard;
-extern game::cls::ClassDescriptor gOneShotRequestDestructionClass;
-extern const void* const* const gOneShotRequestDestructionClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotRequestFlushForFishMiniGameScoreClassGuard;
-extern game::cls::ClassDescriptor gOneShotRequestFlushForFishMiniGameScoreClass;
-extern const void* const* const gOneShotRequestFlushForFishMiniGameScoreClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotRequestFullWetClassGuard;
-extern game::cls::ClassDescriptor gOneShotRequestFullWetClass;
-extern const void* const* const gOneShotRequestFullWetClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotRequestHealBadConditionClassGuard;
-extern game::cls::ClassDescriptor gOneShotRequestHealBadConditionClass;
-extern const void* const* const gOneShotRequestHealBadConditionClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotRequestHealConfusionClassGuard;
-extern game::cls::ClassDescriptor gOneShotRequestHealConfusionClass;
-extern const void* const* const gOneShotRequestHealConfusionClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotRequestHorsesUpdateForceEquipSaddleClassGuard;
-extern game::cls::ClassDescriptor gOneShotRequestHorsesUpdateForceEquipSaddleClass;
-extern const void* const* const gOneShotRequestHorsesUpdateForceEquipSaddleClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotRequestHorsesWarpToAnchorActionClassGuard;
-extern game::cls::ClassDescriptor gOneShotRequestHorsesWarpToAnchorActionClass;
-extern const void* const* const gOneShotRequestHorsesWarpToAnchorActionClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotRequestInvokeTraverseClassGuard;
-extern game::cls::ClassDescriptor gOneShotRequestInvokeTraverseClass;
-extern const void* const* const gOneShotRequestInvokeTraverseClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotRequestLastRiddenAnimalWarpToHomePositionClassGuard;
-extern game::cls::ClassDescriptor gOneShotRequestLastRiddenAnimalWarpToHomePositionClass;
-extern const void* const* const gOneShotRequestLastRiddenAnimalWarpToHomePositionClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotRequestLoadStaffRollTableClassGuard;
-extern game::cls::ClassDescriptor gOneShotRequestLoadStaffRollTableClass;
-extern const void* const* const gOneShotRequestLoadStaffRollTableClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotRequestLockOnClassGuard;
-extern game::cls::ClassDescriptor gOneShotRequestLockOnClass;
-extern const void* const* const gOneShotRequestLockOnClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotRequestLockOnForRiderClassGuard;
-extern game::cls::ClassDescriptor gOneShotRequestLockOnForRiderClass;
-extern const void* const* const gOneShotRequestLockOnForRiderClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotRequestLoseRunningRaceAfterBancChangedClassGuard;
-extern game::cls::ClassDescriptor gOneShotRequestLoseRunningRaceAfterBancChangedClass;
-extern const void* const* const gOneShotRequestLoseRunningRaceAfterBancChangedClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotRequestMapMenuClassGuard;
-extern game::cls::ClassDescriptor gOneShotRequestMapMenuClass;
-extern const void* const* const gOneShotRequestMapMenuClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotRequestOpenActionGuideClassGuard;
-extern game::cls::ClassDescriptor gOneShotRequestOpenActionGuideClass;
-extern const void* const* const gOneShotRequestOpenActionGuideClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotRequestOpenLocationUIClassGuard;
-extern game::cls::ClassDescriptor gOneShotRequestOpenLocationUIClass;
-extern const void* const* const gOneShotRequestOpenLocationUIClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotRequestOpenLoseRunningRaceSimpleInfoClassGuard;
-extern game::cls::ClassDescriptor gOneShotRequestOpenLoseRunningRaceSimpleInfoClass;
-extern const void* const* const gOneShotRequestOpenLoseRunningRaceSimpleInfoClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotRequestOpenPickUpWindowClassGuard;
-extern game::cls::ClassDescriptor gOneShotRequestOpenPickUpWindowClass;
-extern const void* const* const gOneShotRequestOpenPickUpWindowClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotRequestOpenSimpleInfoClassGuard;
-extern game::cls::ClassDescriptor gOneShotRequestOpenSimpleInfoClass;
-extern const void* const* const gOneShotRequestOpenSimpleInfoClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotRequestOpenVanishExchangeItemSimpleInfoClassGuard;
-extern game::cls::ClassDescriptor gOneShotRequestOpenVanishExchangeItemSimpleInfoClass;
-extern const void* const* const gOneShotRequestOpenVanishExchangeItemSimpleInfoClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotRequestOwnedHorseForceChangeBancClassGuard;
-extern game::cls::ClassDescriptor gOneShotRequestOwnedHorseForceChangeBancClass;
-extern const void* const* const gOneShotRequestOwnedHorseForceChangeBancClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotRequestOwnedHorseWarpToSafePositionIfInWaterClassGuard;
-extern game::cls::ClassDescriptor gOneShotRequestOwnedHorseWarpToSafePositionIfInWaterClass;
-extern const void* const* const gOneShotRequestOwnedHorseWarpToSafePositionIfInWaterClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotRequestPauseOwnClassGuard;
-extern game::cls::ClassDescriptor gOneShotRequestPauseOwnClass;
-extern const void* const* const gOneShotRequestPauseOwnClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotRequestPreloadBakeResourceClassGuard;
-extern game::cls::ClassDescriptor gOneShotRequestPreloadBakeResourceClass;
-extern const void* const* const gOneShotRequestPreloadBakeResourceClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotRequestReplaceEventSkipDuckingClassGuard;
-extern game::cls::ClassDescriptor gOneShotRequestReplaceEventSkipDuckingClass;
-extern const void* const* const gOneShotRequestReplaceEventSkipDuckingClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotRequestResetToInGameParametersVignettingClassGuard;
-extern game::cls::ClassDescriptor gOneShotRequestResetToInGameParametersVignettingClass;
-extern const void* const* const gOneShotRequestResetToInGameParametersVignettingClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotRequestRotateActorClassGuard;
-extern game::cls::ClassDescriptor gOneShotRequestRotateActorClass;
-extern const void* const* const gOneShotRequestRotateActorClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotRequestSaveLoadIconClassGuard;
-extern game::cls::ClassDescriptor gOneShotRequestSaveLoadIconClass;
-extern const void* const* const gOneShotRequestSaveLoadIconClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotRequestSendDailyReportScreenShotClassGuard;
-extern game::cls::ClassDescriptor gOneShotRequestSendDailyReportScreenShotClass;
-extern const void* const* const gOneShotRequestSendDailyReportScreenShotClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotRequestStaffRollEndInOutClassGuard;
-extern game::cls::ClassDescriptor gOneShotRequestStaffRollEndInOutClass;
-extern const void* const* const gOneShotRequestStaffRollEndInOutClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotRequestStopAnimationToLayoutClassGuard;
-extern game::cls::ClassDescriptor gOneShotRequestStopAnimationToLayoutClass;
-extern const void* const* const gOneShotRequestStopAnimationToLayoutClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotRequestStopBadConditionTimerClassGuard;
-extern game::cls::ClassDescriptor gOneShotRequestStopBadConditionTimerClass;
-extern const void* const* const gOneShotRequestStopBadConditionTimerClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotRequestTerrorBalloonMessageClassGuard;
-extern game::cls::ClassDescriptor gOneShotRequestTerrorBalloonMessageClass;
-extern const void* const* const gOneShotRequestTerrorBalloonMessageClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotRequestTerrorGenericBalloonMessageClassGuard;
-extern game::cls::ClassDescriptor gOneShotRequestTerrorGenericBalloonMessageClass;
-extern const void* const* const gOneShotRequestTerrorGenericBalloonMessageClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotRequestUnregisterLocationClassGuard;
-extern game::cls::ClassDescriptor gOneShotRequestUnregisterLocationClass;
-extern const void* const* const gOneShotRequestUnregisterLocationClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotRequestVanishExchangeItemAfterBancChangedClassGuard;
-extern game::cls::ClassDescriptor gOneShotRequestVanishExchangeItemAfterBancChangedClass;
-extern const void* const* const gOneShotRequestVanishExchangeItemAfterBancChangedClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotRequestVisualOnlyTimeClassGuard;
-extern game::cls::ClassDescriptor gOneShotRequestVisualOnlyTimeClass;
-extern const void* const* const gOneShotRequestVisualOnlyTimeClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotReserveBornHeartGaugeDefenceClassGuard;
-extern game::cls::ClassDescriptor gOneShotReserveBornHeartGaugeDefenceClass;
-extern const void* const* const gOneShotReserveBornHeartGaugeDefenceClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotReserveBornMPGaugeClassGuard;
-extern game::cls::ClassDescriptor gOneShotReserveBornMPGaugeClass;
-extern const void* const* const gOneShotReserveBornMPGaugeClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotReserveNoActorVoiceTypeClassGuard;
-extern game::cls::ClassDescriptor gOneShotReserveNoActorVoiceTypeClass;
-extern const void* const* const gOneShotReserveNoActorVoiceTypeClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotReserveRecoverOrAddHeartGaugeClassGuard;
-extern game::cls::ClassDescriptor gOneShotReserveRecoverOrAddHeartGaugeClass;
-extern const void* const* const gOneShotReserveRecoverOrAddHeartGaugeClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotResetAttentionSenderClientPriorityDistanceOffsetClassGuard;
-extern game::cls::ClassDescriptor gOneShotResetAttentionSenderClientPriorityDistanceOffsetClass;
-extern const void* const* const gOneShotResetAttentionSenderClientPriorityDistanceOffsetClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotResetContactAreaCanCallPierreClassGuard;
-extern game::cls::ClassDescriptor gOneShotResetContactAreaCanCallPierreClass;
-extern const void* const* const gOneShotResetContactAreaCanCallPierreClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotResetHavePlayedGetEventAtShopFlagClassGuard;
-extern game::cls::ClassDescriptor gOneShotResetHavePlayedGetEventAtShopFlagClass;
-extern const void* const* const gOneShotResetHavePlayedGetEventAtShopFlagClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotResetIsGreetToNpcFriendsClassGuard;
-extern game::cls::ClassDescriptor gOneShotResetIsGreetToNpcFriendsClass;
-extern const void* const* const gOneShotResetIsGreetToNpcFriendsClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotResetPlayedNoteAppliedPitchClassGuard;
-extern game::cls::ClassDescriptor gOneShotResetPlayedNoteAppliedPitchClass;
-extern const void* const* const gOneShotResetPlayedNoteAppliedPitchClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotResetSimpleInfoClassGuard;
-extern game::cls::ClassDescriptor gOneShotResetSimpleInfoClass;
-extern const void* const* const gOneShotResetSimpleInfoClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotRestorePouchFromEnemyMuseumClassGuard;
-extern game::cls::ClassDescriptor gOneShotRestorePouchFromEnemyMuseumClass;
-extern const void* const* const gOneShotRestorePouchFromEnemyMuseumClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotResumeSendRoomMessageVoiceClassGuard;
-extern game::cls::ClassDescriptor gOneShotResumeSendRoomMessageVoiceClass;
-extern const void* const* const gOneShotResumeSendRoomMessageVoiceClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotReturnSplitPoeMessageSendClassGuard;
-extern game::cls::ClassDescriptor gOneShotReturnSplitPoeMessageSendClass;
-extern const void* const* const gOneShotReturnSplitPoeMessageSendClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotRidableChangeEnableAllSaddleRiddeClassGuard;
-extern game::cls::ClassDescriptor gOneShotRidableChangeEnableAllSaddleRiddeClass;
-extern const void* const* const gOneShotRidableChangeEnableAllSaddleRiddeClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotRidableRequestRideMeClassGuard;
-extern game::cls::ClassDescriptor gOneShotRidableRequestRideMeClass;
-extern const void* const* const gOneShotRidableRequestRideMeClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotRidableResetSaddleOffsetTranslationClassGuard;
-extern game::cls::ClassDescriptor gOneShotRidableResetSaddleOffsetTranslationClass;
-extern const void* const* const gOneShotRidableResetSaddleOffsetTranslationClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotRidableSetEnableRideAttentionClassGuard;
-extern game::cls::ClassDescriptor gOneShotRidableSetEnableRideAttentionClass;
-extern const void* const* const gOneShotRidableSetEnableRideAttentionClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotRidableSetSaddleOffsetRotationClassGuard;
-extern game::cls::ClassDescriptor gOneShotRidableSetSaddleOffsetRotationClass;
-extern const void* const* const gOneShotRidableSetSaddleOffsetRotationClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotRidableSetSaddleOffsetTranslationClassGuard;
-extern game::cls::ClassDescriptor gOneShotRidableSetSaddleOffsetTranslationClass;
-extern const void* const* const gOneShotRidableSetSaddleOffsetTranslationClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotRiderGetOffClassGuard;
-extern game::cls::ClassDescriptor gOneShotRiderGetOffClass;
-extern const void* const* const gOneShotRiderGetOffClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotRiderOrderToMoveToPosPreciselyClassGuard;
-extern game::cls::ClassDescriptor gOneShotRiderOrderToMoveToPosPreciselyClass;
-extern const void* const* const gOneShotRiderOrderToMoveToPosPreciselyClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotRiderRideClassGuard;
-extern game::cls::ClassDescriptor gOneShotRiderRideClass;
-extern const void* const* const gOneShotRiderRideClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotRiderSetExtraOrderInputClassGuard;
-extern game::cls::ClassDescriptor gOneShotRiderSetExtraOrderInputClass;
-extern const void* const* const gOneShotRiderSetExtraOrderInputClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotRiderSetSeatingOffsetClassGuard;
-extern game::cls::ClassDescriptor gOneShotRiderSetSeatingOffsetClass;
-extern const void* const* const gOneShotRiderSetSeatingOffsetClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotRigidBodyDestructionTestClassGuard;
-extern game::cls::ClassDescriptor gOneShotRigidBodyDestructionTestClass;
-extern const void* const* const gOneShotRigidBodyDestructionTestClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotRunningManRunEffectSoundMessageSendClassGuard;
-extern game::cls::ClassDescriptor gOneShotRunningManRunEffectSoundMessageSendClass;
-extern const void* const* const gOneShotRunningManRunEffectSoundMessageSendClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotScrubBusinessSendMessageClassGuard;
-extern game::cls::ClassDescriptor gOneShotScrubBusinessSendMessageClass;
-extern const void* const* const gOneShotScrubBusinessSendMessageClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotScrubBusinessWriteGameDataLeastItemNameClassGuard;
-extern game::cls::ClassDescriptor gOneShotScrubBusinessWriteGameDataLeastItemNameClass;
-extern const void* const* const gOneShotScrubBusinessWriteGameDataLeastItemNameClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotScrubForestStageElderChoiceItemDekuNutBagClassGuard;
-extern game::cls::ClassDescriptor gOneShotScrubForestStageElderChoiceItemDekuNutBagClass;
-extern const void* const* const gOneShotScrubForestStageElderChoiceItemDekuNutBagClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotScrubForestStageElderChoiceItemDekuStickBagClassGuard;
-extern game::cls::ClassDescriptor gOneShotScrubForestStageElderChoiceItemDekuStickBagClass;
-extern const void* const* const gOneShotScrubForestStageElderChoiceItemDekuStickBagClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotScrubForestStageElderHoldItemDekuNutBagClassGuard;
-extern game::cls::ClassDescriptor gOneShotScrubForestStageElderHoldItemDekuNutBagClass;
-extern const void* const* const gOneShotScrubForestStageElderHoldItemDekuNutBagClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotScrubForestStageElderHoldItemDekuStickBagClassGuard;
-extern game::cls::ClassDescriptor gOneShotScrubForestStageElderHoldItemDekuStickBagClass;
-extern const void* const* const gOneShotScrubForestStageElderHoldItemDekuStickBagClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gNode_829492f0ClassGuard;
-extern game::cls::ClassDescriptor gNode_829492f0Class;
-extern const void* const* const gNode_829492f0ClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotSendEnemyCoopAttackRequestMessageClassGuard;
-extern game::cls::ClassDescriptor gOneShotSendEnemyCoopAttackRequestMessageClass;
-extern const void* const* const gOneShotSendEnemyCoopAttackRequestMessageClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotSendEnemyCoopWriteBlackboardBoolMessageClassGuard;
-extern game::cls::ClassDescriptor gOneShotSendEnemyCoopWriteBlackboardBoolMessageClass;
-extern const void* const* const gOneShotSendEnemyCoopWriteBlackboardBoolMessageClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotSendEnemyCoopWriteBlackboardVec3fMessageClassGuard;
-extern game::cls::ClassDescriptor gOneShotSendEnemyCoopWriteBlackboardVec3fMessageClass;
-extern const void* const* const gOneShotSendEnemyCoopWriteBlackboardVec3fMessageClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotSendEnemyDictionaryMessageClassGuard;
-extern game::cls::ClassDescriptor gOneShotSendEnemyDictionaryMessageClass;
-extern const void* const* const gOneShotSendEnemyDictionaryMessageClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotSendErrorPushPauseMaskClassGuard;
-extern game::cls::ClassDescriptor gOneShotSendErrorPushPauseMaskClass;
-extern const void* const* const gOneShotSendErrorPushPauseMaskClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotSendFloormasterActorHolderDataIndexMessageClassGuard;
-extern game::cls::ClassDescriptor gOneShotSendFloormasterActorHolderDataIndexMessageClass;
-extern const void* const* const gOneShotSendFloormasterActorHolderDataIndexMessageClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotSendFloormasterAggregationPosMessageClassGuard;
-extern game::cls::ClassDescriptor gOneShotSendFloormasterAggregationPosMessageClass;
-extern const void* const* const gOneShotSendFloormasterAggregationPosMessageClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotSendFloormasterJustBeforeEnlargementMessageClassGuard;
-extern game::cls::ClassDescriptor gOneShotSendFloormasterJustBeforeEnlargementMessageClass;
-extern const void* const* const gOneShotSendFloormasterJustBeforeEnlargementMessageClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotSendFloormasterLittleEnlargementMessageClassGuard;
-extern game::cls::ClassDescriptor gOneShotSendFloormasterLittleEnlargementMessageClass;
-extern const void* const* const gOneShotSendFloormasterLittleEnlargementMessageClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotSendFloormasterLittlePermitEnlargementClassGuard;
-extern game::cls::ClassDescriptor gOneShotSendFloormasterLittlePermitEnlargementClass;
-extern const void* const* const gOneShotSendFloormasterLittlePermitEnlargementClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotSendGossipStoneActionClassGuard;
-extern game::cls::ClassDescriptor gOneShotSendGossipStoneActionClass;
-extern const void* const* const gOneShotSendGossipStoneActionClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotSendMessageRequestPerformIgniteUseDekuStickClassGuard;
-extern game::cls::ClassDescriptor gOneShotSendMessageRequestPerformIgniteUseDekuStickClass;
-extern const void* const* const gOneShotSendMessageRequestPerformIgniteUseDekuStickClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotSendMessageThatFoundFoodToMogurudoBabyClassGuard;
-extern game::cls::ClassDescriptor gOneShotSendMessageThatFoundFoodToMogurudoBabyClass;
-extern const void* const* const gOneShotSendMessageThatFoundFoodToMogurudoBabyClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotSendMessageToShopBoardClassGuard;
-extern game::cls::ClassDescriptor gOneShotSendMessageToShopBoardClass;
-extern const void* const* const gOneShotSendMessageToShopBoardClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotSendMsgToSelectedShopItemClassGuard;
-extern game::cls::ClassDescriptor gOneShotSendMsgToSelectedShopItemClass;
-extern const void* const* const gOneShotSendMsgToSelectedShopItemClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotSendPlayReportForEnemyMuseumBattleTimeClassGuard;
-extern game::cls::ClassDescriptor gOneShotSendPlayReportForEnemyMuseumBattleTimeClass;
-extern const void* const* const gOneShotSendPlayReportForEnemyMuseumBattleTimeClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotSendPressDynamicFireWoodMessageClassGuard;
-extern game::cls::ClassDescriptor gOneShotSendPressDynamicFireWoodMessageClass;
-extern const void* const* const gOneShotSendPressDynamicFireWoodMessageClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotSendScrubDekuBrothersDefeatedOrderMessageClassGuard;
-extern game::cls::ClassDescriptor gOneShotSendScrubDekuBrothersDefeatedOrderMessageClass;
-extern const void* const* const gOneShotSendScrubDekuBrothersDefeatedOrderMessageClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotSendScrubDekuBrothersLeaveLandBattleMessageClassGuard;
-extern game::cls::ClassDescriptor gOneShotSendScrubDekuBrothersLeaveLandBattleMessageClass;
-extern const void* const* const gOneShotSendScrubDekuBrothersLeaveLandBattleMessageClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotSendScrubForestStageApproachToElderMessageClassGuard;
-extern game::cls::ClassDescriptor gOneShotSendScrubForestStageApproachToElderMessageClass;
-extern const void* const* const gOneShotSendScrubForestStageApproachToElderMessageClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotSendSimplePlayReportClassGuard;
-extern game::cls::ClassDescriptor gOneShotSendSimplePlayReportClass;
-extern const void* const* const gOneShotSendSimplePlayReportClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotSenseDelayChangeValidClassGuard;
-extern game::cls::ClassDescriptor gOneShotSenseDelayChangeValidClass;
-extern const void* const* const gOneShotSenseDelayChangeValidClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotSensorHitAtSensorOffClassGuard;
-extern game::cls::ClassDescriptor gOneShotSensorHitAtSensorOffClass;
-extern const void* const* const gOneShotSensorHitAtSensorOffClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotSensorHitChangeTgSensorLayerHitMaskClassGuard;
-extern game::cls::ClassDescriptor gOneShotSensorHitChangeTgSensorLayerHitMaskClass;
-extern const void* const* const gOneShotSensorHitChangeTgSensorLayerHitMaskClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotSensorHitRequestChangeAtLayerClassGuard;
-extern game::cls::ClassDescriptor gOneShotSensorHitRequestChangeAtLayerClass;
-extern const void* const* const gOneShotSensorHitRequestChangeAtLayerClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotSensorHitResetRequestChangeAtLayerClassGuard;
-extern game::cls::ClassDescriptor gOneShotSensorHitResetRequestChangeAtLayerClass;
-extern const void* const* const gOneShotSensorHitResetRequestChangeAtLayerClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotSensorHitSetIgnoreAttackIdFromBlackboardClassGuard;
-extern game::cls::ClassDescriptor gOneShotSensorHitSetIgnoreAttackIdFromBlackboardClass;
-extern const void* const* const gOneShotSensorHitSetIgnoreAttackIdFromBlackboardClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotSensorHitToggleTgSensorClassGuard;
-extern game::cls::ClassDescriptor gOneShotSensorHitToggleTgSensorClass;
-extern const void* const* const gOneShotSensorHitToggleTgSensorClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotSetAIScheduleIsFlyingClassGuard;
-extern game::cls::ClassDescriptor gOneShotSetAIScheduleIsFlyingClass;
-extern const void* const* const gOneShotSetAIScheduleIsFlyingClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotSetActorHomePosAndRotClassGuard;
-extern game::cls::ClassDescriptor gOneShotSetActorHomePosAndRotClass;
-extern const void* const* const gOneShotSetActorHomePosAndRotClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotSetAgonyStoneDungeonRoomIDClassGuard;
-extern game::cls::ClassDescriptor gOneShotSetAgonyStoneDungeonRoomIDClass;
-extern const void* const* const gOneShotSetAgonyStoneDungeonRoomIDClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotSetAttentionSenderClientPriorityDistanceOffsetClassGuard;
-extern game::cls::ClassDescriptor gOneShotSetAttentionSenderClientPriorityDistanceOffsetClass;
-extern const void* const* const gOneShotSetAttentionSenderClientPriorityDistanceOffsetClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotSetBestTimeInfoForBossRushClassGuard;
-extern game::cls::ClassDescriptor gOneShotSetBestTimeInfoForBossRushClass;
-extern const void* const* const gOneShotSetBestTimeInfoForBossRushClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotSetBgmLocalPropertyNextTimeDivClassGuard;
-extern game::cls::ClassDescriptor gOneShotSetBgmLocalPropertyNextTimeDivClass;
-extern const void* const* const gOneShotSetBgmLocalPropertyNextTimeDivClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotSetBgmWindmillRotateSpeedClassGuard;
-extern game::cls::ClassDescriptor gOneShotSetBgmWindmillRotateSpeedClass;
-extern const void* const* const gOneShotSetBgmWindmillRotateSpeedClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotSetCharaReflectionCausticsClassGuard;
-extern game::cls::ClassDescriptor gOneShotSetCharaReflectionCausticsClass;
-extern const void* const* const gOneShotSetCharaReflectionCausticsClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotSetContactAreaCanCallPierreClassGuard;
-extern game::cls::ClassDescriptor gOneShotSetContactAreaCanCallPierreClass;
-extern const void* const* const gOneShotSetContactAreaCanCallPierreClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotSetCurrentMelodyBtnIndexForCursorClassGuard;
-extern game::cls::ClassDescriptor gOneShotSetCurrentMelodyBtnIndexForCursorClass;
-extern const void* const* const gOneShotSetCurrentMelodyBtnIndexForCursorClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotSetCurrentMenuCategoryClassGuard;
-extern game::cls::ClassDescriptor gOneShotSetCurrentMenuCategoryClass;
-extern const void* const* const gOneShotSetCurrentMenuCategoryClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-extern long long gOneShotSetDensityForBuoyancyClassGuard;
-extern game::cls::ClassDescriptor gOneShotSetDensityForBuoyancyClass;
-extern const void* const* const gOneShotSetDensityForBuoyancyClassMethods;
-void* castNode_81089870(void* node, const game::cls::ClassDescriptor* requested);
-}
-
-namespace game::cls {
-
-[[gnu::noinline]] void* OneShotPhysicsChangeRigidBodyEnableLayerMaskByLayerHitMaskSensor::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotPhysicsChangeRigidBodyEnableLayerMaskByLayerHitMaskSensorClassGuard);
-    if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotPhysicsChangeRigidBodyEnableLayerMaskByLayerHitMaskSensorClassGuard)) {
-            gOneShotPhysicsChangeRigidBodyEnableLayerMaskByLayerHitMaskSensorClass.methods = gOneShotPhysicsChangeRigidBodyEnableLayerMaskByLayerHitMaskSensorClassMethods + 2;
-            __cxa_guard_release(&gOneShotPhysicsChangeRigidBodyEnableLayerMaskByLayerHitMaskSensorClassGuard);
-        }
-    }
-    if (__builtin_expect_with_probability(requested == &gOneShotPhysicsChangeRigidBodyEnableLayerMaskByLayerHitMaskSensorClass, true, 0.01))
-        return node;
-    return castNode_81089870(node, requested);
-}
-
-[[gnu::noinline]] void* OneShotPhysicsChangeRigidBodyLayerBitFlagSensor::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotPhysicsChangeRigidBodyLayerBitFlagSensorClassGuard);
-    if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotPhysicsChangeRigidBodyLayerBitFlagSensorClassGuard)) {
-            gOneShotPhysicsChangeRigidBodyLayerBitFlagSensorClass.methods = gOneShotPhysicsChangeRigidBodyLayerBitFlagSensorClassMethods + 2;
-            __cxa_guard_release(&gOneShotPhysicsChangeRigidBodyLayerBitFlagSensorClassGuard);
-        }
-    }
-    if (__builtin_expect_with_probability(requested == &gOneShotPhysicsChangeRigidBodyLayerBitFlagSensorClass, true, 0.01))
-        return node;
-    return castNode_81089870(node, requested);
-}
-
-[[gnu::noinline]] void* OneShotPhysicsChangeRigidBodyLayerEntity::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotPhysicsChangeRigidBodyLayerEntityClassGuard);
-    if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotPhysicsChangeRigidBodyLayerEntityClassGuard)) {
-            gOneShotPhysicsChangeRigidBodyLayerEntityClass.methods = gOneShotPhysicsChangeRigidBodyLayerEntityClassMethods + 2;
-            __cxa_guard_release(&gOneShotPhysicsChangeRigidBodyLayerEntityClassGuard);
-        }
-    }
-    if (__builtin_expect_with_probability(requested == &gOneShotPhysicsChangeRigidBodyLayerEntityClass, true, 0.01))
-        return node;
-    return castNode_81089870(node, requested);
-}
-
-[[gnu::noinline]] void* OneShotPhysicsChangeRigidBodyMotionTypeEntity::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotPhysicsChangeRigidBodyMotionTypeEntityClassGuard);
-    if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotPhysicsChangeRigidBodyMotionTypeEntityClassGuard)) {
-            gOneShotPhysicsChangeRigidBodyMotionTypeEntityClass.methods = gOneShotPhysicsChangeRigidBodyMotionTypeEntityClassMethods + 2;
-            __cxa_guard_release(&gOneShotPhysicsChangeRigidBodyMotionTypeEntityClassGuard);
-        }
-    }
-    if (__builtin_expect_with_probability(requested == &gOneShotPhysicsChangeRigidBodyMotionTypeEntityClass, true, 0.01))
-        return node;
-    return castNode_81089870(node, requested);
-}
-
-[[gnu::noinline]] void* OneShotPhysicsChangeShapeSphere::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotPhysicsChangeShapeSphereClassGuard);
-    if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotPhysicsChangeShapeSphereClassGuard)) {
-            gOneShotPhysicsChangeShapeSphereClass.methods = gOneShotPhysicsChangeShapeSphereClassMethods + 2;
-            __cxa_guard_release(&gOneShotPhysicsChangeShapeSphereClassGuard);
-        }
-    }
-    if (__builtin_expect_with_probability(requested == &gOneShotPhysicsChangeShapeSphereClass, true, 0.01))
-        return node;
-    return castNode_81089870(node, requested);
-}
-
-[[gnu::noinline]] void* OneShotPhysicsConstraintSetEnableMotor::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotPhysicsConstraintSetEnableMotorClassGuard);
-    if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotPhysicsConstraintSetEnableMotorClassGuard)) {
-            gOneShotPhysicsConstraintSetEnableMotorClass.methods = gOneShotPhysicsConstraintSetEnableMotorClassMethods + 2;
-            __cxa_guard_release(&gOneShotPhysicsConstraintSetEnableMotorClassGuard);
-        }
-    }
-    if (__builtin_expect_with_probability(requested == &gOneShotPhysicsConstraintSetEnableMotorClass, true, 0.01))
-        return node;
-    return castNode_81089870(node, requested);
-}
-
-[[gnu::noinline]] void* OneShotPhysicsConstraintSetMotorForce::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotPhysicsConstraintSetMotorForceClassGuard);
-    if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotPhysicsConstraintSetMotorForceClassGuard)) {
-            gOneShotPhysicsConstraintSetMotorForceClass.methods = gOneShotPhysicsConstraintSetMotorForceClassMethods + 2;
-            __cxa_guard_release(&gOneShotPhysicsConstraintSetMotorForceClassGuard);
-        }
-    }
-    if (__builtin_expect_with_probability(requested == &gOneShotPhysicsConstraintSetMotorForceClass, true, 0.01))
-        return node;
-    return castNode_81089870(node, requested);
-}
-
-[[gnu::noinline]] void* OneShotPhysicsConstraintSetMotorVelocity::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotPhysicsConstraintSetMotorVelocityClassGuard);
-    if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotPhysicsConstraintSetMotorVelocityClassGuard)) {
-            gOneShotPhysicsConstraintSetMotorVelocityClass.methods = gOneShotPhysicsConstraintSetMotorVelocityClassMethods + 2;
-            __cxa_guard_release(&gOneShotPhysicsConstraintSetMotorVelocityClassGuard);
-        }
-    }
-    if (__builtin_expect_with_probability(requested == &gOneShotPhysicsConstraintSetMotorVelocityClass, true, 0.01))
-        return node;
-    return castNode_81089870(node, requested);
-}
-
-[[gnu::noinline]] void* OneShotPhysicsElasticBodyOperationApplySphereForceImmediate::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotPhysicsElasticBodyOperationApplySphereForceImmediateClassGuard);
-    if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotPhysicsElasticBodyOperationApplySphereForceImmediateClassGuard)) {
-            gOneShotPhysicsElasticBodyOperationApplySphereForceImmediateClass.methods = gOneShotPhysicsElasticBodyOperationApplySphereForceImmediateClassMethods + 2;
-            __cxa_guard_release(&gOneShotPhysicsElasticBodyOperationApplySphereForceImmediateClassGuard);
-        }
-    }
-    if (__builtin_expect_with_probability(requested == &gOneShotPhysicsElasticBodyOperationApplySphereForceImmediateClass, true, 0.01))
-        return node;
-    return castNode_81089870(node, requested);
-}
-
-[[gnu::noinline]] void* OneShotPhysicsFootIKForceApply::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotPhysicsFootIKForceApplyClassGuard);
-    if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotPhysicsFootIKForceApplyClassGuard)) {
-            gOneShotPhysicsFootIKForceApplyClass.methods = gOneShotPhysicsFootIKForceApplyClassMethods + 2;
-            __cxa_guard_release(&gOneShotPhysicsFootIKForceApplyClassGuard);
-        }
-    }
-    if (__builtin_expect_with_probability(requested == &gOneShotPhysicsFootIKForceApplyClass, true, 0.01))
-        return node;
-    return castNode_81089870(node, requested);
-}
-
-[[gnu::noinline]] void* OneShotPhysicsIsRigidBodyMode::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotPhysicsIsRigidBodyModeClassGuard);
-    if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotPhysicsIsRigidBodyModeClassGuard)) {
-            gOneShotPhysicsIsRigidBodyModeClass.methods = gOneShotPhysicsIsRigidBodyModeClassMethods + 2;
-            __cxa_guard_release(&gOneShotPhysicsIsRigidBodyModeClassGuard);
-        }
-    }
-    if (__builtin_expect_with_probability(requested == &gOneShotPhysicsIsRigidBodyModeClass, true, 0.01))
-        return node;
-    return castNode_81089870(node, requested);
-}
-
-[[gnu::noinline]] void* OneShotPhysicsMainRigidBodyForceActivate::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotPhysicsMainRigidBodyForceActivateClassGuard);
-    if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotPhysicsMainRigidBodyForceActivateClassGuard)) {
-            gOneShotPhysicsMainRigidBodyForceActivateClass.methods = gOneShotPhysicsMainRigidBodyForceActivateClassMethods + 2;
-            __cxa_guard_release(&gOneShotPhysicsMainRigidBodyForceActivateClassGuard);
-        }
-    }
-    if (__builtin_expect_with_probability(requested == &gOneShotPhysicsMainRigidBodyForceActivateClass, true, 0.01))
-        return node;
-    return castNode_81089870(node, requested);
-}
-
-[[gnu::noinline]] void* OneShotPhysicsMatterRigidBodyChangeSubLayerEntity::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotPhysicsMatterRigidBodyChangeSubLayerEntityClassGuard);
-    if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotPhysicsMatterRigidBodyChangeSubLayerEntityClassGuard)) {
-            gOneShotPhysicsMatterRigidBodyChangeSubLayerEntityClass.methods = gOneShotPhysicsMatterRigidBodyChangeSubLayerEntityClassMethods + 2;
-            __cxa_guard_release(&gOneShotPhysicsMatterRigidBodyChangeSubLayerEntityClassGuard);
-        }
-    }
-    if (__builtin_expect_with_probability(requested == &gOneShotPhysicsMatterRigidBodyChangeSubLayerEntityClass, true, 0.01))
-        return node;
-    return castNode_81089870(node, requested);
-}
-
-[[gnu::noinline]] void* OneShotPhysicsMatterRigidBodySetContactMassScale::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotPhysicsMatterRigidBodySetContactMassScaleClassGuard);
-    if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotPhysicsMatterRigidBodySetContactMassScaleClassGuard)) {
-            gOneShotPhysicsMatterRigidBodySetContactMassScaleClass.methods = gOneShotPhysicsMatterRigidBodySetContactMassScaleClassMethods + 2;
-            __cxa_guard_release(&gOneShotPhysicsMatterRigidBodySetContactMassScaleClassGuard);
-        }
-    }
-    if (__builtin_expect_with_probability(requested == &gOneShotPhysicsMatterRigidBodySetContactMassScaleClass, true, 0.01))
-        return node;
-    return castNode_81089870(node, requested);
-}
-
-[[gnu::noinline]] void* OneShotPhysicsRemoveBulletBody::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotPhysicsRemoveBulletBodyClassGuard);
-    if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotPhysicsRemoveBulletBodyClassGuard)) {
-            gOneShotPhysicsRemoveBulletBodyClass.methods = gOneShotPhysicsRemoveBulletBodyClassMethods + 2;
-            __cxa_guard_release(&gOneShotPhysicsRemoveBulletBodyClassGuard);
-        }
-    }
-    if (__builtin_expect_with_probability(requested == &gOneShotPhysicsRemoveBulletBodyClass, true, 0.01))
-        return node;
-    return castNode_81089870(node, requested);
-}
-
-[[gnu::noinline]] void* OneShotPhysicsRemoveConstraintFromWorld::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotPhysicsRemoveConstraintFromWorldClassGuard);
-    if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotPhysicsRemoveConstraintFromWorldClassGuard)) {
-            gOneShotPhysicsRemoveConstraintFromWorldClass.methods = gOneShotPhysicsRemoveConstraintFromWorldClassMethods + 2;
-            __cxa_guard_release(&gOneShotPhysicsRemoveConstraintFromWorldClassGuard);
-        }
-    }
-    if (__builtin_expect_with_probability(requested == &gOneShotPhysicsRemoveConstraintFromWorldClass, true, 0.01))
-        return node;
-    return castNode_81089870(node, requested);
-}
-
-[[gnu::noinline]] void* OneShotPhysicsRequestClothWarp::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotPhysicsRequestClothWarpClassGuard);
-    if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotPhysicsRequestClothWarpClassGuard)) {
-            gOneShotPhysicsRequestClothWarpClass.methods = gOneShotPhysicsRequestClothWarpClassMethods + 2;
-            __cxa_guard_release(&gOneShotPhysicsRequestClothWarpClassGuard);
-        }
-    }
-    if (__builtin_expect_with_probability(requested == &gOneShotPhysicsRequestClothWarpClass, true, 0.01))
-        return node;
-    return castNode_81089870(node, requested);
-}
-
-[[gnu::noinline]] void* OneShotPhysicsRequestRemoveControllerSensor::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotPhysicsRequestRemoveControllerSensorClassGuard);
-    if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotPhysicsRequestRemoveControllerSensorClassGuard)) {
-            gOneShotPhysicsRequestRemoveControllerSensorClass.methods = gOneShotPhysicsRequestRemoveControllerSensorClassMethods + 2;
-            __cxa_guard_release(&gOneShotPhysicsRequestRemoveControllerSensorClassGuard);
-        }
-    }
-    if (__builtin_expect_with_probability(requested == &gOneShotPhysicsRequestRemoveControllerSensorClass, true, 0.01))
-        return node;
-    return castNode_81089870(node, requested);
-}
-
-[[gnu::noinline]] void* OneShotPhysicsResetSystemGroupID::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotPhysicsResetSystemGroupIDClassGuard);
-    if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotPhysicsResetSystemGroupIDClassGuard)) {
-            gOneShotPhysicsResetSystemGroupIDClass.methods = gOneShotPhysicsResetSystemGroupIDClassMethods + 2;
-            __cxa_guard_release(&gOneShotPhysicsResetSystemGroupIDClassGuard);
-        }
-    }
-    if (__builtin_expect_with_probability(requested == &gOneShotPhysicsResetSystemGroupIDClass, true, 0.01))
-        return node;
-    return castNode_81089870(node, requested);
-}
-
-[[gnu::noinline]] void* OneShotPhysicsResetSystemGroupIDEntity::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotPhysicsResetSystemGroupIDEntityClassGuard);
-    if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotPhysicsResetSystemGroupIDEntityClassGuard)) {
-            gOneShotPhysicsResetSystemGroupIDEntityClass.methods = gOneShotPhysicsResetSystemGroupIDEntityClassMethods + 2;
-            __cxa_guard_release(&gOneShotPhysicsResetSystemGroupIDEntityClassGuard);
-        }
-    }
-    if (__builtin_expect_with_probability(requested == &gOneShotPhysicsResetSystemGroupIDEntityClass, true, 0.01))
-        return node;
-    return castNode_81089870(node, requested);
-}
-
-[[gnu::noinline]] void* OneShotPhysicsRigidBodyChangeEnableLayerMask::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotPhysicsRigidBodyChangeEnableLayerMaskClassGuard);
-    if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotPhysicsRigidBodyChangeEnableLayerMaskClassGuard)) {
-            gOneShotPhysicsRigidBodyChangeEnableLayerMaskClass.methods = gOneShotPhysicsRigidBodyChangeEnableLayerMaskClassMethods + 2;
-            __cxa_guard_release(&gOneShotPhysicsRigidBodyChangeEnableLayerMaskClassGuard);
-        }
-    }
-    if (__builtin_expect_with_probability(requested == &gOneShotPhysicsRigidBodyChangeEnableLayerMaskClass, true, 0.01))
-        return node;
-    return castNode_81089870(node, requested);
-}
-
-[[gnu::noinline]] void* OneShotPhysicsRigidBodyChangeEnableSubLayerMask::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotPhysicsRigidBodyChangeEnableSubLayerMaskClassGuard);
-    if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotPhysicsRigidBodyChangeEnableSubLayerMaskClassGuard)) {
-            gOneShotPhysicsRigidBodyChangeEnableSubLayerMaskClass.methods = gOneShotPhysicsRigidBodyChangeEnableSubLayerMaskClassMethods + 2;
-            __cxa_guard_release(&gOneShotPhysicsRigidBodyChangeEnableSubLayerMaskClassGuard);
-        }
-    }
-    if (__builtin_expect_with_probability(requested == &gOneShotPhysicsRigidBodyChangeEnableSubLayerMaskClass, true, 0.01))
-        return node;
-    return castNode_81089870(node, requested);
-}
-
-[[gnu::noinline]] void* OneShotPhysicsRigidBodyChangeMotionProperties::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotPhysicsRigidBodyChangeMotionPropertiesClassGuard);
-    if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotPhysicsRigidBodyChangeMotionPropertiesClassGuard)) {
-            gOneShotPhysicsRigidBodyChangeMotionPropertiesClass.methods = gOneShotPhysicsRigidBodyChangeMotionPropertiesClassMethods + 2;
-            __cxa_guard_release(&gOneShotPhysicsRigidBodyChangeMotionPropertiesClassGuard);
-        }
-    }
-    if (__builtin_expect_with_probability(requested == &gOneShotPhysicsRigidBodyChangeMotionPropertiesClass, true, 0.01))
-        return node;
-    return castNode_81089870(node, requested);
-}
-
-[[gnu::noinline]] void* OneShotPhysicsRigidBodyChangePositionAndRotation::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotPhysicsRigidBodyChangePositionAndRotationClassGuard);
-    if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotPhysicsRigidBodyChangePositionAndRotationClassGuard)) {
-            gOneShotPhysicsRigidBodyChangePositionAndRotationClass.methods = gOneShotPhysicsRigidBodyChangePositionAndRotationClassMethods + 2;
-            __cxa_guard_release(&gOneShotPhysicsRigidBodyChangePositionAndRotationClassGuard);
-        }
-    }
-    if (__builtin_expect_with_probability(requested == &gOneShotPhysicsRigidBodyChangePositionAndRotationClass, true, 0.01))
-        return node;
-    return castNode_81089870(node, requested);
-}
-
-[[gnu::noinline]] void* OneShotPhysicsRigidBodyChangeShape::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotPhysicsRigidBodyChangeShapeClassGuard);
-    if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotPhysicsRigidBodyChangeShapeClassGuard)) {
-            gOneShotPhysicsRigidBodyChangeShapeClass.methods = gOneShotPhysicsRigidBodyChangeShapeClassMethods + 2;
-            __cxa_guard_release(&gOneShotPhysicsRigidBodyChangeShapeClassGuard);
-        }
-    }
-    if (__builtin_expect_with_probability(requested == &gOneShotPhysicsRigidBodyChangeShapeClass, true, 0.01))
-        return node;
-    return castNode_81089870(node, requested);
-}
-
-[[gnu::noinline]] void* OneShotPhysicsRigidBodyChangeShapeSpecific::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotPhysicsRigidBodyChangeShapeSpecificClassGuard);
-    if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotPhysicsRigidBodyChangeShapeSpecificClassGuard)) {
-            gOneShotPhysicsRigidBodyChangeShapeSpecificClass.methods = gOneShotPhysicsRigidBodyChangeShapeSpecificClassMethods + 2;
-            __cxa_guard_release(&gOneShotPhysicsRigidBodyChangeShapeSpecificClassGuard);
-        }
-    }
-    if (__builtin_expect_with_probability(requested == &gOneShotPhysicsRigidBodyChangeShapeSpecificClass, true, 0.01))
-        return node;
-    return castNode_81089870(node, requested);
-}
-
-[[gnu::noinline]] void* OneShotPhysicsRigidBodyEntityApplyLinearImpulse::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotPhysicsRigidBodyEntityApplyLinearImpulseClassGuard);
-    if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotPhysicsRigidBodyEntityApplyLinearImpulseClassGuard)) {
-            gOneShotPhysicsRigidBodyEntityApplyLinearImpulseClass.methods = gOneShotPhysicsRigidBodyEntityApplyLinearImpulseClassMethods + 2;
-            __cxa_guard_release(&gOneShotPhysicsRigidBodyEntityApplyLinearImpulseClassGuard);
-        }
-    }
-    if (__builtin_expect_with_probability(requested == &gOneShotPhysicsRigidBodyEntityApplyLinearImpulseClass, true, 0.01))
-        return node;
-    return castNode_81089870(node, requested);
-}
-
-[[gnu::noinline]] void* OneShotPhysicsRigidBodyEntityApplyPointImpulse::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotPhysicsRigidBodyEntityApplyPointImpulseClassGuard);
-    if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotPhysicsRigidBodyEntityApplyPointImpulseClassGuard)) {
-            gOneShotPhysicsRigidBodyEntityApplyPointImpulseClass.methods = gOneShotPhysicsRigidBodyEntityApplyPointImpulseClassMethods + 2;
-            __cxa_guard_release(&gOneShotPhysicsRigidBodyEntityApplyPointImpulseClassGuard);
-        }
-    }
-    if (__builtin_expect_with_probability(requested == &gOneShotPhysicsRigidBodyEntityApplyPointImpulseClass, true, 0.01))
-        return node;
-    return castNode_81089870(node, requested);
-}
-
-[[gnu::noinline]] void* OneShotPhysicsRigidBodyEntitySetMass::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotPhysicsRigidBodyEntitySetMassClassGuard);
-    if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotPhysicsRigidBodyEntitySetMassClassGuard)) {
-            gOneShotPhysicsRigidBodyEntitySetMassClass.methods = gOneShotPhysicsRigidBodyEntitySetMassClassMethods + 2;
-            __cxa_guard_release(&gOneShotPhysicsRigidBodyEntitySetMassClassGuard);
-        }
-    }
-    if (__builtin_expect_with_probability(requested == &gOneShotPhysicsRigidBodyEntitySetMassClass, true, 0.01))
-        return node;
-    return castNode_81089870(node, requested);
-}
-
-[[gnu::noinline]] void* OneShotPhysicsRigidBodyRequestAddToWorldByInput::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotPhysicsRigidBodyRequestAddToWorldByInputClassGuard);
-    if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotPhysicsRigidBodyRequestAddToWorldByInputClassGuard)) {
-            gOneShotPhysicsRigidBodyRequestAddToWorldByInputClass.methods = gOneShotPhysicsRigidBodyRequestAddToWorldByInputClassMethods + 2;
-            __cxa_guard_release(&gOneShotPhysicsRigidBodyRequestAddToWorldByInputClassGuard);
-        }
-    }
-    if (__builtin_expect_with_probability(requested == &gOneShotPhysicsRigidBodyRequestAddToWorldByInputClass, true, 0.01))
-        return node;
-    return castNode_81089870(node, requested);
-}
-
-[[gnu::noinline]] void* OneShotPhysicsRigidBodyRequestRemoveFromWorldByInput::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotPhysicsRigidBodyRequestRemoveFromWorldByInputClassGuard);
-    if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotPhysicsRigidBodyRequestRemoveFromWorldByInputClassGuard)) {
-            gOneShotPhysicsRigidBodyRequestRemoveFromWorldByInputClass.methods = gOneShotPhysicsRigidBodyRequestRemoveFromWorldByInputClassMethods + 2;
-            __cxa_guard_release(&gOneShotPhysicsRigidBodyRequestRemoveFromWorldByInputClassGuard);
-        }
-    }
-    if (__builtin_expect_with_probability(requested == &gOneShotPhysicsRigidBodyRequestRemoveFromWorldByInputClass, true, 0.01))
-        return node;
-    return castNode_81089870(node, requested);
-}
-
-[[gnu::noinline]] void* OneShotPhysicsRigidBodySensorChangeEnableLayerMask::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotPhysicsRigidBodySensorChangeEnableLayerMaskClassGuard);
-    if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotPhysicsRigidBodySensorChangeEnableLayerMaskClassGuard)) {
-            gOneShotPhysicsRigidBodySensorChangeEnableLayerMaskClass.methods = gOneShotPhysicsRigidBodySensorChangeEnableLayerMaskClassMethods + 2;
-            __cxa_guard_release(&gOneShotPhysicsRigidBodySensorChangeEnableLayerMaskClassGuard);
-        }
-    }
-    if (__builtin_expect_with_probability(requested == &gOneShotPhysicsRigidBodySensorChangeEnableLayerMaskClass, true, 0.01))
-        return node;
-    return castNode_81089870(node, requested);
-}
-
-[[gnu::noinline]] void* OneShotPhysicsRigidBodySetLinearVelocityToMoveTo::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotPhysicsRigidBodySetLinearVelocityToMoveToClassGuard);
-    if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotPhysicsRigidBodySetLinearVelocityToMoveToClassGuard)) {
-            gOneShotPhysicsRigidBodySetLinearVelocityToMoveToClass.methods = gOneShotPhysicsRigidBodySetLinearVelocityToMoveToClassMethods + 2;
-            __cxa_guard_release(&gOneShotPhysicsRigidBodySetLinearVelocityToMoveToClassGuard);
-        }
-    }
-    if (__builtin_expect_with_probability(requested == &gOneShotPhysicsRigidBodySetLinearVelocityToMoveToClass, true, 0.01))
-        return node;
-    return castNode_81089870(node, requested);
-}
-
-[[gnu::noinline]] void* OneShotPhysicsRigidBodySetVelocityMps::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotPhysicsRigidBodySetVelocityMpsClassGuard);
-    if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotPhysicsRigidBodySetVelocityMpsClassGuard)) {
-            gOneShotPhysicsRigidBodySetVelocityMpsClass.methods = gOneShotPhysicsRigidBodySetVelocityMpsClassMethods + 2;
-            __cxa_guard_release(&gOneShotPhysicsRigidBodySetVelocityMpsClassGuard);
-        }
-    }
-    if (__builtin_expect_with_probability(requested == &gOneShotPhysicsRigidBodySetVelocityMpsClass, true, 0.01))
-        return node;
-    return castNode_81089870(node, requested);
-}
-
-[[gnu::noinline]] void* OneShotPhysicsSetActivateTailBoneController::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotPhysicsSetActivateTailBoneControllerClassGuard);
-    if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotPhysicsSetActivateTailBoneControllerClassGuard)) {
-            gOneShotPhysicsSetActivateTailBoneControllerClass.methods = gOneShotPhysicsSetActivateTailBoneControllerClassMethods + 2;
-            __cxa_guard_release(&gOneShotPhysicsSetActivateTailBoneControllerClassGuard);
-        }
-    }
-    if (__builtin_expect_with_probability(requested == &gOneShotPhysicsSetActivateTailBoneControllerClass, true, 0.01))
-        return node;
-    return castNode_81089870(node, requested);
-}
-
-[[gnu::noinline]] void* OneShotPhysicsSetAxisRotationBoneModifierAxis::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotPhysicsSetAxisRotationBoneModifierAxisClassGuard);
-    if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotPhysicsSetAxisRotationBoneModifierAxisClassGuard)) {
-            gOneShotPhysicsSetAxisRotationBoneModifierAxisClass.methods = gOneShotPhysicsSetAxisRotationBoneModifierAxisClassMethods + 2;
-            __cxa_guard_release(&gOneShotPhysicsSetAxisRotationBoneModifierAxisClassGuard);
-        }
-    }
-    if (__builtin_expect_with_probability(requested == &gOneShotPhysicsSetAxisRotationBoneModifierAxisClass, true, 0.01))
-        return node;
-    return castNode_81089870(node, requested);
-}
-
-[[gnu::noinline]] void* OneShotPhysicsSetBoneModifierPause::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotPhysicsSetBoneModifierPauseClassGuard);
-    if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotPhysicsSetBoneModifierPauseClassGuard)) {
-            gOneShotPhysicsSetBoneModifierPauseClass.methods = gOneShotPhysicsSetBoneModifierPauseClassMethods + 2;
-            __cxa_guard_release(&gOneShotPhysicsSetBoneModifierPauseClassGuard);
-        }
-    }
-    if (__builtin_expect_with_probability(requested == &gOneShotPhysicsSetBoneModifierPauseClass, true, 0.01))
-        return node;
-    return castNode_81089870(node, requested);
-}
-
-[[gnu::noinline]] void* OneShotPhysicsSetBoneRotationLimitModification::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotPhysicsSetBoneRotationLimitModificationClassGuard);
-    if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotPhysicsSetBoneRotationLimitModificationClassGuard)) {
-            gOneShotPhysicsSetBoneRotationLimitModificationClass.methods = gOneShotPhysicsSetBoneRotationLimitModificationClassMethods + 2;
-            __cxa_guard_release(&gOneShotPhysicsSetBoneRotationLimitModificationClassGuard);
-        }
-    }
-    if (__builtin_expect_with_probability(requested == &gOneShotPhysicsSetBoneRotationLimitModificationClass, true, 0.01))
-        return node;
-    return castNode_81089870(node, requested);
-}
-
-[[gnu::noinline]] void* OneShotPhysicsSetCharacterControllerUpdateRotateType::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotPhysicsSetCharacterControllerUpdateRotateTypeClassGuard);
-    if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotPhysicsSetCharacterControllerUpdateRotateTypeClassGuard)) {
-            gOneShotPhysicsSetCharacterControllerUpdateRotateTypeClass.methods = gOneShotPhysicsSetCharacterControllerUpdateRotateTypeClassMethods + 2;
-            __cxa_guard_release(&gOneShotPhysicsSetCharacterControllerUpdateRotateTypeClassGuard);
-        }
-    }
-    if (__builtin_expect_with_probability(requested == &gOneShotPhysicsSetCharacterControllerUpdateRotateTypeClass, true, 0.01))
-        return node;
-    return castNode_81089870(node, requested);
-}
-
-[[gnu::noinline]] void* OneShotPhysicsSetEnableHandIK::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotPhysicsSetEnableHandIKClassGuard);
-    if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotPhysicsSetEnableHandIKClassGuard)) {
-            gOneShotPhysicsSetEnableHandIKClass.methods = gOneShotPhysicsSetEnableHandIKClassMethods + 2;
-            __cxa_guard_release(&gOneShotPhysicsSetEnableHandIKClassGuard);
-        }
-    }
-    if (__builtin_expect_with_probability(requested == &gOneShotPhysicsSetEnableHandIKClass, true, 0.01))
-        return node;
-    return castNode_81089870(node, requested);
-}
-
-[[gnu::noinline]] void* OneShotPhysicsSetFootIKDisable::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotPhysicsSetFootIKDisableClassGuard);
-    if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotPhysicsSetFootIKDisableClassGuard)) {
-            gOneShotPhysicsSetFootIKDisableClass.methods = gOneShotPhysicsSetFootIKDisableClassMethods + 2;
-            __cxa_guard_release(&gOneShotPhysicsSetFootIKDisableClassGuard);
-        }
-    }
-    if (__builtin_expect_with_probability(requested == &gOneShotPhysicsSetFootIKDisableClass, true, 0.01))
-        return node;
-    return castNode_81089870(node, requested);
-}
-
-[[gnu::noinline]] void* OneShotPhysicsSetForceFieldParam::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotPhysicsSetForceFieldParamClassGuard);
-    if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotPhysicsSetForceFieldParamClassGuard)) {
-            gOneShotPhysicsSetForceFieldParamClass.methods = gOneShotPhysicsSetForceFieldParamClassMethods + 2;
-            __cxa_guard_release(&gOneShotPhysicsSetForceFieldParamClassGuard);
-        }
-    }
-    if (__builtin_expect_with_probability(requested == &gOneShotPhysicsSetForceFieldParamClass, true, 0.01))
-        return node;
-    return castNode_81089870(node, requested);
-}
-
-[[gnu::noinline]] void* OneShotPhysicsSetFrictionScale::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotPhysicsSetFrictionScaleClassGuard);
-    if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotPhysicsSetFrictionScaleClassGuard)) {
-            gOneShotPhysicsSetFrictionScaleClass.methods = gOneShotPhysicsSetFrictionScaleClassMethods + 2;
-            __cxa_guard_release(&gOneShotPhysicsSetFrictionScaleClassGuard);
-        }
-    }
-    if (__builtin_expect_with_probability(requested == &gOneShotPhysicsSetFrictionScaleClass, true, 0.01))
-        return node;
-    return castNode_81089870(node, requested);
-}
-
-[[gnu::noinline]] void* OneShotPhysicsSetLinearVelocity::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotPhysicsSetLinearVelocityClassGuard);
-    if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotPhysicsSetLinearVelocityClassGuard)) {
-            gOneShotPhysicsSetLinearVelocityClass.methods = gOneShotPhysicsSetLinearVelocityClassMethods + 2;
-            __cxa_guard_release(&gOneShotPhysicsSetLinearVelocityClassGuard);
-        }
-    }
-    if (__builtin_expect_with_probability(requested == &gOneShotPhysicsSetLinearVelocityClass, true, 0.01))
-        return node;
-    return castNode_81089870(node, requested);
-}
-
-[[gnu::noinline]] void* OneShotPhysicsSetSystemGroupIDAllByActor::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotPhysicsSetSystemGroupIDAllByActorClassGuard);
-    if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotPhysicsSetSystemGroupIDAllByActorClassGuard)) {
-            gOneShotPhysicsSetSystemGroupIDAllByActorClass.methods = gOneShotPhysicsSetSystemGroupIDAllByActorClassMethods + 2;
-            __cxa_guard_release(&gOneShotPhysicsSetSystemGroupIDAllByActorClassGuard);
-        }
-    }
-    if (__builtin_expect_with_probability(requested == &gOneShotPhysicsSetSystemGroupIDAllByActorClass, true, 0.01))
-        return node;
-    return castNode_81089870(node, requested);
-}
-
-[[gnu::noinline]] void* OneShotPhysicsSetSystemGroupIDEntityByActor::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotPhysicsSetSystemGroupIDEntityByActorClassGuard);
-    if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotPhysicsSetSystemGroupIDEntityByActorClassGuard)) {
-            gOneShotPhysicsSetSystemGroupIDEntityByActorClass.methods = gOneShotPhysicsSetSystemGroupIDEntityByActorClassMethods + 2;
-            __cxa_guard_release(&gOneShotPhysicsSetSystemGroupIDEntityByActorClassGuard);
-        }
-    }
-    if (__builtin_expect_with_probability(requested == &gOneShotPhysicsSetSystemGroupIDEntityByActorClass, true, 0.01))
-        return node;
-    return castNode_81089870(node, requested);
-}
-
-[[gnu::noinline]] void* OneShotPhysicsSliderConstraintSetSliderLimit::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotPhysicsSliderConstraintSetSliderLimitClassGuard);
-    if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotPhysicsSliderConstraintSetSliderLimitClassGuard)) {
-            gOneShotPhysicsSliderConstraintSetSliderLimitClass.methods = gOneShotPhysicsSliderConstraintSetSliderLimitClassMethods + 2;
-            __cxa_guard_release(&gOneShotPhysicsSliderConstraintSetSliderLimitClassGuard);
-        }
-    }
-    if (__builtin_expect_with_probability(requested == &gOneShotPhysicsSliderConstraintSetSliderLimitClass, true, 0.01))
-        return node;
-    return castNode_81089870(node, requested);
-}
-
-[[gnu::noinline]] void* OneShotPhysicsSpecificRigidBodyChangeShape::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotPhysicsSpecificRigidBodyChangeShapeClassGuard);
-    if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotPhysicsSpecificRigidBodyChangeShapeClassGuard)) {
-            gOneShotPhysicsSpecificRigidBodyChangeShapeClass.methods = gOneShotPhysicsSpecificRigidBodyChangeShapeClassMethods + 2;
-            __cxa_guard_release(&gOneShotPhysicsSpecificRigidBodyChangeShapeClassGuard);
-        }
-    }
-    if (__builtin_expect_with_probability(requested == &gOneShotPhysicsSpecificRigidBodyChangeShapeClass, true, 0.01))
-        return node;
-    return castNode_81089870(node, requested);
-}
-
-[[gnu::noinline]] void* OneShotPhysicsTailBoneChangeCurrentParamVariationByName::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotPhysicsTailBoneChangeCurrentParamVariationByNameClassGuard);
-    if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotPhysicsTailBoneChangeCurrentParamVariationByNameClassGuard)) {
-            gOneShotPhysicsTailBoneChangeCurrentParamVariationByNameClass.methods = gOneShotPhysicsTailBoneChangeCurrentParamVariationByNameClassMethods + 2;
-            __cxa_guard_release(&gOneShotPhysicsTailBoneChangeCurrentParamVariationByNameClassGuard);
-        }
-    }
-    if (__builtin_expect_with_probability(requested == &gOneShotPhysicsTailBoneChangeCurrentParamVariationByNameClass, true, 0.01))
-        return node;
-    return castNode_81089870(node, requested);
-}
-
-[[gnu::noinline]] void* OneShotPlayAutoFixedTune::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotPlayAutoFixedTuneClassGuard);
-    if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotPlayAutoFixedTuneClassGuard)) {
-            gOneShotPlayAutoFixedTuneClass.methods = gOneShotPlayAutoFixedTuneClassMethods + 2;
-            __cxa_guard_release(&gOneShotPlayAutoFixedTuneClassGuard);
-        }
-    }
-    if (__builtin_expect_with_probability(requested == &gOneShotPlayAutoFixedTuneClass, true, 0.01))
-        return node;
-    return castNode_81089870(node, requested);
-}
-
-[[gnu::noinline]] void* OneShotPlayExample::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotPlayExampleClassGuard);
-    if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotPlayExampleClassGuard)) {
-            gOneShotPlayExampleClass.methods = gOneShotPlayExampleClassMethods + 2;
-            __cxa_guard_release(&gOneShotPlayExampleClassGuard);
-        }
-    }
-    if (__builtin_expect_with_probability(requested == &gOneShotPlayExampleClass, true, 0.01))
-        return node;
-    return castNode_81089870(node, requested);
-}
-
-[[gnu::noinline]] void* OneShotPlayScarecrowSongForEnding::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotPlayScarecrowSongForEndingClassGuard);
-    if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotPlayScarecrowSongForEndingClassGuard)) {
-            gOneShotPlayScarecrowSongForEndingClass.methods = gOneShotPlayScarecrowSongForEndingClassMethods + 2;
-            __cxa_guard_release(&gOneShotPlayScarecrowSongForEndingClassGuard);
-        }
-    }
-    if (__builtin_expect_with_probability(requested == &gOneShotPlayScarecrowSongForEndingClass, true, 0.01))
-        return node;
-    return castNode_81089870(node, requested);
-}
-
-[[gnu::noinline]] void* OneShotPlayedNaviEvent::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotPlayedNaviEventClassGuard);
+extern long long ggame_ai__OneShotPhysicsChangeRigidBodyEnableLayerMaskByLayerHitMaskSensorClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotPhysicsChangeRigidBodyEnableLayerMaskByLayerHitMaskSensorClass;
+extern const void* const* const ggame_ai__OneShotPhysicsChangeRigidBodyEnableLayerMaskByLayerHitMaskSensorClassMethods;
+void* castNode_81089870(void* node, const ::game::cls::ClassDescriptor* requested);
+extern long long ggame_ai__OneShotPhysicsChangeRigidBodyLayerBitFlagSensorClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotPhysicsChangeRigidBodyLayerBitFlagSensorClass;
+extern const void* const* const ggame_ai__OneShotPhysicsChangeRigidBodyLayerBitFlagSensorClassMethods;
+extern long long ggame_ai__OneShotPhysicsChangeRigidBodyLayerEntityClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotPhysicsChangeRigidBodyLayerEntityClass;
+extern const void* const* const ggame_ai__OneShotPhysicsChangeRigidBodyLayerEntityClassMethods;
+extern long long ggame_ai__OneShotPhysicsChangeRigidBodyMotionTypeEntityClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotPhysicsChangeRigidBodyMotionTypeEntityClass;
+extern const void* const* const ggame_ai__OneShotPhysicsChangeRigidBodyMotionTypeEntityClassMethods;
+extern long long ggame_ai__OneShotPhysicsChangeShapeSphereClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotPhysicsChangeShapeSphereClass;
+extern const void* const* const ggame_ai__OneShotPhysicsChangeShapeSphereClassMethods;
+extern long long ggame_ai__OneShotPhysicsConstraintSetEnableMotorClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotPhysicsConstraintSetEnableMotorClass;
+extern const void* const* const ggame_ai__OneShotPhysicsConstraintSetEnableMotorClassMethods;
+extern long long ggame_ai__OneShotPhysicsConstraintSetMotorForceClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotPhysicsConstraintSetMotorForceClass;
+extern const void* const* const ggame_ai__OneShotPhysicsConstraintSetMotorForceClassMethods;
+extern long long ggame_ai__OneShotPhysicsConstraintSetMotorVelocityClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotPhysicsConstraintSetMotorVelocityClass;
+extern const void* const* const ggame_ai__OneShotPhysicsConstraintSetMotorVelocityClassMethods;
+extern long long ggame_ai__OneShotPhysicsElasticBodyOperationApplySphereForceImmediateClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotPhysicsElasticBodyOperationApplySphereForceImmediateClass;
+extern const void* const* const ggame_ai__OneShotPhysicsElasticBodyOperationApplySphereForceImmediateClassMethods;
+extern long long ggame_ai__OneShotPhysicsFootIKForceApplyClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotPhysicsFootIKForceApplyClass;
+extern const void* const* const ggame_ai__OneShotPhysicsFootIKForceApplyClassMethods;
+extern long long ggame_ai__OneShotPhysicsIsRigidBodyModeClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotPhysicsIsRigidBodyModeClass;
+extern const void* const* const ggame_ai__OneShotPhysicsIsRigidBodyModeClassMethods;
+extern long long ggame_ai__OneShotPhysicsMainRigidBodyForceActivateClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotPhysicsMainRigidBodyForceActivateClass;
+extern const void* const* const ggame_ai__OneShotPhysicsMainRigidBodyForceActivateClassMethods;
+extern long long ggame_ai__OneShotPhysicsMatterRigidBodyChangeSubLayerEntityClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotPhysicsMatterRigidBodyChangeSubLayerEntityClass;
+extern const void* const* const ggame_ai__OneShotPhysicsMatterRigidBodyChangeSubLayerEntityClassMethods;
+extern long long ggame_ai__OneShotPhysicsMatterRigidBodySetContactMassScaleClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotPhysicsMatterRigidBodySetContactMassScaleClass;
+extern const void* const* const ggame_ai__OneShotPhysicsMatterRigidBodySetContactMassScaleClassMethods;
+extern long long ggame_ai__OneShotPhysicsRemoveBulletBodyClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotPhysicsRemoveBulletBodyClass;
+extern const void* const* const ggame_ai__OneShotPhysicsRemoveBulletBodyClassMethods;
+extern long long ggame_ai__OneShotPhysicsRemoveConstraintFromWorldClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotPhysicsRemoveConstraintFromWorldClass;
+extern const void* const* const ggame_ai__OneShotPhysicsRemoveConstraintFromWorldClassMethods;
+extern long long ggame_ai__OneShotPhysicsRequestClothWarpClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotPhysicsRequestClothWarpClass;
+extern const void* const* const ggame_ai__OneShotPhysicsRequestClothWarpClassMethods;
+extern long long ggame_ai__OneShotPhysicsRequestRemoveControllerSensorClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotPhysicsRequestRemoveControllerSensorClass;
+extern const void* const* const ggame_ai__OneShotPhysicsRequestRemoveControllerSensorClassMethods;
+extern long long ggame_ai__OneShotPhysicsResetSystemGroupIDClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotPhysicsResetSystemGroupIDClass;
+extern const void* const* const ggame_ai__OneShotPhysicsResetSystemGroupIDClassMethods;
+extern long long ggame_ai__OneShotPhysicsResetSystemGroupIDEntityClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotPhysicsResetSystemGroupIDEntityClass;
+extern const void* const* const ggame_ai__OneShotPhysicsResetSystemGroupIDEntityClassMethods;
+extern long long ggame_ai__OneShotPhysicsRigidBodyChangeEnableLayerMaskClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotPhysicsRigidBodyChangeEnableLayerMaskClass;
+extern const void* const* const ggame_ai__OneShotPhysicsRigidBodyChangeEnableLayerMaskClassMethods;
+extern long long ggame_ai__OneShotPhysicsRigidBodyChangeEnableSubLayerMaskClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotPhysicsRigidBodyChangeEnableSubLayerMaskClass;
+extern const void* const* const ggame_ai__OneShotPhysicsRigidBodyChangeEnableSubLayerMaskClassMethods;
+extern long long ggame_ai__OneShotPhysicsRigidBodyChangeMotionPropertiesClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotPhysicsRigidBodyChangeMotionPropertiesClass;
+extern const void* const* const ggame_ai__OneShotPhysicsRigidBodyChangeMotionPropertiesClassMethods;
+extern long long ggame_ai__OneShotPhysicsRigidBodyChangePositionAndRotationClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotPhysicsRigidBodyChangePositionAndRotationClass;
+extern const void* const* const ggame_ai__OneShotPhysicsRigidBodyChangePositionAndRotationClassMethods;
+extern long long ggame_ai__OneShotPhysicsRigidBodyChangeShapeClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotPhysicsRigidBodyChangeShapeClass;
+extern const void* const* const ggame_ai__OneShotPhysicsRigidBodyChangeShapeClassMethods;
+extern long long ggame_ai__OneShotPhysicsRigidBodyChangeShapeSpecificClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotPhysicsRigidBodyChangeShapeSpecificClass;
+extern const void* const* const ggame_ai__OneShotPhysicsRigidBodyChangeShapeSpecificClassMethods;
+extern long long ggame_ai__OneShotPhysicsRigidBodyEntityApplyLinearImpulseClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotPhysicsRigidBodyEntityApplyLinearImpulseClass;
+extern const void* const* const ggame_ai__OneShotPhysicsRigidBodyEntityApplyLinearImpulseClassMethods;
+extern long long ggame_ai__OneShotPhysicsRigidBodyEntityApplyPointImpulseClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotPhysicsRigidBodyEntityApplyPointImpulseClass;
+extern const void* const* const ggame_ai__OneShotPhysicsRigidBodyEntityApplyPointImpulseClassMethods;
+extern long long ggame_ai__OneShotPhysicsRigidBodyEntitySetMassClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotPhysicsRigidBodyEntitySetMassClass;
+extern const void* const* const ggame_ai__OneShotPhysicsRigidBodyEntitySetMassClassMethods;
+extern long long ggame_ai__OneShotPhysicsRigidBodyRequestAddToWorldByInputClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotPhysicsRigidBodyRequestAddToWorldByInputClass;
+extern const void* const* const ggame_ai__OneShotPhysicsRigidBodyRequestAddToWorldByInputClassMethods;
+extern long long ggame_ai__OneShotPhysicsRigidBodyRequestRemoveFromWorldByInputClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotPhysicsRigidBodyRequestRemoveFromWorldByInputClass;
+extern const void* const* const ggame_ai__OneShotPhysicsRigidBodyRequestRemoveFromWorldByInputClassMethods;
+extern long long ggame_ai__OneShotPhysicsRigidBodySensorChangeEnableLayerMaskClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotPhysicsRigidBodySensorChangeEnableLayerMaskClass;
+extern const void* const* const ggame_ai__OneShotPhysicsRigidBodySensorChangeEnableLayerMaskClassMethods;
+extern long long ggame_ai__OneShotPhysicsRigidBodySetLinearVelocityToMoveToClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotPhysicsRigidBodySetLinearVelocityToMoveToClass;
+extern const void* const* const ggame_ai__OneShotPhysicsRigidBodySetLinearVelocityToMoveToClassMethods;
+extern long long ggame_ai__OneShotPhysicsRigidBodySetVelocityMpsClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotPhysicsRigidBodySetVelocityMpsClass;
+extern const void* const* const ggame_ai__OneShotPhysicsRigidBodySetVelocityMpsClassMethods;
+extern long long ggame_ai__OneShotPhysicsSetActivateTailBoneControllerClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotPhysicsSetActivateTailBoneControllerClass;
+extern const void* const* const ggame_ai__OneShotPhysicsSetActivateTailBoneControllerClassMethods;
+extern long long ggame_ai__OneShotPhysicsSetAxisRotationBoneModifierAxisClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotPhysicsSetAxisRotationBoneModifierAxisClass;
+extern const void* const* const ggame_ai__OneShotPhysicsSetAxisRotationBoneModifierAxisClassMethods;
+extern long long ggame_ai__OneShotPhysicsSetBoneModifierPauseClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotPhysicsSetBoneModifierPauseClass;
+extern const void* const* const ggame_ai__OneShotPhysicsSetBoneModifierPauseClassMethods;
+extern long long ggame_ai__OneShotPhysicsSetBoneRotationLimitModificationClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotPhysicsSetBoneRotationLimitModificationClass;
+extern const void* const* const ggame_ai__OneShotPhysicsSetBoneRotationLimitModificationClassMethods;
+extern long long ggame_ai__OneShotPhysicsSetCharacterControllerUpdateRotateTypeClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotPhysicsSetCharacterControllerUpdateRotateTypeClass;
+extern const void* const* const ggame_ai__OneShotPhysicsSetCharacterControllerUpdateRotateTypeClassMethods;
+extern long long ggame_ai__OneShotPhysicsSetEnableHandIKClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotPhysicsSetEnableHandIKClass;
+extern const void* const* const ggame_ai__OneShotPhysicsSetEnableHandIKClassMethods;
+extern long long ggame_ai__OneShotPhysicsSetFootIKDisableClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotPhysicsSetFootIKDisableClass;
+extern const void* const* const ggame_ai__OneShotPhysicsSetFootIKDisableClassMethods;
+extern long long ggame_ai__OneShotPhysicsSetForceFieldParamClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotPhysicsSetForceFieldParamClass;
+extern const void* const* const ggame_ai__OneShotPhysicsSetForceFieldParamClassMethods;
+extern long long ggame_ai__OneShotPhysicsSetFrictionScaleClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotPhysicsSetFrictionScaleClass;
+extern const void* const* const ggame_ai__OneShotPhysicsSetFrictionScaleClassMethods;
+extern long long ggame_ai__OneShotPhysicsSetLinearVelocityClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotPhysicsSetLinearVelocityClass;
+extern const void* const* const ggame_ai__OneShotPhysicsSetLinearVelocityClassMethods;
+extern long long ggame_ai__OneShotPhysicsSetSystemGroupIDAllByActorClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotPhysicsSetSystemGroupIDAllByActorClass;
+extern const void* const* const ggame_ai__OneShotPhysicsSetSystemGroupIDAllByActorClassMethods;
+extern long long ggame_ai__OneShotPhysicsSetSystemGroupIDEntityByActorClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotPhysicsSetSystemGroupIDEntityByActorClass;
+extern const void* const* const ggame_ai__OneShotPhysicsSetSystemGroupIDEntityByActorClassMethods;
+extern long long ggame_ai__OneShotPhysicsSliderConstraintSetSliderLimitClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotPhysicsSliderConstraintSetSliderLimitClass;
+extern const void* const* const ggame_ai__OneShotPhysicsSliderConstraintSetSliderLimitClassMethods;
+extern long long ggame_ai__OneShotPhysicsSpecificRigidBodyChangeShapeClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotPhysicsSpecificRigidBodyChangeShapeClass;
+extern const void* const* const ggame_ai__OneShotPhysicsSpecificRigidBodyChangeShapeClassMethods;
+extern long long ggame_ai__OneShotPhysicsTailBoneChangeCurrentParamVariationByNameClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotPhysicsTailBoneChangeCurrentParamVariationByNameClass;
+extern const void* const* const ggame_ai__OneShotPhysicsTailBoneChangeCurrentParamVariationByNameClassMethods;
+extern long long ggame_ai__OneShotPlayAutoFixedTuneClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotPlayAutoFixedTuneClass;
+extern const void* const* const ggame_ai__OneShotPlayAutoFixedTuneClassMethods;
+extern long long ggame_ai__OneShotPlayExampleClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotPlayExampleClass;
+extern const void* const* const ggame_ai__OneShotPlayExampleClassMethods;
+extern long long ggame_ai__OneShotPlayScarecrowSongForEndingClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotPlayScarecrowSongForEndingClass;
+extern const void* const* const ggame_ai__OneShotPlayScarecrowSongForEndingClassMethods;
+extern long long ggame_ai__OneShotPlayedNaviEventClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotPlayedNaviEventClass;
+extern const void* const* const ggame_ai__OneShotPlayedNaviEventClassMethods;
+extern long long ggame_ai__OneShotPlayerCameraChangeConnectionTimingAfterEventClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotPlayerCameraChangeConnectionTimingAfterEventClass;
+extern const void* const* const ggame_ai__OneShotPlayerCameraChangeConnectionTimingAfterEventClassMethods;
+extern long long ggame_ai__OneShotPlayerCameraDelayEventAfterConnectClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotPlayerCameraDelayEventAfterConnectClass;
+extern const void* const* const ggame_ai__OneShotPlayerCameraDelayEventAfterConnectClassMethods;
+extern long long ggame_ai__OneShotPlayerClearNeyruLoveClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotPlayerClearNeyruLoveClass;
+extern const void* const* const ggame_ai__OneShotPlayerClearNeyruLoveClassMethods;
+extern long long ggame_ai__OneShotPlayerEquipDynamicEquipmentFromGameDataClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotPlayerEquipDynamicEquipmentFromGameDataClass;
+extern const void* const* const ggame_ai__OneShotPlayerEquipDynamicEquipmentFromGameDataClassMethods;
+extern long long ggame_ai__OneShotPlayerEquipmentMasterSwordShineClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotPlayerEquipmentMasterSwordShineClass;
+extern const void* const* const ggame_ai__OneShotPlayerEquipmentMasterSwordShineClassMethods;
+extern long long ggame_ai__OneShotPlayerForceLookIKVariationDefaultClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotPlayerForceLookIKVariationDefaultClass;
+extern const void* const* const ggame_ai__OneShotPlayerForceLookIKVariationDefaultClassMethods;
+extern long long ggame_ai__OneShotPlayerOverwriteRequestModelMorphBufferClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotPlayerOverwriteRequestModelMorphBufferClass;
+extern const void* const* const ggame_ai__OneShotPlayerOverwriteRequestModelMorphBufferClassMethods;
+extern long long ggame_ai__OneShotPlayerRagdollPauseClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotPlayerRagdollPauseClass;
+extern const void* const* const ggame_ai__OneShotPlayerRagdollPauseClassMethods;
+extern long long ggame_ai__OneShotPlayerRagdollUnpauseClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotPlayerRagdollUnpauseClass;
+extern const void* const* const ggame_ai__OneShotPlayerRagdollUnpauseClassMethods;
+extern long long ggame_ai__OneShotPlayerRequestAllEquipmentSheathedClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotPlayerRequestAllEquipmentSheathedClass;
+extern const void* const* const ggame_ai__OneShotPlayerRequestAllEquipmentSheathedClassMethods;
+extern long long ggame_ai__OneShotPlayerRequestEquipmentDrawnClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotPlayerRequestEquipmentDrawnClass;
+extern const void* const* const ggame_ai__OneShotPlayerRequestEquipmentDrawnClassMethods;
+extern long long ggame_ai__OneShotPlayerRequestEquipmentSheathedOnlyClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotPlayerRequestEquipmentSheathedOnlyClass;
+extern const void* const* const ggame_ai__OneShotPlayerRequestEquipmentSheathedOnlyClassMethods;
+extern long long ggame_ai__OneShotPlayerResetGrabTargetActorClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotPlayerResetGrabTargetActorClass;
+extern const void* const* const ggame_ai__OneShotPlayerResetGrabTargetActorClassMethods;
+extern long long ggame_ai__OneShotPlayerResetRequestASInfoClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotPlayerResetRequestASInfoClass;
+extern const void* const* const ggame_ai__OneShotPlayerResetRequestASInfoClassMethods;
+extern long long ggame_ai__OneShotPlayerSetBoolASBBClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotPlayerSetBoolASBBClass;
+extern const void* const* const ggame_ai__OneShotPlayerSetBoolASBBClassMethods;
+extern long long ggame_ai__OneShotPlayerSetF32ASBBClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotPlayerSetF32ASBBClass;
+extern const void* const* const ggame_ai__OneShotPlayerSetF32ASBBClassMethods;
+extern long long ggame_ai__OneShotPlayerSetGrabTargetActorClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotPlayerSetGrabTargetActorClass;
+extern const void* const* const ggame_ai__OneShotPlayerSetGrabTargetActorClassMethods;
+extern long long ggame_ai__OneShotPlayerSetInvincibleAfterFaroreWindClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotPlayerSetInvincibleAfterFaroreWindClass;
+extern const void* const* const ggame_ai__OneShotPlayerSetInvincibleAfterFaroreWindClassMethods;
+extern long long ggame_ai__OneShotPlayerSetRequestASInfoClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotPlayerSetRequestASInfoClass;
+extern const void* const* const ggame_ai__OneShotPlayerSetRequestASInfoClassMethods;
+extern long long ggame_ai__OneShotPlayerSetSelectedItemClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotPlayerSetSelectedItemClass;
+extern const void* const* const ggame_ai__OneShotPlayerSetSelectedItemClassMethods;
+extern long long ggame_ai__OneShotPlayerSetSelectedItemToUsingItemClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotPlayerSetSelectedItemToUsingItemClass;
+extern const void* const* const ggame_ai__OneShotPlayerSetSelectedItemToUsingItemClassMethods;
+extern long long ggame_ai__OneShotPlayerSetTimerInvalidDoActionClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotPlayerSetTimerInvalidDoActionClass;
+extern const void* const* const ggame_ai__OneShotPlayerSetTimerInvalidDoActionClassMethods;
+extern long long ggame_ai__OneShotPoeBigInitGameDataProcClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotPoeBigInitGameDataProcClass;
+extern const void* const* const ggame_ai__OneShotPoeBigInitGameDataProcClassMethods;
+extern long long ggame_ai__OneShotPoeBigRequestSetIsRespawnFlagClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotPoeBigRequestSetIsRespawnFlagClass;
+extern const void* const* const ggame_ai__OneShotPoeBigRequestSetIsRespawnFlagClassMethods;
+extern long long ggame_ai__OneShotPoeBigSelectCurveParamKeyClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotPoeBigSelectCurveParamKeyClass;
+extern const void* const* const ggame_ai__OneShotPoeBigSelectCurveParamKeyClassMethods;
+extern long long ggame_ai__OneShotPoeBigSetCanAppearClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotPoeBigSetCanAppearClass;
+extern const void* const* const ggame_ai__OneShotPoeBigSetCanAppearClassMethods;
+extern long long ggame_ai__OneShotPoeHyruleRaffleCurveParamKeyClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotPoeHyruleRaffleCurveParamKeyClass;
+extern const void* const* const ggame_ai__OneShotPoeHyruleRaffleCurveParamKeyClassMethods;
+extern long long ggame_ai__OneShotPoeMegSendSameMassgeToAllDummyClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotPoeMegSendSameMassgeToAllDummyClass;
+extern const void* const* const ggame_ai__OneShotPoeMegSendSameMassgeToAllDummyClassMethods;
+extern long long ggame_ai__OneShotPoeMusicianCanteraSetDropTombStoneTransceiverIdClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotPoeMusicianCanteraSetDropTombStoneTransceiverIdClass;
+extern const void* const* const ggame_ai__OneShotPoeMusicianCanteraSetDropTombStoneTransceiverIdClassMethods;
+extern long long ggame_ai__OneShotPoeMusicianSendToTombStoneOwnActorLinkClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotPoeMusicianSendToTombStoneOwnActorLinkClass;
+extern const void* const* const ggame_ai__OneShotPoeMusicianSendToTombStoneOwnActorLinkClassMethods;
+extern long long ggame_ai__OneShotPoeSistersEmitXLinkEquipTorchClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotPoeSistersEmitXLinkEquipTorchClass;
+extern const void* const* const ggame_ai__OneShotPoeSistersEmitXLinkEquipTorchClassMethods;
+extern long long ggame_ai__OneShotPoeSistersXLinkFadeByKeyEquipTorchClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotPoeSistersXLinkFadeByKeyEquipTorchClass;
+extern const void* const* const ggame_ai__OneShotPoeSistersXLinkFadeByKeyEquipTorchClassMethods;
+extern long long ggame_ai__OneShotPoeWarpToClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotPoeWarpToClass;
+extern const void* const* const ggame_ai__OneShotPoeWarpToClassMethods;
+extern long long ggame_ai__OneShotPouchContentPushToPouchOwnInEventClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotPouchContentPushToPouchOwnInEventClass;
+extern const void* const* const ggame_ai__OneShotPouchContentPushToPouchOwnInEventClassMethods;
+extern long long ggame_ai__OneShotPouchContentRequestAttentionOffInEventClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotPouchContentRequestAttentionOffInEventClass;
+extern const void* const* const ggame_ai__OneShotPouchContentRequestAttentionOffInEventClassMethods;
+extern long long ggame_ai__OneShotPouchContentReserveNotPushToPouchProcessInEventClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotPouchContentReserveNotPushToPouchProcessInEventClass;
+extern const void* const* const ggame_ai__OneShotPouchContentReserveNotPushToPouchProcessInEventClassMethods;
+extern long long ggame_ai__OneShotPrapreShooterSleepClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotPrapreShooterSleepClass;
+extern const void* const* const ggame_ai__OneShotPrapreShooterSleepClassMethods;
+extern long long ggame_ai__OneShotPreActorSetIsForbitDeleteForObjectSafeCheckClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotPreActorSetIsForbitDeleteForObjectSafeCheckClass;
+extern const void* const* const ggame_ai__OneShotPreActorSetIsForbitDeleteForObjectSafeCheckClassMethods;
+extern long long ggame_ai__OneShotPreComputedCullingDisableUntilEventEndClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotPreComputedCullingDisableUntilEventEndClass;
+extern const void* const* const ggame_ai__OneShotPreComputedCullingDisableUntilEventEndClassMethods;
+extern long long ggame_ai__OneShotPreparePlayExampleClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotPreparePlayExampleClass;
+extern const void* const* const ggame_ai__OneShotPreparePlayExampleClassMethods;
+extern long long ggame_ai__OneShotPreparePlayExampleForSessionClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotPreparePlayExampleForSessionClass;
+extern const void* const* const ggame_ai__OneShotPreparePlayExampleForSessionClassMethods;
+extern long long ggame_ai__OneShotPrepareScoreForFrogClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotPrepareScoreForFrogClass;
+extern const void* const* const ggame_ai__OneShotPrepareScoreForFrogClassMethods;
+extern long long ggame_ai__OneShotPushAirWallSetupClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotPushAirWallSetupClass;
+extern const void* const* const ggame_ai__OneShotPushAirWallSetupClassMethods;
+extern long long ggame_ai__OneShotPushToEmptyBottleClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotPushToEmptyBottleClass;
+extern const void* const* const ggame_ai__OneShotPushToEmptyBottleClassMethods;
+extern long long ggame_ai__OneShotPushbackToLimiterActorCountMgrClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotPushbackToLimiterActorCountMgrClass;
+extern const void* const* const ggame_ai__OneShotPushbackToLimiterActorCountMgrClassMethods;
+extern long long ggame_ai__OneShotQuadrupedChangeCanRodeoClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotQuadrupedChangeCanRodeoClass;
+extern const void* const* const ggame_ai__OneShotQuadrupedChangeCanRodeoClassMethods;
+extern long long ggame_ai__OneShotQuadrupedChangeEnableAttackBehaviorClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotQuadrupedChangeEnableAttackBehaviorClass;
+extern const void* const* const ggame_ai__OneShotQuadrupedChangeEnableAttackBehaviorClassMethods;
+extern long long ggame_ai__OneShotQuadrupedChangePartialSplitNeckClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotQuadrupedChangePartialSplitNeckClass;
+extern const void* const* const ggame_ai__OneShotQuadrupedChangePartialSplitNeckClassMethods;
+extern long long ggame_ai__OneShotQuadrupedChangePartialToWholeBodyClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotQuadrupedChangePartialToWholeBodyClass;
+extern const void* const* const ggame_ai__OneShotQuadrupedChangePartialToWholeBodyClassMethods;
+extern long long ggame_ai__OneShotQuadrupedOverwriteCurrentGearClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotQuadrupedOverwriteCurrentGearClass;
+extern const void* const* const ggame_ai__OneShotQuadrupedOverwriteCurrentGearClassMethods;
+extern long long ggame_ai__OneShotQuadrupedOverwriteCurrentGearAndGearTypeClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotQuadrupedOverwriteCurrentGearAndGearTypeClass;
+extern const void* const* const ggame_ai__OneShotQuadrupedOverwriteCurrentGearAndGearTypeClassMethods;
+extern long long ggame_ai__OneShotQuadrupedRequestEventClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotQuadrupedRequestEventClass;
+extern const void* const* const ggame_ai__OneShotQuadrupedRequestEventClassMethods;
+extern long long ggame_ai__OneShotQuadrupedResetCurveRateClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotQuadrupedResetCurveRateClass;
+extern const void* const* const ggame_ai__OneShotQuadrupedResetCurveRateClassMethods;
+extern long long ggame_ai__OneShotQuadrupedResetEventClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotQuadrupedResetEventClass;
+extern const void* const* const ggame_ai__OneShotQuadrupedResetEventClassMethods;
+extern long long ggame_ai__OneShotQuadrupedSetIsObeyClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotQuadrupedSetIsObeyClass;
+extern const void* const* const ggame_ai__OneShotQuadrupedSetIsObeyClassMethods;
+extern long long ggame_ai__OneShotRagdollReactionChangeStateToIdleClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotRagdollReactionChangeStateToIdleClass;
+extern const void* const* const ggame_ai__OneShotRagdollReactionChangeStateToIdleClassMethods;
+extern long long ggame_ai__OneShotRagdollReactionEndClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotRagdollReactionEndClass;
+extern const void* const* const ggame_ai__OneShotRagdollReactionEndClassMethods;
+extern long long ggame_ai__OneShotRagdollReactionRequestDisableAutoReactionNextClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotRagdollReactionRequestDisableAutoReactionNextClass;
+extern const void* const* const ggame_ai__OneShotRagdollReactionRequestDisableAutoReactionNextClassMethods;
+extern long long ggame_ai__OneShotReactionControllerActivateClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotReactionControllerActivateClass;
+extern const void* const* const ggame_ai__OneShotReactionControllerActivateClassMethods;
+extern long long ggame_ai__OneShotReactionControllerDeactivateClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotReactionControllerDeactivateClass;
+extern const void* const* const ggame_ai__OneShotReactionControllerDeactivateClassMethods;
+extern long long ggame_ai__OneShotReactionControllerSetDamageHitThisFrameClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotReactionControllerSetDamageHitThisFrameClass;
+extern const void* const* const ggame_ai__OneShotReactionControllerSetDamageHitThisFrameClassMethods;
+extern long long ggame_ai__OneShotReactionControllerSetHitEffectiveThisFrameClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotReactionControllerSetHitEffectiveThisFrameClass;
+extern const void* const* const ggame_ai__OneShotReactionControllerSetHitEffectiveThisFrameClassMethods;
+extern long long ggame_ai__OneShotRebuildConditionEnvTimePaletteClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotRebuildConditionEnvTimePaletteClass;
+extern const void* const* const ggame_ai__OneShotRebuildConditionEnvTimePaletteClassMethods;
+extern long long ggame_ai__OneShotRecordBestTimeForDreamWorldClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotRecordBestTimeForDreamWorldClass;
+extern const void* const* const ggame_ai__OneShotRecordBestTimeForDreamWorldClassMethods;
+extern long long ggame_ai__OneShotRecoverByCureItemClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotRecoverByCureItemClass;
+extern const void* const* const ggame_ai__OneShotRecoverByCureItemClassMethods;
+extern long long ggame_ai__OneShotRegisterChangeBancPointClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotRegisterChangeBancPointClass;
+extern const void* const* const ggame_ai__OneShotRegisterChangeBancPointClassMethods;
+extern long long ggame_ai__OneShotRegisteredEnemyDictionaryClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotRegisteredEnemyDictionaryClass;
+extern const void* const* const ggame_ai__OneShotRegisteredEnemyDictionaryClassMethods;
+extern long long ggame_ai__OneShotRemoveAllDroppedItemActorsClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotRemoveAllDroppedItemActorsClass;
+extern const void* const* const ggame_ai__OneShotRemoveAllDroppedItemActorsClassMethods;
+extern long long ggame_ai__OneShotRemoveFromBottleClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotRemoveFromBottleClass;
+extern const void* const* const ggame_ai__OneShotRemoveFromBottleClassMethods;
+extern long long ggame_ai__OneShotRemoveFromPouchWeaponKeepSheathClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotRemoveFromPouchWeaponKeepSheathClass;
+extern const void* const* const ggame_ai__OneShotRemoveFromPouchWeaponKeepSheathClassMethods;
+extern long long ggame_ai__OneShotRemoveFromSpecificBottleClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotRemoveFromSpecificBottleClass;
+extern const void* const* const ggame_ai__OneShotRemoveFromSpecificBottleClassMethods;
+extern long long ggame_ai__OneShotRemoveOwnedMaskClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotRemoveOwnedMaskClass;
+extern const void* const* const ggame_ai__OneShotRemoveOwnedMaskClassMethods;
+extern long long ggame_ai__OneShotRemovePouchContentInEquipClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotRemovePouchContentInEquipClass;
+extern const void* const* const ggame_ai__OneShotRemovePouchContentInEquipClassMethods;
+extern long long ggame_ai__OneShotRemoveSwordBigGoronChallengeActorClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotRemoveSwordBigGoronChallengeActorClass;
+extern const void* const* const ggame_ai__OneShotRemoveSwordBigGoronChallengeActorClassMethods;
+extern long long ggame_ai__OneShotReplaceTextureDoReplaceClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotReplaceTextureDoReplaceClass;
+extern const void* const* const ggame_ai__OneShotReplaceTextureDoReplaceClassMethods;
+extern long long ggame_ai__OneShotReplaceTextureUndoReplaceClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotReplaceTextureUndoReplaceClass;
+extern const void* const* const ggame_ai__OneShotReplaceTextureUndoReplaceClassMethods;
+extern long long ggame_ai__OneShotReqeustCheckAndSetBestTimeForTimeTrialClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotReqeustCheckAndSetBestTimeForTimeTrialClass;
+extern const void* const* const ggame_ai__OneShotReqeustCheckAndSetBestTimeForTimeTrialClassMethods;
+extern long long ggame_ai__OneShotRequestAllDynamicEquipmentCancelNoHitClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotRequestAllDynamicEquipmentCancelNoHitClass;
+extern const void* const* const ggame_ai__OneShotRequestAllDynamicEquipmentCancelNoHitClassMethods;
+extern long long ggame_ai__OneShotRequestAllDynamicEquipmentNoHitClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotRequestAllDynamicEquipmentNoHitClass;
+extern const void* const* const ggame_ai__OneShotRequestAllDynamicEquipmentNoHitClassMethods;
+extern long long ggame_ai__OneShotRequestBadConditionClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotRequestBadConditionClass;
+extern const void* const* const ggame_ai__OneShotRequestBadConditionClassMethods;
+extern long long ggame_ai__OneShotRequestBalloonMessageWithoutAIScheduleClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotRequestBalloonMessageWithoutAIScheduleClass;
+extern const void* const* const ggame_ai__OneShotRequestBalloonMessageWithoutAIScheduleClassMethods;
+extern long long ggame_ai__OneShotRequestCancelPauseOwnClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotRequestCancelPauseOwnClass;
+extern const void* const* const ggame_ai__OneShotRequestCancelPauseOwnClassMethods;
+extern long long ggame_ai__OneShotRequestChangeStateStationaryClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotRequestChangeStateStationaryClass;
+extern const void* const* const ggame_ai__OneShotRequestChangeStateStationaryClassMethods;
+extern long long ggame_ai__OneShotRequestCreateConditionSensorClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotRequestCreateConditionSensorClass;
+extern const void* const* const ggame_ai__OneShotRequestCreateConditionSensorClassMethods;
+extern long long ggame_ai__OneShotRequestDeleteChallengeMenuTapestryClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotRequestDeleteChallengeMenuTapestryClass;
+extern const void* const* const ggame_ai__OneShotRequestDeleteChallengeMenuTapestryClassMethods;
+extern long long ggame_ai__OneShotRequestDeleteConditionSensorClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotRequestDeleteConditionSensorClass;
+extern const void* const* const ggame_ai__OneShotRequestDeleteConditionSensorClassMethods;
+extern long long ggame_ai__OneShotRequestDeletePlayerEquipmentFromPouchClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotRequestDeletePlayerEquipmentFromPouchClass;
+extern const void* const* const ggame_ai__OneShotRequestDeletePlayerEquipmentFromPouchClassMethods;
+extern long long ggame_ai__OneShotRequestDestructionClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotRequestDestructionClass;
+extern const void* const* const ggame_ai__OneShotRequestDestructionClassMethods;
+extern long long ggame_ai__OneShotRequestFlushForFishMiniGameScoreClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotRequestFlushForFishMiniGameScoreClass;
+extern const void* const* const ggame_ai__OneShotRequestFlushForFishMiniGameScoreClassMethods;
+extern long long ggame_ai__OneShotRequestFullWetClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotRequestFullWetClass;
+extern const void* const* const ggame_ai__OneShotRequestFullWetClassMethods;
+extern long long ggame_ai__OneShotRequestHealBadConditionClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotRequestHealBadConditionClass;
+extern const void* const* const ggame_ai__OneShotRequestHealBadConditionClassMethods;
+extern long long ggame_ai__OneShotRequestHealConfusionClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotRequestHealConfusionClass;
+extern const void* const* const ggame_ai__OneShotRequestHealConfusionClassMethods;
+extern long long ggame_ai__OneShotRequestHorsesUpdateForceEquipSaddleClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotRequestHorsesUpdateForceEquipSaddleClass;
+extern const void* const* const ggame_ai__OneShotRequestHorsesUpdateForceEquipSaddleClassMethods;
+extern long long ggame_ai__OneShotRequestHorsesWarpToAnchorActionClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotRequestHorsesWarpToAnchorActionClass;
+extern const void* const* const ggame_ai__OneShotRequestHorsesWarpToAnchorActionClassMethods;
+extern long long ggame_ai__OneShotRequestInvokeTraverseClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotRequestInvokeTraverseClass;
+extern const void* const* const ggame_ai__OneShotRequestInvokeTraverseClassMethods;
+extern long long ggame_ai__OneShotRequestLastRiddenAnimalWarpToHomePositionClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotRequestLastRiddenAnimalWarpToHomePositionClass;
+extern const void* const* const ggame_ai__OneShotRequestLastRiddenAnimalWarpToHomePositionClassMethods;
+extern long long ggame_ai__OneShotRequestLoadStaffRollTableClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotRequestLoadStaffRollTableClass;
+extern const void* const* const ggame_ai__OneShotRequestLoadStaffRollTableClassMethods;
+extern long long ggame_ai__OneShotRequestLockOnClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotRequestLockOnClass;
+extern const void* const* const ggame_ai__OneShotRequestLockOnClassMethods;
+extern long long ggame_ai__OneShotRequestLockOnForRiderClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotRequestLockOnForRiderClass;
+extern const void* const* const ggame_ai__OneShotRequestLockOnForRiderClassMethods;
+extern long long ggame_ai__OneShotRequestLoseRunningRaceAfterBancChangedClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotRequestLoseRunningRaceAfterBancChangedClass;
+extern const void* const* const ggame_ai__OneShotRequestLoseRunningRaceAfterBancChangedClassMethods;
+extern long long ggame_ai__OneShotRequestMapMenuClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotRequestMapMenuClass;
+extern const void* const* const ggame_ai__OneShotRequestMapMenuClassMethods;
+extern long long ggame_ai__OneShotRequestOpenActionGuideClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotRequestOpenActionGuideClass;
+extern const void* const* const ggame_ai__OneShotRequestOpenActionGuideClassMethods;
+extern long long ggame_ai__OneShotRequestOpenLocationUIClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotRequestOpenLocationUIClass;
+extern const void* const* const ggame_ai__OneShotRequestOpenLocationUIClassMethods;
+extern long long ggame_ai__OneShotRequestOpenLoseRunningRaceSimpleInfoClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotRequestOpenLoseRunningRaceSimpleInfoClass;
+extern const void* const* const ggame_ai__OneShotRequestOpenLoseRunningRaceSimpleInfoClassMethods;
+extern long long ggame_ai__OneShotRequestOpenPickUpWindowClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotRequestOpenPickUpWindowClass;
+extern const void* const* const ggame_ai__OneShotRequestOpenPickUpWindowClassMethods;
+extern long long ggame_ai__OneShotRequestOpenSimpleInfoClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotRequestOpenSimpleInfoClass;
+extern const void* const* const ggame_ai__OneShotRequestOpenSimpleInfoClassMethods;
+extern long long ggame_ai__OneShotRequestOpenVanishExchangeItemSimpleInfoClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotRequestOpenVanishExchangeItemSimpleInfoClass;
+extern const void* const* const ggame_ai__OneShotRequestOpenVanishExchangeItemSimpleInfoClassMethods;
+extern long long ggame_ai__OneShotRequestOwnedHorseForceChangeBancClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotRequestOwnedHorseForceChangeBancClass;
+extern const void* const* const ggame_ai__OneShotRequestOwnedHorseForceChangeBancClassMethods;
+extern long long ggame_ai__OneShotRequestOwnedHorseWarpToSafePositionIfInWaterClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotRequestOwnedHorseWarpToSafePositionIfInWaterClass;
+extern const void* const* const ggame_ai__OneShotRequestOwnedHorseWarpToSafePositionIfInWaterClassMethods;
+extern long long ggame_ai__OneShotRequestPauseOwnClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotRequestPauseOwnClass;
+extern const void* const* const ggame_ai__OneShotRequestPauseOwnClassMethods;
+extern long long ggame_ai__OneShotRequestPreloadBakeResourceClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotRequestPreloadBakeResourceClass;
+extern const void* const* const ggame_ai__OneShotRequestPreloadBakeResourceClassMethods;
+extern long long ggame_ai__OneShotRequestReplaceEventSkipDuckingClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotRequestReplaceEventSkipDuckingClass;
+extern const void* const* const ggame_ai__OneShotRequestReplaceEventSkipDuckingClassMethods;
+extern long long ggame_ai__OneShotRequestResetToInGameParametersVignettingClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotRequestResetToInGameParametersVignettingClass;
+extern const void* const* const ggame_ai__OneShotRequestResetToInGameParametersVignettingClassMethods;
+extern long long ggame_ai__OneShotRequestRotateActorClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotRequestRotateActorClass;
+extern const void* const* const ggame_ai__OneShotRequestRotateActorClassMethods;
+extern long long ggame_ai__OneShotRequestSaveLoadIconClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotRequestSaveLoadIconClass;
+extern const void* const* const ggame_ai__OneShotRequestSaveLoadIconClassMethods;
+extern long long ggame_ai__OneShotRequestSendDailyReportScreenShotClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotRequestSendDailyReportScreenShotClass;
+extern const void* const* const ggame_ai__OneShotRequestSendDailyReportScreenShotClassMethods;
+extern long long ggame_ai__OneShotRequestStaffRollEndInOutClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotRequestStaffRollEndInOutClass;
+extern const void* const* const ggame_ai__OneShotRequestStaffRollEndInOutClassMethods;
+extern long long ggame_ai__OneShotRequestStopAnimationToLayoutClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotRequestStopAnimationToLayoutClass;
+extern const void* const* const ggame_ai__OneShotRequestStopAnimationToLayoutClassMethods;
+extern long long ggame_ai__OneShotRequestStopBadConditionTimerClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotRequestStopBadConditionTimerClass;
+extern const void* const* const ggame_ai__OneShotRequestStopBadConditionTimerClassMethods;
+extern long long ggame_ai__OneShotRequestTerrorBalloonMessageClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotRequestTerrorBalloonMessageClass;
+extern const void* const* const ggame_ai__OneShotRequestTerrorBalloonMessageClassMethods;
+extern long long ggame_ai__OneShotRequestTerrorGenericBalloonMessageClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotRequestTerrorGenericBalloonMessageClass;
+extern const void* const* const ggame_ai__OneShotRequestTerrorGenericBalloonMessageClassMethods;
+extern long long ggame_ai__OneShotRequestUnregisterLocationClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotRequestUnregisterLocationClass;
+extern const void* const* const ggame_ai__OneShotRequestUnregisterLocationClassMethods;
+extern long long ggame_ai__OneShotRequestVanishExchangeItemAfterBancChangedClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotRequestVanishExchangeItemAfterBancChangedClass;
+extern const void* const* const ggame_ai__OneShotRequestVanishExchangeItemAfterBancChangedClassMethods;
+extern long long ggame_ai__OneShotRequestVisualOnlyTimeClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotRequestVisualOnlyTimeClass;
+extern const void* const* const ggame_ai__OneShotRequestVisualOnlyTimeClassMethods;
+extern long long ggame_ai__OneShotReserveBornHeartGaugeDefenceClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotReserveBornHeartGaugeDefenceClass;
+extern const void* const* const ggame_ai__OneShotReserveBornHeartGaugeDefenceClassMethods;
+extern long long ggame_ai__OneShotReserveBornMPGaugeClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotReserveBornMPGaugeClass;
+extern const void* const* const ggame_ai__OneShotReserveBornMPGaugeClassMethods;
+extern long long ggame_ai__OneShotReserveNoActorVoiceTypeClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotReserveNoActorVoiceTypeClass;
+extern const void* const* const ggame_ai__OneShotReserveNoActorVoiceTypeClassMethods;
+extern long long ggame_ai__OneShotReserveRecoverOrAddHeartGaugeClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotReserveRecoverOrAddHeartGaugeClass;
+extern const void* const* const ggame_ai__OneShotReserveRecoverOrAddHeartGaugeClassMethods;
+extern long long ggame_ai__OneShotResetAttentionSenderClientPriorityDistanceOffsetClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotResetAttentionSenderClientPriorityDistanceOffsetClass;
+extern const void* const* const ggame_ai__OneShotResetAttentionSenderClientPriorityDistanceOffsetClassMethods;
+extern long long ggame_ai__OneShotResetContactAreaCanCallPierreClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotResetContactAreaCanCallPierreClass;
+extern const void* const* const ggame_ai__OneShotResetContactAreaCanCallPierreClassMethods;
+extern long long ggame_ai__OneShotResetHavePlayedGetEventAtShopFlagClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotResetHavePlayedGetEventAtShopFlagClass;
+extern const void* const* const ggame_ai__OneShotResetHavePlayedGetEventAtShopFlagClassMethods;
+extern long long ggame_ai__OneShotResetIsGreetToNpcFriendsClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotResetIsGreetToNpcFriendsClass;
+extern const void* const* const ggame_ai__OneShotResetIsGreetToNpcFriendsClassMethods;
+extern long long ggame_ai__OneShotResetPlayedNoteAppliedPitchClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotResetPlayedNoteAppliedPitchClass;
+extern const void* const* const ggame_ai__OneShotResetPlayedNoteAppliedPitchClassMethods;
+extern long long ggame_ai__OneShotResetSimpleInfoClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotResetSimpleInfoClass;
+extern const void* const* const ggame_ai__OneShotResetSimpleInfoClassMethods;
+extern long long ggame_ai__OneShotRestorePouchFromEnemyMuseumClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotRestorePouchFromEnemyMuseumClass;
+extern const void* const* const ggame_ai__OneShotRestorePouchFromEnemyMuseumClassMethods;
+extern long long ggame_ai__OneShotResumeSendRoomMessageVoiceClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotResumeSendRoomMessageVoiceClass;
+extern const void* const* const ggame_ai__OneShotResumeSendRoomMessageVoiceClassMethods;
+extern long long ggame_ai__OneShotReturnSplitPoeMessageSendClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotReturnSplitPoeMessageSendClass;
+extern const void* const* const ggame_ai__OneShotReturnSplitPoeMessageSendClassMethods;
+extern long long ggame_ai__OneShotRidableChangeEnableAllSaddleRiddeClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotRidableChangeEnableAllSaddleRiddeClass;
+extern const void* const* const ggame_ai__OneShotRidableChangeEnableAllSaddleRiddeClassMethods;
+extern long long ggame_ai__OneShotRidableRequestRideMeClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotRidableRequestRideMeClass;
+extern const void* const* const ggame_ai__OneShotRidableRequestRideMeClassMethods;
+extern long long ggame_ai__OneShotRidableResetSaddleOffsetTranslationClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotRidableResetSaddleOffsetTranslationClass;
+extern const void* const* const ggame_ai__OneShotRidableResetSaddleOffsetTranslationClassMethods;
+extern long long ggame_ai__OneShotRidableSetEnableRideAttentionClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotRidableSetEnableRideAttentionClass;
+extern const void* const* const ggame_ai__OneShotRidableSetEnableRideAttentionClassMethods;
+extern long long ggame_ai__OneShotRidableSetSaddleOffsetRotationClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotRidableSetSaddleOffsetRotationClass;
+extern const void* const* const ggame_ai__OneShotRidableSetSaddleOffsetRotationClassMethods;
+extern long long ggame_ai__OneShotRidableSetSaddleOffsetTranslationClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotRidableSetSaddleOffsetTranslationClass;
+extern const void* const* const ggame_ai__OneShotRidableSetSaddleOffsetTranslationClassMethods;
+extern long long ggame_ai__OneShotRiderGetOffClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotRiderGetOffClass;
+extern const void* const* const ggame_ai__OneShotRiderGetOffClassMethods;
+extern long long ggame_ai__OneShotRiderOrderToMoveToPosPreciselyClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotRiderOrderToMoveToPosPreciselyClass;
+extern const void* const* const ggame_ai__OneShotRiderOrderToMoveToPosPreciselyClassMethods;
+extern long long ggame_ai__OneShotRiderRideClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotRiderRideClass;
+extern const void* const* const ggame_ai__OneShotRiderRideClassMethods;
+extern long long ggame_ai__OneShotRiderSetExtraOrderInputClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotRiderSetExtraOrderInputClass;
+extern const void* const* const ggame_ai__OneShotRiderSetExtraOrderInputClassMethods;
+extern long long ggame_ai__OneShotRiderSetSeatingOffsetClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotRiderSetSeatingOffsetClass;
+extern const void* const* const ggame_ai__OneShotRiderSetSeatingOffsetClassMethods;
+extern long long ggame_ai__OneShotRigidBodyDestructionTestClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotRigidBodyDestructionTestClass;
+extern const void* const* const ggame_ai__OneShotRigidBodyDestructionTestClassMethods;
+extern long long ggame_ai__OneShotRunningManRunEffectSoundMessageSendClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotRunningManRunEffectSoundMessageSendClass;
+extern const void* const* const ggame_ai__OneShotRunningManRunEffectSoundMessageSendClassMethods;
+extern long long ggame_ai__OneShotScrubBusinessSendMessageClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotScrubBusinessSendMessageClass;
+extern const void* const* const ggame_ai__OneShotScrubBusinessSendMessageClassMethods;
+extern long long ggame_ai__OneShotScrubBusinessWriteGameDataLeastItemNameClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotScrubBusinessWriteGameDataLeastItemNameClass;
+extern const void* const* const ggame_ai__OneShotScrubBusinessWriteGameDataLeastItemNameClassMethods;
+extern long long ggame_ai__OneShotScrubForestStageElderChoiceItemDekuNutBagClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotScrubForestStageElderChoiceItemDekuNutBagClass;
+extern const void* const* const ggame_ai__OneShotScrubForestStageElderChoiceItemDekuNutBagClassMethods;
+extern long long ggame_ai__OneShotScrubForestStageElderChoiceItemDekuStickBagClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotScrubForestStageElderChoiceItemDekuStickBagClass;
+extern const void* const* const ggame_ai__OneShotScrubForestStageElderChoiceItemDekuStickBagClassMethods;
+extern long long ggame_ai__OneShotScrubForestStageElderHoldItemDekuNutBagClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotScrubForestStageElderHoldItemDekuNutBagClass;
+extern const void* const* const ggame_ai__OneShotScrubForestStageElderHoldItemDekuNutBagClassMethods;
+extern long long ggame_ai__OneShotScrubForestStageElderHoldItemDekuStickBagClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotScrubForestStageElderHoldItemDekuStickBagClass;
+extern const void* const* const ggame_ai__OneShotScrubForestStageElderHoldItemDekuStickBagClassMethods;
+extern long long ggame_ai__Class_84e14ff8ClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__Class_84e14ff8Class;
+extern const void* const* const ggame_ai__Class_84e14ff8ClassMethods;
+extern long long ggame_ai__OneShotSendEnemyCoopAttackRequestMessageClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotSendEnemyCoopAttackRequestMessageClass;
+extern const void* const* const ggame_ai__OneShotSendEnemyCoopAttackRequestMessageClassMethods;
+extern long long ggame_ai__OneShotSendEnemyCoopWriteBlackboardBoolMessageClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotSendEnemyCoopWriteBlackboardBoolMessageClass;
+extern const void* const* const ggame_ai__OneShotSendEnemyCoopWriteBlackboardBoolMessageClassMethods;
+extern long long ggame_ai__OneShotSendEnemyCoopWriteBlackboardVec3fMessageClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotSendEnemyCoopWriteBlackboardVec3fMessageClass;
+extern const void* const* const ggame_ai__OneShotSendEnemyCoopWriteBlackboardVec3fMessageClassMethods;
+extern long long ggame_ai__OneShotSendEnemyDictionaryMessageClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotSendEnemyDictionaryMessageClass;
+extern const void* const* const ggame_ai__OneShotSendEnemyDictionaryMessageClassMethods;
+extern long long ggame_ai__OneShotSendErrorPushPauseMaskClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotSendErrorPushPauseMaskClass;
+extern const void* const* const ggame_ai__OneShotSendErrorPushPauseMaskClassMethods;
+extern long long ggame_ai__OneShotSendFloormasterActorHolderDataIndexMessageClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotSendFloormasterActorHolderDataIndexMessageClass;
+extern const void* const* const ggame_ai__OneShotSendFloormasterActorHolderDataIndexMessageClassMethods;
+extern long long ggame_ai__OneShotSendFloormasterAggregationPosMessageClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotSendFloormasterAggregationPosMessageClass;
+extern const void* const* const ggame_ai__OneShotSendFloormasterAggregationPosMessageClassMethods;
+extern long long ggame_ai__OneShotSendFloormasterJustBeforeEnlargementMessageClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotSendFloormasterJustBeforeEnlargementMessageClass;
+extern const void* const* const ggame_ai__OneShotSendFloormasterJustBeforeEnlargementMessageClassMethods;
+extern long long ggame_ai__OneShotSendFloormasterLittleEnlargementMessageClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotSendFloormasterLittleEnlargementMessageClass;
+extern const void* const* const ggame_ai__OneShotSendFloormasterLittleEnlargementMessageClassMethods;
+extern long long ggame_ai__OneShotSendFloormasterLittlePermitEnlargementClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotSendFloormasterLittlePermitEnlargementClass;
+extern const void* const* const ggame_ai__OneShotSendFloormasterLittlePermitEnlargementClassMethods;
+extern long long ggame_ai__OneShotSendGossipStoneActionClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotSendGossipStoneActionClass;
+extern const void* const* const ggame_ai__OneShotSendGossipStoneActionClassMethods;
+extern long long ggame_ai__OneShotSendMessageRequestPerformIgniteUseDekuStickClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotSendMessageRequestPerformIgniteUseDekuStickClass;
+extern const void* const* const ggame_ai__OneShotSendMessageRequestPerformIgniteUseDekuStickClassMethods;
+extern long long ggame_ai__OneShotSendMessageThatFoundFoodToMogurudoBabyClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotSendMessageThatFoundFoodToMogurudoBabyClass;
+extern const void* const* const ggame_ai__OneShotSendMessageThatFoundFoodToMogurudoBabyClassMethods;
+extern long long ggame_ai__OneShotSendMessageToShopBoardClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotSendMessageToShopBoardClass;
+extern const void* const* const ggame_ai__OneShotSendMessageToShopBoardClassMethods;
+extern long long ggame_ai__OneShotSendMsgToSelectedShopItemClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotSendMsgToSelectedShopItemClass;
+extern const void* const* const ggame_ai__OneShotSendMsgToSelectedShopItemClassMethods;
+extern long long ggame_ai__OneShotSendPlayReportForEnemyMuseumBattleTimeClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotSendPlayReportForEnemyMuseumBattleTimeClass;
+extern const void* const* const ggame_ai__OneShotSendPlayReportForEnemyMuseumBattleTimeClassMethods;
+extern long long ggame_ai__OneShotSendPressDynamicFireWoodMessageClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotSendPressDynamicFireWoodMessageClass;
+extern const void* const* const ggame_ai__OneShotSendPressDynamicFireWoodMessageClassMethods;
+extern long long ggame_ai__OneShotSendScrubDekuBrothersDefeatedOrderMessageClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotSendScrubDekuBrothersDefeatedOrderMessageClass;
+extern const void* const* const ggame_ai__OneShotSendScrubDekuBrothersDefeatedOrderMessageClassMethods;
+extern long long ggame_ai__OneShotSendScrubDekuBrothersLeaveLandBattleMessageClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotSendScrubDekuBrothersLeaveLandBattleMessageClass;
+extern const void* const* const ggame_ai__OneShotSendScrubDekuBrothersLeaveLandBattleMessageClassMethods;
+extern long long ggame_ai__OneShotSendScrubForestStageApproachToElderMessageClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotSendScrubForestStageApproachToElderMessageClass;
+extern const void* const* const ggame_ai__OneShotSendScrubForestStageApproachToElderMessageClassMethods;
+extern long long ggame_ai__OneShotSendSimplePlayReportClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotSendSimplePlayReportClass;
+extern const void* const* const ggame_ai__OneShotSendSimplePlayReportClassMethods;
+extern long long ggame_ai__OneShotSenseDelayChangeValidClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotSenseDelayChangeValidClass;
+extern const void* const* const ggame_ai__OneShotSenseDelayChangeValidClassMethods;
+extern long long ggame_ai__OneShotSensorHitAtSensorOffClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotSensorHitAtSensorOffClass;
+extern const void* const* const ggame_ai__OneShotSensorHitAtSensorOffClassMethods;
+extern long long ggame_ai__OneShotSensorHitChangeTgSensorLayerHitMaskClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotSensorHitChangeTgSensorLayerHitMaskClass;
+extern const void* const* const ggame_ai__OneShotSensorHitChangeTgSensorLayerHitMaskClassMethods;
+extern long long ggame_ai__OneShotSensorHitRequestChangeAtLayerClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotSensorHitRequestChangeAtLayerClass;
+extern const void* const* const ggame_ai__OneShotSensorHitRequestChangeAtLayerClassMethods;
+extern long long ggame_ai__OneShotSensorHitResetRequestChangeAtLayerClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotSensorHitResetRequestChangeAtLayerClass;
+extern const void* const* const ggame_ai__OneShotSensorHitResetRequestChangeAtLayerClassMethods;
+extern long long ggame_ai__OneShotSensorHitSetIgnoreAttackIdFromBlackboardClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotSensorHitSetIgnoreAttackIdFromBlackboardClass;
+extern const void* const* const ggame_ai__OneShotSensorHitSetIgnoreAttackIdFromBlackboardClassMethods;
+extern long long ggame_ai__OneShotSensorHitToggleTgSensorClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotSensorHitToggleTgSensorClass;
+extern const void* const* const ggame_ai__OneShotSensorHitToggleTgSensorClassMethods;
+extern long long ggame_ai__OneShotSetAIScheduleIsFlyingClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotSetAIScheduleIsFlyingClass;
+extern const void* const* const ggame_ai__OneShotSetAIScheduleIsFlyingClassMethods;
+extern long long ggame_ai__OneShotSetActorHomePosAndRotClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotSetActorHomePosAndRotClass;
+extern const void* const* const ggame_ai__OneShotSetActorHomePosAndRotClassMethods;
+extern long long ggame_ai__OneShotSetAgonyStoneDungeonRoomIDClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotSetAgonyStoneDungeonRoomIDClass;
+extern const void* const* const ggame_ai__OneShotSetAgonyStoneDungeonRoomIDClassMethods;
+extern long long ggame_ai__OneShotSetAttentionSenderClientPriorityDistanceOffsetClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotSetAttentionSenderClientPriorityDistanceOffsetClass;
+extern const void* const* const ggame_ai__OneShotSetAttentionSenderClientPriorityDistanceOffsetClassMethods;
+extern long long ggame_ai__OneShotSetBestTimeInfoForBossRushClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotSetBestTimeInfoForBossRushClass;
+extern const void* const* const ggame_ai__OneShotSetBestTimeInfoForBossRushClassMethods;
+extern long long ggame_ai__OneShotSetBgmLocalPropertyNextTimeDivClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotSetBgmLocalPropertyNextTimeDivClass;
+extern const void* const* const ggame_ai__OneShotSetBgmLocalPropertyNextTimeDivClassMethods;
+extern long long ggame_ai__OneShotSetBgmWindmillRotateSpeedClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotSetBgmWindmillRotateSpeedClass;
+extern const void* const* const ggame_ai__OneShotSetBgmWindmillRotateSpeedClassMethods;
+extern long long ggame_ai__OneShotSetCharaReflectionCausticsClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotSetCharaReflectionCausticsClass;
+extern const void* const* const ggame_ai__OneShotSetCharaReflectionCausticsClassMethods;
+extern long long ggame_ai__OneShotSetContactAreaCanCallPierreClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotSetContactAreaCanCallPierreClass;
+extern const void* const* const ggame_ai__OneShotSetContactAreaCanCallPierreClassMethods;
+extern long long ggame_ai__OneShotSetCurrentMelodyBtnIndexForCursorClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotSetCurrentMelodyBtnIndexForCursorClass;
+extern const void* const* const ggame_ai__OneShotSetCurrentMelodyBtnIndexForCursorClassMethods;
+extern long long ggame_ai__OneShotSetCurrentMenuCategoryClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotSetCurrentMenuCategoryClass;
+extern const void* const* const ggame_ai__OneShotSetCurrentMenuCategoryClassMethods;
+extern long long ggame_ai__OneShotSetDensityForBuoyancyClassGuard;
+extern ::game::cls::ClassDescriptor ggame_ai__OneShotSetDensityForBuoyancyClass;
+extern const void* const* const ggame_ai__OneShotSetDensityForBuoyancyClassMethods;
+}
+
+namespace game::ai {
+[[gnu::noinline]] void* OneShotPhysicsChangeRigidBodyEnableLayerMaskByLayerHitMaskSensor::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotPhysicsChangeRigidBodyEnableLayerMaskByLayerHitMaskSensorClassGuard);
+    if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
+        if (__cxa_guard_acquire(&ggame_ai__OneShotPhysicsChangeRigidBodyEnableLayerMaskByLayerHitMaskSensorClassGuard)) {
+            ggame_ai__OneShotPhysicsChangeRigidBodyEnableLayerMaskByLayerHitMaskSensorClass.methods = ggame_ai__OneShotPhysicsChangeRigidBodyEnableLayerMaskByLayerHitMaskSensorClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotPhysicsChangeRigidBodyEnableLayerMaskByLayerHitMaskSensorClassGuard);
+        }
+    }
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotPhysicsChangeRigidBodyEnableLayerMaskByLayerHitMaskSensorClass, true, 0.01))
+        return node;
+    return castNode_81089870(node, requested);
+}
+}  // namespace game::ai
+
+namespace game::ai {
+[[gnu::noinline]] void* OneShotPhysicsChangeRigidBodyLayerBitFlagSensor::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotPhysicsChangeRigidBodyLayerBitFlagSensorClassGuard);
+    if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
+        if (__cxa_guard_acquire(&ggame_ai__OneShotPhysicsChangeRigidBodyLayerBitFlagSensorClassGuard)) {
+            ggame_ai__OneShotPhysicsChangeRigidBodyLayerBitFlagSensorClass.methods = ggame_ai__OneShotPhysicsChangeRigidBodyLayerBitFlagSensorClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotPhysicsChangeRigidBodyLayerBitFlagSensorClassGuard);
+        }
+    }
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotPhysicsChangeRigidBodyLayerBitFlagSensorClass, true, 0.01))
+        return node;
+    return castNode_81089870(node, requested);
+}
+}  // namespace game::ai
+
+namespace game::ai {
+[[gnu::noinline]] void* OneShotPhysicsChangeRigidBodyLayerEntity::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotPhysicsChangeRigidBodyLayerEntityClassGuard);
+    if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
+        if (__cxa_guard_acquire(&ggame_ai__OneShotPhysicsChangeRigidBodyLayerEntityClassGuard)) {
+            ggame_ai__OneShotPhysicsChangeRigidBodyLayerEntityClass.methods = ggame_ai__OneShotPhysicsChangeRigidBodyLayerEntityClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotPhysicsChangeRigidBodyLayerEntityClassGuard);
+        }
+    }
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotPhysicsChangeRigidBodyLayerEntityClass, true, 0.01))
+        return node;
+    return castNode_81089870(node, requested);
+}
+}  // namespace game::ai
+
+namespace game::ai {
+[[gnu::noinline]] void* OneShotPhysicsChangeRigidBodyMotionTypeEntity::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotPhysicsChangeRigidBodyMotionTypeEntityClassGuard);
+    if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
+        if (__cxa_guard_acquire(&ggame_ai__OneShotPhysicsChangeRigidBodyMotionTypeEntityClassGuard)) {
+            ggame_ai__OneShotPhysicsChangeRigidBodyMotionTypeEntityClass.methods = ggame_ai__OneShotPhysicsChangeRigidBodyMotionTypeEntityClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotPhysicsChangeRigidBodyMotionTypeEntityClassGuard);
+        }
+    }
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotPhysicsChangeRigidBodyMotionTypeEntityClass, true, 0.01))
+        return node;
+    return castNode_81089870(node, requested);
+}
+}  // namespace game::ai
+
+namespace game::ai {
+[[gnu::noinline]] void* OneShotPhysicsChangeShapeSphere::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotPhysicsChangeShapeSphereClassGuard);
+    if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
+        if (__cxa_guard_acquire(&ggame_ai__OneShotPhysicsChangeShapeSphereClassGuard)) {
+            ggame_ai__OneShotPhysicsChangeShapeSphereClass.methods = ggame_ai__OneShotPhysicsChangeShapeSphereClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotPhysicsChangeShapeSphereClassGuard);
+        }
+    }
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotPhysicsChangeShapeSphereClass, true, 0.01))
+        return node;
+    return castNode_81089870(node, requested);
+}
+}  // namespace game::ai
+
+namespace game::ai {
+[[gnu::noinline]] void* OneShotPhysicsConstraintSetEnableMotor::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotPhysicsConstraintSetEnableMotorClassGuard);
+    if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
+        if (__cxa_guard_acquire(&ggame_ai__OneShotPhysicsConstraintSetEnableMotorClassGuard)) {
+            ggame_ai__OneShotPhysicsConstraintSetEnableMotorClass.methods = ggame_ai__OneShotPhysicsConstraintSetEnableMotorClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotPhysicsConstraintSetEnableMotorClassGuard);
+        }
+    }
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotPhysicsConstraintSetEnableMotorClass, true, 0.01))
+        return node;
+    return castNode_81089870(node, requested);
+}
+}  // namespace game::ai
+
+namespace game::ai {
+[[gnu::noinline]] void* OneShotPhysicsConstraintSetMotorForce::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotPhysicsConstraintSetMotorForceClassGuard);
+    if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
+        if (__cxa_guard_acquire(&ggame_ai__OneShotPhysicsConstraintSetMotorForceClassGuard)) {
+            ggame_ai__OneShotPhysicsConstraintSetMotorForceClass.methods = ggame_ai__OneShotPhysicsConstraintSetMotorForceClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotPhysicsConstraintSetMotorForceClassGuard);
+        }
+    }
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotPhysicsConstraintSetMotorForceClass, true, 0.01))
+        return node;
+    return castNode_81089870(node, requested);
+}
+}  // namespace game::ai
+
+namespace game::ai {
+[[gnu::noinline]] void* OneShotPhysicsConstraintSetMotorVelocity::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotPhysicsConstraintSetMotorVelocityClassGuard);
+    if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
+        if (__cxa_guard_acquire(&ggame_ai__OneShotPhysicsConstraintSetMotorVelocityClassGuard)) {
+            ggame_ai__OneShotPhysicsConstraintSetMotorVelocityClass.methods = ggame_ai__OneShotPhysicsConstraintSetMotorVelocityClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotPhysicsConstraintSetMotorVelocityClassGuard);
+        }
+    }
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotPhysicsConstraintSetMotorVelocityClass, true, 0.01))
+        return node;
+    return castNode_81089870(node, requested);
+}
+}  // namespace game::ai
+
+namespace game::ai {
+[[gnu::noinline]] void* OneShotPhysicsElasticBodyOperationApplySphereForceImmediate::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotPhysicsElasticBodyOperationApplySphereForceImmediateClassGuard);
+    if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
+        if (__cxa_guard_acquire(&ggame_ai__OneShotPhysicsElasticBodyOperationApplySphereForceImmediateClassGuard)) {
+            ggame_ai__OneShotPhysicsElasticBodyOperationApplySphereForceImmediateClass.methods = ggame_ai__OneShotPhysicsElasticBodyOperationApplySphereForceImmediateClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotPhysicsElasticBodyOperationApplySphereForceImmediateClassGuard);
+        }
+    }
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotPhysicsElasticBodyOperationApplySphereForceImmediateClass, true, 0.01))
+        return node;
+    return castNode_81089870(node, requested);
+}
+}  // namespace game::ai
+
+namespace game::ai {
+[[gnu::noinline]] void* OneShotPhysicsFootIKForceApply::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotPhysicsFootIKForceApplyClassGuard);
+    if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
+        if (__cxa_guard_acquire(&ggame_ai__OneShotPhysicsFootIKForceApplyClassGuard)) {
+            ggame_ai__OneShotPhysicsFootIKForceApplyClass.methods = ggame_ai__OneShotPhysicsFootIKForceApplyClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotPhysicsFootIKForceApplyClassGuard);
+        }
+    }
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotPhysicsFootIKForceApplyClass, true, 0.01))
+        return node;
+    return castNode_81089870(node, requested);
+}
+}  // namespace game::ai
+
+namespace game::ai {
+[[gnu::noinline]] void* OneShotPhysicsIsRigidBodyMode::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotPhysicsIsRigidBodyModeClassGuard);
+    if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
+        if (__cxa_guard_acquire(&ggame_ai__OneShotPhysicsIsRigidBodyModeClassGuard)) {
+            ggame_ai__OneShotPhysicsIsRigidBodyModeClass.methods = ggame_ai__OneShotPhysicsIsRigidBodyModeClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotPhysicsIsRigidBodyModeClassGuard);
+        }
+    }
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotPhysicsIsRigidBodyModeClass, true, 0.01))
+        return node;
+    return castNode_81089870(node, requested);
+}
+}  // namespace game::ai
+
+namespace game::ai {
+[[gnu::noinline]] void* OneShotPhysicsMainRigidBodyForceActivate::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotPhysicsMainRigidBodyForceActivateClassGuard);
+    if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
+        if (__cxa_guard_acquire(&ggame_ai__OneShotPhysicsMainRigidBodyForceActivateClassGuard)) {
+            ggame_ai__OneShotPhysicsMainRigidBodyForceActivateClass.methods = ggame_ai__OneShotPhysicsMainRigidBodyForceActivateClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotPhysicsMainRigidBodyForceActivateClassGuard);
+        }
+    }
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotPhysicsMainRigidBodyForceActivateClass, true, 0.01))
+        return node;
+    return castNode_81089870(node, requested);
+}
+}  // namespace game::ai
+
+namespace game::ai {
+[[gnu::noinline]] void* OneShotPhysicsMatterRigidBodyChangeSubLayerEntity::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotPhysicsMatterRigidBodyChangeSubLayerEntityClassGuard);
+    if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
+        if (__cxa_guard_acquire(&ggame_ai__OneShotPhysicsMatterRigidBodyChangeSubLayerEntityClassGuard)) {
+            ggame_ai__OneShotPhysicsMatterRigidBodyChangeSubLayerEntityClass.methods = ggame_ai__OneShotPhysicsMatterRigidBodyChangeSubLayerEntityClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotPhysicsMatterRigidBodyChangeSubLayerEntityClassGuard);
+        }
+    }
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotPhysicsMatterRigidBodyChangeSubLayerEntityClass, true, 0.01))
+        return node;
+    return castNode_81089870(node, requested);
+}
+}  // namespace game::ai
+
+namespace game::ai {
+[[gnu::noinline]] void* OneShotPhysicsMatterRigidBodySetContactMassScale::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotPhysicsMatterRigidBodySetContactMassScaleClassGuard);
+    if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
+        if (__cxa_guard_acquire(&ggame_ai__OneShotPhysicsMatterRigidBodySetContactMassScaleClassGuard)) {
+            ggame_ai__OneShotPhysicsMatterRigidBodySetContactMassScaleClass.methods = ggame_ai__OneShotPhysicsMatterRigidBodySetContactMassScaleClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotPhysicsMatterRigidBodySetContactMassScaleClassGuard);
+        }
+    }
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotPhysicsMatterRigidBodySetContactMassScaleClass, true, 0.01))
+        return node;
+    return castNode_81089870(node, requested);
+}
+}  // namespace game::ai
+
+namespace game::ai {
+[[gnu::noinline]] void* OneShotPhysicsRemoveBulletBody::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotPhysicsRemoveBulletBodyClassGuard);
+    if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
+        if (__cxa_guard_acquire(&ggame_ai__OneShotPhysicsRemoveBulletBodyClassGuard)) {
+            ggame_ai__OneShotPhysicsRemoveBulletBodyClass.methods = ggame_ai__OneShotPhysicsRemoveBulletBodyClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotPhysicsRemoveBulletBodyClassGuard);
+        }
+    }
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotPhysicsRemoveBulletBodyClass, true, 0.01))
+        return node;
+    return castNode_81089870(node, requested);
+}
+}  // namespace game::ai
+
+namespace game::ai {
+[[gnu::noinline]] void* OneShotPhysicsRemoveConstraintFromWorld::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotPhysicsRemoveConstraintFromWorldClassGuard);
+    if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
+        if (__cxa_guard_acquire(&ggame_ai__OneShotPhysicsRemoveConstraintFromWorldClassGuard)) {
+            ggame_ai__OneShotPhysicsRemoveConstraintFromWorldClass.methods = ggame_ai__OneShotPhysicsRemoveConstraintFromWorldClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotPhysicsRemoveConstraintFromWorldClassGuard);
+        }
+    }
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotPhysicsRemoveConstraintFromWorldClass, true, 0.01))
+        return node;
+    return castNode_81089870(node, requested);
+}
+}  // namespace game::ai
+
+namespace game::ai {
+[[gnu::noinline]] void* OneShotPhysicsRequestClothWarp::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotPhysicsRequestClothWarpClassGuard);
+    if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
+        if (__cxa_guard_acquire(&ggame_ai__OneShotPhysicsRequestClothWarpClassGuard)) {
+            ggame_ai__OneShotPhysicsRequestClothWarpClass.methods = ggame_ai__OneShotPhysicsRequestClothWarpClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotPhysicsRequestClothWarpClassGuard);
+        }
+    }
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotPhysicsRequestClothWarpClass, true, 0.01))
+        return node;
+    return castNode_81089870(node, requested);
+}
+}  // namespace game::ai
+
+namespace game::ai {
+[[gnu::noinline]] void* OneShotPhysicsRequestRemoveControllerSensor::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotPhysicsRequestRemoveControllerSensorClassGuard);
+    if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
+        if (__cxa_guard_acquire(&ggame_ai__OneShotPhysicsRequestRemoveControllerSensorClassGuard)) {
+            ggame_ai__OneShotPhysicsRequestRemoveControllerSensorClass.methods = ggame_ai__OneShotPhysicsRequestRemoveControllerSensorClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotPhysicsRequestRemoveControllerSensorClassGuard);
+        }
+    }
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotPhysicsRequestRemoveControllerSensorClass, true, 0.01))
+        return node;
+    return castNode_81089870(node, requested);
+}
+}  // namespace game::ai
+
+namespace game::ai {
+[[gnu::noinline]] void* OneShotPhysicsResetSystemGroupID::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotPhysicsResetSystemGroupIDClassGuard);
+    if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
+        if (__cxa_guard_acquire(&ggame_ai__OneShotPhysicsResetSystemGroupIDClassGuard)) {
+            ggame_ai__OneShotPhysicsResetSystemGroupIDClass.methods = ggame_ai__OneShotPhysicsResetSystemGroupIDClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotPhysicsResetSystemGroupIDClassGuard);
+        }
+    }
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotPhysicsResetSystemGroupIDClass, true, 0.01))
+        return node;
+    return castNode_81089870(node, requested);
+}
+}  // namespace game::ai
+
+namespace game::ai {
+[[gnu::noinline]] void* OneShotPhysicsResetSystemGroupIDEntity::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotPhysicsResetSystemGroupIDEntityClassGuard);
+    if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
+        if (__cxa_guard_acquire(&ggame_ai__OneShotPhysicsResetSystemGroupIDEntityClassGuard)) {
+            ggame_ai__OneShotPhysicsResetSystemGroupIDEntityClass.methods = ggame_ai__OneShotPhysicsResetSystemGroupIDEntityClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotPhysicsResetSystemGroupIDEntityClassGuard);
+        }
+    }
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotPhysicsResetSystemGroupIDEntityClass, true, 0.01))
+        return node;
+    return castNode_81089870(node, requested);
+}
+}  // namespace game::ai
+
+namespace game::ai {
+[[gnu::noinline]] void* OneShotPhysicsRigidBodyChangeEnableLayerMask::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotPhysicsRigidBodyChangeEnableLayerMaskClassGuard);
+    if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
+        if (__cxa_guard_acquire(&ggame_ai__OneShotPhysicsRigidBodyChangeEnableLayerMaskClassGuard)) {
+            ggame_ai__OneShotPhysicsRigidBodyChangeEnableLayerMaskClass.methods = ggame_ai__OneShotPhysicsRigidBodyChangeEnableLayerMaskClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotPhysicsRigidBodyChangeEnableLayerMaskClassGuard);
+        }
+    }
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotPhysicsRigidBodyChangeEnableLayerMaskClass, true, 0.01))
+        return node;
+    return castNode_81089870(node, requested);
+}
+}  // namespace game::ai
+
+namespace game::ai {
+[[gnu::noinline]] void* OneShotPhysicsRigidBodyChangeEnableSubLayerMask::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotPhysicsRigidBodyChangeEnableSubLayerMaskClassGuard);
+    if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
+        if (__cxa_guard_acquire(&ggame_ai__OneShotPhysicsRigidBodyChangeEnableSubLayerMaskClassGuard)) {
+            ggame_ai__OneShotPhysicsRigidBodyChangeEnableSubLayerMaskClass.methods = ggame_ai__OneShotPhysicsRigidBodyChangeEnableSubLayerMaskClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotPhysicsRigidBodyChangeEnableSubLayerMaskClassGuard);
+        }
+    }
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotPhysicsRigidBodyChangeEnableSubLayerMaskClass, true, 0.01))
+        return node;
+    return castNode_81089870(node, requested);
+}
+}  // namespace game::ai
+
+namespace game::ai {
+[[gnu::noinline]] void* OneShotPhysicsRigidBodyChangeMotionProperties::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotPhysicsRigidBodyChangeMotionPropertiesClassGuard);
+    if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
+        if (__cxa_guard_acquire(&ggame_ai__OneShotPhysicsRigidBodyChangeMotionPropertiesClassGuard)) {
+            ggame_ai__OneShotPhysicsRigidBodyChangeMotionPropertiesClass.methods = ggame_ai__OneShotPhysicsRigidBodyChangeMotionPropertiesClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotPhysicsRigidBodyChangeMotionPropertiesClassGuard);
+        }
+    }
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotPhysicsRigidBodyChangeMotionPropertiesClass, true, 0.01))
+        return node;
+    return castNode_81089870(node, requested);
+}
+}  // namespace game::ai
+
+namespace game::ai {
+[[gnu::noinline]] void* OneShotPhysicsRigidBodyChangePositionAndRotation::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotPhysicsRigidBodyChangePositionAndRotationClassGuard);
+    if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
+        if (__cxa_guard_acquire(&ggame_ai__OneShotPhysicsRigidBodyChangePositionAndRotationClassGuard)) {
+            ggame_ai__OneShotPhysicsRigidBodyChangePositionAndRotationClass.methods = ggame_ai__OneShotPhysicsRigidBodyChangePositionAndRotationClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotPhysicsRigidBodyChangePositionAndRotationClassGuard);
+        }
+    }
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotPhysicsRigidBodyChangePositionAndRotationClass, true, 0.01))
+        return node;
+    return castNode_81089870(node, requested);
+}
+}  // namespace game::ai
+
+namespace game::ai {
+[[gnu::noinline]] void* OneShotPhysicsRigidBodyChangeShape::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotPhysicsRigidBodyChangeShapeClassGuard);
+    if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
+        if (__cxa_guard_acquire(&ggame_ai__OneShotPhysicsRigidBodyChangeShapeClassGuard)) {
+            ggame_ai__OneShotPhysicsRigidBodyChangeShapeClass.methods = ggame_ai__OneShotPhysicsRigidBodyChangeShapeClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotPhysicsRigidBodyChangeShapeClassGuard);
+        }
+    }
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotPhysicsRigidBodyChangeShapeClass, true, 0.01))
+        return node;
+    return castNode_81089870(node, requested);
+}
+}  // namespace game::ai
+
+namespace game::ai {
+[[gnu::noinline]] void* OneShotPhysicsRigidBodyChangeShapeSpecific::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotPhysicsRigidBodyChangeShapeSpecificClassGuard);
+    if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
+        if (__cxa_guard_acquire(&ggame_ai__OneShotPhysicsRigidBodyChangeShapeSpecificClassGuard)) {
+            ggame_ai__OneShotPhysicsRigidBodyChangeShapeSpecificClass.methods = ggame_ai__OneShotPhysicsRigidBodyChangeShapeSpecificClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotPhysicsRigidBodyChangeShapeSpecificClassGuard);
+        }
+    }
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotPhysicsRigidBodyChangeShapeSpecificClass, true, 0.01))
+        return node;
+    return castNode_81089870(node, requested);
+}
+}  // namespace game::ai
+
+namespace game::ai {
+[[gnu::noinline]] void* OneShotPhysicsRigidBodyEntityApplyLinearImpulse::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotPhysicsRigidBodyEntityApplyLinearImpulseClassGuard);
+    if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
+        if (__cxa_guard_acquire(&ggame_ai__OneShotPhysicsRigidBodyEntityApplyLinearImpulseClassGuard)) {
+            ggame_ai__OneShotPhysicsRigidBodyEntityApplyLinearImpulseClass.methods = ggame_ai__OneShotPhysicsRigidBodyEntityApplyLinearImpulseClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotPhysicsRigidBodyEntityApplyLinearImpulseClassGuard);
+        }
+    }
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotPhysicsRigidBodyEntityApplyLinearImpulseClass, true, 0.01))
+        return node;
+    return castNode_81089870(node, requested);
+}
+}  // namespace game::ai
+
+namespace game::ai {
+[[gnu::noinline]] void* OneShotPhysicsRigidBodyEntityApplyPointImpulse::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotPhysicsRigidBodyEntityApplyPointImpulseClassGuard);
+    if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
+        if (__cxa_guard_acquire(&ggame_ai__OneShotPhysicsRigidBodyEntityApplyPointImpulseClassGuard)) {
+            ggame_ai__OneShotPhysicsRigidBodyEntityApplyPointImpulseClass.methods = ggame_ai__OneShotPhysicsRigidBodyEntityApplyPointImpulseClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotPhysicsRigidBodyEntityApplyPointImpulseClassGuard);
+        }
+    }
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotPhysicsRigidBodyEntityApplyPointImpulseClass, true, 0.01))
+        return node;
+    return castNode_81089870(node, requested);
+}
+}  // namespace game::ai
+
+namespace game::ai {
+[[gnu::noinline]] void* OneShotPhysicsRigidBodyEntitySetMass::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotPhysicsRigidBodyEntitySetMassClassGuard);
+    if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
+        if (__cxa_guard_acquire(&ggame_ai__OneShotPhysicsRigidBodyEntitySetMassClassGuard)) {
+            ggame_ai__OneShotPhysicsRigidBodyEntitySetMassClass.methods = ggame_ai__OneShotPhysicsRigidBodyEntitySetMassClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotPhysicsRigidBodyEntitySetMassClassGuard);
+        }
+    }
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotPhysicsRigidBodyEntitySetMassClass, true, 0.01))
+        return node;
+    return castNode_81089870(node, requested);
+}
+}  // namespace game::ai
+
+namespace game::ai {
+[[gnu::noinline]] void* OneShotPhysicsRigidBodyRequestAddToWorldByInput::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotPhysicsRigidBodyRequestAddToWorldByInputClassGuard);
+    if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
+        if (__cxa_guard_acquire(&ggame_ai__OneShotPhysicsRigidBodyRequestAddToWorldByInputClassGuard)) {
+            ggame_ai__OneShotPhysicsRigidBodyRequestAddToWorldByInputClass.methods = ggame_ai__OneShotPhysicsRigidBodyRequestAddToWorldByInputClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotPhysicsRigidBodyRequestAddToWorldByInputClassGuard);
+        }
+    }
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotPhysicsRigidBodyRequestAddToWorldByInputClass, true, 0.01))
+        return node;
+    return castNode_81089870(node, requested);
+}
+}  // namespace game::ai
+
+namespace game::ai {
+[[gnu::noinline]] void* OneShotPhysicsRigidBodyRequestRemoveFromWorldByInput::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotPhysicsRigidBodyRequestRemoveFromWorldByInputClassGuard);
+    if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
+        if (__cxa_guard_acquire(&ggame_ai__OneShotPhysicsRigidBodyRequestRemoveFromWorldByInputClassGuard)) {
+            ggame_ai__OneShotPhysicsRigidBodyRequestRemoveFromWorldByInputClass.methods = ggame_ai__OneShotPhysicsRigidBodyRequestRemoveFromWorldByInputClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotPhysicsRigidBodyRequestRemoveFromWorldByInputClassGuard);
+        }
+    }
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotPhysicsRigidBodyRequestRemoveFromWorldByInputClass, true, 0.01))
+        return node;
+    return castNode_81089870(node, requested);
+}
+}  // namespace game::ai
+
+namespace game::ai {
+[[gnu::noinline]] void* OneShotPhysicsRigidBodySensorChangeEnableLayerMask::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotPhysicsRigidBodySensorChangeEnableLayerMaskClassGuard);
+    if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
+        if (__cxa_guard_acquire(&ggame_ai__OneShotPhysicsRigidBodySensorChangeEnableLayerMaskClassGuard)) {
+            ggame_ai__OneShotPhysicsRigidBodySensorChangeEnableLayerMaskClass.methods = ggame_ai__OneShotPhysicsRigidBodySensorChangeEnableLayerMaskClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotPhysicsRigidBodySensorChangeEnableLayerMaskClassGuard);
+        }
+    }
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotPhysicsRigidBodySensorChangeEnableLayerMaskClass, true, 0.01))
+        return node;
+    return castNode_81089870(node, requested);
+}
+}  // namespace game::ai
+
+namespace game::ai {
+[[gnu::noinline]] void* OneShotPhysicsRigidBodySetLinearVelocityToMoveTo::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotPhysicsRigidBodySetLinearVelocityToMoveToClassGuard);
+    if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
+        if (__cxa_guard_acquire(&ggame_ai__OneShotPhysicsRigidBodySetLinearVelocityToMoveToClassGuard)) {
+            ggame_ai__OneShotPhysicsRigidBodySetLinearVelocityToMoveToClass.methods = ggame_ai__OneShotPhysicsRigidBodySetLinearVelocityToMoveToClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotPhysicsRigidBodySetLinearVelocityToMoveToClassGuard);
+        }
+    }
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotPhysicsRigidBodySetLinearVelocityToMoveToClass, true, 0.01))
+        return node;
+    return castNode_81089870(node, requested);
+}
+}  // namespace game::ai
+
+namespace game::ai {
+[[gnu::noinline]] void* OneShotPhysicsRigidBodySetVelocityMps::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotPhysicsRigidBodySetVelocityMpsClassGuard);
+    if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
+        if (__cxa_guard_acquire(&ggame_ai__OneShotPhysicsRigidBodySetVelocityMpsClassGuard)) {
+            ggame_ai__OneShotPhysicsRigidBodySetVelocityMpsClass.methods = ggame_ai__OneShotPhysicsRigidBodySetVelocityMpsClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotPhysicsRigidBodySetVelocityMpsClassGuard);
+        }
+    }
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotPhysicsRigidBodySetVelocityMpsClass, true, 0.01))
+        return node;
+    return castNode_81089870(node, requested);
+}
+}  // namespace game::ai
+
+namespace game::ai {
+[[gnu::noinline]] void* OneShotPhysicsSetActivateTailBoneController::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotPhysicsSetActivateTailBoneControllerClassGuard);
+    if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
+        if (__cxa_guard_acquire(&ggame_ai__OneShotPhysicsSetActivateTailBoneControllerClassGuard)) {
+            ggame_ai__OneShotPhysicsSetActivateTailBoneControllerClass.methods = ggame_ai__OneShotPhysicsSetActivateTailBoneControllerClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotPhysicsSetActivateTailBoneControllerClassGuard);
+        }
+    }
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotPhysicsSetActivateTailBoneControllerClass, true, 0.01))
+        return node;
+    return castNode_81089870(node, requested);
+}
+}  // namespace game::ai
+
+namespace game::ai {
+[[gnu::noinline]] void* OneShotPhysicsSetAxisRotationBoneModifierAxis::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotPhysicsSetAxisRotationBoneModifierAxisClassGuard);
+    if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
+        if (__cxa_guard_acquire(&ggame_ai__OneShotPhysicsSetAxisRotationBoneModifierAxisClassGuard)) {
+            ggame_ai__OneShotPhysicsSetAxisRotationBoneModifierAxisClass.methods = ggame_ai__OneShotPhysicsSetAxisRotationBoneModifierAxisClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotPhysicsSetAxisRotationBoneModifierAxisClassGuard);
+        }
+    }
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotPhysicsSetAxisRotationBoneModifierAxisClass, true, 0.01))
+        return node;
+    return castNode_81089870(node, requested);
+}
+}  // namespace game::ai
+
+namespace game::ai {
+[[gnu::noinline]] void* OneShotPhysicsSetBoneModifierPause::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotPhysicsSetBoneModifierPauseClassGuard);
+    if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
+        if (__cxa_guard_acquire(&ggame_ai__OneShotPhysicsSetBoneModifierPauseClassGuard)) {
+            ggame_ai__OneShotPhysicsSetBoneModifierPauseClass.methods = ggame_ai__OneShotPhysicsSetBoneModifierPauseClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotPhysicsSetBoneModifierPauseClassGuard);
+        }
+    }
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotPhysicsSetBoneModifierPauseClass, true, 0.01))
+        return node;
+    return castNode_81089870(node, requested);
+}
+}  // namespace game::ai
+
+namespace game::ai {
+[[gnu::noinline]] void* OneShotPhysicsSetBoneRotationLimitModification::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotPhysicsSetBoneRotationLimitModificationClassGuard);
+    if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
+        if (__cxa_guard_acquire(&ggame_ai__OneShotPhysicsSetBoneRotationLimitModificationClassGuard)) {
+            ggame_ai__OneShotPhysicsSetBoneRotationLimitModificationClass.methods = ggame_ai__OneShotPhysicsSetBoneRotationLimitModificationClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotPhysicsSetBoneRotationLimitModificationClassGuard);
+        }
+    }
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotPhysicsSetBoneRotationLimitModificationClass, true, 0.01))
+        return node;
+    return castNode_81089870(node, requested);
+}
+}  // namespace game::ai
+
+namespace game::ai {
+[[gnu::noinline]] void* OneShotPhysicsSetCharacterControllerUpdateRotateType::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotPhysicsSetCharacterControllerUpdateRotateTypeClassGuard);
+    if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
+        if (__cxa_guard_acquire(&ggame_ai__OneShotPhysicsSetCharacterControllerUpdateRotateTypeClassGuard)) {
+            ggame_ai__OneShotPhysicsSetCharacterControllerUpdateRotateTypeClass.methods = ggame_ai__OneShotPhysicsSetCharacterControllerUpdateRotateTypeClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotPhysicsSetCharacterControllerUpdateRotateTypeClassGuard);
+        }
+    }
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotPhysicsSetCharacterControllerUpdateRotateTypeClass, true, 0.01))
+        return node;
+    return castNode_81089870(node, requested);
+}
+}  // namespace game::ai
+
+namespace game::ai {
+[[gnu::noinline]] void* OneShotPhysicsSetEnableHandIK::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotPhysicsSetEnableHandIKClassGuard);
+    if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
+        if (__cxa_guard_acquire(&ggame_ai__OneShotPhysicsSetEnableHandIKClassGuard)) {
+            ggame_ai__OneShotPhysicsSetEnableHandIKClass.methods = ggame_ai__OneShotPhysicsSetEnableHandIKClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotPhysicsSetEnableHandIKClassGuard);
+        }
+    }
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotPhysicsSetEnableHandIKClass, true, 0.01))
+        return node;
+    return castNode_81089870(node, requested);
+}
+}  // namespace game::ai
+
+namespace game::ai {
+[[gnu::noinline]] void* OneShotPhysicsSetFootIKDisable::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotPhysicsSetFootIKDisableClassGuard);
+    if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
+        if (__cxa_guard_acquire(&ggame_ai__OneShotPhysicsSetFootIKDisableClassGuard)) {
+            ggame_ai__OneShotPhysicsSetFootIKDisableClass.methods = ggame_ai__OneShotPhysicsSetFootIKDisableClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotPhysicsSetFootIKDisableClassGuard);
+        }
+    }
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotPhysicsSetFootIKDisableClass, true, 0.01))
+        return node;
+    return castNode_81089870(node, requested);
+}
+}  // namespace game::ai
+
+namespace game::ai {
+[[gnu::noinline]] void* OneShotPhysicsSetForceFieldParam::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotPhysicsSetForceFieldParamClassGuard);
+    if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
+        if (__cxa_guard_acquire(&ggame_ai__OneShotPhysicsSetForceFieldParamClassGuard)) {
+            ggame_ai__OneShotPhysicsSetForceFieldParamClass.methods = ggame_ai__OneShotPhysicsSetForceFieldParamClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotPhysicsSetForceFieldParamClassGuard);
+        }
+    }
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotPhysicsSetForceFieldParamClass, true, 0.01))
+        return node;
+    return castNode_81089870(node, requested);
+}
+}  // namespace game::ai
+
+namespace game::ai {
+[[gnu::noinline]] void* OneShotPhysicsSetFrictionScale::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotPhysicsSetFrictionScaleClassGuard);
+    if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
+        if (__cxa_guard_acquire(&ggame_ai__OneShotPhysicsSetFrictionScaleClassGuard)) {
+            ggame_ai__OneShotPhysicsSetFrictionScaleClass.methods = ggame_ai__OneShotPhysicsSetFrictionScaleClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotPhysicsSetFrictionScaleClassGuard);
+        }
+    }
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotPhysicsSetFrictionScaleClass, true, 0.01))
+        return node;
+    return castNode_81089870(node, requested);
+}
+}  // namespace game::ai
+
+namespace game::ai {
+[[gnu::noinline]] void* OneShotPhysicsSetLinearVelocity::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotPhysicsSetLinearVelocityClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotPlayedNaviEventClassGuard)) {
-            gOneShotPlayedNaviEventClass.methods = gOneShotPlayedNaviEventClassMethods + 2;
-            __cxa_guard_release(&gOneShotPlayedNaviEventClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotPhysicsSetLinearVelocityClassGuard)) {
+            ggame_ai__OneShotPhysicsSetLinearVelocityClass.methods = ggame_ai__OneShotPhysicsSetLinearVelocityClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotPhysicsSetLinearVelocityClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotPlayedNaviEventClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotPhysicsSetLinearVelocityClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotPlayerCameraChangeConnectionTimingAfterEvent::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotPlayerCameraChangeConnectionTimingAfterEventClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotPhysicsSetSystemGroupIDAllByActor::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotPhysicsSetSystemGroupIDAllByActorClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotPlayerCameraChangeConnectionTimingAfterEventClassGuard)) {
-            gOneShotPlayerCameraChangeConnectionTimingAfterEventClass.methods = gOneShotPlayerCameraChangeConnectionTimingAfterEventClassMethods + 2;
-            __cxa_guard_release(&gOneShotPlayerCameraChangeConnectionTimingAfterEventClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotPhysicsSetSystemGroupIDAllByActorClassGuard)) {
+            ggame_ai__OneShotPhysicsSetSystemGroupIDAllByActorClass.methods = ggame_ai__OneShotPhysicsSetSystemGroupIDAllByActorClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotPhysicsSetSystemGroupIDAllByActorClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotPlayerCameraChangeConnectionTimingAfterEventClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotPhysicsSetSystemGroupIDAllByActorClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotPlayerCameraDelayEventAfterConnect::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotPlayerCameraDelayEventAfterConnectClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotPhysicsSetSystemGroupIDEntityByActor::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotPhysicsSetSystemGroupIDEntityByActorClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotPlayerCameraDelayEventAfterConnectClassGuard)) {
-            gOneShotPlayerCameraDelayEventAfterConnectClass.methods = gOneShotPlayerCameraDelayEventAfterConnectClassMethods + 2;
-            __cxa_guard_release(&gOneShotPlayerCameraDelayEventAfterConnectClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotPhysicsSetSystemGroupIDEntityByActorClassGuard)) {
+            ggame_ai__OneShotPhysicsSetSystemGroupIDEntityByActorClass.methods = ggame_ai__OneShotPhysicsSetSystemGroupIDEntityByActorClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotPhysicsSetSystemGroupIDEntityByActorClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotPlayerCameraDelayEventAfterConnectClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotPhysicsSetSystemGroupIDEntityByActorClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotPlayerClearNeyruLove::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotPlayerClearNeyruLoveClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotPhysicsSliderConstraintSetSliderLimit::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotPhysicsSliderConstraintSetSliderLimitClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotPlayerClearNeyruLoveClassGuard)) {
-            gOneShotPlayerClearNeyruLoveClass.methods = gOneShotPlayerClearNeyruLoveClassMethods + 2;
-            __cxa_guard_release(&gOneShotPlayerClearNeyruLoveClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotPhysicsSliderConstraintSetSliderLimitClassGuard)) {
+            ggame_ai__OneShotPhysicsSliderConstraintSetSliderLimitClass.methods = ggame_ai__OneShotPhysicsSliderConstraintSetSliderLimitClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotPhysicsSliderConstraintSetSliderLimitClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotPlayerClearNeyruLoveClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotPhysicsSliderConstraintSetSliderLimitClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotPlayerEquipDynamicEquipmentFromGameData::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotPlayerEquipDynamicEquipmentFromGameDataClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotPhysicsSpecificRigidBodyChangeShape::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotPhysicsSpecificRigidBodyChangeShapeClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotPlayerEquipDynamicEquipmentFromGameDataClassGuard)) {
-            gOneShotPlayerEquipDynamicEquipmentFromGameDataClass.methods = gOneShotPlayerEquipDynamicEquipmentFromGameDataClassMethods + 2;
-            __cxa_guard_release(&gOneShotPlayerEquipDynamicEquipmentFromGameDataClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotPhysicsSpecificRigidBodyChangeShapeClassGuard)) {
+            ggame_ai__OneShotPhysicsSpecificRigidBodyChangeShapeClass.methods = ggame_ai__OneShotPhysicsSpecificRigidBodyChangeShapeClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotPhysicsSpecificRigidBodyChangeShapeClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotPlayerEquipDynamicEquipmentFromGameDataClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotPhysicsSpecificRigidBodyChangeShapeClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotPlayerEquipmentMasterSwordShine::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotPlayerEquipmentMasterSwordShineClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotPhysicsTailBoneChangeCurrentParamVariationByName::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotPhysicsTailBoneChangeCurrentParamVariationByNameClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotPlayerEquipmentMasterSwordShineClassGuard)) {
-            gOneShotPlayerEquipmentMasterSwordShineClass.methods = gOneShotPlayerEquipmentMasterSwordShineClassMethods + 2;
-            __cxa_guard_release(&gOneShotPlayerEquipmentMasterSwordShineClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotPhysicsTailBoneChangeCurrentParamVariationByNameClassGuard)) {
+            ggame_ai__OneShotPhysicsTailBoneChangeCurrentParamVariationByNameClass.methods = ggame_ai__OneShotPhysicsTailBoneChangeCurrentParamVariationByNameClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotPhysicsTailBoneChangeCurrentParamVariationByNameClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotPlayerEquipmentMasterSwordShineClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotPhysicsTailBoneChangeCurrentParamVariationByNameClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotPlayerForceLookIKVariationDefault::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotPlayerForceLookIKVariationDefaultClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotPlayAutoFixedTune::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotPlayAutoFixedTuneClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotPlayerForceLookIKVariationDefaultClassGuard)) {
-            gOneShotPlayerForceLookIKVariationDefaultClass.methods = gOneShotPlayerForceLookIKVariationDefaultClassMethods + 2;
-            __cxa_guard_release(&gOneShotPlayerForceLookIKVariationDefaultClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotPlayAutoFixedTuneClassGuard)) {
+            ggame_ai__OneShotPlayAutoFixedTuneClass.methods = ggame_ai__OneShotPlayAutoFixedTuneClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotPlayAutoFixedTuneClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotPlayerForceLookIKVariationDefaultClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotPlayAutoFixedTuneClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotPlayerOverwriteRequestModelMorphBuffer::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotPlayerOverwriteRequestModelMorphBufferClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotPlayExample::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotPlayExampleClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotPlayerOverwriteRequestModelMorphBufferClassGuard)) {
-            gOneShotPlayerOverwriteRequestModelMorphBufferClass.methods = gOneShotPlayerOverwriteRequestModelMorphBufferClassMethods + 2;
-            __cxa_guard_release(&gOneShotPlayerOverwriteRequestModelMorphBufferClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotPlayExampleClassGuard)) {
+            ggame_ai__OneShotPlayExampleClass.methods = ggame_ai__OneShotPlayExampleClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotPlayExampleClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotPlayerOverwriteRequestModelMorphBufferClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotPlayExampleClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotPlayerRagdollPause::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotPlayerRagdollPauseClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotPlayScarecrowSongForEnding::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotPlayScarecrowSongForEndingClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotPlayerRagdollPauseClassGuard)) {
-            gOneShotPlayerRagdollPauseClass.methods = gOneShotPlayerRagdollPauseClassMethods + 2;
-            __cxa_guard_release(&gOneShotPlayerRagdollPauseClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotPlayScarecrowSongForEndingClassGuard)) {
+            ggame_ai__OneShotPlayScarecrowSongForEndingClass.methods = ggame_ai__OneShotPlayScarecrowSongForEndingClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotPlayScarecrowSongForEndingClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotPlayerRagdollPauseClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotPlayScarecrowSongForEndingClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotPlayerRagdollUnpause::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotPlayerRagdollUnpauseClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotPlayedNaviEvent::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotPlayedNaviEventClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotPlayerRagdollUnpauseClassGuard)) {
-            gOneShotPlayerRagdollUnpauseClass.methods = gOneShotPlayerRagdollUnpauseClassMethods + 2;
-            __cxa_guard_release(&gOneShotPlayerRagdollUnpauseClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotPlayedNaviEventClassGuard)) {
+            ggame_ai__OneShotPlayedNaviEventClass.methods = ggame_ai__OneShotPlayedNaviEventClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotPlayedNaviEventClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotPlayerRagdollUnpauseClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotPlayedNaviEventClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotPlayerRequestAllEquipmentSheathed::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotPlayerRequestAllEquipmentSheathedClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotPlayerCameraChangeConnectionTimingAfterEvent::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotPlayerCameraChangeConnectionTimingAfterEventClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotPlayerRequestAllEquipmentSheathedClassGuard)) {
-            gOneShotPlayerRequestAllEquipmentSheathedClass.methods = gOneShotPlayerRequestAllEquipmentSheathedClassMethods + 2;
-            __cxa_guard_release(&gOneShotPlayerRequestAllEquipmentSheathedClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotPlayerCameraChangeConnectionTimingAfterEventClassGuard)) {
+            ggame_ai__OneShotPlayerCameraChangeConnectionTimingAfterEventClass.methods = ggame_ai__OneShotPlayerCameraChangeConnectionTimingAfterEventClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotPlayerCameraChangeConnectionTimingAfterEventClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotPlayerRequestAllEquipmentSheathedClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotPlayerCameraChangeConnectionTimingAfterEventClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotPlayerRequestEquipmentDrawn::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotPlayerRequestEquipmentDrawnClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotPlayerCameraDelayEventAfterConnect::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotPlayerCameraDelayEventAfterConnectClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotPlayerRequestEquipmentDrawnClassGuard)) {
-            gOneShotPlayerRequestEquipmentDrawnClass.methods = gOneShotPlayerRequestEquipmentDrawnClassMethods + 2;
-            __cxa_guard_release(&gOneShotPlayerRequestEquipmentDrawnClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotPlayerCameraDelayEventAfterConnectClassGuard)) {
+            ggame_ai__OneShotPlayerCameraDelayEventAfterConnectClass.methods = ggame_ai__OneShotPlayerCameraDelayEventAfterConnectClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotPlayerCameraDelayEventAfterConnectClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotPlayerRequestEquipmentDrawnClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotPlayerCameraDelayEventAfterConnectClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotPlayerRequestEquipmentSheathedOnly::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotPlayerRequestEquipmentSheathedOnlyClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotPlayerClearNeyruLove::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotPlayerClearNeyruLoveClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotPlayerRequestEquipmentSheathedOnlyClassGuard)) {
-            gOneShotPlayerRequestEquipmentSheathedOnlyClass.methods = gOneShotPlayerRequestEquipmentSheathedOnlyClassMethods + 2;
-            __cxa_guard_release(&gOneShotPlayerRequestEquipmentSheathedOnlyClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotPlayerClearNeyruLoveClassGuard)) {
+            ggame_ai__OneShotPlayerClearNeyruLoveClass.methods = ggame_ai__OneShotPlayerClearNeyruLoveClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotPlayerClearNeyruLoveClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotPlayerRequestEquipmentSheathedOnlyClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotPlayerClearNeyruLoveClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotPlayerResetGrabTargetActor::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotPlayerResetGrabTargetActorClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotPlayerEquipDynamicEquipmentFromGameData::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotPlayerEquipDynamicEquipmentFromGameDataClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotPlayerResetGrabTargetActorClassGuard)) {
-            gOneShotPlayerResetGrabTargetActorClass.methods = gOneShotPlayerResetGrabTargetActorClassMethods + 2;
-            __cxa_guard_release(&gOneShotPlayerResetGrabTargetActorClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotPlayerEquipDynamicEquipmentFromGameDataClassGuard)) {
+            ggame_ai__OneShotPlayerEquipDynamicEquipmentFromGameDataClass.methods = ggame_ai__OneShotPlayerEquipDynamicEquipmentFromGameDataClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotPlayerEquipDynamicEquipmentFromGameDataClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotPlayerResetGrabTargetActorClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotPlayerEquipDynamicEquipmentFromGameDataClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotPlayerResetRequestASInfo::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotPlayerResetRequestASInfoClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotPlayerEquipmentMasterSwordShine::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotPlayerEquipmentMasterSwordShineClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotPlayerResetRequestASInfoClassGuard)) {
-            gOneShotPlayerResetRequestASInfoClass.methods = gOneShotPlayerResetRequestASInfoClassMethods + 2;
-            __cxa_guard_release(&gOneShotPlayerResetRequestASInfoClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotPlayerEquipmentMasterSwordShineClassGuard)) {
+            ggame_ai__OneShotPlayerEquipmentMasterSwordShineClass.methods = ggame_ai__OneShotPlayerEquipmentMasterSwordShineClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotPlayerEquipmentMasterSwordShineClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotPlayerResetRequestASInfoClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotPlayerEquipmentMasterSwordShineClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotPlayerSetBoolASBB::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotPlayerSetBoolASBBClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotPlayerForceLookIKVariationDefault::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotPlayerForceLookIKVariationDefaultClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotPlayerSetBoolASBBClassGuard)) {
-            gOneShotPlayerSetBoolASBBClass.methods = gOneShotPlayerSetBoolASBBClassMethods + 2;
-            __cxa_guard_release(&gOneShotPlayerSetBoolASBBClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotPlayerForceLookIKVariationDefaultClassGuard)) {
+            ggame_ai__OneShotPlayerForceLookIKVariationDefaultClass.methods = ggame_ai__OneShotPlayerForceLookIKVariationDefaultClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotPlayerForceLookIKVariationDefaultClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotPlayerSetBoolASBBClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotPlayerForceLookIKVariationDefaultClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotPlayerSetF32ASBB::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotPlayerSetF32ASBBClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotPlayerOverwriteRequestModelMorphBuffer::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotPlayerOverwriteRequestModelMorphBufferClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotPlayerSetF32ASBBClassGuard)) {
-            gOneShotPlayerSetF32ASBBClass.methods = gOneShotPlayerSetF32ASBBClassMethods + 2;
-            __cxa_guard_release(&gOneShotPlayerSetF32ASBBClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotPlayerOverwriteRequestModelMorphBufferClassGuard)) {
+            ggame_ai__OneShotPlayerOverwriteRequestModelMorphBufferClass.methods = ggame_ai__OneShotPlayerOverwriteRequestModelMorphBufferClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotPlayerOverwriteRequestModelMorphBufferClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotPlayerSetF32ASBBClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotPlayerOverwriteRequestModelMorphBufferClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotPlayerSetGrabTargetActor::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotPlayerSetGrabTargetActorClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotPlayerRagdollPause::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotPlayerRagdollPauseClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotPlayerSetGrabTargetActorClassGuard)) {
-            gOneShotPlayerSetGrabTargetActorClass.methods = gOneShotPlayerSetGrabTargetActorClassMethods + 2;
-            __cxa_guard_release(&gOneShotPlayerSetGrabTargetActorClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotPlayerRagdollPauseClassGuard)) {
+            ggame_ai__OneShotPlayerRagdollPauseClass.methods = ggame_ai__OneShotPlayerRagdollPauseClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotPlayerRagdollPauseClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotPlayerSetGrabTargetActorClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotPlayerRagdollPauseClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotPlayerSetInvincibleAfterFaroreWind::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotPlayerSetInvincibleAfterFaroreWindClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotPlayerRagdollUnpause::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotPlayerRagdollUnpauseClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotPlayerSetInvincibleAfterFaroreWindClassGuard)) {
-            gOneShotPlayerSetInvincibleAfterFaroreWindClass.methods = gOneShotPlayerSetInvincibleAfterFaroreWindClassMethods + 2;
-            __cxa_guard_release(&gOneShotPlayerSetInvincibleAfterFaroreWindClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotPlayerRagdollUnpauseClassGuard)) {
+            ggame_ai__OneShotPlayerRagdollUnpauseClass.methods = ggame_ai__OneShotPlayerRagdollUnpauseClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotPlayerRagdollUnpauseClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotPlayerSetInvincibleAfterFaroreWindClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotPlayerRagdollUnpauseClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotPlayerSetRequestASInfo::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotPlayerSetRequestASInfoClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotPlayerRequestAllEquipmentSheathed::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotPlayerRequestAllEquipmentSheathedClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotPlayerSetRequestASInfoClassGuard)) {
-            gOneShotPlayerSetRequestASInfoClass.methods = gOneShotPlayerSetRequestASInfoClassMethods + 2;
-            __cxa_guard_release(&gOneShotPlayerSetRequestASInfoClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotPlayerRequestAllEquipmentSheathedClassGuard)) {
+            ggame_ai__OneShotPlayerRequestAllEquipmentSheathedClass.methods = ggame_ai__OneShotPlayerRequestAllEquipmentSheathedClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotPlayerRequestAllEquipmentSheathedClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotPlayerSetRequestASInfoClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotPlayerRequestAllEquipmentSheathedClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotPlayerSetSelectedItem::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotPlayerSetSelectedItemClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotPlayerRequestEquipmentDrawn::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotPlayerRequestEquipmentDrawnClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotPlayerSetSelectedItemClassGuard)) {
-            gOneShotPlayerSetSelectedItemClass.methods = gOneShotPlayerSetSelectedItemClassMethods + 2;
-            __cxa_guard_release(&gOneShotPlayerSetSelectedItemClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotPlayerRequestEquipmentDrawnClassGuard)) {
+            ggame_ai__OneShotPlayerRequestEquipmentDrawnClass.methods = ggame_ai__OneShotPlayerRequestEquipmentDrawnClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotPlayerRequestEquipmentDrawnClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotPlayerSetSelectedItemClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotPlayerRequestEquipmentDrawnClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotPlayerSetSelectedItemToUsingItem::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotPlayerSetSelectedItemToUsingItemClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotPlayerRequestEquipmentSheathedOnly::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotPlayerRequestEquipmentSheathedOnlyClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotPlayerSetSelectedItemToUsingItemClassGuard)) {
-            gOneShotPlayerSetSelectedItemToUsingItemClass.methods = gOneShotPlayerSetSelectedItemToUsingItemClassMethods + 2;
-            __cxa_guard_release(&gOneShotPlayerSetSelectedItemToUsingItemClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotPlayerRequestEquipmentSheathedOnlyClassGuard)) {
+            ggame_ai__OneShotPlayerRequestEquipmentSheathedOnlyClass.methods = ggame_ai__OneShotPlayerRequestEquipmentSheathedOnlyClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotPlayerRequestEquipmentSheathedOnlyClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotPlayerSetSelectedItemToUsingItemClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotPlayerRequestEquipmentSheathedOnlyClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotPlayerSetTimerInvalidDoAction::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotPlayerSetTimerInvalidDoActionClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotPlayerResetGrabTargetActor::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotPlayerResetGrabTargetActorClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotPlayerSetTimerInvalidDoActionClassGuard)) {
-            gOneShotPlayerSetTimerInvalidDoActionClass.methods = gOneShotPlayerSetTimerInvalidDoActionClassMethods + 2;
-            __cxa_guard_release(&gOneShotPlayerSetTimerInvalidDoActionClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotPlayerResetGrabTargetActorClassGuard)) {
+            ggame_ai__OneShotPlayerResetGrabTargetActorClass.methods = ggame_ai__OneShotPlayerResetGrabTargetActorClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotPlayerResetGrabTargetActorClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotPlayerSetTimerInvalidDoActionClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotPlayerResetGrabTargetActorClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotPoeBigInitGameDataProc::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotPoeBigInitGameDataProcClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotPlayerResetRequestASInfo::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotPlayerResetRequestASInfoClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotPoeBigInitGameDataProcClassGuard)) {
-            gOneShotPoeBigInitGameDataProcClass.methods = gOneShotPoeBigInitGameDataProcClassMethods + 2;
-            __cxa_guard_release(&gOneShotPoeBigInitGameDataProcClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotPlayerResetRequestASInfoClassGuard)) {
+            ggame_ai__OneShotPlayerResetRequestASInfoClass.methods = ggame_ai__OneShotPlayerResetRequestASInfoClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotPlayerResetRequestASInfoClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotPoeBigInitGameDataProcClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotPlayerResetRequestASInfoClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotPoeBigRequestSetIsRespawnFlag::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotPoeBigRequestSetIsRespawnFlagClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotPlayerSetBoolASBB::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotPlayerSetBoolASBBClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotPoeBigRequestSetIsRespawnFlagClassGuard)) {
-            gOneShotPoeBigRequestSetIsRespawnFlagClass.methods = gOneShotPoeBigRequestSetIsRespawnFlagClassMethods + 2;
-            __cxa_guard_release(&gOneShotPoeBigRequestSetIsRespawnFlagClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotPlayerSetBoolASBBClassGuard)) {
+            ggame_ai__OneShotPlayerSetBoolASBBClass.methods = ggame_ai__OneShotPlayerSetBoolASBBClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotPlayerSetBoolASBBClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotPoeBigRequestSetIsRespawnFlagClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotPlayerSetBoolASBBClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotPoeBigSelectCurveParamKey::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotPoeBigSelectCurveParamKeyClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotPlayerSetF32ASBB::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotPlayerSetF32ASBBClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotPoeBigSelectCurveParamKeyClassGuard)) {
-            gOneShotPoeBigSelectCurveParamKeyClass.methods = gOneShotPoeBigSelectCurveParamKeyClassMethods + 2;
-            __cxa_guard_release(&gOneShotPoeBigSelectCurveParamKeyClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotPlayerSetF32ASBBClassGuard)) {
+            ggame_ai__OneShotPlayerSetF32ASBBClass.methods = ggame_ai__OneShotPlayerSetF32ASBBClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotPlayerSetF32ASBBClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotPoeBigSelectCurveParamKeyClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotPlayerSetF32ASBBClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotPoeBigSetCanAppear::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotPoeBigSetCanAppearClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotPlayerSetGrabTargetActor::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotPlayerSetGrabTargetActorClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotPoeBigSetCanAppearClassGuard)) {
-            gOneShotPoeBigSetCanAppearClass.methods = gOneShotPoeBigSetCanAppearClassMethods + 2;
-            __cxa_guard_release(&gOneShotPoeBigSetCanAppearClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotPlayerSetGrabTargetActorClassGuard)) {
+            ggame_ai__OneShotPlayerSetGrabTargetActorClass.methods = ggame_ai__OneShotPlayerSetGrabTargetActorClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotPlayerSetGrabTargetActorClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotPoeBigSetCanAppearClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotPlayerSetGrabTargetActorClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotPoeHyruleRaffleCurveParamKey::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotPoeHyruleRaffleCurveParamKeyClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotPlayerSetInvincibleAfterFaroreWind::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotPlayerSetInvincibleAfterFaroreWindClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotPoeHyruleRaffleCurveParamKeyClassGuard)) {
-            gOneShotPoeHyruleRaffleCurveParamKeyClass.methods = gOneShotPoeHyruleRaffleCurveParamKeyClassMethods + 2;
-            __cxa_guard_release(&gOneShotPoeHyruleRaffleCurveParamKeyClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotPlayerSetInvincibleAfterFaroreWindClassGuard)) {
+            ggame_ai__OneShotPlayerSetInvincibleAfterFaroreWindClass.methods = ggame_ai__OneShotPlayerSetInvincibleAfterFaroreWindClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotPlayerSetInvincibleAfterFaroreWindClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotPoeHyruleRaffleCurveParamKeyClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotPlayerSetInvincibleAfterFaroreWindClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotPoeMegSendSameMassgeToAllDummy::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotPoeMegSendSameMassgeToAllDummyClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotPlayerSetRequestASInfo::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotPlayerSetRequestASInfoClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotPoeMegSendSameMassgeToAllDummyClassGuard)) {
-            gOneShotPoeMegSendSameMassgeToAllDummyClass.methods = gOneShotPoeMegSendSameMassgeToAllDummyClassMethods + 2;
-            __cxa_guard_release(&gOneShotPoeMegSendSameMassgeToAllDummyClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotPlayerSetRequestASInfoClassGuard)) {
+            ggame_ai__OneShotPlayerSetRequestASInfoClass.methods = ggame_ai__OneShotPlayerSetRequestASInfoClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotPlayerSetRequestASInfoClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotPoeMegSendSameMassgeToAllDummyClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotPlayerSetRequestASInfoClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotPoeMusicianCanteraSetDropTombStoneTransceiverId::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotPoeMusicianCanteraSetDropTombStoneTransceiverIdClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotPlayerSetSelectedItem::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotPlayerSetSelectedItemClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotPoeMusicianCanteraSetDropTombStoneTransceiverIdClassGuard)) {
-            gOneShotPoeMusicianCanteraSetDropTombStoneTransceiverIdClass.methods = gOneShotPoeMusicianCanteraSetDropTombStoneTransceiverIdClassMethods + 2;
-            __cxa_guard_release(&gOneShotPoeMusicianCanteraSetDropTombStoneTransceiverIdClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotPlayerSetSelectedItemClassGuard)) {
+            ggame_ai__OneShotPlayerSetSelectedItemClass.methods = ggame_ai__OneShotPlayerSetSelectedItemClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotPlayerSetSelectedItemClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotPoeMusicianCanteraSetDropTombStoneTransceiverIdClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotPlayerSetSelectedItemClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotPoeMusicianSendToTombStoneOwnActorLink::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotPoeMusicianSendToTombStoneOwnActorLinkClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotPlayerSetSelectedItemToUsingItem::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotPlayerSetSelectedItemToUsingItemClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotPoeMusicianSendToTombStoneOwnActorLinkClassGuard)) {
-            gOneShotPoeMusicianSendToTombStoneOwnActorLinkClass.methods = gOneShotPoeMusicianSendToTombStoneOwnActorLinkClassMethods + 2;
-            __cxa_guard_release(&gOneShotPoeMusicianSendToTombStoneOwnActorLinkClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotPlayerSetSelectedItemToUsingItemClassGuard)) {
+            ggame_ai__OneShotPlayerSetSelectedItemToUsingItemClass.methods = ggame_ai__OneShotPlayerSetSelectedItemToUsingItemClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotPlayerSetSelectedItemToUsingItemClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotPoeMusicianSendToTombStoneOwnActorLinkClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotPlayerSetSelectedItemToUsingItemClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotPoeSistersEmitXLinkEquipTorch::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotPoeSistersEmitXLinkEquipTorchClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotPlayerSetTimerInvalidDoAction::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotPlayerSetTimerInvalidDoActionClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotPoeSistersEmitXLinkEquipTorchClassGuard)) {
-            gOneShotPoeSistersEmitXLinkEquipTorchClass.methods = gOneShotPoeSistersEmitXLinkEquipTorchClassMethods + 2;
-            __cxa_guard_release(&gOneShotPoeSistersEmitXLinkEquipTorchClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotPlayerSetTimerInvalidDoActionClassGuard)) {
+            ggame_ai__OneShotPlayerSetTimerInvalidDoActionClass.methods = ggame_ai__OneShotPlayerSetTimerInvalidDoActionClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotPlayerSetTimerInvalidDoActionClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotPoeSistersEmitXLinkEquipTorchClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotPlayerSetTimerInvalidDoActionClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotPoeSistersXLinkFadeByKeyEquipTorch::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotPoeSistersXLinkFadeByKeyEquipTorchClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotPoeBigInitGameDataProc::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotPoeBigInitGameDataProcClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotPoeSistersXLinkFadeByKeyEquipTorchClassGuard)) {
-            gOneShotPoeSistersXLinkFadeByKeyEquipTorchClass.methods = gOneShotPoeSistersXLinkFadeByKeyEquipTorchClassMethods + 2;
-            __cxa_guard_release(&gOneShotPoeSistersXLinkFadeByKeyEquipTorchClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotPoeBigInitGameDataProcClassGuard)) {
+            ggame_ai__OneShotPoeBigInitGameDataProcClass.methods = ggame_ai__OneShotPoeBigInitGameDataProcClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotPoeBigInitGameDataProcClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotPoeSistersXLinkFadeByKeyEquipTorchClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotPoeBigInitGameDataProcClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotPoeWarpTo::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotPoeWarpToClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotPoeBigRequestSetIsRespawnFlag::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotPoeBigRequestSetIsRespawnFlagClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotPoeWarpToClassGuard)) {
-            gOneShotPoeWarpToClass.methods = gOneShotPoeWarpToClassMethods + 2;
-            __cxa_guard_release(&gOneShotPoeWarpToClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotPoeBigRequestSetIsRespawnFlagClassGuard)) {
+            ggame_ai__OneShotPoeBigRequestSetIsRespawnFlagClass.methods = ggame_ai__OneShotPoeBigRequestSetIsRespawnFlagClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotPoeBigRequestSetIsRespawnFlagClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotPoeWarpToClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotPoeBigRequestSetIsRespawnFlagClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotPouchContentPushToPouchOwnInEvent::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotPouchContentPushToPouchOwnInEventClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotPoeBigSelectCurveParamKey::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotPoeBigSelectCurveParamKeyClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotPouchContentPushToPouchOwnInEventClassGuard)) {
-            gOneShotPouchContentPushToPouchOwnInEventClass.methods = gOneShotPouchContentPushToPouchOwnInEventClassMethods + 2;
-            __cxa_guard_release(&gOneShotPouchContentPushToPouchOwnInEventClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotPoeBigSelectCurveParamKeyClassGuard)) {
+            ggame_ai__OneShotPoeBigSelectCurveParamKeyClass.methods = ggame_ai__OneShotPoeBigSelectCurveParamKeyClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotPoeBigSelectCurveParamKeyClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotPouchContentPushToPouchOwnInEventClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotPoeBigSelectCurveParamKeyClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotPouchContentRequestAttentionOffInEvent::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotPouchContentRequestAttentionOffInEventClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotPoeBigSetCanAppear::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotPoeBigSetCanAppearClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotPouchContentRequestAttentionOffInEventClassGuard)) {
-            gOneShotPouchContentRequestAttentionOffInEventClass.methods = gOneShotPouchContentRequestAttentionOffInEventClassMethods + 2;
-            __cxa_guard_release(&gOneShotPouchContentRequestAttentionOffInEventClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotPoeBigSetCanAppearClassGuard)) {
+            ggame_ai__OneShotPoeBigSetCanAppearClass.methods = ggame_ai__OneShotPoeBigSetCanAppearClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotPoeBigSetCanAppearClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotPouchContentRequestAttentionOffInEventClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotPoeBigSetCanAppearClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotPouchContentReserveNotPushToPouchProcessInEvent::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotPouchContentReserveNotPushToPouchProcessInEventClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotPoeHyruleRaffleCurveParamKey::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotPoeHyruleRaffleCurveParamKeyClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotPouchContentReserveNotPushToPouchProcessInEventClassGuard)) {
-            gOneShotPouchContentReserveNotPushToPouchProcessInEventClass.methods = gOneShotPouchContentReserveNotPushToPouchProcessInEventClassMethods + 2;
-            __cxa_guard_release(&gOneShotPouchContentReserveNotPushToPouchProcessInEventClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotPoeHyruleRaffleCurveParamKeyClassGuard)) {
+            ggame_ai__OneShotPoeHyruleRaffleCurveParamKeyClass.methods = ggame_ai__OneShotPoeHyruleRaffleCurveParamKeyClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotPoeHyruleRaffleCurveParamKeyClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotPouchContentReserveNotPushToPouchProcessInEventClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotPoeHyruleRaffleCurveParamKeyClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotPrapreShooterSleep::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotPrapreShooterSleepClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotPoeMegSendSameMassgeToAllDummy::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotPoeMegSendSameMassgeToAllDummyClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotPrapreShooterSleepClassGuard)) {
-            gOneShotPrapreShooterSleepClass.methods = gOneShotPrapreShooterSleepClassMethods + 2;
-            __cxa_guard_release(&gOneShotPrapreShooterSleepClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotPoeMegSendSameMassgeToAllDummyClassGuard)) {
+            ggame_ai__OneShotPoeMegSendSameMassgeToAllDummyClass.methods = ggame_ai__OneShotPoeMegSendSameMassgeToAllDummyClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotPoeMegSendSameMassgeToAllDummyClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotPrapreShooterSleepClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotPoeMegSendSameMassgeToAllDummyClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotPreActorSetIsForbitDeleteForObjectSafeCheck::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotPreActorSetIsForbitDeleteForObjectSafeCheckClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotPoeMusicianCanteraSetDropTombStoneTransceiverId::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotPoeMusicianCanteraSetDropTombStoneTransceiverIdClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotPreActorSetIsForbitDeleteForObjectSafeCheckClassGuard)) {
-            gOneShotPreActorSetIsForbitDeleteForObjectSafeCheckClass.methods = gOneShotPreActorSetIsForbitDeleteForObjectSafeCheckClassMethods + 2;
-            __cxa_guard_release(&gOneShotPreActorSetIsForbitDeleteForObjectSafeCheckClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotPoeMusicianCanteraSetDropTombStoneTransceiverIdClassGuard)) {
+            ggame_ai__OneShotPoeMusicianCanteraSetDropTombStoneTransceiverIdClass.methods = ggame_ai__OneShotPoeMusicianCanteraSetDropTombStoneTransceiverIdClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotPoeMusicianCanteraSetDropTombStoneTransceiverIdClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotPreActorSetIsForbitDeleteForObjectSafeCheckClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotPoeMusicianCanteraSetDropTombStoneTransceiverIdClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotPreComputedCullingDisableUntilEventEnd::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotPreComputedCullingDisableUntilEventEndClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotPoeMusicianSendToTombStoneOwnActorLink::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotPoeMusicianSendToTombStoneOwnActorLinkClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotPreComputedCullingDisableUntilEventEndClassGuard)) {
-            gOneShotPreComputedCullingDisableUntilEventEndClass.methods = gOneShotPreComputedCullingDisableUntilEventEndClassMethods + 2;
-            __cxa_guard_release(&gOneShotPreComputedCullingDisableUntilEventEndClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotPoeMusicianSendToTombStoneOwnActorLinkClassGuard)) {
+            ggame_ai__OneShotPoeMusicianSendToTombStoneOwnActorLinkClass.methods = ggame_ai__OneShotPoeMusicianSendToTombStoneOwnActorLinkClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotPoeMusicianSendToTombStoneOwnActorLinkClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotPreComputedCullingDisableUntilEventEndClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotPoeMusicianSendToTombStoneOwnActorLinkClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotPreparePlayExample::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotPreparePlayExampleClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotPoeSistersEmitXLinkEquipTorch::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotPoeSistersEmitXLinkEquipTorchClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotPreparePlayExampleClassGuard)) {
-            gOneShotPreparePlayExampleClass.methods = gOneShotPreparePlayExampleClassMethods + 2;
-            __cxa_guard_release(&gOneShotPreparePlayExampleClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotPoeSistersEmitXLinkEquipTorchClassGuard)) {
+            ggame_ai__OneShotPoeSistersEmitXLinkEquipTorchClass.methods = ggame_ai__OneShotPoeSistersEmitXLinkEquipTorchClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotPoeSistersEmitXLinkEquipTorchClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotPreparePlayExampleClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotPoeSistersEmitXLinkEquipTorchClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotPreparePlayExampleForSession::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotPreparePlayExampleForSessionClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotPoeSistersXLinkFadeByKeyEquipTorch::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotPoeSistersXLinkFadeByKeyEquipTorchClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotPreparePlayExampleForSessionClassGuard)) {
-            gOneShotPreparePlayExampleForSessionClass.methods = gOneShotPreparePlayExampleForSessionClassMethods + 2;
-            __cxa_guard_release(&gOneShotPreparePlayExampleForSessionClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotPoeSistersXLinkFadeByKeyEquipTorchClassGuard)) {
+            ggame_ai__OneShotPoeSistersXLinkFadeByKeyEquipTorchClass.methods = ggame_ai__OneShotPoeSistersXLinkFadeByKeyEquipTorchClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotPoeSistersXLinkFadeByKeyEquipTorchClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotPreparePlayExampleForSessionClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotPoeSistersXLinkFadeByKeyEquipTorchClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotPrepareScoreForFrog::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotPrepareScoreForFrogClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotPoeWarpTo::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotPoeWarpToClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotPrepareScoreForFrogClassGuard)) {
-            gOneShotPrepareScoreForFrogClass.methods = gOneShotPrepareScoreForFrogClassMethods + 2;
-            __cxa_guard_release(&gOneShotPrepareScoreForFrogClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotPoeWarpToClassGuard)) {
+            ggame_ai__OneShotPoeWarpToClass.methods = ggame_ai__OneShotPoeWarpToClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotPoeWarpToClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotPrepareScoreForFrogClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotPoeWarpToClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotPushAirWallSetup::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotPushAirWallSetupClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotPouchContentPushToPouchOwnInEvent::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotPouchContentPushToPouchOwnInEventClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotPushAirWallSetupClassGuard)) {
-            gOneShotPushAirWallSetupClass.methods = gOneShotPushAirWallSetupClassMethods + 2;
-            __cxa_guard_release(&gOneShotPushAirWallSetupClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotPouchContentPushToPouchOwnInEventClassGuard)) {
+            ggame_ai__OneShotPouchContentPushToPouchOwnInEventClass.methods = ggame_ai__OneShotPouchContentPushToPouchOwnInEventClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotPouchContentPushToPouchOwnInEventClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotPushAirWallSetupClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotPouchContentPushToPouchOwnInEventClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotPushToEmptyBottle::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotPushToEmptyBottleClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotPouchContentRequestAttentionOffInEvent::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotPouchContentRequestAttentionOffInEventClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotPushToEmptyBottleClassGuard)) {
-            gOneShotPushToEmptyBottleClass.methods = gOneShotPushToEmptyBottleClassMethods + 2;
-            __cxa_guard_release(&gOneShotPushToEmptyBottleClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotPouchContentRequestAttentionOffInEventClassGuard)) {
+            ggame_ai__OneShotPouchContentRequestAttentionOffInEventClass.methods = ggame_ai__OneShotPouchContentRequestAttentionOffInEventClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotPouchContentRequestAttentionOffInEventClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotPushToEmptyBottleClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotPouchContentRequestAttentionOffInEventClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotPushbackToLimiterActorCountMgr::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotPushbackToLimiterActorCountMgrClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotPouchContentReserveNotPushToPouchProcessInEvent::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotPouchContentReserveNotPushToPouchProcessInEventClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotPushbackToLimiterActorCountMgrClassGuard)) {
-            gOneShotPushbackToLimiterActorCountMgrClass.methods = gOneShotPushbackToLimiterActorCountMgrClassMethods + 2;
-            __cxa_guard_release(&gOneShotPushbackToLimiterActorCountMgrClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotPouchContentReserveNotPushToPouchProcessInEventClassGuard)) {
+            ggame_ai__OneShotPouchContentReserveNotPushToPouchProcessInEventClass.methods = ggame_ai__OneShotPouchContentReserveNotPushToPouchProcessInEventClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotPouchContentReserveNotPushToPouchProcessInEventClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotPushbackToLimiterActorCountMgrClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotPouchContentReserveNotPushToPouchProcessInEventClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotQuadrupedChangeCanRodeo::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotQuadrupedChangeCanRodeoClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotPrapreShooterSleep::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotPrapreShooterSleepClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotQuadrupedChangeCanRodeoClassGuard)) {
-            gOneShotQuadrupedChangeCanRodeoClass.methods = gOneShotQuadrupedChangeCanRodeoClassMethods + 2;
-            __cxa_guard_release(&gOneShotQuadrupedChangeCanRodeoClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotPrapreShooterSleepClassGuard)) {
+            ggame_ai__OneShotPrapreShooterSleepClass.methods = ggame_ai__OneShotPrapreShooterSleepClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotPrapreShooterSleepClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotQuadrupedChangeCanRodeoClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotPrapreShooterSleepClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotQuadrupedChangeEnableAttackBehavior::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotQuadrupedChangeEnableAttackBehaviorClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotPreActorSetIsForbitDeleteForObjectSafeCheck::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotPreActorSetIsForbitDeleteForObjectSafeCheckClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotQuadrupedChangeEnableAttackBehaviorClassGuard)) {
-            gOneShotQuadrupedChangeEnableAttackBehaviorClass.methods = gOneShotQuadrupedChangeEnableAttackBehaviorClassMethods + 2;
-            __cxa_guard_release(&gOneShotQuadrupedChangeEnableAttackBehaviorClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotPreActorSetIsForbitDeleteForObjectSafeCheckClassGuard)) {
+            ggame_ai__OneShotPreActorSetIsForbitDeleteForObjectSafeCheckClass.methods = ggame_ai__OneShotPreActorSetIsForbitDeleteForObjectSafeCheckClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotPreActorSetIsForbitDeleteForObjectSafeCheckClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotQuadrupedChangeEnableAttackBehaviorClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotPreActorSetIsForbitDeleteForObjectSafeCheckClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotQuadrupedChangePartialSplitNeck::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotQuadrupedChangePartialSplitNeckClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotPreComputedCullingDisableUntilEventEnd::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotPreComputedCullingDisableUntilEventEndClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotQuadrupedChangePartialSplitNeckClassGuard)) {
-            gOneShotQuadrupedChangePartialSplitNeckClass.methods = gOneShotQuadrupedChangePartialSplitNeckClassMethods + 2;
-            __cxa_guard_release(&gOneShotQuadrupedChangePartialSplitNeckClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotPreComputedCullingDisableUntilEventEndClassGuard)) {
+            ggame_ai__OneShotPreComputedCullingDisableUntilEventEndClass.methods = ggame_ai__OneShotPreComputedCullingDisableUntilEventEndClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotPreComputedCullingDisableUntilEventEndClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotQuadrupedChangePartialSplitNeckClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotPreComputedCullingDisableUntilEventEndClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotQuadrupedChangePartialToWholeBody::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotQuadrupedChangePartialToWholeBodyClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotPreparePlayExample::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotPreparePlayExampleClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotQuadrupedChangePartialToWholeBodyClassGuard)) {
-            gOneShotQuadrupedChangePartialToWholeBodyClass.methods = gOneShotQuadrupedChangePartialToWholeBodyClassMethods + 2;
-            __cxa_guard_release(&gOneShotQuadrupedChangePartialToWholeBodyClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotPreparePlayExampleClassGuard)) {
+            ggame_ai__OneShotPreparePlayExampleClass.methods = ggame_ai__OneShotPreparePlayExampleClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotPreparePlayExampleClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotQuadrupedChangePartialToWholeBodyClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotPreparePlayExampleClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotQuadrupedOverwriteCurrentGear::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotQuadrupedOverwriteCurrentGearClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotPreparePlayExampleForSession::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotPreparePlayExampleForSessionClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotQuadrupedOverwriteCurrentGearClassGuard)) {
-            gOneShotQuadrupedOverwriteCurrentGearClass.methods = gOneShotQuadrupedOverwriteCurrentGearClassMethods + 2;
-            __cxa_guard_release(&gOneShotQuadrupedOverwriteCurrentGearClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotPreparePlayExampleForSessionClassGuard)) {
+            ggame_ai__OneShotPreparePlayExampleForSessionClass.methods = ggame_ai__OneShotPreparePlayExampleForSessionClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotPreparePlayExampleForSessionClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotQuadrupedOverwriteCurrentGearClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotPreparePlayExampleForSessionClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotQuadrupedOverwriteCurrentGearAndGearType::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotQuadrupedOverwriteCurrentGearAndGearTypeClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotPrepareScoreForFrog::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotPrepareScoreForFrogClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotQuadrupedOverwriteCurrentGearAndGearTypeClassGuard)) {
-            gOneShotQuadrupedOverwriteCurrentGearAndGearTypeClass.methods = gOneShotQuadrupedOverwriteCurrentGearAndGearTypeClassMethods + 2;
-            __cxa_guard_release(&gOneShotQuadrupedOverwriteCurrentGearAndGearTypeClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotPrepareScoreForFrogClassGuard)) {
+            ggame_ai__OneShotPrepareScoreForFrogClass.methods = ggame_ai__OneShotPrepareScoreForFrogClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotPrepareScoreForFrogClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotQuadrupedOverwriteCurrentGearAndGearTypeClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotPrepareScoreForFrogClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotQuadrupedRequestEvent::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotQuadrupedRequestEventClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotPushAirWallSetup::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotPushAirWallSetupClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotQuadrupedRequestEventClassGuard)) {
-            gOneShotQuadrupedRequestEventClass.methods = gOneShotQuadrupedRequestEventClassMethods + 2;
-            __cxa_guard_release(&gOneShotQuadrupedRequestEventClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotPushAirWallSetupClassGuard)) {
+            ggame_ai__OneShotPushAirWallSetupClass.methods = ggame_ai__OneShotPushAirWallSetupClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotPushAirWallSetupClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotQuadrupedRequestEventClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotPushAirWallSetupClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotQuadrupedResetCurveRate::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotQuadrupedResetCurveRateClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotPushToEmptyBottle::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotPushToEmptyBottleClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotQuadrupedResetCurveRateClassGuard)) {
-            gOneShotQuadrupedResetCurveRateClass.methods = gOneShotQuadrupedResetCurveRateClassMethods + 2;
-            __cxa_guard_release(&gOneShotQuadrupedResetCurveRateClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotPushToEmptyBottleClassGuard)) {
+            ggame_ai__OneShotPushToEmptyBottleClass.methods = ggame_ai__OneShotPushToEmptyBottleClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotPushToEmptyBottleClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotQuadrupedResetCurveRateClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotPushToEmptyBottleClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotQuadrupedResetEvent::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotQuadrupedResetEventClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotPushbackToLimiterActorCountMgr::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotPushbackToLimiterActorCountMgrClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotQuadrupedResetEventClassGuard)) {
-            gOneShotQuadrupedResetEventClass.methods = gOneShotQuadrupedResetEventClassMethods + 2;
-            __cxa_guard_release(&gOneShotQuadrupedResetEventClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotPushbackToLimiterActorCountMgrClassGuard)) {
+            ggame_ai__OneShotPushbackToLimiterActorCountMgrClass.methods = ggame_ai__OneShotPushbackToLimiterActorCountMgrClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotPushbackToLimiterActorCountMgrClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotQuadrupedResetEventClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotPushbackToLimiterActorCountMgrClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotQuadrupedSetIsObey::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotQuadrupedSetIsObeyClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotQuadrupedChangeCanRodeo::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotQuadrupedChangeCanRodeoClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotQuadrupedSetIsObeyClassGuard)) {
-            gOneShotQuadrupedSetIsObeyClass.methods = gOneShotQuadrupedSetIsObeyClassMethods + 2;
-            __cxa_guard_release(&gOneShotQuadrupedSetIsObeyClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotQuadrupedChangeCanRodeoClassGuard)) {
+            ggame_ai__OneShotQuadrupedChangeCanRodeoClass.methods = ggame_ai__OneShotQuadrupedChangeCanRodeoClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotQuadrupedChangeCanRodeoClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotQuadrupedSetIsObeyClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotQuadrupedChangeCanRodeoClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotRagdollReactionChangeStateToIdle::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotRagdollReactionChangeStateToIdleClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotQuadrupedChangeEnableAttackBehavior::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotQuadrupedChangeEnableAttackBehaviorClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotRagdollReactionChangeStateToIdleClassGuard)) {
-            gOneShotRagdollReactionChangeStateToIdleClass.methods = gOneShotRagdollReactionChangeStateToIdleClassMethods + 2;
-            __cxa_guard_release(&gOneShotRagdollReactionChangeStateToIdleClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotQuadrupedChangeEnableAttackBehaviorClassGuard)) {
+            ggame_ai__OneShotQuadrupedChangeEnableAttackBehaviorClass.methods = ggame_ai__OneShotQuadrupedChangeEnableAttackBehaviorClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotQuadrupedChangeEnableAttackBehaviorClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotRagdollReactionChangeStateToIdleClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotQuadrupedChangeEnableAttackBehaviorClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotRagdollReactionEnd::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotRagdollReactionEndClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotQuadrupedChangePartialSplitNeck::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotQuadrupedChangePartialSplitNeckClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotRagdollReactionEndClassGuard)) {
-            gOneShotRagdollReactionEndClass.methods = gOneShotRagdollReactionEndClassMethods + 2;
-            __cxa_guard_release(&gOneShotRagdollReactionEndClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotQuadrupedChangePartialSplitNeckClassGuard)) {
+            ggame_ai__OneShotQuadrupedChangePartialSplitNeckClass.methods = ggame_ai__OneShotQuadrupedChangePartialSplitNeckClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotQuadrupedChangePartialSplitNeckClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotRagdollReactionEndClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotQuadrupedChangePartialSplitNeckClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotRagdollReactionRequestDisableAutoReactionNext::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotRagdollReactionRequestDisableAutoReactionNextClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotQuadrupedChangePartialToWholeBody::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotQuadrupedChangePartialToWholeBodyClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotRagdollReactionRequestDisableAutoReactionNextClassGuard)) {
-            gOneShotRagdollReactionRequestDisableAutoReactionNextClass.methods = gOneShotRagdollReactionRequestDisableAutoReactionNextClassMethods + 2;
-            __cxa_guard_release(&gOneShotRagdollReactionRequestDisableAutoReactionNextClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotQuadrupedChangePartialToWholeBodyClassGuard)) {
+            ggame_ai__OneShotQuadrupedChangePartialToWholeBodyClass.methods = ggame_ai__OneShotQuadrupedChangePartialToWholeBodyClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotQuadrupedChangePartialToWholeBodyClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotRagdollReactionRequestDisableAutoReactionNextClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotQuadrupedChangePartialToWholeBodyClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotReactionControllerActivate::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotReactionControllerActivateClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotQuadrupedOverwriteCurrentGear::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotQuadrupedOverwriteCurrentGearClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotReactionControllerActivateClassGuard)) {
-            gOneShotReactionControllerActivateClass.methods = gOneShotReactionControllerActivateClassMethods + 2;
-            __cxa_guard_release(&gOneShotReactionControllerActivateClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotQuadrupedOverwriteCurrentGearClassGuard)) {
+            ggame_ai__OneShotQuadrupedOverwriteCurrentGearClass.methods = ggame_ai__OneShotQuadrupedOverwriteCurrentGearClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotQuadrupedOverwriteCurrentGearClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotReactionControllerActivateClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotQuadrupedOverwriteCurrentGearClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotReactionControllerDeactivate::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotReactionControllerDeactivateClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotQuadrupedOverwriteCurrentGearAndGearType::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotQuadrupedOverwriteCurrentGearAndGearTypeClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotReactionControllerDeactivateClassGuard)) {
-            gOneShotReactionControllerDeactivateClass.methods = gOneShotReactionControllerDeactivateClassMethods + 2;
-            __cxa_guard_release(&gOneShotReactionControllerDeactivateClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotQuadrupedOverwriteCurrentGearAndGearTypeClassGuard)) {
+            ggame_ai__OneShotQuadrupedOverwriteCurrentGearAndGearTypeClass.methods = ggame_ai__OneShotQuadrupedOverwriteCurrentGearAndGearTypeClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotQuadrupedOverwriteCurrentGearAndGearTypeClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotReactionControllerDeactivateClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotQuadrupedOverwriteCurrentGearAndGearTypeClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotReactionControllerSetDamageHitThisFrame::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotReactionControllerSetDamageHitThisFrameClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotQuadrupedRequestEvent::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotQuadrupedRequestEventClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotReactionControllerSetDamageHitThisFrameClassGuard)) {
-            gOneShotReactionControllerSetDamageHitThisFrameClass.methods = gOneShotReactionControllerSetDamageHitThisFrameClassMethods + 2;
-            __cxa_guard_release(&gOneShotReactionControllerSetDamageHitThisFrameClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotQuadrupedRequestEventClassGuard)) {
+            ggame_ai__OneShotQuadrupedRequestEventClass.methods = ggame_ai__OneShotQuadrupedRequestEventClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotQuadrupedRequestEventClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotReactionControllerSetDamageHitThisFrameClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotQuadrupedRequestEventClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotReactionControllerSetHitEffectiveThisFrame::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotReactionControllerSetHitEffectiveThisFrameClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotQuadrupedResetCurveRate::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotQuadrupedResetCurveRateClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotReactionControllerSetHitEffectiveThisFrameClassGuard)) {
-            gOneShotReactionControllerSetHitEffectiveThisFrameClass.methods = gOneShotReactionControllerSetHitEffectiveThisFrameClassMethods + 2;
-            __cxa_guard_release(&gOneShotReactionControllerSetHitEffectiveThisFrameClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotQuadrupedResetCurveRateClassGuard)) {
+            ggame_ai__OneShotQuadrupedResetCurveRateClass.methods = ggame_ai__OneShotQuadrupedResetCurveRateClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotQuadrupedResetCurveRateClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotReactionControllerSetHitEffectiveThisFrameClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotQuadrupedResetCurveRateClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotRebuildConditionEnvTimePalette::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotRebuildConditionEnvTimePaletteClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotQuadrupedResetEvent::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotQuadrupedResetEventClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotRebuildConditionEnvTimePaletteClassGuard)) {
-            gOneShotRebuildConditionEnvTimePaletteClass.methods = gOneShotRebuildConditionEnvTimePaletteClassMethods + 2;
-            __cxa_guard_release(&gOneShotRebuildConditionEnvTimePaletteClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotQuadrupedResetEventClassGuard)) {
+            ggame_ai__OneShotQuadrupedResetEventClass.methods = ggame_ai__OneShotQuadrupedResetEventClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotQuadrupedResetEventClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotRebuildConditionEnvTimePaletteClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotQuadrupedResetEventClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotRecordBestTimeForDreamWorld::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotRecordBestTimeForDreamWorldClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotQuadrupedSetIsObey::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotQuadrupedSetIsObeyClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotRecordBestTimeForDreamWorldClassGuard)) {
-            gOneShotRecordBestTimeForDreamWorldClass.methods = gOneShotRecordBestTimeForDreamWorldClassMethods + 2;
-            __cxa_guard_release(&gOneShotRecordBestTimeForDreamWorldClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotQuadrupedSetIsObeyClassGuard)) {
+            ggame_ai__OneShotQuadrupedSetIsObeyClass.methods = ggame_ai__OneShotQuadrupedSetIsObeyClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotQuadrupedSetIsObeyClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotRecordBestTimeForDreamWorldClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotQuadrupedSetIsObeyClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotRecoverByCureItem::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotRecoverByCureItemClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotRagdollReactionChangeStateToIdle::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotRagdollReactionChangeStateToIdleClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotRecoverByCureItemClassGuard)) {
-            gOneShotRecoverByCureItemClass.methods = gOneShotRecoverByCureItemClassMethods + 2;
-            __cxa_guard_release(&gOneShotRecoverByCureItemClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotRagdollReactionChangeStateToIdleClassGuard)) {
+            ggame_ai__OneShotRagdollReactionChangeStateToIdleClass.methods = ggame_ai__OneShotRagdollReactionChangeStateToIdleClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotRagdollReactionChangeStateToIdleClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotRecoverByCureItemClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotRagdollReactionChangeStateToIdleClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotRegisterChangeBancPoint::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotRegisterChangeBancPointClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotRagdollReactionEnd::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotRagdollReactionEndClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotRegisterChangeBancPointClassGuard)) {
-            gOneShotRegisterChangeBancPointClass.methods = gOneShotRegisterChangeBancPointClassMethods + 2;
-            __cxa_guard_release(&gOneShotRegisterChangeBancPointClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotRagdollReactionEndClassGuard)) {
+            ggame_ai__OneShotRagdollReactionEndClass.methods = ggame_ai__OneShotRagdollReactionEndClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotRagdollReactionEndClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotRegisterChangeBancPointClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotRagdollReactionEndClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotRegisteredEnemyDictionary::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotRegisteredEnemyDictionaryClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotRagdollReactionRequestDisableAutoReactionNext::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotRagdollReactionRequestDisableAutoReactionNextClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotRegisteredEnemyDictionaryClassGuard)) {
-            gOneShotRegisteredEnemyDictionaryClass.methods = gOneShotRegisteredEnemyDictionaryClassMethods + 2;
-            __cxa_guard_release(&gOneShotRegisteredEnemyDictionaryClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotRagdollReactionRequestDisableAutoReactionNextClassGuard)) {
+            ggame_ai__OneShotRagdollReactionRequestDisableAutoReactionNextClass.methods = ggame_ai__OneShotRagdollReactionRequestDisableAutoReactionNextClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotRagdollReactionRequestDisableAutoReactionNextClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotRegisteredEnemyDictionaryClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotRagdollReactionRequestDisableAutoReactionNextClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotRemoveAllDroppedItemActors::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotRemoveAllDroppedItemActorsClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotReactionControllerActivate::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotReactionControllerActivateClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotRemoveAllDroppedItemActorsClassGuard)) {
-            gOneShotRemoveAllDroppedItemActorsClass.methods = gOneShotRemoveAllDroppedItemActorsClassMethods + 2;
-            __cxa_guard_release(&gOneShotRemoveAllDroppedItemActorsClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotReactionControllerActivateClassGuard)) {
+            ggame_ai__OneShotReactionControllerActivateClass.methods = ggame_ai__OneShotReactionControllerActivateClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotReactionControllerActivateClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotRemoveAllDroppedItemActorsClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotReactionControllerActivateClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotRemoveFromBottle::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotRemoveFromBottleClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotReactionControllerDeactivate::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotReactionControllerDeactivateClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotRemoveFromBottleClassGuard)) {
-            gOneShotRemoveFromBottleClass.methods = gOneShotRemoveFromBottleClassMethods + 2;
-            __cxa_guard_release(&gOneShotRemoveFromBottleClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotReactionControllerDeactivateClassGuard)) {
+            ggame_ai__OneShotReactionControllerDeactivateClass.methods = ggame_ai__OneShotReactionControllerDeactivateClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotReactionControllerDeactivateClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotRemoveFromBottleClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotReactionControllerDeactivateClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotRemoveFromPouchWeaponKeepSheath::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotRemoveFromPouchWeaponKeepSheathClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotReactionControllerSetDamageHitThisFrame::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotReactionControllerSetDamageHitThisFrameClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotRemoveFromPouchWeaponKeepSheathClassGuard)) {
-            gOneShotRemoveFromPouchWeaponKeepSheathClass.methods = gOneShotRemoveFromPouchWeaponKeepSheathClassMethods + 2;
-            __cxa_guard_release(&gOneShotRemoveFromPouchWeaponKeepSheathClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotReactionControllerSetDamageHitThisFrameClassGuard)) {
+            ggame_ai__OneShotReactionControllerSetDamageHitThisFrameClass.methods = ggame_ai__OneShotReactionControllerSetDamageHitThisFrameClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotReactionControllerSetDamageHitThisFrameClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotRemoveFromPouchWeaponKeepSheathClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotReactionControllerSetDamageHitThisFrameClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotRemoveFromSpecificBottle::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotRemoveFromSpecificBottleClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotReactionControllerSetHitEffectiveThisFrame::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotReactionControllerSetHitEffectiveThisFrameClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotRemoveFromSpecificBottleClassGuard)) {
-            gOneShotRemoveFromSpecificBottleClass.methods = gOneShotRemoveFromSpecificBottleClassMethods + 2;
-            __cxa_guard_release(&gOneShotRemoveFromSpecificBottleClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotReactionControllerSetHitEffectiveThisFrameClassGuard)) {
+            ggame_ai__OneShotReactionControllerSetHitEffectiveThisFrameClass.methods = ggame_ai__OneShotReactionControllerSetHitEffectiveThisFrameClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotReactionControllerSetHitEffectiveThisFrameClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotRemoveFromSpecificBottleClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotReactionControllerSetHitEffectiveThisFrameClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotRemoveOwnedMask::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotRemoveOwnedMaskClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotRebuildConditionEnvTimePalette::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotRebuildConditionEnvTimePaletteClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotRemoveOwnedMaskClassGuard)) {
-            gOneShotRemoveOwnedMaskClass.methods = gOneShotRemoveOwnedMaskClassMethods + 2;
-            __cxa_guard_release(&gOneShotRemoveOwnedMaskClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotRebuildConditionEnvTimePaletteClassGuard)) {
+            ggame_ai__OneShotRebuildConditionEnvTimePaletteClass.methods = ggame_ai__OneShotRebuildConditionEnvTimePaletteClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotRebuildConditionEnvTimePaletteClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotRemoveOwnedMaskClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotRebuildConditionEnvTimePaletteClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotRemovePouchContentInEquip::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotRemovePouchContentInEquipClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotRecordBestTimeForDreamWorld::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotRecordBestTimeForDreamWorldClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotRemovePouchContentInEquipClassGuard)) {
-            gOneShotRemovePouchContentInEquipClass.methods = gOneShotRemovePouchContentInEquipClassMethods + 2;
-            __cxa_guard_release(&gOneShotRemovePouchContentInEquipClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotRecordBestTimeForDreamWorldClassGuard)) {
+            ggame_ai__OneShotRecordBestTimeForDreamWorldClass.methods = ggame_ai__OneShotRecordBestTimeForDreamWorldClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotRecordBestTimeForDreamWorldClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotRemovePouchContentInEquipClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotRecordBestTimeForDreamWorldClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotRemoveSwordBigGoronChallengeActor::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotRemoveSwordBigGoronChallengeActorClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotRecoverByCureItem::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotRecoverByCureItemClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotRemoveSwordBigGoronChallengeActorClassGuard)) {
-            gOneShotRemoveSwordBigGoronChallengeActorClass.methods = gOneShotRemoveSwordBigGoronChallengeActorClassMethods + 2;
-            __cxa_guard_release(&gOneShotRemoveSwordBigGoronChallengeActorClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotRecoverByCureItemClassGuard)) {
+            ggame_ai__OneShotRecoverByCureItemClass.methods = ggame_ai__OneShotRecoverByCureItemClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotRecoverByCureItemClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotRemoveSwordBigGoronChallengeActorClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotRecoverByCureItemClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotReplaceTextureDoReplace::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotReplaceTextureDoReplaceClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotRegisterChangeBancPoint::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotRegisterChangeBancPointClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotReplaceTextureDoReplaceClassGuard)) {
-            gOneShotReplaceTextureDoReplaceClass.methods = gOneShotReplaceTextureDoReplaceClassMethods + 2;
-            __cxa_guard_release(&gOneShotReplaceTextureDoReplaceClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotRegisterChangeBancPointClassGuard)) {
+            ggame_ai__OneShotRegisterChangeBancPointClass.methods = ggame_ai__OneShotRegisterChangeBancPointClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotRegisterChangeBancPointClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotReplaceTextureDoReplaceClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotRegisterChangeBancPointClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotReplaceTextureUndoReplace::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotReplaceTextureUndoReplaceClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotRegisteredEnemyDictionary::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotRegisteredEnemyDictionaryClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotReplaceTextureUndoReplaceClassGuard)) {
-            gOneShotReplaceTextureUndoReplaceClass.methods = gOneShotReplaceTextureUndoReplaceClassMethods + 2;
-            __cxa_guard_release(&gOneShotReplaceTextureUndoReplaceClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotRegisteredEnemyDictionaryClassGuard)) {
+            ggame_ai__OneShotRegisteredEnemyDictionaryClass.methods = ggame_ai__OneShotRegisteredEnemyDictionaryClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotRegisteredEnemyDictionaryClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotReplaceTextureUndoReplaceClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotRegisteredEnemyDictionaryClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotReqeustCheckAndSetBestTimeForTimeTrial::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotReqeustCheckAndSetBestTimeForTimeTrialClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotRemoveAllDroppedItemActors::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotRemoveAllDroppedItemActorsClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotReqeustCheckAndSetBestTimeForTimeTrialClassGuard)) {
-            gOneShotReqeustCheckAndSetBestTimeForTimeTrialClass.methods = gOneShotReqeustCheckAndSetBestTimeForTimeTrialClassMethods + 2;
-            __cxa_guard_release(&gOneShotReqeustCheckAndSetBestTimeForTimeTrialClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotRemoveAllDroppedItemActorsClassGuard)) {
+            ggame_ai__OneShotRemoveAllDroppedItemActorsClass.methods = ggame_ai__OneShotRemoveAllDroppedItemActorsClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotRemoveAllDroppedItemActorsClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotReqeustCheckAndSetBestTimeForTimeTrialClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotRemoveAllDroppedItemActorsClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotRequestAllDynamicEquipmentCancelNoHit::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotRequestAllDynamicEquipmentCancelNoHitClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotRemoveFromBottle::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotRemoveFromBottleClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotRequestAllDynamicEquipmentCancelNoHitClassGuard)) {
-            gOneShotRequestAllDynamicEquipmentCancelNoHitClass.methods = gOneShotRequestAllDynamicEquipmentCancelNoHitClassMethods + 2;
-            __cxa_guard_release(&gOneShotRequestAllDynamicEquipmentCancelNoHitClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotRemoveFromBottleClassGuard)) {
+            ggame_ai__OneShotRemoveFromBottleClass.methods = ggame_ai__OneShotRemoveFromBottleClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotRemoveFromBottleClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotRequestAllDynamicEquipmentCancelNoHitClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotRemoveFromBottleClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotRequestAllDynamicEquipmentNoHit::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotRequestAllDynamicEquipmentNoHitClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotRemoveFromPouchWeaponKeepSheath::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotRemoveFromPouchWeaponKeepSheathClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotRequestAllDynamicEquipmentNoHitClassGuard)) {
-            gOneShotRequestAllDynamicEquipmentNoHitClass.methods = gOneShotRequestAllDynamicEquipmentNoHitClassMethods + 2;
-            __cxa_guard_release(&gOneShotRequestAllDynamicEquipmentNoHitClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotRemoveFromPouchWeaponKeepSheathClassGuard)) {
+            ggame_ai__OneShotRemoveFromPouchWeaponKeepSheathClass.methods = ggame_ai__OneShotRemoveFromPouchWeaponKeepSheathClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotRemoveFromPouchWeaponKeepSheathClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotRequestAllDynamicEquipmentNoHitClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotRemoveFromPouchWeaponKeepSheathClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotRequestBadCondition::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotRequestBadConditionClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotRemoveFromSpecificBottle::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotRemoveFromSpecificBottleClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotRequestBadConditionClassGuard)) {
-            gOneShotRequestBadConditionClass.methods = gOneShotRequestBadConditionClassMethods + 2;
-            __cxa_guard_release(&gOneShotRequestBadConditionClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotRemoveFromSpecificBottleClassGuard)) {
+            ggame_ai__OneShotRemoveFromSpecificBottleClass.methods = ggame_ai__OneShotRemoveFromSpecificBottleClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotRemoveFromSpecificBottleClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotRequestBadConditionClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotRemoveFromSpecificBottleClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotRequestBalloonMessageWithoutAISchedule::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotRequestBalloonMessageWithoutAIScheduleClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotRemoveOwnedMask::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotRemoveOwnedMaskClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotRequestBalloonMessageWithoutAIScheduleClassGuard)) {
-            gOneShotRequestBalloonMessageWithoutAIScheduleClass.methods = gOneShotRequestBalloonMessageWithoutAIScheduleClassMethods + 2;
-            __cxa_guard_release(&gOneShotRequestBalloonMessageWithoutAIScheduleClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotRemoveOwnedMaskClassGuard)) {
+            ggame_ai__OneShotRemoveOwnedMaskClass.methods = ggame_ai__OneShotRemoveOwnedMaskClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotRemoveOwnedMaskClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotRequestBalloonMessageWithoutAIScheduleClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotRemoveOwnedMaskClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotRequestCancelPauseOwn::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotRequestCancelPauseOwnClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotRemovePouchContentInEquip::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotRemovePouchContentInEquipClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotRequestCancelPauseOwnClassGuard)) {
-            gOneShotRequestCancelPauseOwnClass.methods = gOneShotRequestCancelPauseOwnClassMethods + 2;
-            __cxa_guard_release(&gOneShotRequestCancelPauseOwnClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotRemovePouchContentInEquipClassGuard)) {
+            ggame_ai__OneShotRemovePouchContentInEquipClass.methods = ggame_ai__OneShotRemovePouchContentInEquipClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotRemovePouchContentInEquipClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotRequestCancelPauseOwnClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotRemovePouchContentInEquipClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotRequestChangeStateStationary::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotRequestChangeStateStationaryClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotRemoveSwordBigGoronChallengeActor::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotRemoveSwordBigGoronChallengeActorClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotRequestChangeStateStationaryClassGuard)) {
-            gOneShotRequestChangeStateStationaryClass.methods = gOneShotRequestChangeStateStationaryClassMethods + 2;
-            __cxa_guard_release(&gOneShotRequestChangeStateStationaryClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotRemoveSwordBigGoronChallengeActorClassGuard)) {
+            ggame_ai__OneShotRemoveSwordBigGoronChallengeActorClass.methods = ggame_ai__OneShotRemoveSwordBigGoronChallengeActorClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotRemoveSwordBigGoronChallengeActorClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotRequestChangeStateStationaryClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotRemoveSwordBigGoronChallengeActorClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotRequestCreateConditionSensor::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotRequestCreateConditionSensorClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotReplaceTextureDoReplace::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotReplaceTextureDoReplaceClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotRequestCreateConditionSensorClassGuard)) {
-            gOneShotRequestCreateConditionSensorClass.methods = gOneShotRequestCreateConditionSensorClassMethods + 2;
-            __cxa_guard_release(&gOneShotRequestCreateConditionSensorClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotReplaceTextureDoReplaceClassGuard)) {
+            ggame_ai__OneShotReplaceTextureDoReplaceClass.methods = ggame_ai__OneShotReplaceTextureDoReplaceClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotReplaceTextureDoReplaceClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotRequestCreateConditionSensorClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotReplaceTextureDoReplaceClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotRequestDeleteChallengeMenuTapestry::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotRequestDeleteChallengeMenuTapestryClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotReplaceTextureUndoReplace::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotReplaceTextureUndoReplaceClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotRequestDeleteChallengeMenuTapestryClassGuard)) {
-            gOneShotRequestDeleteChallengeMenuTapestryClass.methods = gOneShotRequestDeleteChallengeMenuTapestryClassMethods + 2;
-            __cxa_guard_release(&gOneShotRequestDeleteChallengeMenuTapestryClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotReplaceTextureUndoReplaceClassGuard)) {
+            ggame_ai__OneShotReplaceTextureUndoReplaceClass.methods = ggame_ai__OneShotReplaceTextureUndoReplaceClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotReplaceTextureUndoReplaceClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotRequestDeleteChallengeMenuTapestryClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotReplaceTextureUndoReplaceClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotRequestDeleteConditionSensor::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotRequestDeleteConditionSensorClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotReqeustCheckAndSetBestTimeForTimeTrial::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotReqeustCheckAndSetBestTimeForTimeTrialClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotRequestDeleteConditionSensorClassGuard)) {
-            gOneShotRequestDeleteConditionSensorClass.methods = gOneShotRequestDeleteConditionSensorClassMethods + 2;
-            __cxa_guard_release(&gOneShotRequestDeleteConditionSensorClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotReqeustCheckAndSetBestTimeForTimeTrialClassGuard)) {
+            ggame_ai__OneShotReqeustCheckAndSetBestTimeForTimeTrialClass.methods = ggame_ai__OneShotReqeustCheckAndSetBestTimeForTimeTrialClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotReqeustCheckAndSetBestTimeForTimeTrialClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotRequestDeleteConditionSensorClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotReqeustCheckAndSetBestTimeForTimeTrialClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotRequestDeletePlayerEquipmentFromPouch::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotRequestDeletePlayerEquipmentFromPouchClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotRequestAllDynamicEquipmentCancelNoHit::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotRequestAllDynamicEquipmentCancelNoHitClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotRequestDeletePlayerEquipmentFromPouchClassGuard)) {
-            gOneShotRequestDeletePlayerEquipmentFromPouchClass.methods = gOneShotRequestDeletePlayerEquipmentFromPouchClassMethods + 2;
-            __cxa_guard_release(&gOneShotRequestDeletePlayerEquipmentFromPouchClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotRequestAllDynamicEquipmentCancelNoHitClassGuard)) {
+            ggame_ai__OneShotRequestAllDynamicEquipmentCancelNoHitClass.methods = ggame_ai__OneShotRequestAllDynamicEquipmentCancelNoHitClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotRequestAllDynamicEquipmentCancelNoHitClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotRequestDeletePlayerEquipmentFromPouchClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotRequestAllDynamicEquipmentCancelNoHitClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotRequestDestruction::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotRequestDestructionClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotRequestAllDynamicEquipmentNoHit::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotRequestAllDynamicEquipmentNoHitClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotRequestDestructionClassGuard)) {
-            gOneShotRequestDestructionClass.methods = gOneShotRequestDestructionClassMethods + 2;
-            __cxa_guard_release(&gOneShotRequestDestructionClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotRequestAllDynamicEquipmentNoHitClassGuard)) {
+            ggame_ai__OneShotRequestAllDynamicEquipmentNoHitClass.methods = ggame_ai__OneShotRequestAllDynamicEquipmentNoHitClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotRequestAllDynamicEquipmentNoHitClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotRequestDestructionClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotRequestAllDynamicEquipmentNoHitClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotRequestFlushForFishMiniGameScore::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotRequestFlushForFishMiniGameScoreClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotRequestBadCondition::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotRequestBadConditionClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotRequestFlushForFishMiniGameScoreClassGuard)) {
-            gOneShotRequestFlushForFishMiniGameScoreClass.methods = gOneShotRequestFlushForFishMiniGameScoreClassMethods + 2;
-            __cxa_guard_release(&gOneShotRequestFlushForFishMiniGameScoreClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotRequestBadConditionClassGuard)) {
+            ggame_ai__OneShotRequestBadConditionClass.methods = ggame_ai__OneShotRequestBadConditionClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotRequestBadConditionClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotRequestFlushForFishMiniGameScoreClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotRequestBadConditionClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotRequestFullWet::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotRequestFullWetClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotRequestBalloonMessageWithoutAISchedule::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotRequestBalloonMessageWithoutAIScheduleClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotRequestFullWetClassGuard)) {
-            gOneShotRequestFullWetClass.methods = gOneShotRequestFullWetClassMethods + 2;
-            __cxa_guard_release(&gOneShotRequestFullWetClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotRequestBalloonMessageWithoutAIScheduleClassGuard)) {
+            ggame_ai__OneShotRequestBalloonMessageWithoutAIScheduleClass.methods = ggame_ai__OneShotRequestBalloonMessageWithoutAIScheduleClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotRequestBalloonMessageWithoutAIScheduleClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotRequestFullWetClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotRequestBalloonMessageWithoutAIScheduleClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotRequestHealBadCondition::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotRequestHealBadConditionClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotRequestCancelPauseOwn::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotRequestCancelPauseOwnClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotRequestHealBadConditionClassGuard)) {
-            gOneShotRequestHealBadConditionClass.methods = gOneShotRequestHealBadConditionClassMethods + 2;
-            __cxa_guard_release(&gOneShotRequestHealBadConditionClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotRequestCancelPauseOwnClassGuard)) {
+            ggame_ai__OneShotRequestCancelPauseOwnClass.methods = ggame_ai__OneShotRequestCancelPauseOwnClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotRequestCancelPauseOwnClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotRequestHealBadConditionClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotRequestCancelPauseOwnClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotRequestHealConfusion::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotRequestHealConfusionClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotRequestChangeStateStationary::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotRequestChangeStateStationaryClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotRequestHealConfusionClassGuard)) {
-            gOneShotRequestHealConfusionClass.methods = gOneShotRequestHealConfusionClassMethods + 2;
-            __cxa_guard_release(&gOneShotRequestHealConfusionClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotRequestChangeStateStationaryClassGuard)) {
+            ggame_ai__OneShotRequestChangeStateStationaryClass.methods = ggame_ai__OneShotRequestChangeStateStationaryClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotRequestChangeStateStationaryClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotRequestHealConfusionClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotRequestChangeStateStationaryClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotRequestHorsesUpdateForceEquipSaddle::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotRequestHorsesUpdateForceEquipSaddleClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotRequestCreateConditionSensor::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotRequestCreateConditionSensorClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotRequestHorsesUpdateForceEquipSaddleClassGuard)) {
-            gOneShotRequestHorsesUpdateForceEquipSaddleClass.methods = gOneShotRequestHorsesUpdateForceEquipSaddleClassMethods + 2;
-            __cxa_guard_release(&gOneShotRequestHorsesUpdateForceEquipSaddleClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotRequestCreateConditionSensorClassGuard)) {
+            ggame_ai__OneShotRequestCreateConditionSensorClass.methods = ggame_ai__OneShotRequestCreateConditionSensorClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotRequestCreateConditionSensorClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotRequestHorsesUpdateForceEquipSaddleClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotRequestCreateConditionSensorClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotRequestHorsesWarpToAnchorAction::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotRequestHorsesWarpToAnchorActionClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotRequestDeleteChallengeMenuTapestry::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotRequestDeleteChallengeMenuTapestryClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotRequestHorsesWarpToAnchorActionClassGuard)) {
-            gOneShotRequestHorsesWarpToAnchorActionClass.methods = gOneShotRequestHorsesWarpToAnchorActionClassMethods + 2;
-            __cxa_guard_release(&gOneShotRequestHorsesWarpToAnchorActionClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotRequestDeleteChallengeMenuTapestryClassGuard)) {
+            ggame_ai__OneShotRequestDeleteChallengeMenuTapestryClass.methods = ggame_ai__OneShotRequestDeleteChallengeMenuTapestryClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotRequestDeleteChallengeMenuTapestryClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotRequestHorsesWarpToAnchorActionClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotRequestDeleteChallengeMenuTapestryClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotRequestInvokeTraverse::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotRequestInvokeTraverseClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotRequestDeleteConditionSensor::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotRequestDeleteConditionSensorClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotRequestInvokeTraverseClassGuard)) {
-            gOneShotRequestInvokeTraverseClass.methods = gOneShotRequestInvokeTraverseClassMethods + 2;
-            __cxa_guard_release(&gOneShotRequestInvokeTraverseClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotRequestDeleteConditionSensorClassGuard)) {
+            ggame_ai__OneShotRequestDeleteConditionSensorClass.methods = ggame_ai__OneShotRequestDeleteConditionSensorClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotRequestDeleteConditionSensorClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotRequestInvokeTraverseClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotRequestDeleteConditionSensorClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotRequestLastRiddenAnimalWarpToHomePosition::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotRequestLastRiddenAnimalWarpToHomePositionClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotRequestDeletePlayerEquipmentFromPouch::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotRequestDeletePlayerEquipmentFromPouchClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotRequestLastRiddenAnimalWarpToHomePositionClassGuard)) {
-            gOneShotRequestLastRiddenAnimalWarpToHomePositionClass.methods = gOneShotRequestLastRiddenAnimalWarpToHomePositionClassMethods + 2;
-            __cxa_guard_release(&gOneShotRequestLastRiddenAnimalWarpToHomePositionClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotRequestDeletePlayerEquipmentFromPouchClassGuard)) {
+            ggame_ai__OneShotRequestDeletePlayerEquipmentFromPouchClass.methods = ggame_ai__OneShotRequestDeletePlayerEquipmentFromPouchClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotRequestDeletePlayerEquipmentFromPouchClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotRequestLastRiddenAnimalWarpToHomePositionClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotRequestDeletePlayerEquipmentFromPouchClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotRequestLoadStaffRollTable::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotRequestLoadStaffRollTableClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotRequestDestruction::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotRequestDestructionClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotRequestLoadStaffRollTableClassGuard)) {
-            gOneShotRequestLoadStaffRollTableClass.methods = gOneShotRequestLoadStaffRollTableClassMethods + 2;
-            __cxa_guard_release(&gOneShotRequestLoadStaffRollTableClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotRequestDestructionClassGuard)) {
+            ggame_ai__OneShotRequestDestructionClass.methods = ggame_ai__OneShotRequestDestructionClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotRequestDestructionClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotRequestLoadStaffRollTableClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotRequestDestructionClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotRequestLockOn::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotRequestLockOnClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotRequestFlushForFishMiniGameScore::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotRequestFlushForFishMiniGameScoreClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotRequestLockOnClassGuard)) {
-            gOneShotRequestLockOnClass.methods = gOneShotRequestLockOnClassMethods + 2;
-            __cxa_guard_release(&gOneShotRequestLockOnClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotRequestFlushForFishMiniGameScoreClassGuard)) {
+            ggame_ai__OneShotRequestFlushForFishMiniGameScoreClass.methods = ggame_ai__OneShotRequestFlushForFishMiniGameScoreClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotRequestFlushForFishMiniGameScoreClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotRequestLockOnClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotRequestFlushForFishMiniGameScoreClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotRequestLockOnForRider::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotRequestLockOnForRiderClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotRequestFullWet::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotRequestFullWetClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotRequestLockOnForRiderClassGuard)) {
-            gOneShotRequestLockOnForRiderClass.methods = gOneShotRequestLockOnForRiderClassMethods + 2;
-            __cxa_guard_release(&gOneShotRequestLockOnForRiderClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotRequestFullWetClassGuard)) {
+            ggame_ai__OneShotRequestFullWetClass.methods = ggame_ai__OneShotRequestFullWetClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotRequestFullWetClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotRequestLockOnForRiderClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotRequestFullWetClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotRequestLoseRunningRaceAfterBancChanged::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotRequestLoseRunningRaceAfterBancChangedClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotRequestHealBadCondition::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotRequestHealBadConditionClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotRequestLoseRunningRaceAfterBancChangedClassGuard)) {
-            gOneShotRequestLoseRunningRaceAfterBancChangedClass.methods = gOneShotRequestLoseRunningRaceAfterBancChangedClassMethods + 2;
-            __cxa_guard_release(&gOneShotRequestLoseRunningRaceAfterBancChangedClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotRequestHealBadConditionClassGuard)) {
+            ggame_ai__OneShotRequestHealBadConditionClass.methods = ggame_ai__OneShotRequestHealBadConditionClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotRequestHealBadConditionClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotRequestLoseRunningRaceAfterBancChangedClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotRequestHealBadConditionClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotRequestMapMenu::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotRequestMapMenuClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotRequestHealConfusion::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotRequestHealConfusionClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotRequestMapMenuClassGuard)) {
-            gOneShotRequestMapMenuClass.methods = gOneShotRequestMapMenuClassMethods + 2;
-            __cxa_guard_release(&gOneShotRequestMapMenuClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotRequestHealConfusionClassGuard)) {
+            ggame_ai__OneShotRequestHealConfusionClass.methods = ggame_ai__OneShotRequestHealConfusionClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotRequestHealConfusionClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotRequestMapMenuClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotRequestHealConfusionClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotRequestOpenActionGuide::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotRequestOpenActionGuideClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotRequestHorsesUpdateForceEquipSaddle::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotRequestHorsesUpdateForceEquipSaddleClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotRequestOpenActionGuideClassGuard)) {
-            gOneShotRequestOpenActionGuideClass.methods = gOneShotRequestOpenActionGuideClassMethods + 2;
-            __cxa_guard_release(&gOneShotRequestOpenActionGuideClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotRequestHorsesUpdateForceEquipSaddleClassGuard)) {
+            ggame_ai__OneShotRequestHorsesUpdateForceEquipSaddleClass.methods = ggame_ai__OneShotRequestHorsesUpdateForceEquipSaddleClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotRequestHorsesUpdateForceEquipSaddleClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotRequestOpenActionGuideClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotRequestHorsesUpdateForceEquipSaddleClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotRequestOpenLocationUI::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotRequestOpenLocationUIClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotRequestHorsesWarpToAnchorAction::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotRequestHorsesWarpToAnchorActionClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotRequestOpenLocationUIClassGuard)) {
-            gOneShotRequestOpenLocationUIClass.methods = gOneShotRequestOpenLocationUIClassMethods + 2;
-            __cxa_guard_release(&gOneShotRequestOpenLocationUIClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotRequestHorsesWarpToAnchorActionClassGuard)) {
+            ggame_ai__OneShotRequestHorsesWarpToAnchorActionClass.methods = ggame_ai__OneShotRequestHorsesWarpToAnchorActionClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotRequestHorsesWarpToAnchorActionClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotRequestOpenLocationUIClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotRequestHorsesWarpToAnchorActionClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotRequestOpenLoseRunningRaceSimpleInfo::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotRequestOpenLoseRunningRaceSimpleInfoClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotRequestInvokeTraverse::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotRequestInvokeTraverseClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotRequestOpenLoseRunningRaceSimpleInfoClassGuard)) {
-            gOneShotRequestOpenLoseRunningRaceSimpleInfoClass.methods = gOneShotRequestOpenLoseRunningRaceSimpleInfoClassMethods + 2;
-            __cxa_guard_release(&gOneShotRequestOpenLoseRunningRaceSimpleInfoClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotRequestInvokeTraverseClassGuard)) {
+            ggame_ai__OneShotRequestInvokeTraverseClass.methods = ggame_ai__OneShotRequestInvokeTraverseClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotRequestInvokeTraverseClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotRequestOpenLoseRunningRaceSimpleInfoClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotRequestInvokeTraverseClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotRequestOpenPickUpWindow::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotRequestOpenPickUpWindowClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotRequestLastRiddenAnimalWarpToHomePosition::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotRequestLastRiddenAnimalWarpToHomePositionClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotRequestOpenPickUpWindowClassGuard)) {
-            gOneShotRequestOpenPickUpWindowClass.methods = gOneShotRequestOpenPickUpWindowClassMethods + 2;
-            __cxa_guard_release(&gOneShotRequestOpenPickUpWindowClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotRequestLastRiddenAnimalWarpToHomePositionClassGuard)) {
+            ggame_ai__OneShotRequestLastRiddenAnimalWarpToHomePositionClass.methods = ggame_ai__OneShotRequestLastRiddenAnimalWarpToHomePositionClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotRequestLastRiddenAnimalWarpToHomePositionClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotRequestOpenPickUpWindowClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotRequestLastRiddenAnimalWarpToHomePositionClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotRequestOpenSimpleInfo::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotRequestOpenSimpleInfoClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotRequestLoadStaffRollTable::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotRequestLoadStaffRollTableClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotRequestOpenSimpleInfoClassGuard)) {
-            gOneShotRequestOpenSimpleInfoClass.methods = gOneShotRequestOpenSimpleInfoClassMethods + 2;
-            __cxa_guard_release(&gOneShotRequestOpenSimpleInfoClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotRequestLoadStaffRollTableClassGuard)) {
+            ggame_ai__OneShotRequestLoadStaffRollTableClass.methods = ggame_ai__OneShotRequestLoadStaffRollTableClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotRequestLoadStaffRollTableClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotRequestOpenSimpleInfoClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotRequestLoadStaffRollTableClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotRequestOpenVanishExchangeItemSimpleInfo::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotRequestOpenVanishExchangeItemSimpleInfoClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotRequestLockOn::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotRequestLockOnClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotRequestOpenVanishExchangeItemSimpleInfoClassGuard)) {
-            gOneShotRequestOpenVanishExchangeItemSimpleInfoClass.methods = gOneShotRequestOpenVanishExchangeItemSimpleInfoClassMethods + 2;
-            __cxa_guard_release(&gOneShotRequestOpenVanishExchangeItemSimpleInfoClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotRequestLockOnClassGuard)) {
+            ggame_ai__OneShotRequestLockOnClass.methods = ggame_ai__OneShotRequestLockOnClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotRequestLockOnClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotRequestOpenVanishExchangeItemSimpleInfoClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotRequestLockOnClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotRequestOwnedHorseForceChangeBanc::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotRequestOwnedHorseForceChangeBancClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotRequestLockOnForRider::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotRequestLockOnForRiderClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotRequestOwnedHorseForceChangeBancClassGuard)) {
-            gOneShotRequestOwnedHorseForceChangeBancClass.methods = gOneShotRequestOwnedHorseForceChangeBancClassMethods + 2;
-            __cxa_guard_release(&gOneShotRequestOwnedHorseForceChangeBancClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotRequestLockOnForRiderClassGuard)) {
+            ggame_ai__OneShotRequestLockOnForRiderClass.methods = ggame_ai__OneShotRequestLockOnForRiderClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotRequestLockOnForRiderClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotRequestOwnedHorseForceChangeBancClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotRequestLockOnForRiderClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotRequestOwnedHorseWarpToSafePositionIfInWater::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotRequestOwnedHorseWarpToSafePositionIfInWaterClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotRequestLoseRunningRaceAfterBancChanged::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotRequestLoseRunningRaceAfterBancChangedClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotRequestOwnedHorseWarpToSafePositionIfInWaterClassGuard)) {
-            gOneShotRequestOwnedHorseWarpToSafePositionIfInWaterClass.methods = gOneShotRequestOwnedHorseWarpToSafePositionIfInWaterClassMethods + 2;
-            __cxa_guard_release(&gOneShotRequestOwnedHorseWarpToSafePositionIfInWaterClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotRequestLoseRunningRaceAfterBancChangedClassGuard)) {
+            ggame_ai__OneShotRequestLoseRunningRaceAfterBancChangedClass.methods = ggame_ai__OneShotRequestLoseRunningRaceAfterBancChangedClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotRequestLoseRunningRaceAfterBancChangedClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotRequestOwnedHorseWarpToSafePositionIfInWaterClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotRequestLoseRunningRaceAfterBancChangedClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotRequestPauseOwn::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotRequestPauseOwnClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotRequestMapMenu::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotRequestMapMenuClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotRequestPauseOwnClassGuard)) {
-            gOneShotRequestPauseOwnClass.methods = gOneShotRequestPauseOwnClassMethods + 2;
-            __cxa_guard_release(&gOneShotRequestPauseOwnClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotRequestMapMenuClassGuard)) {
+            ggame_ai__OneShotRequestMapMenuClass.methods = ggame_ai__OneShotRequestMapMenuClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotRequestMapMenuClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotRequestPauseOwnClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotRequestMapMenuClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotRequestPreloadBakeResource::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotRequestPreloadBakeResourceClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotRequestOpenActionGuide::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotRequestOpenActionGuideClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotRequestPreloadBakeResourceClassGuard)) {
-            gOneShotRequestPreloadBakeResourceClass.methods = gOneShotRequestPreloadBakeResourceClassMethods + 2;
-            __cxa_guard_release(&gOneShotRequestPreloadBakeResourceClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotRequestOpenActionGuideClassGuard)) {
+            ggame_ai__OneShotRequestOpenActionGuideClass.methods = ggame_ai__OneShotRequestOpenActionGuideClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotRequestOpenActionGuideClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotRequestPreloadBakeResourceClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotRequestOpenActionGuideClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotRequestReplaceEventSkipDucking::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotRequestReplaceEventSkipDuckingClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotRequestOpenLocationUI::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotRequestOpenLocationUIClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotRequestReplaceEventSkipDuckingClassGuard)) {
-            gOneShotRequestReplaceEventSkipDuckingClass.methods = gOneShotRequestReplaceEventSkipDuckingClassMethods + 2;
-            __cxa_guard_release(&gOneShotRequestReplaceEventSkipDuckingClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotRequestOpenLocationUIClassGuard)) {
+            ggame_ai__OneShotRequestOpenLocationUIClass.methods = ggame_ai__OneShotRequestOpenLocationUIClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotRequestOpenLocationUIClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotRequestReplaceEventSkipDuckingClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotRequestOpenLocationUIClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotRequestResetToInGameParametersVignetting::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotRequestResetToInGameParametersVignettingClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotRequestOpenLoseRunningRaceSimpleInfo::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotRequestOpenLoseRunningRaceSimpleInfoClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotRequestResetToInGameParametersVignettingClassGuard)) {
-            gOneShotRequestResetToInGameParametersVignettingClass.methods = gOneShotRequestResetToInGameParametersVignettingClassMethods + 2;
-            __cxa_guard_release(&gOneShotRequestResetToInGameParametersVignettingClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotRequestOpenLoseRunningRaceSimpleInfoClassGuard)) {
+            ggame_ai__OneShotRequestOpenLoseRunningRaceSimpleInfoClass.methods = ggame_ai__OneShotRequestOpenLoseRunningRaceSimpleInfoClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotRequestOpenLoseRunningRaceSimpleInfoClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotRequestResetToInGameParametersVignettingClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotRequestOpenLoseRunningRaceSimpleInfoClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotRequestRotateActor::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotRequestRotateActorClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotRequestOpenPickUpWindow::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotRequestOpenPickUpWindowClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotRequestRotateActorClassGuard)) {
-            gOneShotRequestRotateActorClass.methods = gOneShotRequestRotateActorClassMethods + 2;
-            __cxa_guard_release(&gOneShotRequestRotateActorClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotRequestOpenPickUpWindowClassGuard)) {
+            ggame_ai__OneShotRequestOpenPickUpWindowClass.methods = ggame_ai__OneShotRequestOpenPickUpWindowClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotRequestOpenPickUpWindowClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotRequestRotateActorClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotRequestOpenPickUpWindowClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotRequestSaveLoadIcon::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotRequestSaveLoadIconClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotRequestOpenSimpleInfo::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotRequestOpenSimpleInfoClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotRequestSaveLoadIconClassGuard)) {
-            gOneShotRequestSaveLoadIconClass.methods = gOneShotRequestSaveLoadIconClassMethods + 2;
-            __cxa_guard_release(&gOneShotRequestSaveLoadIconClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotRequestOpenSimpleInfoClassGuard)) {
+            ggame_ai__OneShotRequestOpenSimpleInfoClass.methods = ggame_ai__OneShotRequestOpenSimpleInfoClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotRequestOpenSimpleInfoClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotRequestSaveLoadIconClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotRequestOpenSimpleInfoClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotRequestSendDailyReportScreenShot::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotRequestSendDailyReportScreenShotClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotRequestOpenVanishExchangeItemSimpleInfo::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotRequestOpenVanishExchangeItemSimpleInfoClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotRequestSendDailyReportScreenShotClassGuard)) {
-            gOneShotRequestSendDailyReportScreenShotClass.methods = gOneShotRequestSendDailyReportScreenShotClassMethods + 2;
-            __cxa_guard_release(&gOneShotRequestSendDailyReportScreenShotClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotRequestOpenVanishExchangeItemSimpleInfoClassGuard)) {
+            ggame_ai__OneShotRequestOpenVanishExchangeItemSimpleInfoClass.methods = ggame_ai__OneShotRequestOpenVanishExchangeItemSimpleInfoClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotRequestOpenVanishExchangeItemSimpleInfoClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotRequestSendDailyReportScreenShotClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotRequestOpenVanishExchangeItemSimpleInfoClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotRequestStaffRollEndInOut::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotRequestStaffRollEndInOutClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotRequestOwnedHorseForceChangeBanc::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotRequestOwnedHorseForceChangeBancClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotRequestStaffRollEndInOutClassGuard)) {
-            gOneShotRequestStaffRollEndInOutClass.methods = gOneShotRequestStaffRollEndInOutClassMethods + 2;
-            __cxa_guard_release(&gOneShotRequestStaffRollEndInOutClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotRequestOwnedHorseForceChangeBancClassGuard)) {
+            ggame_ai__OneShotRequestOwnedHorseForceChangeBancClass.methods = ggame_ai__OneShotRequestOwnedHorseForceChangeBancClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotRequestOwnedHorseForceChangeBancClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotRequestStaffRollEndInOutClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotRequestOwnedHorseForceChangeBancClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotRequestStopAnimationToLayout::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotRequestStopAnimationToLayoutClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotRequestOwnedHorseWarpToSafePositionIfInWater::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotRequestOwnedHorseWarpToSafePositionIfInWaterClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotRequestStopAnimationToLayoutClassGuard)) {
-            gOneShotRequestStopAnimationToLayoutClass.methods = gOneShotRequestStopAnimationToLayoutClassMethods + 2;
-            __cxa_guard_release(&gOneShotRequestStopAnimationToLayoutClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotRequestOwnedHorseWarpToSafePositionIfInWaterClassGuard)) {
+            ggame_ai__OneShotRequestOwnedHorseWarpToSafePositionIfInWaterClass.methods = ggame_ai__OneShotRequestOwnedHorseWarpToSafePositionIfInWaterClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotRequestOwnedHorseWarpToSafePositionIfInWaterClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotRequestStopAnimationToLayoutClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotRequestOwnedHorseWarpToSafePositionIfInWaterClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotRequestStopBadConditionTimer::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotRequestStopBadConditionTimerClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotRequestPauseOwn::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotRequestPauseOwnClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotRequestStopBadConditionTimerClassGuard)) {
-            gOneShotRequestStopBadConditionTimerClass.methods = gOneShotRequestStopBadConditionTimerClassMethods + 2;
-            __cxa_guard_release(&gOneShotRequestStopBadConditionTimerClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotRequestPauseOwnClassGuard)) {
+            ggame_ai__OneShotRequestPauseOwnClass.methods = ggame_ai__OneShotRequestPauseOwnClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotRequestPauseOwnClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotRequestStopBadConditionTimerClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotRequestPauseOwnClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotRequestTerrorBalloonMessage::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotRequestTerrorBalloonMessageClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotRequestPreloadBakeResource::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotRequestPreloadBakeResourceClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotRequestTerrorBalloonMessageClassGuard)) {
-            gOneShotRequestTerrorBalloonMessageClass.methods = gOneShotRequestTerrorBalloonMessageClassMethods + 2;
-            __cxa_guard_release(&gOneShotRequestTerrorBalloonMessageClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotRequestPreloadBakeResourceClassGuard)) {
+            ggame_ai__OneShotRequestPreloadBakeResourceClass.methods = ggame_ai__OneShotRequestPreloadBakeResourceClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotRequestPreloadBakeResourceClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotRequestTerrorBalloonMessageClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotRequestPreloadBakeResourceClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotRequestTerrorGenericBalloonMessage::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotRequestTerrorGenericBalloonMessageClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotRequestReplaceEventSkipDucking::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotRequestReplaceEventSkipDuckingClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotRequestTerrorGenericBalloonMessageClassGuard)) {
-            gOneShotRequestTerrorGenericBalloonMessageClass.methods = gOneShotRequestTerrorGenericBalloonMessageClassMethods + 2;
-            __cxa_guard_release(&gOneShotRequestTerrorGenericBalloonMessageClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotRequestReplaceEventSkipDuckingClassGuard)) {
+            ggame_ai__OneShotRequestReplaceEventSkipDuckingClass.methods = ggame_ai__OneShotRequestReplaceEventSkipDuckingClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotRequestReplaceEventSkipDuckingClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotRequestTerrorGenericBalloonMessageClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotRequestReplaceEventSkipDuckingClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotRequestUnregisterLocation::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotRequestUnregisterLocationClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotRequestResetToInGameParametersVignetting::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotRequestResetToInGameParametersVignettingClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotRequestUnregisterLocationClassGuard)) {
-            gOneShotRequestUnregisterLocationClass.methods = gOneShotRequestUnregisterLocationClassMethods + 2;
-            __cxa_guard_release(&gOneShotRequestUnregisterLocationClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotRequestResetToInGameParametersVignettingClassGuard)) {
+            ggame_ai__OneShotRequestResetToInGameParametersVignettingClass.methods = ggame_ai__OneShotRequestResetToInGameParametersVignettingClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotRequestResetToInGameParametersVignettingClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotRequestUnregisterLocationClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotRequestResetToInGameParametersVignettingClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotRequestVanishExchangeItemAfterBancChanged::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotRequestVanishExchangeItemAfterBancChangedClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotRequestRotateActor::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotRequestRotateActorClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotRequestVanishExchangeItemAfterBancChangedClassGuard)) {
-            gOneShotRequestVanishExchangeItemAfterBancChangedClass.methods = gOneShotRequestVanishExchangeItemAfterBancChangedClassMethods + 2;
-            __cxa_guard_release(&gOneShotRequestVanishExchangeItemAfterBancChangedClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotRequestRotateActorClassGuard)) {
+            ggame_ai__OneShotRequestRotateActorClass.methods = ggame_ai__OneShotRequestRotateActorClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotRequestRotateActorClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotRequestVanishExchangeItemAfterBancChangedClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotRequestRotateActorClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotRequestVisualOnlyTime::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotRequestVisualOnlyTimeClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotRequestSaveLoadIcon::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotRequestSaveLoadIconClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotRequestVisualOnlyTimeClassGuard)) {
-            gOneShotRequestVisualOnlyTimeClass.methods = gOneShotRequestVisualOnlyTimeClassMethods + 2;
-            __cxa_guard_release(&gOneShotRequestVisualOnlyTimeClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotRequestSaveLoadIconClassGuard)) {
+            ggame_ai__OneShotRequestSaveLoadIconClass.methods = ggame_ai__OneShotRequestSaveLoadIconClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotRequestSaveLoadIconClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotRequestVisualOnlyTimeClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotRequestSaveLoadIconClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotReserveBornHeartGaugeDefence::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotReserveBornHeartGaugeDefenceClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotRequestSendDailyReportScreenShot::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotRequestSendDailyReportScreenShotClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotReserveBornHeartGaugeDefenceClassGuard)) {
-            gOneShotReserveBornHeartGaugeDefenceClass.methods = gOneShotReserveBornHeartGaugeDefenceClassMethods + 2;
-            __cxa_guard_release(&gOneShotReserveBornHeartGaugeDefenceClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotRequestSendDailyReportScreenShotClassGuard)) {
+            ggame_ai__OneShotRequestSendDailyReportScreenShotClass.methods = ggame_ai__OneShotRequestSendDailyReportScreenShotClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotRequestSendDailyReportScreenShotClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotReserveBornHeartGaugeDefenceClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotRequestSendDailyReportScreenShotClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotReserveBornMPGauge::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotReserveBornMPGaugeClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotRequestStaffRollEndInOut::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotRequestStaffRollEndInOutClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotReserveBornMPGaugeClassGuard)) {
-            gOneShotReserveBornMPGaugeClass.methods = gOneShotReserveBornMPGaugeClassMethods + 2;
-            __cxa_guard_release(&gOneShotReserveBornMPGaugeClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotRequestStaffRollEndInOutClassGuard)) {
+            ggame_ai__OneShotRequestStaffRollEndInOutClass.methods = ggame_ai__OneShotRequestStaffRollEndInOutClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotRequestStaffRollEndInOutClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotReserveBornMPGaugeClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotRequestStaffRollEndInOutClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotReserveNoActorVoiceType::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotReserveNoActorVoiceTypeClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotRequestStopAnimationToLayout::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotRequestStopAnimationToLayoutClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotReserveNoActorVoiceTypeClassGuard)) {
-            gOneShotReserveNoActorVoiceTypeClass.methods = gOneShotReserveNoActorVoiceTypeClassMethods + 2;
-            __cxa_guard_release(&gOneShotReserveNoActorVoiceTypeClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotRequestStopAnimationToLayoutClassGuard)) {
+            ggame_ai__OneShotRequestStopAnimationToLayoutClass.methods = ggame_ai__OneShotRequestStopAnimationToLayoutClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotRequestStopAnimationToLayoutClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotReserveNoActorVoiceTypeClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotRequestStopAnimationToLayoutClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotReserveRecoverOrAddHeartGauge::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotReserveRecoverOrAddHeartGaugeClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotRequestStopBadConditionTimer::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotRequestStopBadConditionTimerClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotReserveRecoverOrAddHeartGaugeClassGuard)) {
-            gOneShotReserveRecoverOrAddHeartGaugeClass.methods = gOneShotReserveRecoverOrAddHeartGaugeClassMethods + 2;
-            __cxa_guard_release(&gOneShotReserveRecoverOrAddHeartGaugeClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotRequestStopBadConditionTimerClassGuard)) {
+            ggame_ai__OneShotRequestStopBadConditionTimerClass.methods = ggame_ai__OneShotRequestStopBadConditionTimerClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotRequestStopBadConditionTimerClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotReserveRecoverOrAddHeartGaugeClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotRequestStopBadConditionTimerClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotResetAttentionSenderClientPriorityDistanceOffset::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotResetAttentionSenderClientPriorityDistanceOffsetClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotRequestTerrorBalloonMessage::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotRequestTerrorBalloonMessageClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotResetAttentionSenderClientPriorityDistanceOffsetClassGuard)) {
-            gOneShotResetAttentionSenderClientPriorityDistanceOffsetClass.methods = gOneShotResetAttentionSenderClientPriorityDistanceOffsetClassMethods + 2;
-            __cxa_guard_release(&gOneShotResetAttentionSenderClientPriorityDistanceOffsetClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotRequestTerrorBalloonMessageClassGuard)) {
+            ggame_ai__OneShotRequestTerrorBalloonMessageClass.methods = ggame_ai__OneShotRequestTerrorBalloonMessageClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotRequestTerrorBalloonMessageClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotResetAttentionSenderClientPriorityDistanceOffsetClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotRequestTerrorBalloonMessageClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotResetContactAreaCanCallPierre::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotResetContactAreaCanCallPierreClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotRequestTerrorGenericBalloonMessage::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotRequestTerrorGenericBalloonMessageClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotResetContactAreaCanCallPierreClassGuard)) {
-            gOneShotResetContactAreaCanCallPierreClass.methods = gOneShotResetContactAreaCanCallPierreClassMethods + 2;
-            __cxa_guard_release(&gOneShotResetContactAreaCanCallPierreClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotRequestTerrorGenericBalloonMessageClassGuard)) {
+            ggame_ai__OneShotRequestTerrorGenericBalloonMessageClass.methods = ggame_ai__OneShotRequestTerrorGenericBalloonMessageClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotRequestTerrorGenericBalloonMessageClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotResetContactAreaCanCallPierreClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotRequestTerrorGenericBalloonMessageClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotResetHavePlayedGetEventAtShopFlag::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotResetHavePlayedGetEventAtShopFlagClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotRequestUnregisterLocation::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotRequestUnregisterLocationClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotResetHavePlayedGetEventAtShopFlagClassGuard)) {
-            gOneShotResetHavePlayedGetEventAtShopFlagClass.methods = gOneShotResetHavePlayedGetEventAtShopFlagClassMethods + 2;
-            __cxa_guard_release(&gOneShotResetHavePlayedGetEventAtShopFlagClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotRequestUnregisterLocationClassGuard)) {
+            ggame_ai__OneShotRequestUnregisterLocationClass.methods = ggame_ai__OneShotRequestUnregisterLocationClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotRequestUnregisterLocationClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotResetHavePlayedGetEventAtShopFlagClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotRequestUnregisterLocationClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotResetIsGreetToNpcFriends::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotResetIsGreetToNpcFriendsClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotRequestVanishExchangeItemAfterBancChanged::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotRequestVanishExchangeItemAfterBancChangedClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotResetIsGreetToNpcFriendsClassGuard)) {
-            gOneShotResetIsGreetToNpcFriendsClass.methods = gOneShotResetIsGreetToNpcFriendsClassMethods + 2;
-            __cxa_guard_release(&gOneShotResetIsGreetToNpcFriendsClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotRequestVanishExchangeItemAfterBancChangedClassGuard)) {
+            ggame_ai__OneShotRequestVanishExchangeItemAfterBancChangedClass.methods = ggame_ai__OneShotRequestVanishExchangeItemAfterBancChangedClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotRequestVanishExchangeItemAfterBancChangedClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotResetIsGreetToNpcFriendsClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotRequestVanishExchangeItemAfterBancChangedClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotResetPlayedNoteAppliedPitch::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotResetPlayedNoteAppliedPitchClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotRequestVisualOnlyTime::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotRequestVisualOnlyTimeClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotResetPlayedNoteAppliedPitchClassGuard)) {
-            gOneShotResetPlayedNoteAppliedPitchClass.methods = gOneShotResetPlayedNoteAppliedPitchClassMethods + 2;
-            __cxa_guard_release(&gOneShotResetPlayedNoteAppliedPitchClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotRequestVisualOnlyTimeClassGuard)) {
+            ggame_ai__OneShotRequestVisualOnlyTimeClass.methods = ggame_ai__OneShotRequestVisualOnlyTimeClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotRequestVisualOnlyTimeClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotResetPlayedNoteAppliedPitchClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotRequestVisualOnlyTimeClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotResetSimpleInfo::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotResetSimpleInfoClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotReserveBornHeartGaugeDefence::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotReserveBornHeartGaugeDefenceClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotResetSimpleInfoClassGuard)) {
-            gOneShotResetSimpleInfoClass.methods = gOneShotResetSimpleInfoClassMethods + 2;
-            __cxa_guard_release(&gOneShotResetSimpleInfoClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotReserveBornHeartGaugeDefenceClassGuard)) {
+            ggame_ai__OneShotReserveBornHeartGaugeDefenceClass.methods = ggame_ai__OneShotReserveBornHeartGaugeDefenceClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotReserveBornHeartGaugeDefenceClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotResetSimpleInfoClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotReserveBornHeartGaugeDefenceClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotRestorePouchFromEnemyMuseum::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotRestorePouchFromEnemyMuseumClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotReserveBornMPGauge::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotReserveBornMPGaugeClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotRestorePouchFromEnemyMuseumClassGuard)) {
-            gOneShotRestorePouchFromEnemyMuseumClass.methods = gOneShotRestorePouchFromEnemyMuseumClassMethods + 2;
-            __cxa_guard_release(&gOneShotRestorePouchFromEnemyMuseumClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotReserveBornMPGaugeClassGuard)) {
+            ggame_ai__OneShotReserveBornMPGaugeClass.methods = ggame_ai__OneShotReserveBornMPGaugeClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotReserveBornMPGaugeClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotRestorePouchFromEnemyMuseumClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotReserveBornMPGaugeClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotResumeSendRoomMessageVoice::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotResumeSendRoomMessageVoiceClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotReserveNoActorVoiceType::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotReserveNoActorVoiceTypeClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotResumeSendRoomMessageVoiceClassGuard)) {
-            gOneShotResumeSendRoomMessageVoiceClass.methods = gOneShotResumeSendRoomMessageVoiceClassMethods + 2;
-            __cxa_guard_release(&gOneShotResumeSendRoomMessageVoiceClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotReserveNoActorVoiceTypeClassGuard)) {
+            ggame_ai__OneShotReserveNoActorVoiceTypeClass.methods = ggame_ai__OneShotReserveNoActorVoiceTypeClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotReserveNoActorVoiceTypeClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotResumeSendRoomMessageVoiceClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotReserveNoActorVoiceTypeClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotReturnSplitPoeMessageSend::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotReturnSplitPoeMessageSendClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotReserveRecoverOrAddHeartGauge::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotReserveRecoverOrAddHeartGaugeClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotReturnSplitPoeMessageSendClassGuard)) {
-            gOneShotReturnSplitPoeMessageSendClass.methods = gOneShotReturnSplitPoeMessageSendClassMethods + 2;
-            __cxa_guard_release(&gOneShotReturnSplitPoeMessageSendClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotReserveRecoverOrAddHeartGaugeClassGuard)) {
+            ggame_ai__OneShotReserveRecoverOrAddHeartGaugeClass.methods = ggame_ai__OneShotReserveRecoverOrAddHeartGaugeClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotReserveRecoverOrAddHeartGaugeClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotReturnSplitPoeMessageSendClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotReserveRecoverOrAddHeartGaugeClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotRidableChangeEnableAllSaddleRidde::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotRidableChangeEnableAllSaddleRiddeClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotResetAttentionSenderClientPriorityDistanceOffset::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotResetAttentionSenderClientPriorityDistanceOffsetClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotRidableChangeEnableAllSaddleRiddeClassGuard)) {
-            gOneShotRidableChangeEnableAllSaddleRiddeClass.methods = gOneShotRidableChangeEnableAllSaddleRiddeClassMethods + 2;
-            __cxa_guard_release(&gOneShotRidableChangeEnableAllSaddleRiddeClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotResetAttentionSenderClientPriorityDistanceOffsetClassGuard)) {
+            ggame_ai__OneShotResetAttentionSenderClientPriorityDistanceOffsetClass.methods = ggame_ai__OneShotResetAttentionSenderClientPriorityDistanceOffsetClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotResetAttentionSenderClientPriorityDistanceOffsetClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotRidableChangeEnableAllSaddleRiddeClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotResetAttentionSenderClientPriorityDistanceOffsetClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotRidableRequestRideMe::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotRidableRequestRideMeClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotResetContactAreaCanCallPierre::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotResetContactAreaCanCallPierreClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotRidableRequestRideMeClassGuard)) {
-            gOneShotRidableRequestRideMeClass.methods = gOneShotRidableRequestRideMeClassMethods + 2;
-            __cxa_guard_release(&gOneShotRidableRequestRideMeClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotResetContactAreaCanCallPierreClassGuard)) {
+            ggame_ai__OneShotResetContactAreaCanCallPierreClass.methods = ggame_ai__OneShotResetContactAreaCanCallPierreClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotResetContactAreaCanCallPierreClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotRidableRequestRideMeClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotResetContactAreaCanCallPierreClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotRidableResetSaddleOffsetTranslation::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotRidableResetSaddleOffsetTranslationClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotResetHavePlayedGetEventAtShopFlag::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotResetHavePlayedGetEventAtShopFlagClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotRidableResetSaddleOffsetTranslationClassGuard)) {
-            gOneShotRidableResetSaddleOffsetTranslationClass.methods = gOneShotRidableResetSaddleOffsetTranslationClassMethods + 2;
-            __cxa_guard_release(&gOneShotRidableResetSaddleOffsetTranslationClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotResetHavePlayedGetEventAtShopFlagClassGuard)) {
+            ggame_ai__OneShotResetHavePlayedGetEventAtShopFlagClass.methods = ggame_ai__OneShotResetHavePlayedGetEventAtShopFlagClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotResetHavePlayedGetEventAtShopFlagClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotRidableResetSaddleOffsetTranslationClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotResetHavePlayedGetEventAtShopFlagClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotRidableSetEnableRideAttention::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotRidableSetEnableRideAttentionClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotResetIsGreetToNpcFriends::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotResetIsGreetToNpcFriendsClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotRidableSetEnableRideAttentionClassGuard)) {
-            gOneShotRidableSetEnableRideAttentionClass.methods = gOneShotRidableSetEnableRideAttentionClassMethods + 2;
-            __cxa_guard_release(&gOneShotRidableSetEnableRideAttentionClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotResetIsGreetToNpcFriendsClassGuard)) {
+            ggame_ai__OneShotResetIsGreetToNpcFriendsClass.methods = ggame_ai__OneShotResetIsGreetToNpcFriendsClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotResetIsGreetToNpcFriendsClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotRidableSetEnableRideAttentionClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotResetIsGreetToNpcFriendsClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotRidableSetSaddleOffsetRotation::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotRidableSetSaddleOffsetRotationClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotResetPlayedNoteAppliedPitch::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotResetPlayedNoteAppliedPitchClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotRidableSetSaddleOffsetRotationClassGuard)) {
-            gOneShotRidableSetSaddleOffsetRotationClass.methods = gOneShotRidableSetSaddleOffsetRotationClassMethods + 2;
-            __cxa_guard_release(&gOneShotRidableSetSaddleOffsetRotationClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotResetPlayedNoteAppliedPitchClassGuard)) {
+            ggame_ai__OneShotResetPlayedNoteAppliedPitchClass.methods = ggame_ai__OneShotResetPlayedNoteAppliedPitchClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotResetPlayedNoteAppliedPitchClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotRidableSetSaddleOffsetRotationClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotResetPlayedNoteAppliedPitchClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotRidableSetSaddleOffsetTranslation::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotRidableSetSaddleOffsetTranslationClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotResetSimpleInfo::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotResetSimpleInfoClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotRidableSetSaddleOffsetTranslationClassGuard)) {
-            gOneShotRidableSetSaddleOffsetTranslationClass.methods = gOneShotRidableSetSaddleOffsetTranslationClassMethods + 2;
-            __cxa_guard_release(&gOneShotRidableSetSaddleOffsetTranslationClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotResetSimpleInfoClassGuard)) {
+            ggame_ai__OneShotResetSimpleInfoClass.methods = ggame_ai__OneShotResetSimpleInfoClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotResetSimpleInfoClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotRidableSetSaddleOffsetTranslationClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotResetSimpleInfoClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotRiderGetOff::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotRiderGetOffClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotRestorePouchFromEnemyMuseum::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotRestorePouchFromEnemyMuseumClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotRiderGetOffClassGuard)) {
-            gOneShotRiderGetOffClass.methods = gOneShotRiderGetOffClassMethods + 2;
-            __cxa_guard_release(&gOneShotRiderGetOffClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotRestorePouchFromEnemyMuseumClassGuard)) {
+            ggame_ai__OneShotRestorePouchFromEnemyMuseumClass.methods = ggame_ai__OneShotRestorePouchFromEnemyMuseumClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotRestorePouchFromEnemyMuseumClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotRiderGetOffClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotRestorePouchFromEnemyMuseumClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotRiderOrderToMoveToPosPrecisely::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotRiderOrderToMoveToPosPreciselyClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotResumeSendRoomMessageVoice::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotResumeSendRoomMessageVoiceClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotRiderOrderToMoveToPosPreciselyClassGuard)) {
-            gOneShotRiderOrderToMoveToPosPreciselyClass.methods = gOneShotRiderOrderToMoveToPosPreciselyClassMethods + 2;
-            __cxa_guard_release(&gOneShotRiderOrderToMoveToPosPreciselyClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotResumeSendRoomMessageVoiceClassGuard)) {
+            ggame_ai__OneShotResumeSendRoomMessageVoiceClass.methods = ggame_ai__OneShotResumeSendRoomMessageVoiceClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotResumeSendRoomMessageVoiceClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotRiderOrderToMoveToPosPreciselyClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotResumeSendRoomMessageVoiceClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotRiderRide::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotRiderRideClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotReturnSplitPoeMessageSend::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotReturnSplitPoeMessageSendClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotRiderRideClassGuard)) {
-            gOneShotRiderRideClass.methods = gOneShotRiderRideClassMethods + 2;
-            __cxa_guard_release(&gOneShotRiderRideClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotReturnSplitPoeMessageSendClassGuard)) {
+            ggame_ai__OneShotReturnSplitPoeMessageSendClass.methods = ggame_ai__OneShotReturnSplitPoeMessageSendClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotReturnSplitPoeMessageSendClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotRiderRideClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotReturnSplitPoeMessageSendClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotRiderSetExtraOrderInput::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotRiderSetExtraOrderInputClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotRidableChangeEnableAllSaddleRidde::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotRidableChangeEnableAllSaddleRiddeClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotRiderSetExtraOrderInputClassGuard)) {
-            gOneShotRiderSetExtraOrderInputClass.methods = gOneShotRiderSetExtraOrderInputClassMethods + 2;
-            __cxa_guard_release(&gOneShotRiderSetExtraOrderInputClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotRidableChangeEnableAllSaddleRiddeClassGuard)) {
+            ggame_ai__OneShotRidableChangeEnableAllSaddleRiddeClass.methods = ggame_ai__OneShotRidableChangeEnableAllSaddleRiddeClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotRidableChangeEnableAllSaddleRiddeClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotRiderSetExtraOrderInputClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotRidableChangeEnableAllSaddleRiddeClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotRiderSetSeatingOffset::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotRiderSetSeatingOffsetClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotRidableRequestRideMe::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotRidableRequestRideMeClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotRiderSetSeatingOffsetClassGuard)) {
-            gOneShotRiderSetSeatingOffsetClass.methods = gOneShotRiderSetSeatingOffsetClassMethods + 2;
-            __cxa_guard_release(&gOneShotRiderSetSeatingOffsetClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotRidableRequestRideMeClassGuard)) {
+            ggame_ai__OneShotRidableRequestRideMeClass.methods = ggame_ai__OneShotRidableRequestRideMeClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotRidableRequestRideMeClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotRiderSetSeatingOffsetClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotRidableRequestRideMeClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotRigidBodyDestructionTest::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotRigidBodyDestructionTestClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotRidableResetSaddleOffsetTranslation::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotRidableResetSaddleOffsetTranslationClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotRigidBodyDestructionTestClassGuard)) {
-            gOneShotRigidBodyDestructionTestClass.methods = gOneShotRigidBodyDestructionTestClassMethods + 2;
-            __cxa_guard_release(&gOneShotRigidBodyDestructionTestClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotRidableResetSaddleOffsetTranslationClassGuard)) {
+            ggame_ai__OneShotRidableResetSaddleOffsetTranslationClass.methods = ggame_ai__OneShotRidableResetSaddleOffsetTranslationClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotRidableResetSaddleOffsetTranslationClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotRigidBodyDestructionTestClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotRidableResetSaddleOffsetTranslationClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotRunningManRunEffectSoundMessageSend::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotRunningManRunEffectSoundMessageSendClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotRidableSetEnableRideAttention::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotRidableSetEnableRideAttentionClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotRunningManRunEffectSoundMessageSendClassGuard)) {
-            gOneShotRunningManRunEffectSoundMessageSendClass.methods = gOneShotRunningManRunEffectSoundMessageSendClassMethods + 2;
-            __cxa_guard_release(&gOneShotRunningManRunEffectSoundMessageSendClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotRidableSetEnableRideAttentionClassGuard)) {
+            ggame_ai__OneShotRidableSetEnableRideAttentionClass.methods = ggame_ai__OneShotRidableSetEnableRideAttentionClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotRidableSetEnableRideAttentionClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotRunningManRunEffectSoundMessageSendClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotRidableSetEnableRideAttentionClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotScrubBusinessSendMessage::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotScrubBusinessSendMessageClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotRidableSetSaddleOffsetRotation::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotRidableSetSaddleOffsetRotationClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotScrubBusinessSendMessageClassGuard)) {
-            gOneShotScrubBusinessSendMessageClass.methods = gOneShotScrubBusinessSendMessageClassMethods + 2;
-            __cxa_guard_release(&gOneShotScrubBusinessSendMessageClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotRidableSetSaddleOffsetRotationClassGuard)) {
+            ggame_ai__OneShotRidableSetSaddleOffsetRotationClass.methods = ggame_ai__OneShotRidableSetSaddleOffsetRotationClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotRidableSetSaddleOffsetRotationClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotScrubBusinessSendMessageClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotRidableSetSaddleOffsetRotationClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotScrubBusinessWriteGameDataLeastItemName::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotScrubBusinessWriteGameDataLeastItemNameClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotRidableSetSaddleOffsetTranslation::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotRidableSetSaddleOffsetTranslationClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotScrubBusinessWriteGameDataLeastItemNameClassGuard)) {
-            gOneShotScrubBusinessWriteGameDataLeastItemNameClass.methods = gOneShotScrubBusinessWriteGameDataLeastItemNameClassMethods + 2;
-            __cxa_guard_release(&gOneShotScrubBusinessWriteGameDataLeastItemNameClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotRidableSetSaddleOffsetTranslationClassGuard)) {
+            ggame_ai__OneShotRidableSetSaddleOffsetTranslationClass.methods = ggame_ai__OneShotRidableSetSaddleOffsetTranslationClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotRidableSetSaddleOffsetTranslationClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotScrubBusinessWriteGameDataLeastItemNameClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotRidableSetSaddleOffsetTranslationClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotScrubForestStageElderChoiceItemDekuNutBag::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotScrubForestStageElderChoiceItemDekuNutBagClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotRiderGetOff::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotRiderGetOffClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotScrubForestStageElderChoiceItemDekuNutBagClassGuard)) {
-            gOneShotScrubForestStageElderChoiceItemDekuNutBagClass.methods = gOneShotScrubForestStageElderChoiceItemDekuNutBagClassMethods + 2;
-            __cxa_guard_release(&gOneShotScrubForestStageElderChoiceItemDekuNutBagClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotRiderGetOffClassGuard)) {
+            ggame_ai__OneShotRiderGetOffClass.methods = ggame_ai__OneShotRiderGetOffClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotRiderGetOffClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotScrubForestStageElderChoiceItemDekuNutBagClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotRiderGetOffClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotScrubForestStageElderChoiceItemDekuStickBag::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotScrubForestStageElderChoiceItemDekuStickBagClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotRiderOrderToMoveToPosPrecisely::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotRiderOrderToMoveToPosPreciselyClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotScrubForestStageElderChoiceItemDekuStickBagClassGuard)) {
-            gOneShotScrubForestStageElderChoiceItemDekuStickBagClass.methods = gOneShotScrubForestStageElderChoiceItemDekuStickBagClassMethods + 2;
-            __cxa_guard_release(&gOneShotScrubForestStageElderChoiceItemDekuStickBagClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotRiderOrderToMoveToPosPreciselyClassGuard)) {
+            ggame_ai__OneShotRiderOrderToMoveToPosPreciselyClass.methods = ggame_ai__OneShotRiderOrderToMoveToPosPreciselyClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotRiderOrderToMoveToPosPreciselyClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotScrubForestStageElderChoiceItemDekuStickBagClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotRiderOrderToMoveToPosPreciselyClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotScrubForestStageElderHoldItemDekuNutBag::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotScrubForestStageElderHoldItemDekuNutBagClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotRiderRide::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotRiderRideClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotScrubForestStageElderHoldItemDekuNutBagClassGuard)) {
-            gOneShotScrubForestStageElderHoldItemDekuNutBagClass.methods = gOneShotScrubForestStageElderHoldItemDekuNutBagClassMethods + 2;
-            __cxa_guard_release(&gOneShotScrubForestStageElderHoldItemDekuNutBagClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotRiderRideClassGuard)) {
+            ggame_ai__OneShotRiderRideClass.methods = ggame_ai__OneShotRiderRideClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotRiderRideClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotScrubForestStageElderHoldItemDekuNutBagClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotRiderRideClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotScrubForestStageElderHoldItemDekuStickBag::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotScrubForestStageElderHoldItemDekuStickBagClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotRiderSetExtraOrderInput::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotRiderSetExtraOrderInputClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotScrubForestStageElderHoldItemDekuStickBagClassGuard)) {
-            gOneShotScrubForestStageElderHoldItemDekuStickBagClass.methods = gOneShotScrubForestStageElderHoldItemDekuStickBagClassMethods + 2;
-            __cxa_guard_release(&gOneShotScrubForestStageElderHoldItemDekuStickBagClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotRiderSetExtraOrderInputClassGuard)) {
+            ggame_ai__OneShotRiderSetExtraOrderInputClass.methods = ggame_ai__OneShotRiderSetExtraOrderInputClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotRiderSetExtraOrderInputClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotScrubForestStageElderHoldItemDekuStickBagClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotRiderSetExtraOrderInputClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* Node_829492f0::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gNode_829492f0ClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotRiderSetSeatingOffset::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotRiderSetSeatingOffsetClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gNode_829492f0ClassGuard)) {
-            gNode_829492f0Class.methods = gNode_829492f0ClassMethods + 2;
-            __cxa_guard_release(&gNode_829492f0ClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotRiderSetSeatingOffsetClassGuard)) {
+            ggame_ai__OneShotRiderSetSeatingOffsetClass.methods = ggame_ai__OneShotRiderSetSeatingOffsetClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotRiderSetSeatingOffsetClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gNode_829492f0Class, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotRiderSetSeatingOffsetClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotSendEnemyCoopAttackRequestMessage::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotSendEnemyCoopAttackRequestMessageClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotRigidBodyDestructionTest::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotRigidBodyDestructionTestClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotSendEnemyCoopAttackRequestMessageClassGuard)) {
-            gOneShotSendEnemyCoopAttackRequestMessageClass.methods = gOneShotSendEnemyCoopAttackRequestMessageClassMethods + 2;
-            __cxa_guard_release(&gOneShotSendEnemyCoopAttackRequestMessageClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotRigidBodyDestructionTestClassGuard)) {
+            ggame_ai__OneShotRigidBodyDestructionTestClass.methods = ggame_ai__OneShotRigidBodyDestructionTestClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotRigidBodyDestructionTestClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotSendEnemyCoopAttackRequestMessageClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotRigidBodyDestructionTestClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotSendEnemyCoopWriteBlackboardBoolMessage::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotSendEnemyCoopWriteBlackboardBoolMessageClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotRunningManRunEffectSoundMessageSend::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotRunningManRunEffectSoundMessageSendClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotSendEnemyCoopWriteBlackboardBoolMessageClassGuard)) {
-            gOneShotSendEnemyCoopWriteBlackboardBoolMessageClass.methods = gOneShotSendEnemyCoopWriteBlackboardBoolMessageClassMethods + 2;
-            __cxa_guard_release(&gOneShotSendEnemyCoopWriteBlackboardBoolMessageClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotRunningManRunEffectSoundMessageSendClassGuard)) {
+            ggame_ai__OneShotRunningManRunEffectSoundMessageSendClass.methods = ggame_ai__OneShotRunningManRunEffectSoundMessageSendClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotRunningManRunEffectSoundMessageSendClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotSendEnemyCoopWriteBlackboardBoolMessageClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotRunningManRunEffectSoundMessageSendClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotSendEnemyCoopWriteBlackboardVec3fMessage::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotSendEnemyCoopWriteBlackboardVec3fMessageClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotScrubBusinessSendMessage::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotScrubBusinessSendMessageClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotSendEnemyCoopWriteBlackboardVec3fMessageClassGuard)) {
-            gOneShotSendEnemyCoopWriteBlackboardVec3fMessageClass.methods = gOneShotSendEnemyCoopWriteBlackboardVec3fMessageClassMethods + 2;
-            __cxa_guard_release(&gOneShotSendEnemyCoopWriteBlackboardVec3fMessageClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotScrubBusinessSendMessageClassGuard)) {
+            ggame_ai__OneShotScrubBusinessSendMessageClass.methods = ggame_ai__OneShotScrubBusinessSendMessageClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotScrubBusinessSendMessageClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotSendEnemyCoopWriteBlackboardVec3fMessageClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotScrubBusinessSendMessageClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotSendEnemyDictionaryMessage::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotSendEnemyDictionaryMessageClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotScrubBusinessWriteGameDataLeastItemName::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotScrubBusinessWriteGameDataLeastItemNameClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotSendEnemyDictionaryMessageClassGuard)) {
-            gOneShotSendEnemyDictionaryMessageClass.methods = gOneShotSendEnemyDictionaryMessageClassMethods + 2;
-            __cxa_guard_release(&gOneShotSendEnemyDictionaryMessageClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotScrubBusinessWriteGameDataLeastItemNameClassGuard)) {
+            ggame_ai__OneShotScrubBusinessWriteGameDataLeastItemNameClass.methods = ggame_ai__OneShotScrubBusinessWriteGameDataLeastItemNameClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotScrubBusinessWriteGameDataLeastItemNameClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotSendEnemyDictionaryMessageClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotScrubBusinessWriteGameDataLeastItemNameClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotSendErrorPushPauseMask::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotSendErrorPushPauseMaskClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotScrubForestStageElderChoiceItemDekuNutBag::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotScrubForestStageElderChoiceItemDekuNutBagClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotSendErrorPushPauseMaskClassGuard)) {
-            gOneShotSendErrorPushPauseMaskClass.methods = gOneShotSendErrorPushPauseMaskClassMethods + 2;
-            __cxa_guard_release(&gOneShotSendErrorPushPauseMaskClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotScrubForestStageElderChoiceItemDekuNutBagClassGuard)) {
+            ggame_ai__OneShotScrubForestStageElderChoiceItemDekuNutBagClass.methods = ggame_ai__OneShotScrubForestStageElderChoiceItemDekuNutBagClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotScrubForestStageElderChoiceItemDekuNutBagClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotSendErrorPushPauseMaskClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotScrubForestStageElderChoiceItemDekuNutBagClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotSendFloormasterActorHolderDataIndexMessage::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotSendFloormasterActorHolderDataIndexMessageClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotScrubForestStageElderChoiceItemDekuStickBag::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotScrubForestStageElderChoiceItemDekuStickBagClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotSendFloormasterActorHolderDataIndexMessageClassGuard)) {
-            gOneShotSendFloormasterActorHolderDataIndexMessageClass.methods = gOneShotSendFloormasterActorHolderDataIndexMessageClassMethods + 2;
-            __cxa_guard_release(&gOneShotSendFloormasterActorHolderDataIndexMessageClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotScrubForestStageElderChoiceItemDekuStickBagClassGuard)) {
+            ggame_ai__OneShotScrubForestStageElderChoiceItemDekuStickBagClass.methods = ggame_ai__OneShotScrubForestStageElderChoiceItemDekuStickBagClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotScrubForestStageElderChoiceItemDekuStickBagClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotSendFloormasterActorHolderDataIndexMessageClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotScrubForestStageElderChoiceItemDekuStickBagClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotSendFloormasterAggregationPosMessage::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotSendFloormasterAggregationPosMessageClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotScrubForestStageElderHoldItemDekuNutBag::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotScrubForestStageElderHoldItemDekuNutBagClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotSendFloormasterAggregationPosMessageClassGuard)) {
-            gOneShotSendFloormasterAggregationPosMessageClass.methods = gOneShotSendFloormasterAggregationPosMessageClassMethods + 2;
-            __cxa_guard_release(&gOneShotSendFloormasterAggregationPosMessageClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotScrubForestStageElderHoldItemDekuNutBagClassGuard)) {
+            ggame_ai__OneShotScrubForestStageElderHoldItemDekuNutBagClass.methods = ggame_ai__OneShotScrubForestStageElderHoldItemDekuNutBagClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotScrubForestStageElderHoldItemDekuNutBagClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotSendFloormasterAggregationPosMessageClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotScrubForestStageElderHoldItemDekuNutBagClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotSendFloormasterJustBeforeEnlargementMessage::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotSendFloormasterJustBeforeEnlargementMessageClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotScrubForestStageElderHoldItemDekuStickBag::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotScrubForestStageElderHoldItemDekuStickBagClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotSendFloormasterJustBeforeEnlargementMessageClassGuard)) {
-            gOneShotSendFloormasterJustBeforeEnlargementMessageClass.methods = gOneShotSendFloormasterJustBeforeEnlargementMessageClassMethods + 2;
-            __cxa_guard_release(&gOneShotSendFloormasterJustBeforeEnlargementMessageClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotScrubForestStageElderHoldItemDekuStickBagClassGuard)) {
+            ggame_ai__OneShotScrubForestStageElderHoldItemDekuStickBagClass.methods = ggame_ai__OneShotScrubForestStageElderHoldItemDekuStickBagClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotScrubForestStageElderHoldItemDekuStickBagClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotSendFloormasterJustBeforeEnlargementMessageClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotScrubForestStageElderHoldItemDekuStickBagClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotSendFloormasterLittleEnlargementMessage::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotSendFloormasterLittleEnlargementMessageClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* Class_84e14ff8::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__Class_84e14ff8ClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotSendFloormasterLittleEnlargementMessageClassGuard)) {
-            gOneShotSendFloormasterLittleEnlargementMessageClass.methods = gOneShotSendFloormasterLittleEnlargementMessageClassMethods + 2;
-            __cxa_guard_release(&gOneShotSendFloormasterLittleEnlargementMessageClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__Class_84e14ff8ClassGuard)) {
+            ggame_ai__Class_84e14ff8Class.methods = ggame_ai__Class_84e14ff8ClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__Class_84e14ff8ClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotSendFloormasterLittleEnlargementMessageClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__Class_84e14ff8Class, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotSendFloormasterLittlePermitEnlargement::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotSendFloormasterLittlePermitEnlargementClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotSendEnemyCoopAttackRequestMessage::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotSendEnemyCoopAttackRequestMessageClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotSendFloormasterLittlePermitEnlargementClassGuard)) {
-            gOneShotSendFloormasterLittlePermitEnlargementClass.methods = gOneShotSendFloormasterLittlePermitEnlargementClassMethods + 2;
-            __cxa_guard_release(&gOneShotSendFloormasterLittlePermitEnlargementClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotSendEnemyCoopAttackRequestMessageClassGuard)) {
+            ggame_ai__OneShotSendEnemyCoopAttackRequestMessageClass.methods = ggame_ai__OneShotSendEnemyCoopAttackRequestMessageClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotSendEnemyCoopAttackRequestMessageClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotSendFloormasterLittlePermitEnlargementClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotSendEnemyCoopAttackRequestMessageClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotSendGossipStoneAction::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotSendGossipStoneActionClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotSendEnemyCoopWriteBlackboardBoolMessage::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotSendEnemyCoopWriteBlackboardBoolMessageClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotSendGossipStoneActionClassGuard)) {
-            gOneShotSendGossipStoneActionClass.methods = gOneShotSendGossipStoneActionClassMethods + 2;
-            __cxa_guard_release(&gOneShotSendGossipStoneActionClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotSendEnemyCoopWriteBlackboardBoolMessageClassGuard)) {
+            ggame_ai__OneShotSendEnemyCoopWriteBlackboardBoolMessageClass.methods = ggame_ai__OneShotSendEnemyCoopWriteBlackboardBoolMessageClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotSendEnemyCoopWriteBlackboardBoolMessageClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotSendGossipStoneActionClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotSendEnemyCoopWriteBlackboardBoolMessageClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotSendMessageRequestPerformIgniteUseDekuStick::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotSendMessageRequestPerformIgniteUseDekuStickClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotSendEnemyCoopWriteBlackboardVec3fMessage::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotSendEnemyCoopWriteBlackboardVec3fMessageClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotSendMessageRequestPerformIgniteUseDekuStickClassGuard)) {
-            gOneShotSendMessageRequestPerformIgniteUseDekuStickClass.methods = gOneShotSendMessageRequestPerformIgniteUseDekuStickClassMethods + 2;
-            __cxa_guard_release(&gOneShotSendMessageRequestPerformIgniteUseDekuStickClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotSendEnemyCoopWriteBlackboardVec3fMessageClassGuard)) {
+            ggame_ai__OneShotSendEnemyCoopWriteBlackboardVec3fMessageClass.methods = ggame_ai__OneShotSendEnemyCoopWriteBlackboardVec3fMessageClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotSendEnemyCoopWriteBlackboardVec3fMessageClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotSendMessageRequestPerformIgniteUseDekuStickClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotSendEnemyCoopWriteBlackboardVec3fMessageClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotSendMessageThatFoundFoodToMogurudoBaby::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotSendMessageThatFoundFoodToMogurudoBabyClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotSendEnemyDictionaryMessage::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotSendEnemyDictionaryMessageClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotSendMessageThatFoundFoodToMogurudoBabyClassGuard)) {
-            gOneShotSendMessageThatFoundFoodToMogurudoBabyClass.methods = gOneShotSendMessageThatFoundFoodToMogurudoBabyClassMethods + 2;
-            __cxa_guard_release(&gOneShotSendMessageThatFoundFoodToMogurudoBabyClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotSendEnemyDictionaryMessageClassGuard)) {
+            ggame_ai__OneShotSendEnemyDictionaryMessageClass.methods = ggame_ai__OneShotSendEnemyDictionaryMessageClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotSendEnemyDictionaryMessageClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotSendMessageThatFoundFoodToMogurudoBabyClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotSendEnemyDictionaryMessageClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotSendMessageToShopBoard::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotSendMessageToShopBoardClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotSendErrorPushPauseMask::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotSendErrorPushPauseMaskClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotSendMessageToShopBoardClassGuard)) {
-            gOneShotSendMessageToShopBoardClass.methods = gOneShotSendMessageToShopBoardClassMethods + 2;
-            __cxa_guard_release(&gOneShotSendMessageToShopBoardClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotSendErrorPushPauseMaskClassGuard)) {
+            ggame_ai__OneShotSendErrorPushPauseMaskClass.methods = ggame_ai__OneShotSendErrorPushPauseMaskClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotSendErrorPushPauseMaskClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotSendMessageToShopBoardClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotSendErrorPushPauseMaskClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotSendMsgToSelectedShopItem::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotSendMsgToSelectedShopItemClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotSendFloormasterActorHolderDataIndexMessage::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotSendFloormasterActorHolderDataIndexMessageClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotSendMsgToSelectedShopItemClassGuard)) {
-            gOneShotSendMsgToSelectedShopItemClass.methods = gOneShotSendMsgToSelectedShopItemClassMethods + 2;
-            __cxa_guard_release(&gOneShotSendMsgToSelectedShopItemClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotSendFloormasterActorHolderDataIndexMessageClassGuard)) {
+            ggame_ai__OneShotSendFloormasterActorHolderDataIndexMessageClass.methods = ggame_ai__OneShotSendFloormasterActorHolderDataIndexMessageClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotSendFloormasterActorHolderDataIndexMessageClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotSendMsgToSelectedShopItemClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotSendFloormasterActorHolderDataIndexMessageClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotSendPlayReportForEnemyMuseumBattleTime::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotSendPlayReportForEnemyMuseumBattleTimeClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotSendFloormasterAggregationPosMessage::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotSendFloormasterAggregationPosMessageClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotSendPlayReportForEnemyMuseumBattleTimeClassGuard)) {
-            gOneShotSendPlayReportForEnemyMuseumBattleTimeClass.methods = gOneShotSendPlayReportForEnemyMuseumBattleTimeClassMethods + 2;
-            __cxa_guard_release(&gOneShotSendPlayReportForEnemyMuseumBattleTimeClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotSendFloormasterAggregationPosMessageClassGuard)) {
+            ggame_ai__OneShotSendFloormasterAggregationPosMessageClass.methods = ggame_ai__OneShotSendFloormasterAggregationPosMessageClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotSendFloormasterAggregationPosMessageClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotSendPlayReportForEnemyMuseumBattleTimeClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotSendFloormasterAggregationPosMessageClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotSendPressDynamicFireWoodMessage::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotSendPressDynamicFireWoodMessageClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotSendFloormasterJustBeforeEnlargementMessage::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotSendFloormasterJustBeforeEnlargementMessageClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotSendPressDynamicFireWoodMessageClassGuard)) {
-            gOneShotSendPressDynamicFireWoodMessageClass.methods = gOneShotSendPressDynamicFireWoodMessageClassMethods + 2;
-            __cxa_guard_release(&gOneShotSendPressDynamicFireWoodMessageClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotSendFloormasterJustBeforeEnlargementMessageClassGuard)) {
+            ggame_ai__OneShotSendFloormasterJustBeforeEnlargementMessageClass.methods = ggame_ai__OneShotSendFloormasterJustBeforeEnlargementMessageClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotSendFloormasterJustBeforeEnlargementMessageClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotSendPressDynamicFireWoodMessageClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotSendFloormasterJustBeforeEnlargementMessageClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotSendScrubDekuBrothersDefeatedOrderMessage::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotSendScrubDekuBrothersDefeatedOrderMessageClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotSendFloormasterLittleEnlargementMessage::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotSendFloormasterLittleEnlargementMessageClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotSendScrubDekuBrothersDefeatedOrderMessageClassGuard)) {
-            gOneShotSendScrubDekuBrothersDefeatedOrderMessageClass.methods = gOneShotSendScrubDekuBrothersDefeatedOrderMessageClassMethods + 2;
-            __cxa_guard_release(&gOneShotSendScrubDekuBrothersDefeatedOrderMessageClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotSendFloormasterLittleEnlargementMessageClassGuard)) {
+            ggame_ai__OneShotSendFloormasterLittleEnlargementMessageClass.methods = ggame_ai__OneShotSendFloormasterLittleEnlargementMessageClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotSendFloormasterLittleEnlargementMessageClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotSendScrubDekuBrothersDefeatedOrderMessageClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotSendFloormasterLittleEnlargementMessageClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotSendScrubDekuBrothersLeaveLandBattleMessage::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotSendScrubDekuBrothersLeaveLandBattleMessageClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotSendFloormasterLittlePermitEnlargement::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotSendFloormasterLittlePermitEnlargementClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotSendScrubDekuBrothersLeaveLandBattleMessageClassGuard)) {
-            gOneShotSendScrubDekuBrothersLeaveLandBattleMessageClass.methods = gOneShotSendScrubDekuBrothersLeaveLandBattleMessageClassMethods + 2;
-            __cxa_guard_release(&gOneShotSendScrubDekuBrothersLeaveLandBattleMessageClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotSendFloormasterLittlePermitEnlargementClassGuard)) {
+            ggame_ai__OneShotSendFloormasterLittlePermitEnlargementClass.methods = ggame_ai__OneShotSendFloormasterLittlePermitEnlargementClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotSendFloormasterLittlePermitEnlargementClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotSendScrubDekuBrothersLeaveLandBattleMessageClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotSendFloormasterLittlePermitEnlargementClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotSendScrubForestStageApproachToElderMessage::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotSendScrubForestStageApproachToElderMessageClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotSendGossipStoneAction::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotSendGossipStoneActionClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotSendScrubForestStageApproachToElderMessageClassGuard)) {
-            gOneShotSendScrubForestStageApproachToElderMessageClass.methods = gOneShotSendScrubForestStageApproachToElderMessageClassMethods + 2;
-            __cxa_guard_release(&gOneShotSendScrubForestStageApproachToElderMessageClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotSendGossipStoneActionClassGuard)) {
+            ggame_ai__OneShotSendGossipStoneActionClass.methods = ggame_ai__OneShotSendGossipStoneActionClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotSendGossipStoneActionClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotSendScrubForestStageApproachToElderMessageClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotSendGossipStoneActionClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotSendSimplePlayReport::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotSendSimplePlayReportClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotSendMessageRequestPerformIgniteUseDekuStick::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotSendMessageRequestPerformIgniteUseDekuStickClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotSendSimplePlayReportClassGuard)) {
-            gOneShotSendSimplePlayReportClass.methods = gOneShotSendSimplePlayReportClassMethods + 2;
-            __cxa_guard_release(&gOneShotSendSimplePlayReportClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotSendMessageRequestPerformIgniteUseDekuStickClassGuard)) {
+            ggame_ai__OneShotSendMessageRequestPerformIgniteUseDekuStickClass.methods = ggame_ai__OneShotSendMessageRequestPerformIgniteUseDekuStickClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotSendMessageRequestPerformIgniteUseDekuStickClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotSendSimplePlayReportClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotSendMessageRequestPerformIgniteUseDekuStickClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotSenseDelayChangeValid::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotSenseDelayChangeValidClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotSendMessageThatFoundFoodToMogurudoBaby::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotSendMessageThatFoundFoodToMogurudoBabyClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotSenseDelayChangeValidClassGuard)) {
-            gOneShotSenseDelayChangeValidClass.methods = gOneShotSenseDelayChangeValidClassMethods + 2;
-            __cxa_guard_release(&gOneShotSenseDelayChangeValidClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotSendMessageThatFoundFoodToMogurudoBabyClassGuard)) {
+            ggame_ai__OneShotSendMessageThatFoundFoodToMogurudoBabyClass.methods = ggame_ai__OneShotSendMessageThatFoundFoodToMogurudoBabyClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotSendMessageThatFoundFoodToMogurudoBabyClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotSenseDelayChangeValidClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotSendMessageThatFoundFoodToMogurudoBabyClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotSensorHitAtSensorOff::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotSensorHitAtSensorOffClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotSendMessageToShopBoard::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotSendMessageToShopBoardClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotSensorHitAtSensorOffClassGuard)) {
-            gOneShotSensorHitAtSensorOffClass.methods = gOneShotSensorHitAtSensorOffClassMethods + 2;
-            __cxa_guard_release(&gOneShotSensorHitAtSensorOffClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotSendMessageToShopBoardClassGuard)) {
+            ggame_ai__OneShotSendMessageToShopBoardClass.methods = ggame_ai__OneShotSendMessageToShopBoardClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotSendMessageToShopBoardClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotSensorHitAtSensorOffClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotSendMessageToShopBoardClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotSensorHitChangeTgSensorLayerHitMask::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotSensorHitChangeTgSensorLayerHitMaskClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotSendMsgToSelectedShopItem::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotSendMsgToSelectedShopItemClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotSensorHitChangeTgSensorLayerHitMaskClassGuard)) {
-            gOneShotSensorHitChangeTgSensorLayerHitMaskClass.methods = gOneShotSensorHitChangeTgSensorLayerHitMaskClassMethods + 2;
-            __cxa_guard_release(&gOneShotSensorHitChangeTgSensorLayerHitMaskClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotSendMsgToSelectedShopItemClassGuard)) {
+            ggame_ai__OneShotSendMsgToSelectedShopItemClass.methods = ggame_ai__OneShotSendMsgToSelectedShopItemClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotSendMsgToSelectedShopItemClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotSensorHitChangeTgSensorLayerHitMaskClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotSendMsgToSelectedShopItemClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotSensorHitRequestChangeAtLayer::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotSensorHitRequestChangeAtLayerClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotSendPlayReportForEnemyMuseumBattleTime::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotSendPlayReportForEnemyMuseumBattleTimeClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotSensorHitRequestChangeAtLayerClassGuard)) {
-            gOneShotSensorHitRequestChangeAtLayerClass.methods = gOneShotSensorHitRequestChangeAtLayerClassMethods + 2;
-            __cxa_guard_release(&gOneShotSensorHitRequestChangeAtLayerClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotSendPlayReportForEnemyMuseumBattleTimeClassGuard)) {
+            ggame_ai__OneShotSendPlayReportForEnemyMuseumBattleTimeClass.methods = ggame_ai__OneShotSendPlayReportForEnemyMuseumBattleTimeClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotSendPlayReportForEnemyMuseumBattleTimeClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotSensorHitRequestChangeAtLayerClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotSendPlayReportForEnemyMuseumBattleTimeClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotSensorHitResetRequestChangeAtLayer::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotSensorHitResetRequestChangeAtLayerClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotSendPressDynamicFireWoodMessage::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotSendPressDynamicFireWoodMessageClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotSensorHitResetRequestChangeAtLayerClassGuard)) {
-            gOneShotSensorHitResetRequestChangeAtLayerClass.methods = gOneShotSensorHitResetRequestChangeAtLayerClassMethods + 2;
-            __cxa_guard_release(&gOneShotSensorHitResetRequestChangeAtLayerClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotSendPressDynamicFireWoodMessageClassGuard)) {
+            ggame_ai__OneShotSendPressDynamicFireWoodMessageClass.methods = ggame_ai__OneShotSendPressDynamicFireWoodMessageClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotSendPressDynamicFireWoodMessageClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotSensorHitResetRequestChangeAtLayerClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotSendPressDynamicFireWoodMessageClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotSensorHitSetIgnoreAttackIdFromBlackboard::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotSensorHitSetIgnoreAttackIdFromBlackboardClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotSendScrubDekuBrothersDefeatedOrderMessage::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotSendScrubDekuBrothersDefeatedOrderMessageClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotSensorHitSetIgnoreAttackIdFromBlackboardClassGuard)) {
-            gOneShotSensorHitSetIgnoreAttackIdFromBlackboardClass.methods = gOneShotSensorHitSetIgnoreAttackIdFromBlackboardClassMethods + 2;
-            __cxa_guard_release(&gOneShotSensorHitSetIgnoreAttackIdFromBlackboardClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotSendScrubDekuBrothersDefeatedOrderMessageClassGuard)) {
+            ggame_ai__OneShotSendScrubDekuBrothersDefeatedOrderMessageClass.methods = ggame_ai__OneShotSendScrubDekuBrothersDefeatedOrderMessageClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotSendScrubDekuBrothersDefeatedOrderMessageClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotSensorHitSetIgnoreAttackIdFromBlackboardClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotSendScrubDekuBrothersDefeatedOrderMessageClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotSensorHitToggleTgSensor::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotSensorHitToggleTgSensorClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotSendScrubDekuBrothersLeaveLandBattleMessage::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotSendScrubDekuBrothersLeaveLandBattleMessageClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotSensorHitToggleTgSensorClassGuard)) {
-            gOneShotSensorHitToggleTgSensorClass.methods = gOneShotSensorHitToggleTgSensorClassMethods + 2;
-            __cxa_guard_release(&gOneShotSensorHitToggleTgSensorClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotSendScrubDekuBrothersLeaveLandBattleMessageClassGuard)) {
+            ggame_ai__OneShotSendScrubDekuBrothersLeaveLandBattleMessageClass.methods = ggame_ai__OneShotSendScrubDekuBrothersLeaveLandBattleMessageClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotSendScrubDekuBrothersLeaveLandBattleMessageClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotSensorHitToggleTgSensorClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotSendScrubDekuBrothersLeaveLandBattleMessageClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotSetAIScheduleIsFlying::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotSetAIScheduleIsFlyingClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotSendScrubForestStageApproachToElderMessage::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotSendScrubForestStageApproachToElderMessageClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotSetAIScheduleIsFlyingClassGuard)) {
-            gOneShotSetAIScheduleIsFlyingClass.methods = gOneShotSetAIScheduleIsFlyingClassMethods + 2;
-            __cxa_guard_release(&gOneShotSetAIScheduleIsFlyingClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotSendScrubForestStageApproachToElderMessageClassGuard)) {
+            ggame_ai__OneShotSendScrubForestStageApproachToElderMessageClass.methods = ggame_ai__OneShotSendScrubForestStageApproachToElderMessageClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotSendScrubForestStageApproachToElderMessageClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotSetAIScheduleIsFlyingClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotSendScrubForestStageApproachToElderMessageClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotSetActorHomePosAndRot::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotSetActorHomePosAndRotClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotSendSimplePlayReport::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotSendSimplePlayReportClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotSetActorHomePosAndRotClassGuard)) {
-            gOneShotSetActorHomePosAndRotClass.methods = gOneShotSetActorHomePosAndRotClassMethods + 2;
-            __cxa_guard_release(&gOneShotSetActorHomePosAndRotClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotSendSimplePlayReportClassGuard)) {
+            ggame_ai__OneShotSendSimplePlayReportClass.methods = ggame_ai__OneShotSendSimplePlayReportClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotSendSimplePlayReportClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotSetActorHomePosAndRotClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotSendSimplePlayReportClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotSetAgonyStoneDungeonRoomID::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotSetAgonyStoneDungeonRoomIDClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotSenseDelayChangeValid::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotSenseDelayChangeValidClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotSetAgonyStoneDungeonRoomIDClassGuard)) {
-            gOneShotSetAgonyStoneDungeonRoomIDClass.methods = gOneShotSetAgonyStoneDungeonRoomIDClassMethods + 2;
-            __cxa_guard_release(&gOneShotSetAgonyStoneDungeonRoomIDClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotSenseDelayChangeValidClassGuard)) {
+            ggame_ai__OneShotSenseDelayChangeValidClass.methods = ggame_ai__OneShotSenseDelayChangeValidClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotSenseDelayChangeValidClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotSetAgonyStoneDungeonRoomIDClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotSenseDelayChangeValidClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotSetAttentionSenderClientPriorityDistanceOffset::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotSetAttentionSenderClientPriorityDistanceOffsetClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotSensorHitAtSensorOff::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotSensorHitAtSensorOffClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotSetAttentionSenderClientPriorityDistanceOffsetClassGuard)) {
-            gOneShotSetAttentionSenderClientPriorityDistanceOffsetClass.methods = gOneShotSetAttentionSenderClientPriorityDistanceOffsetClassMethods + 2;
-            __cxa_guard_release(&gOneShotSetAttentionSenderClientPriorityDistanceOffsetClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotSensorHitAtSensorOffClassGuard)) {
+            ggame_ai__OneShotSensorHitAtSensorOffClass.methods = ggame_ai__OneShotSensorHitAtSensorOffClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotSensorHitAtSensorOffClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotSetAttentionSenderClientPriorityDistanceOffsetClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotSensorHitAtSensorOffClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotSetBestTimeInfoForBossRush::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotSetBestTimeInfoForBossRushClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotSensorHitChangeTgSensorLayerHitMask::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotSensorHitChangeTgSensorLayerHitMaskClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotSetBestTimeInfoForBossRushClassGuard)) {
-            gOneShotSetBestTimeInfoForBossRushClass.methods = gOneShotSetBestTimeInfoForBossRushClassMethods + 2;
-            __cxa_guard_release(&gOneShotSetBestTimeInfoForBossRushClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotSensorHitChangeTgSensorLayerHitMaskClassGuard)) {
+            ggame_ai__OneShotSensorHitChangeTgSensorLayerHitMaskClass.methods = ggame_ai__OneShotSensorHitChangeTgSensorLayerHitMaskClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotSensorHitChangeTgSensorLayerHitMaskClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotSetBestTimeInfoForBossRushClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotSensorHitChangeTgSensorLayerHitMaskClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotSetBgmLocalPropertyNextTimeDiv::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotSetBgmLocalPropertyNextTimeDivClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotSensorHitRequestChangeAtLayer::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotSensorHitRequestChangeAtLayerClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotSetBgmLocalPropertyNextTimeDivClassGuard)) {
-            gOneShotSetBgmLocalPropertyNextTimeDivClass.methods = gOneShotSetBgmLocalPropertyNextTimeDivClassMethods + 2;
-            __cxa_guard_release(&gOneShotSetBgmLocalPropertyNextTimeDivClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotSensorHitRequestChangeAtLayerClassGuard)) {
+            ggame_ai__OneShotSensorHitRequestChangeAtLayerClass.methods = ggame_ai__OneShotSensorHitRequestChangeAtLayerClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotSensorHitRequestChangeAtLayerClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotSetBgmLocalPropertyNextTimeDivClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotSensorHitRequestChangeAtLayerClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotSetBgmWindmillRotateSpeed::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotSetBgmWindmillRotateSpeedClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotSensorHitResetRequestChangeAtLayer::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotSensorHitResetRequestChangeAtLayerClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotSetBgmWindmillRotateSpeedClassGuard)) {
-            gOneShotSetBgmWindmillRotateSpeedClass.methods = gOneShotSetBgmWindmillRotateSpeedClassMethods + 2;
-            __cxa_guard_release(&gOneShotSetBgmWindmillRotateSpeedClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotSensorHitResetRequestChangeAtLayerClassGuard)) {
+            ggame_ai__OneShotSensorHitResetRequestChangeAtLayerClass.methods = ggame_ai__OneShotSensorHitResetRequestChangeAtLayerClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotSensorHitResetRequestChangeAtLayerClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotSetBgmWindmillRotateSpeedClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotSensorHitResetRequestChangeAtLayerClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotSetCharaReflectionCaustics::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotSetCharaReflectionCausticsClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotSensorHitSetIgnoreAttackIdFromBlackboard::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotSensorHitSetIgnoreAttackIdFromBlackboardClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotSetCharaReflectionCausticsClassGuard)) {
-            gOneShotSetCharaReflectionCausticsClass.methods = gOneShotSetCharaReflectionCausticsClassMethods + 2;
-            __cxa_guard_release(&gOneShotSetCharaReflectionCausticsClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotSensorHitSetIgnoreAttackIdFromBlackboardClassGuard)) {
+            ggame_ai__OneShotSensorHitSetIgnoreAttackIdFromBlackboardClass.methods = ggame_ai__OneShotSensorHitSetIgnoreAttackIdFromBlackboardClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotSensorHitSetIgnoreAttackIdFromBlackboardClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotSetCharaReflectionCausticsClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotSensorHitSetIgnoreAttackIdFromBlackboardClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotSetContactAreaCanCallPierre::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotSetContactAreaCanCallPierreClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotSensorHitToggleTgSensor::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotSensorHitToggleTgSensorClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotSetContactAreaCanCallPierreClassGuard)) {
-            gOneShotSetContactAreaCanCallPierreClass.methods = gOneShotSetContactAreaCanCallPierreClassMethods + 2;
-            __cxa_guard_release(&gOneShotSetContactAreaCanCallPierreClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotSensorHitToggleTgSensorClassGuard)) {
+            ggame_ai__OneShotSensorHitToggleTgSensorClass.methods = ggame_ai__OneShotSensorHitToggleTgSensorClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotSensorHitToggleTgSensorClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotSetContactAreaCanCallPierreClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotSensorHitToggleTgSensorClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotSetCurrentMelodyBtnIndexForCursor::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotSetCurrentMelodyBtnIndexForCursorClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotSetAIScheduleIsFlying::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotSetAIScheduleIsFlyingClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotSetCurrentMelodyBtnIndexForCursorClassGuard)) {
-            gOneShotSetCurrentMelodyBtnIndexForCursorClass.methods = gOneShotSetCurrentMelodyBtnIndexForCursorClassMethods + 2;
-            __cxa_guard_release(&gOneShotSetCurrentMelodyBtnIndexForCursorClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotSetAIScheduleIsFlyingClassGuard)) {
+            ggame_ai__OneShotSetAIScheduleIsFlyingClass.methods = ggame_ai__OneShotSetAIScheduleIsFlyingClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotSetAIScheduleIsFlyingClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotSetCurrentMelodyBtnIndexForCursorClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotSetAIScheduleIsFlyingClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotSetCurrentMenuCategory::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotSetCurrentMenuCategoryClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotSetActorHomePosAndRot::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotSetActorHomePosAndRotClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotSetCurrentMenuCategoryClassGuard)) {
-            gOneShotSetCurrentMenuCategoryClass.methods = gOneShotSetCurrentMenuCategoryClassMethods + 2;
-            __cxa_guard_release(&gOneShotSetCurrentMenuCategoryClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotSetActorHomePosAndRotClassGuard)) {
+            ggame_ai__OneShotSetActorHomePosAndRotClass.methods = ggame_ai__OneShotSetActorHomePosAndRotClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotSetActorHomePosAndRotClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotSetCurrentMenuCategoryClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotSetActorHomePosAndRotClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-[[gnu::noinline]] void* OneShotSetDensityForBuoyancy::cast(void* node, const ClassDescriptor* requested) {
-    const auto* ready = reinterpret_cast<const unsigned char*>(&gOneShotSetDensityForBuoyancyClassGuard);
+namespace game::ai {
+[[gnu::noinline]] void* OneShotSetAgonyStoneDungeonRoomID::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotSetAgonyStoneDungeonRoomIDClassGuard);
     if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
-        if (__cxa_guard_acquire(&gOneShotSetDensityForBuoyancyClassGuard)) {
-            gOneShotSetDensityForBuoyancyClass.methods = gOneShotSetDensityForBuoyancyClassMethods + 2;
-            __cxa_guard_release(&gOneShotSetDensityForBuoyancyClassGuard);
+        if (__cxa_guard_acquire(&ggame_ai__OneShotSetAgonyStoneDungeonRoomIDClassGuard)) {
+            ggame_ai__OneShotSetAgonyStoneDungeonRoomIDClass.methods = ggame_ai__OneShotSetAgonyStoneDungeonRoomIDClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotSetAgonyStoneDungeonRoomIDClassGuard);
         }
     }
-    if (__builtin_expect_with_probability(requested == &gOneShotSetDensityForBuoyancyClass, true, 0.01))
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotSetAgonyStoneDungeonRoomIDClass, true, 0.01))
         return node;
     return castNode_81089870(node, requested);
 }
+}  // namespace game::ai
 
-}  // namespace game::cls
+namespace game::ai {
+[[gnu::noinline]] void* OneShotSetAttentionSenderClientPriorityDistanceOffset::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotSetAttentionSenderClientPriorityDistanceOffsetClassGuard);
+    if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
+        if (__cxa_guard_acquire(&ggame_ai__OneShotSetAttentionSenderClientPriorityDistanceOffsetClassGuard)) {
+            ggame_ai__OneShotSetAttentionSenderClientPriorityDistanceOffsetClass.methods = ggame_ai__OneShotSetAttentionSenderClientPriorityDistanceOffsetClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotSetAttentionSenderClientPriorityDistanceOffsetClassGuard);
+        }
+    }
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotSetAttentionSenderClientPriorityDistanceOffsetClass, true, 0.01))
+        return node;
+    return castNode_81089870(node, requested);
+}
+}  // namespace game::ai
+
+namespace game::ai {
+[[gnu::noinline]] void* OneShotSetBestTimeInfoForBossRush::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotSetBestTimeInfoForBossRushClassGuard);
+    if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
+        if (__cxa_guard_acquire(&ggame_ai__OneShotSetBestTimeInfoForBossRushClassGuard)) {
+            ggame_ai__OneShotSetBestTimeInfoForBossRushClass.methods = ggame_ai__OneShotSetBestTimeInfoForBossRushClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotSetBestTimeInfoForBossRushClassGuard);
+        }
+    }
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotSetBestTimeInfoForBossRushClass, true, 0.01))
+        return node;
+    return castNode_81089870(node, requested);
+}
+}  // namespace game::ai
+
+namespace game::ai {
+[[gnu::noinline]] void* OneShotSetBgmLocalPropertyNextTimeDiv::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotSetBgmLocalPropertyNextTimeDivClassGuard);
+    if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
+        if (__cxa_guard_acquire(&ggame_ai__OneShotSetBgmLocalPropertyNextTimeDivClassGuard)) {
+            ggame_ai__OneShotSetBgmLocalPropertyNextTimeDivClass.methods = ggame_ai__OneShotSetBgmLocalPropertyNextTimeDivClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotSetBgmLocalPropertyNextTimeDivClassGuard);
+        }
+    }
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotSetBgmLocalPropertyNextTimeDivClass, true, 0.01))
+        return node;
+    return castNode_81089870(node, requested);
+}
+}  // namespace game::ai
+
+namespace game::ai {
+[[gnu::noinline]] void* OneShotSetBgmWindmillRotateSpeed::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotSetBgmWindmillRotateSpeedClassGuard);
+    if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
+        if (__cxa_guard_acquire(&ggame_ai__OneShotSetBgmWindmillRotateSpeedClassGuard)) {
+            ggame_ai__OneShotSetBgmWindmillRotateSpeedClass.methods = ggame_ai__OneShotSetBgmWindmillRotateSpeedClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotSetBgmWindmillRotateSpeedClassGuard);
+        }
+    }
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotSetBgmWindmillRotateSpeedClass, true, 0.01))
+        return node;
+    return castNode_81089870(node, requested);
+}
+}  // namespace game::ai
+
+namespace game::ai {
+[[gnu::noinline]] void* OneShotSetCharaReflectionCaustics::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotSetCharaReflectionCausticsClassGuard);
+    if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
+        if (__cxa_guard_acquire(&ggame_ai__OneShotSetCharaReflectionCausticsClassGuard)) {
+            ggame_ai__OneShotSetCharaReflectionCausticsClass.methods = ggame_ai__OneShotSetCharaReflectionCausticsClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotSetCharaReflectionCausticsClassGuard);
+        }
+    }
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotSetCharaReflectionCausticsClass, true, 0.01))
+        return node;
+    return castNode_81089870(node, requested);
+}
+}  // namespace game::ai
+
+namespace game::ai {
+[[gnu::noinline]] void* OneShotSetContactAreaCanCallPierre::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotSetContactAreaCanCallPierreClassGuard);
+    if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
+        if (__cxa_guard_acquire(&ggame_ai__OneShotSetContactAreaCanCallPierreClassGuard)) {
+            ggame_ai__OneShotSetContactAreaCanCallPierreClass.methods = ggame_ai__OneShotSetContactAreaCanCallPierreClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotSetContactAreaCanCallPierreClassGuard);
+        }
+    }
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotSetContactAreaCanCallPierreClass, true, 0.01))
+        return node;
+    return castNode_81089870(node, requested);
+}
+}  // namespace game::ai
+
+namespace game::ai {
+[[gnu::noinline]] void* OneShotSetCurrentMelodyBtnIndexForCursor::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotSetCurrentMelodyBtnIndexForCursorClassGuard);
+    if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
+        if (__cxa_guard_acquire(&ggame_ai__OneShotSetCurrentMelodyBtnIndexForCursorClassGuard)) {
+            ggame_ai__OneShotSetCurrentMelodyBtnIndexForCursorClass.methods = ggame_ai__OneShotSetCurrentMelodyBtnIndexForCursorClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotSetCurrentMelodyBtnIndexForCursorClassGuard);
+        }
+    }
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotSetCurrentMelodyBtnIndexForCursorClass, true, 0.01))
+        return node;
+    return castNode_81089870(node, requested);
+}
+}  // namespace game::ai
+
+namespace game::ai {
+[[gnu::noinline]] void* OneShotSetCurrentMenuCategory::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotSetCurrentMenuCategoryClassGuard);
+    if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
+        if (__cxa_guard_acquire(&ggame_ai__OneShotSetCurrentMenuCategoryClassGuard)) {
+            ggame_ai__OneShotSetCurrentMenuCategoryClass.methods = ggame_ai__OneShotSetCurrentMenuCategoryClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotSetCurrentMenuCategoryClassGuard);
+        }
+    }
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotSetCurrentMenuCategoryClass, true, 0.01))
+        return node;
+    return castNode_81089870(node, requested);
+}
+}  // namespace game::ai
+
+namespace game::ai {
+[[gnu::noinline]] void* OneShotSetDensityForBuoyancy::cast(void* node, const ::game::cls::ClassDescriptor* requested) {
+    const auto* ready = reinterpret_cast<const unsigned char*>(&ggame_ai__OneShotSetDensityForBuoyancyClassGuard);
+    if (__builtin_expect_with_probability((__atomic_load_n(ready, __ATOMIC_ACQUIRE) & 1) == 0, true, 0.00001)) {
+        if (__cxa_guard_acquire(&ggame_ai__OneShotSetDensityForBuoyancyClassGuard)) {
+            ggame_ai__OneShotSetDensityForBuoyancyClass.methods = ggame_ai__OneShotSetDensityForBuoyancyClassMethods + 2;
+            __cxa_guard_release(&ggame_ai__OneShotSetDensityForBuoyancyClassGuard);
+        }
+    }
+    if (__builtin_expect_with_probability(requested == &ggame_ai__OneShotSetDensityForBuoyancyClass, true, 0.01))
+        return node;
+    return castNode_81089870(node, requested);
+}
+}  // namespace game::ai

@@ -1,1508 +1,2004 @@
 #include "game/cls/autoNodeDestroy16.h"
 
 extern "C" {
-void finalizeQueryTargetGetAngularVelocity_82b0d770(void* node);
-void finalizeQueryTargetGetIsActiveSkipASEvent_82b0da20(void* node);
-void finalizeQueryTargetGetLastLockOnCameraLookPos_82b0dd00(void* node);
-void finalizeQueryTargetGetTargetEquipedMirrorShieldAbsorbElement_82b0e520(void* node);
-void finalizeQueryTargetGetTargetInfoPtr_82b119b0(void* node);
-void finalizeQueryTargetInfoIsActiveLastAtSensor_82b11fc0(void* node);
-void finalizeQueryTargetIsAfterRevivalFairyInvincible_82b122d0(void* node);
-void finalizeQueryTargetIsContactSurfaceMaterialAndSubMaterialOn_82b12880(void* node);
-void finalizeQueryTargetIsInAttackMotion_82b12ef0(void* node);
-void finalizeQueryTargetIsInAttackMotionLastFrame_82b13210(void* node);
-void finalizeQueryTargetIsInWater_82b13590(void* node);
-void finalizeQueryTargetIsLastLiftableOnGround_82b13d80(void* node);
-void finalizeQueryTargetIsMatchTargetSlot_82b141e0(void* node);
-void finalizeQueryTargetIsOnGround_82b14870(void* node);
-void finalizeQueryTargetIsSuspiciousFlagOn_82b15410(void* node);
-void finalizeQueryTargetIsSwim_82b15ab0(void* node);
-void finalizeQueryTargetIsUngettableInWater_82b16460(void* node);
-void finalizeQueryTargetIsValidTerrorEmitType_82b16d50(void* node);
-void finalizeQueryTektiteGetJumpHight_82b17cb0(void* node);
-void finalizeQueryTektiteGetMoveTarget_82b18720(void* node);
-void finalizeQueryTektiteIsLand_82b18c80(void* node);
-void finalizeQueryTektiteReturnHomePosition_82b19390(void* node);
-void finalizeQueryTektiteWaitWaterCheck_82b198f0(void* node);
-void finalizeQueryTentacleGetKnockBackDirection_82b19da0(void* node);
-void finalizeQueryTerrorEmitActorDebugInfo_82b1a080(void* node);
-void finalizeQueryTestSample_82b1a290(void* node);
-void finalizeQueryTimerConvertFrameToMinuteAndSecondAndMilliSecond_82b1a670(void* node);
-void finalizeQueryTombStoneExistsSpiritActor_82b1a880(void* node);
-void finalizeQueryTombstoneReceiveMoveEndMessage_82b1abb0(void* node);
-void finalizeQueryTrickyDoorDestructionOverwrite_82b1b340(void* node);
-void finalizeQueryTwinrovaBeamIsHitGround_82b1b600(void* node);
-void finalizeQueryTwinrovaBulletIsShootChemicalArea_82b1bab0(void* node);
-void finalizeQueryTwinrovaCalcTargetPosAfterRushAttack_82b1c1c0(void* node);
-void finalizeQueryTwinrovaGetExpectedChargeBeamHitPos_82b1c4e0(void* node);
-void finalizeQueryTwinrovaGetOppositeSidePos_82b1cbb0(void* node);
-void finalizeQueryTwinrovaSelectMoveTargetPos_82b1d440(void* node);
-void finalizeQueryUIMessageDialogGetState_82b1d740(void* node);
-void finalizeQueryUserPerceptionGetDirX_82b1da30(void* node);
-void finalizeQueryUserPerceptionGetDirZ_82b1dc90(void* node);
-void finalizeQueryUserPerceptionIsInsideSphereAnyPos(void* node);
-void finalizeQueryVFRCounter(void* node);
-void finalizeQueryVolumeStatsIsTargetPosIndoor_82b1ef90(void* node);
-void finalizeQueryVolumeStatsUserIsPlayerInFirstRoom_82b1f1e0(void* node);
-void finalizeQueryVolvagiaCalcCircleMoveTargetPos_82b1f680(void* node);
-void finalizeQueryVolvagiaGetAppearSignNumFromCurrentLife_82b1f960(void* node);
-void finalizeQueryVolvagiaGetHolePos_82b1fd30(void* node);
-void finalizeQueryVolvagiaGetHolePosNearOrderByInputNumber_82b20940(void* node);
-void finalizeQueryVolvagiaGetMoveTargetPosAndDir_82b20d20(void* node);
-void finalizeQueryVolvagiaGetRoomCenterPos_82b20fd0(void* node);
-void finalizeQueryWallmasterGetIsTargetEnableGrab_82b21360(void* node);
-void finalizeQueryWallmasterGetWarpPosFromAnchor_82b217c0(void* node);
-void finalizeQueryWallmasterSafetyCheckCeiling_82b21c90(void* node);
-void finalizeQueryWallmasterSafetyCheckFallAttackPosition_82b22450(void* node);
-void finalizeQueryWarpMgrCanUseFaroreWind_82b227d0(void* node);
-void finalizeQueryWarpMgrIsForbidWarpPointFaroreWind_82b22af0(void* node);
-void finalizeQueryWeather_82b22cc0(void* node);
-void finalizeQueryWorldInfoGetDungeonRoomID_82b23140(void* node);
-void finalizeQueryWorldInfoGetIsUnderRoof_82b23490(void* node);
-void finalizeQueryWorldInfoGetSpecialEnvironment_82b23830(void* node);
-void finalizeQueryZeldaNotesSendRupeeResult_82b23ed0(void* node);
-void finalizeQyeryMorphaTentacleContactCheck_82b24af0(void* node);
-void finalize_LocalModule_8237c653e758Module_82b24f10(void* node);
-void finalizeNode_82b254f0(void* node);
-void finalize_LocalModule_a8ae0c04cb08Module_82b25a30(void* node);
-void finalizeNode_82b26120(void* node);
-void finalizeActorCheckRotateModule(void* node);
-void finalizeEnemyCommonCommonPerceptionSetEscapeTargetFromTerrorModule(void* node);
-void finalizeEnemycommonCheckChangeToReturnFromDamageBrainModule_82b29950(void* node);
-void finalizeRigidBodyCheckRotateModule_82b2a280(void* node);
-void finalizeSelectTektitePerceptionAttack_82b2a860(void* node);
-void finalizeSelectorAIScheduleCheckIsOwnerRidingNoAccessCheck_82b2ab70(void* node);
-void finalizeSelectorActorInFrontOfTarget_82b2d8b0(void* node);
-void finalizeSelectorAddInactive_82b2e1d0(void* node);
-void finalizeSelectorAgonyStone_82b2e930(void* node);
-void finalizeSelectorBSAHorseLoopTargetAndWaitAI_82b2f700(void* node);
-void finalizeSelectorBSANoMoveAnimalInterruptAction_82b32690(void* node);
-void finalizeSelectorBSAWanderDefault_82b335c0(void* node);
-void finalizeSelectorBSAWildHorseDefWanderAI_82b33b40(void* node);
-void finalizeSelectorDarkLinkBackFlip(void* node);
-void finalizeSelectorDarkLinkChargeSelector(void* node);
-void finalizeSelectorDarkLinkMirrorAction_82b39c30(void* node);
-void finalizeSelectorDarkLinkSideStep(void* node);
-void finalizeSelectorDungeonBossDodongoAfterFireAttackActionRandomChoice_82b3a540(void* node);
-void finalizeSelectorDungeonBossKotakeKoumeMoveAnimRandomChoice_82b3b190(void* node);
-void finalizeSelectorFishShouldTurn_82b3c5e0(void* node);
-void finalizeSelectorFloormasterDivideInEnlargementMoveByHoldActorSleepNum_82b3c960(void* node);
-void finalizeSelectorGenericLoopChildSwitcher_82b3de90(void* node);
-void finalizeSelectorHorseDamageReaction_82b3ee60(void* node);
-void finalizeSelectorHorseRidden_82b43bb0(void* node);
-void finalizeSelectorHorseRoot_82b44830(void* node);
-void finalizeSelectorJustAvoidForDinolfos_82b46070(void* node);
-void finalizeSelectorKotaleKoumeLandBattle_82b469e0(void* node);
-void finalizeSelectorLifterLessLiftGrade_82b46ce0(void* node);
-void finalizeSelectorLifterLessOrEqualLiftGrade_82b46f80(void* node);
-void finalizeSelectorMiniGameCatchCuccoHint_82b47f00(void* node);
-void finalizeSelectorMiniGameDiggingHoleJudgeNearPoint_82b48a50(void* node);
-void finalizeSelectorMiniGameDiggingHoleSimpleLotteryResult_82b49810(void* node);
-void finalizeSelectorMiniGameDivingCheckClear_82b4a5c0(void* node);
-void finalizeSelectorMirrorShieldReflectAndAbsorb_82b4a960(void* node);
-void finalizeSelectorMorphaBattleFeeling_82b4b320(void* node);
-void finalizeSelectorNaviBlockState_82b4b700(void* node);
-void finalizeSelectorNaviSwimState_82b4bc80(void* node);
-void finalizeSelectorNoAttackRangeKeepMove_82b4cd90(void* node);
-void finalizeSelectorNoNavMeshBattle_82b4d2d0(void* node);
-void finalizeSelectorNpcSecurityGuardCheckCustomLOSDistance_82b4e220(void* node);
-void finalizeSelectorNpcShouldAlwaysPlayCrouchASWhenReactingThreat_82b4e4d0(void* node);
-void finalizeSelectorNpcZoraRutoBSAInterruptAction(void* node);
-void finalizeSelectorPhantomGanonAppearPointActor_82b4fd20(void* node);
-void finalizeSelectorPlayerMainSchedulerBase(void* node);
-void finalizeSelectorPlayerSchedulerBase(void* node);
-void finalizeSelectorPlayerSchedulerReactionEaten_82b58e30(void* node);
-void finalizeSelectorPlayerSchedulerWallJump_82b5fb90(void* node);
-void finalizeSelectorPlayerSelectorBase(void* node);
-void finalizeSelectorPlayerSubSchedulerBase(void* node);
-void finalizeSelectorQuadrupedUpdateStatusRiddenByEnemy_82b65ba0(void* node);
-void finalizeSelectorQuadrupedUpdateStatusRiddenByNPC_82b66a20(void* node);
-void finalizeSelectorScrubForestStageApproachTargetMessageReceiver_82b67540(void* node);
-void finalizeSelectorSearchHorseEscapePositionRiddenByNPC_82b67be0(void* node);
-void finalizeSelectorSwitchStepOnOff(void* node);
-void finalizeSelectorSwitchStepOnOffForRuto(void* node);
-void finalizeSelectorTestSample_82b6a290(void* node);
-void finalizeSelectorTorchSlugWander_82b6ade0(void* node);
-void finalizeNode_82b6b740(void* node);
-void finalize_LocalModule_d015748393beModule_82b6c040(void* node);
-void finalize_LocalModule_5a63495a8b35Module_82b6cd10(void* node);
-void finalizeNode_82b78720(void* node);
-void finalizeChasePlayer(void* node);
-void finalizeEachFrame(void* node);
-void finalizeEventEntryBase(void* node);
-void finalizeOnActorGathering(void* node);
-void finalizeOnStepStart(void* node);
-void finalizeScheduleBase(void* node);
-void finalizeNode_82b893a0(void* node);
-void finalizeNode_82b894a0(void* node);
-void finalizePlaceObj_82b89d30(void* node);
-void finalizeNode_82b8fbe0(void* node);
-void finalizeNode_82b901f0(void* node);
-void finalizeNode_82b90e10(void* node);
-void finalizePlayerCameraParamAIBase(void* node);
-void finalizePlayerCameraParamCameraFinder_82b96fb0(void* node);
-void finalizePlayerCameraParamCommon(void* node);
-void finalizePlayerCameraParamEventBase(void* node);
-void finalizePlayerCameraParamEventDefaultAIBase(void* node);
-void finalizePlayerCameraParamEventTalkAIBase(void* node);
-void finalizePlayerCameraParamEventTalkManualBase(void* node);
-void finalizePlayerCameraParamTarget(void* node);
-void finalizeNode_82baae40(void* node);
-void finalizeGameCamera(void* node);
-void finalizeNode_82bb60f0(void* node);
-void finalizeNode_82bbd150(void* node);
-void finalizeNode_82bc1880(void* node);
-void finalizeActingShockwave(void* node);
-void finalizeFlamethrowerObj(void* node);
-void finalizeNode_82bcada0(void* node);
-void finalizeNode_82bcc3d0(void* node);
-void finalizeNode_82bcc670(void* node);
-void finalizeNode_82bcc830(void* node);
-void finalizeNode_82bcc9f0(void* node);
-void finalizeNode_82bccbb0(void* node);
-void finalizeNode_82bccd70(void* node);
-void finalizeNode_82bccf30(void* node);
-void finalizeNode_82bcd0f0(void* node);
-void finalizeNode_82bcd2b0(void* node);
-void finalizeNode_82bcd470(void* node);
-void finalizeNode_82bcd630(void* node);
-void finalizeNode_82bcd7f0(void* node);
-void finalizeNode_82bcd9b0(void* node);
-void finalizeNode_82bcdb70(void* node);
-void finalizeNode_82bcdd30(void* node);
-void finalizeNode_82bcdef0(void* node);
-void finalizeNode_82bce0b0(void* node);
-void finalizeNode_82bce270(void* node);
-void finalizeNode_82bce430(void* node);
-void finalizeNode_82bce5f0(void* node);
-void finalizeNode_82bce7b0(void* node);
-void finalizeNode_82bce970(void* node);
-void finalizeNode_82bceb30(void* node);
-void finalizeNode_82bcecf0(void* node);
-void finalizeNode_82bcedc0(void* node);
-void finalizeNode_82bcedf0(void* node);
-void finalizeNode_82bcf0a0(void* node);
-void finalizeNode_82bcf0d0(void* node);
-void finalizeNode_82bcf100(void* node);
-void finalizeNode_82bcf130(void* node);
-void finalizeNode_82bcf310(void* node);
-void finalizeNode_82bcf640(void* node);
-void finalizeNode_82bcf670(void* node);
-void finalizeNode_82bcf6a0(void* node);
-void finalizeNode_82bcf870(void* node);
-void finalizeNode_82bcf8a0(void* node);
-void finalizeNode_82bcfa70(void* node);
-void finalizeNode_82bcfaa0(void* node);
-void finalizeNode_82bcfdd0(void* node);
-void finalizeNode_82bcfe00(void* node);
-void finalizeNode_82bcfe30(void* node);
-void finalizeNode_82bcfe60(void* node);
-void finalizeNode_82bcfe90(void* node);
-void finalizeNode_82bd0060(void* node);
-void finalizeNode_82bd0740(void* node);
-void finalizeNode_82bd0920(void* node);
-void finalizeNode_82bd0950(void* node);
-void finalizeNode_82bd0980(void* node);
-void finalizeNode_82bddce0(void* node);
-void finalizeNode_82bde5c0(void* node);
-void finalizeNode_82bde740(void* node);
-void finalizeNode_82be0510(void* node);
-void finalizeNode_82be09a0(void* node);
-void finalizeEffectCloudRenderingParam(void* node);
-void finalizeEffectCloudWeatherParam(void* node);
-void finalizeEffectModuleParam(void* node);
-void finalizeNode_82be7340(void* node);
-void finalizeNode_82be7970(void* node);
-void finalizeNode_82be7f90(void* node);
-void finalizeNode_82be8040(void* node);
-void finalizeNode_82be87b0(void* node);
-void finalizeNode_82bea400(void* node);
-void finalizeNode_82bec640(void* node);
-void finalizeNode_82beca90(void* node);
-void finalizeNode_82becac0(void* node);
-void finalizeNode_82becf70(void* node);
-void finalizeNode_82bed100(void* node);
-void finalizeNode_82bed130(void* node);
-void finalizeNode_82beddf0(void* node);
-void finalizeNode_82bee080(void* node);
-void finalizeNode_82bf1c00(void* node);
-void finalizeDyingMessage(void* node);
-void finalizeAdditionalMayaLocationParam(void* node);
-void finalizeAdditionalTraversePos_82bf27c0(void* node);
-void finalizeCutChangeParam_82bf2e40(void* node);
-void finalizeFixedTerrainCalcCenter_82bf3620(void* node);
-void finalizeGameEventBaseSetting(void* node);
-void finalizeGameEventEffectSetting(void* node);
-void finalizeGameEventSoundSetting(void* node);
-void finalizeGameFunctionSetting(void* node);
-void finalizeMayaLocationParam(void* node);
-void finalizeRecordMovieEventSetting_82bf79d0(void* node);
-void finalizeRecordedCameraInfoInAdvance_82bf82e0(void* node);
-void finalizeRecordedProfileInfoInAdvance_82bf8af0(void* node);
-void finalizeRecordedProfileInfoInAdvanceFrame(void* node);
-void finalizeTerrainCalcCenterInfo_82bf9e30(void* node);
-void finalizeNode_82bfe4d0(void* node);
-void finalizeNode_82bff7d0(void* node);
-void finalizeNode_82c01380(void* node);
-void finalizeResFlower(void* node);
-void finalizeResForest(void* node);
-void finalizeResForestTex(void* node);
-void finalizeResModColor(void* node);
-void finalizeResMoss(void* node);
-void finalizeResNodeTreeShootBranch(void* node);
-void finalizeResNodeTreeShootLeaf(void* node);
+void finalize_game_ai__QueryTargetGetAngularVelocity(void* node);
+void finalize_game_ai__QueryTargetGetIsActiveSkipASEvent(void* node);
+void finalize_game_ai__QueryTargetGetLastLockOnCameraLookPos(void* node);
+void finalize_game_ai__QueryTargetGetTargetEquipedMirrorShieldAbsorbElement(void* node);
+void finalize_game_ai__QueryTargetGetTargetInfoPtr(void* node);
+void finalize_game_ai__QueryTargetInfoIsActiveLastAtSensor(void* node);
+void finalize_game_ai__QueryTargetIsAfterRevivalFairyInvincible(void* node);
+void finalize_game_ai__QueryTargetIsContactSurfaceMaterialAndSubMaterialOn(void* node);
+void finalize_game_ai__QueryTargetIsInAttackMotion(void* node);
+void finalize_game_ai__QueryTargetIsInAttackMotionLastFrame(void* node);
+void finalize_game_ai__QueryTargetIsInWater(void* node);
+void finalize_game_ai__QueryTargetIsLastLiftableOnGround(void* node);
+void finalize_game_ai__QueryTargetIsMatchTargetSlot(void* node);
+void finalize_game_ai__QueryTargetIsOnGround(void* node);
+void finalize_game_ai__QueryTargetIsSuspiciousFlagOn(void* node);
+void finalize_game_ai__QueryTargetIsSwim(void* node);
+void finalize_game_ai__QueryTargetIsUngettableInWater(void* node);
+void finalize_game_ai__QueryTargetIsValidTerrorEmitType(void* node);
+void finalize_game_ai__QueryTektiteGetJumpHight(void* node);
+void finalize_game_ai__QueryTektiteGetMoveTarget(void* node);
+void finalize_game_ai__QueryTektiteIsLand(void* node);
+void finalize_game_ai__QueryTektiteReturnHomePosition(void* node);
+void finalize_game_ai__QueryTektiteWaitWaterCheck(void* node);
+void finalize_game_ai__QueryTentacleGetKnockBackDirection(void* node);
+void finalize_game_ai__QueryTerrorEmitActorDebugInfo(void* node);
+void finalize_game_ai__QueryTestSample(void* node);
+void finalize_game_ai__QueryTimerConvertFrameToMinuteAndSecondAndMilliSecond(void* node);
+void finalize_game_ai__QueryTombStoneExistsSpiritActor(void* node);
+void finalize_game_ai__QueryTombstoneReceiveMoveEndMessage(void* node);
+void finalize_game_ai__QueryTrickyDoorDestructionOverwrite(void* node);
+void finalize_game_ai__QueryTwinrovaBeamIsHitGround(void* node);
+void finalize_game_ai__QueryTwinrovaBulletIsShootChemicalArea(void* node);
+void finalize_game_ai__QueryTwinrovaCalcTargetPosAfterRushAttack(void* node);
+void finalize_game_ai__QueryTwinrovaGetExpectedChargeBeamHitPos(void* node);
+void finalize_game_ai__QueryTwinrovaGetOppositeSidePos(void* node);
+void finalize_game_ai__QueryTwinrovaSelectMoveTargetPos(void* node);
+void finalize_game_ai__QueryUIMessageDialogGetState(void* node);
+void finalize_game_ai__QueryUserPerceptionGetDirX(void* node);
+void finalize_game_ai__QueryUserPerceptionGetDirZ(void* node);
+void finalize_game_ai__QueryUserPerceptionIsInsideSphereAnyPos(void* node);
+void finalize_game_ai__QueryVFRCounter(void* node);
+void finalize_game_ai__QueryVolumeStatsIsTargetPosIndoor(void* node);
+void finalize_game_ai__QueryVolumeStatsUserIsPlayerInFirstRoom(void* node);
+void finalize_game_ai__QueryVolvagiaCalcCircleMoveTargetPos(void* node);
+void finalize_game_ai__QueryVolvagiaGetAppearSignNumFromCurrentLife(void* node);
+void finalize_game_ai__QueryVolvagiaGetHolePos(void* node);
+void finalize_game_ai__QueryVolvagiaGetHolePosNearOrderByInputNumber(void* node);
+void finalize_game_ai__QueryVolvagiaGetMoveTargetPosAndDir(void* node);
+void finalize_game_ai__QueryVolvagiaGetRoomCenterPos(void* node);
+void finalize_game_ai__QueryWallmasterGetIsTargetEnableGrab(void* node);
+void finalize_game_ai__QueryWallmasterGetWarpPosFromAnchor(void* node);
+void finalize_game_ai__QueryWallmasterSafetyCheckCeiling(void* node);
+void finalize_game_ai__QueryWallmasterSafetyCheckFallAttackPosition(void* node);
+void finalize_game_ai__QueryWarpMgrCanUseFaroreWind(void* node);
+void finalize_game_ai__QueryWarpMgrIsForbidWarpPointFaroreWind(void* node);
+void finalize_game_ai__QueryWeather(void* node);
+void finalize_game_ai__QueryWorldInfoGetDungeonRoomID(void* node);
+void finalize_game_ai__QueryWorldInfoGetIsUnderRoof(void* node);
+void finalize_game_ai__QueryWorldInfoGetSpecialEnvironment(void* node);
+void finalize_game_ai__QueryZeldaNotesSendRupeeResult(void* node);
+void finalize_game_ai__QyeryMorphaTentacleContactCheck(void* node);
+void finalize_game_ai___LocalModule_8237c653e758Module(void* node);
+void finalize_game_cls__Class_84b169c0(void* node);
+void finalize_game_ai___LocalModule_a8ae0c04cb08Module(void* node);
+void finalize_game_cls__Class_84b16f70(void* node);
+void finalize_game_ai__ActorCheckRotateModule(void* node);
+void finalize_game_ai__EnemyCommonCommonPerceptionSetEscapeTargetFromTerrorModule(void* node);
+void finalize_game_ai__EnemycommonCheckChangeToReturnFromDamageBrainModule(void* node);
+void finalize_game_ai__RigidBodyCheckRotateModule(void* node);
+void finalize_game_ai__SelectTektitePerceptionAttack(void* node);
+void finalize_game_ai__SelectorAIScheduleCheckIsOwnerRidingNoAccessCheck(void* node);
+void finalize_game_ai__SelectorActorInFrontOfTarget(void* node);
+void finalize_game_ai__SelectorAddInactive(void* node);
+void finalize_game_ai__SelectorAgonyStone(void* node);
+void finalize_game_ai__SelectorBSAHorseLoopTargetAndWaitAI(void* node);
+void finalize_game_ai__SelectorBSANoMoveAnimalInterruptAction(void* node);
+void finalize_game_ai__SelectorBSAWanderDefault(void* node);
+void finalize_game_ai__SelectorBSAWildHorseDefWanderAI(void* node);
+void finalize_game_ai__SelectorDarkLinkBackFlip(void* node);
+void finalize_game_ai__SelectorDarkLinkChargeSelector(void* node);
+void finalize_game_ai__SelectorDarkLinkMirrorAction(void* node);
+void finalize_game_ai__SelectorDarkLinkSideStep(void* node);
+void finalize_game_ai__SelectorDungeonBossDodongoAfterFireAttackActionRandomChoice(void* node);
+void finalize_game_ai__SelectorDungeonBossKotakeKoumeMoveAnimRandomChoice(void* node);
+void finalize_game_ai__SelectorFishShouldTurn(void* node);
+void finalize_game_ai__SelectorFloormasterDivideInEnlargementMoveByHoldActorSleepNum(void* node);
+void finalize_game_ai__SelectorGenericLoopChildSwitcher(void* node);
+void finalize_game_ai__SelectorHorseDamageReaction(void* node);
+void finalize_game_ai__SelectorHorseRidden(void* node);
+void finalize_game_ai__SelectorHorseRoot(void* node);
+void finalize_game_ai__SelectorJustAvoidForDinolfos(void* node);
+void finalize_game_ai__SelectorKotaleKoumeLandBattle(void* node);
+void finalize_game_ai__SelectorLifterLessLiftGrade(void* node);
+void finalize_game_ai__SelectorLifterLessOrEqualLiftGrade(void* node);
+void finalize_game_ai__SelectorMiniGameCatchCuccoHint(void* node);
+void finalize_game_ai__SelectorMiniGameDiggingHoleJudgeNearPoint(void* node);
+void finalize_game_ai__SelectorMiniGameDiggingHoleSimpleLotteryResult(void* node);
+void finalize_game_ai__SelectorMiniGameDivingCheckClear(void* node);
+void finalize_game_ai__SelectorMirrorShieldReflectAndAbsorb(void* node);
+void finalize_game_ai__SelectorMorphaBattleFeeling(void* node);
+void finalize_game_ai__SelectorNaviBlockState(void* node);
+void finalize_game_ai__SelectorNaviSwimState(void* node);
+void finalize_game_ai__SelectorNoAttackRangeKeepMove(void* node);
+void finalize_game_ai__SelectorNoNavMeshBattle(void* node);
+void finalize_game_ai__SelectorNpcSecurityGuardCheckCustomLOSDistance(void* node);
+void finalize_game_ai__SelectorNpcShouldAlwaysPlayCrouchASWhenReactingThreat(void* node);
+void finalize_game_ai__SelectorNpcZoraRutoBSAInterruptAction(void* node);
+void finalize_game_ai__SelectorPhantomGanonAppearPointActor(void* node);
+void finalize_game_ai__SelectorPlayerMainSchedulerBase(void* node);
+void finalize_game_ai__SelectorPlayerSchedulerBase(void* node);
+void finalize_game_ai__SelectorPlayerSchedulerReactionEaten(void* node);
+void finalize_game_ai__SelectorPlayerSchedulerWallJump(void* node);
+void finalize_game_ai__SelectorPlayerSelectorBase(void* node);
+void finalize_game_ai__SelectorPlayerSubSchedulerBase(void* node);
+void finalize_game_ai__SelectorQuadrupedUpdateStatusRiddenByEnemy(void* node);
+void finalize_game_ai__SelectorQuadrupedUpdateStatusRiddenByNPC(void* node);
+void finalize_game_ai__SelectorScrubForestStageApproachTargetMessageReceiver(void* node);
+void finalize_game_ai__SelectorSearchHorseEscapePositionRiddenByNPC(void* node);
+void finalize_game_ai__SelectorSwitchStepOnOff(void* node);
+void finalize_game_ai__SelectorSwitchStepOnOffForRuto(void* node);
+void finalize_game_ai__SelectorTestSample(void* node);
+void finalize_game_ai__SelectorTorchSlugWander(void* node);
+void finalize_game_cls__Class_84b2eef0(void* node);
+void finalize_game_ai__EnemyDiscoveryResponsePorts(void* node);
+void finalize_game_ai___LocalModule_5a63495a8b35Module(void* node);
+void finalize_game_cls__Class_84b30240(void* node);
+void finalize_game_aischedule__ChasePlayer(void* node);
+void finalize_game_aischedule__EachFrame(void* node);
+void finalize_game_aischedule__EventEntryBase(void* node);
+void finalize_game_aischedule__OnActorGathering(void* node);
+void finalize_game_aischedule__OnStepStart(void* node);
+void finalize_game_aischedule__ScheduleBaseObjectMembers(void* node);
+void finalize_game_cls__Class_84b31988(void* node);
+void finalize_game_cls__Class_84b319a8(void* node);
+void finalize_game_autoplace__PlaceObj(void* node);
+void finalize_game_cls__Class_84e40140(void* node);
+void finalize_game_cls__Class_84e401a8(void* node);
+void finalize_game_param__Class_84e40210(void* node);
+void finalize_game_param__PlayerCameraParamAIBase__vfn_0(void* node);
+void finalize_game_camera__CameraFinderFields(void* node);
+void finalize_game_camera__PlayerCameraParamCommonRegistration(void* node);
+void finalize_game__camera_84b32e08(void* node);
+void finalize_game_param__PlayerCameraParamEventDefaultAIBase__vfn_0(void* node);
+void finalize_game__camera_84b33320(void* node);
+void finalize_game_camera__TalkCameraBaseFields(void* node);
+void finalize_game_camera__PlayerCameraParamTarget(void* node);
+void finalize_game_cls__Class_84b34428(void* node);
+void finalize_game_cls__GameCamera(void* node);
+void finalize_game_cls__Class_84b34738(void* node);
+void finalize_game_cls__Class_84dfb510(void* node);
+void finalize_game_cls__Class_84b35178(void* node);
+void finalize_game_cls__ActingShockwave(void* node);
+void finalize_game_cls__FlamethrowerObj(void* node);
+void finalize_game_cls__Class_84b35f98(void* node);
+void finalize_game_cls__Class_84e40e28(void* node);
+void finalize_game_cls__Class_84e40e38(void* node);
+void finalize_game_cls__Class_84e40e48(void* node);
+void finalize_game_cls__Class_84e40e58(void* node);
+void finalize_game_cls__Class_84e40e68(void* node);
+void finalize_game_cls__Class_84e40e78(void* node);
+void finalize_game_cls__Class_84e40e88(void* node);
+void finalize_game_cls__Class_84e40e98(void* node);
+void finalize_game_cls__Class_84e40ea8(void* node);
+void finalize_game_cls__Class_84e40eb8(void* node);
+void finalize_game_cls__Class_84e40ec8(void* node);
+void finalize_game_cls__Class_84e40ed8(void* node);
+void finalize_game_cls__Class_84e40ee8(void* node);
+void finalize_game_cls__Class_84e40ef8(void* node);
+void finalize_game_cls__Class_84e40f08(void* node);
+void finalize_game_cls__Class_84e40f18(void* node);
+void finalize_game_cls__Class_84e40f28(void* node);
+void finalize_game_cls__Class_84e40f38(void* node);
+void finalize_game_cls__Class_84e40f48(void* node);
+void finalize_game_cls__Class_84e40f58(void* node);
+void finalize_game_cls__Class_84e40f68(void* node);
+void finalize_game_cls__Class_84e40f78(void* node);
+void finalize_game_cls__Class_84e40f88(void* node);
+void finalize_game_cls__Class_84e40f98(void* node);
+void finalize_game_cls__Class_84b37cb8(void* node);
+void finalize_game_cls__Class_84b37ce0(void* node);
+void finalize_game_cls__Class_84b37d08(void* node);
+void finalize_game_cls__Class_84b37d30(void* node);
+void finalize_game_cls__Class_84b37d58(void* node);
+void finalize_game_cls__Class_84b37d80(void* node);
+void finalize_game_cls__Class_84b37da8(void* node);
+void finalize_game_cls__Class_84b37dd0(void* node);
+void finalize_game_cls__Class_84b37df8(void* node);
+void finalize_game_cls__Class_84b37e20(void* node);
+void finalize_game_cls__Class_84b37e48(void* node);
+void finalize_game_cls__Class_84b37e70(void* node);
+void finalize_game_cls__Class_84b37e98(void* node);
+void finalize_game_cls__Class_84b37ec0(void* node);
+void finalize_game_cls__Class_84b37ee8(void* node);
+void finalize_game_cls__Class_84b37f10(void* node);
+void finalize_game_cls__Class_84b37f38(void* node);
+void finalize_game_cls__Class_84b37f60(void* node);
+void finalize_game_cls__Class_84b37f88(void* node);
+void finalize_game_cls__Class_84b37fb0(void* node);
+void finalize_game_cls__Class_84b37fd8(void* node);
+void finalize_game_cls__Class_84b38000(void* node);
+void finalize_game_cls__Class_84b38028(void* node);
+void finalize_game_cls__Class_84b38050(void* node);
+void finalize_game_cls__Class_84e410d0(void* node);
+void finalize_game_cls__Class_84b38900(void* node);
+void finalize_game_cls__Class_84b38920(void* node);
+void finalize_game_cls__Class_84e410e8(void* node);
+void finalize_game_cls__Class_84e410f8(void* node);
+void finalize_game_effect__EffectCloudRenderingParam(void* node);
+void finalize_game_effect__EffectCloudWeatherParam(void* node);
+void finalize_game_effect__EffectModuleParamObjectMembers(void* node);
+void finalize_game_cls__Class_84b39660(void* node);
+void finalize_game_cls__Class_84b3a640(void* node);
+void finalize_game_cls__Class_84b3ae30(void* node);
+void finalize_game_cls__Class_84b3b2c0(void* node);
+void finalize_game_cls__Class_84b3b778(void* node);
+void finalize_game_cls__Class_84b3c820(void* node);
+void finalize_game_cls__Class_84b3d148(void* node);
+void finalize_game_cls__Class_84b3da88(void* node);
+void finalize_game_cls__Class_84b3de50(void* node);
+void finalize_game_cls__Class_84b3e778(void* node);
+void finalize_game_cls__Class_84b3ecd8(void* node);
+void finalize_game_cls__Class_84b3f0a0(void* node);
+void finalize_game_cls__Class_84b3fdd8(void* node);
+void finalize_game_cls__Class_84b3fe70(void* node);
+void finalize_game_cls__Class_84b40420(void* node);
+void finalize_game_cls__DyingMessage(void* node);
+void finalize_game_event__AdditionalMayaLocationParam(void* node);
+void finalize_game_event__AdditionalTraversePos(void* node);
+void finalize_game_event__CutChangeParam(void* node);
+void finalize_game_event__FixedTerrainCalcCenter(void* node);
+void finalize_game_cls__GameEventBaseSetting__vfn_0(void* node);
+void finalize_game_event__GameEventEffectSetting(void* node);
+void finalize_game_event__GameEventSoundSetting(void* node);
+void finalize_game_event__GameFunctionSetting(void* node);
+void finalize_game_event__MayaLocationParam(void* node);
+void finalize_game_event__RecordMovieEventSetting(void* node);
+void finalize_game_event__RecordedCameraInfoInAdvance(void* node);
+void finalize_game_event__RecordedProfileInfoInAdvance(void* node);
+void finalize_game_event__RecordedProfileInfoInAdvanceFrame(void* node);
+void finalize_game_event__TerrainCalcCenterInfo(void* node);
+void finalize_game_cls__Class_84b41738(void* node);
+void finalize_game_cls__Class_84e40c10(void* node);
+void finalize_game_cls__Class_84b41960(void* node);
+void finalize_game_foliage__ResFlower(void* node);
+void finalize_game_cls__ResForest__vfn_0(void* node);
+void finalize_game_foliage__ResForestTex(void* node);
+void finalize_game_foliage__ResModColor(void* node);
+void finalize_game_foliage__ResMoss(void* node);
+void finalize_game_cls__ResNodeTreeShootBranch__vfn_0(void* node);
+void finalize_game_cls__ResNodeTreeShootLeaf__vfn_0(void* node);
 }
+
+namespace game::ai {
+void QueryTargetGetAngularVelocity::destroy() {
+    finalize_game_ai__QueryTargetGetAngularVelocity(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void QueryTargetGetIsActiveSkipASEvent::destroy() {
+    finalize_game_ai__QueryTargetGetIsActiveSkipASEvent(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void QueryTargetGetLastLockOnCameraLookPos::destroy() {
+    finalize_game_ai__QueryTargetGetLastLockOnCameraLookPos(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void QueryTargetGetTargetEquipedMirrorShieldAbsorbElement::destroy() {
+    finalize_game_ai__QueryTargetGetTargetEquipedMirrorShieldAbsorbElement(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void QueryTargetGetTargetInfoPtr::destroy() {
+    finalize_game_ai__QueryTargetGetTargetInfoPtr(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void QueryTargetInfoIsActiveLastAtSensor::destroy() {
+    finalize_game_ai__QueryTargetInfoIsActiveLastAtSensor(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void QueryTargetIsAfterRevivalFairyInvincible::destroy() {
+    finalize_game_ai__QueryTargetIsAfterRevivalFairyInvincible(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void QueryTargetIsContactSurfaceMaterialAndSubMaterialOn::destroy() {
+    finalize_game_ai__QueryTargetIsContactSurfaceMaterialAndSubMaterialOn(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void QueryTargetIsInAttackMotion::destroy() {
+    finalize_game_ai__QueryTargetIsInAttackMotion(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void QueryTargetIsInAttackMotionLastFrame::destroy() {
+    finalize_game_ai__QueryTargetIsInAttackMotionLastFrame(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void QueryTargetIsInWater::destroy() {
+    finalize_game_ai__QueryTargetIsInWater(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void QueryTargetIsLastLiftableOnGround::destroy() {
+    finalize_game_ai__QueryTargetIsLastLiftableOnGround(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void QueryTargetIsMatchTargetSlot::destroy() {
+    finalize_game_ai__QueryTargetIsMatchTargetSlot(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void QueryTargetIsOnGround::destroy() {
+    finalize_game_ai__QueryTargetIsOnGround(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void QueryTargetIsSuspiciousFlagOn::destroy() {
+    finalize_game_ai__QueryTargetIsSuspiciousFlagOn(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void QueryTargetIsSwim::destroy() {
+    finalize_game_ai__QueryTargetIsSwim(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void QueryTargetIsUngettableInWater::destroy() {
+    finalize_game_ai__QueryTargetIsUngettableInWater(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void QueryTargetIsValidTerrorEmitType::destroy() {
+    finalize_game_ai__QueryTargetIsValidTerrorEmitType(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void QueryTektiteGetJumpHight::destroy() {
+    finalize_game_ai__QueryTektiteGetJumpHight(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void QueryTektiteGetMoveTarget::destroy() {
+    finalize_game_ai__QueryTektiteGetMoveTarget(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void QueryTektiteIsLand::destroy() {
+    finalize_game_ai__QueryTektiteIsLand(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void QueryTektiteReturnHomePosition::destroy() {
+    finalize_game_ai__QueryTektiteReturnHomePosition(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void QueryTektiteWaitWaterCheck::destroy() {
+    finalize_game_ai__QueryTektiteWaitWaterCheck(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void QueryTentacleGetKnockBackDirection::destroy() {
+    finalize_game_ai__QueryTentacleGetKnockBackDirection(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void QueryTerrorEmitActorDebugInfo::destroy() {
+    finalize_game_ai__QueryTerrorEmitActorDebugInfo(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void QueryTestSample::destroy() {
+    finalize_game_ai__QueryTestSample(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void QueryTimerConvertFrameToMinuteAndSecondAndMilliSecond::destroy() {
+    finalize_game_ai__QueryTimerConvertFrameToMinuteAndSecondAndMilliSecond(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void QueryTombStoneExistsSpiritActor::destroy() {
+    finalize_game_ai__QueryTombStoneExistsSpiritActor(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void QueryTombstoneReceiveMoveEndMessage::destroy() {
+    finalize_game_ai__QueryTombstoneReceiveMoveEndMessage(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void QueryTrickyDoorDestructionOverwrite::destroy() {
+    finalize_game_ai__QueryTrickyDoorDestructionOverwrite(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void QueryTwinrovaBeamIsHitGround::destroy() {
+    finalize_game_ai__QueryTwinrovaBeamIsHitGround(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void QueryTwinrovaBulletIsShootChemicalArea::destroy() {
+    finalize_game_ai__QueryTwinrovaBulletIsShootChemicalArea(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void QueryTwinrovaCalcTargetPosAfterRushAttack::destroy() {
+    finalize_game_ai__QueryTwinrovaCalcTargetPosAfterRushAttack(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void QueryTwinrovaGetExpectedChargeBeamHitPos::destroy() {
+    finalize_game_ai__QueryTwinrovaGetExpectedChargeBeamHitPos(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void QueryTwinrovaGetOppositeSidePos::destroy() {
+    finalize_game_ai__QueryTwinrovaGetOppositeSidePos(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void QueryTwinrovaSelectMoveTargetPos::destroy() {
+    finalize_game_ai__QueryTwinrovaSelectMoveTargetPos(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void QueryUIMessageDialogGetState::destroy() {
+    finalize_game_ai__QueryUIMessageDialogGetState(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void QueryUserPerceptionGetDirX::destroy() {
+    finalize_game_ai__QueryUserPerceptionGetDirX(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void QueryUserPerceptionGetDirZ::destroy() {
+    finalize_game_ai__QueryUserPerceptionGetDirZ(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void QueryUserPerceptionIsInsideSphereAnyPos::destroy() {
+    finalize_game_ai__QueryUserPerceptionIsInsideSphereAnyPos(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void QueryVFRCounter::destroy() {
+    finalize_game_ai__QueryVFRCounter(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void QueryVolumeStatsIsTargetPosIndoor::destroy() {
+    finalize_game_ai__QueryVolumeStatsIsTargetPosIndoor(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void QueryVolumeStatsUserIsPlayerInFirstRoom::destroy() {
+    finalize_game_ai__QueryVolumeStatsUserIsPlayerInFirstRoom(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void QueryVolvagiaCalcCircleMoveTargetPos::destroy() {
+    finalize_game_ai__QueryVolvagiaCalcCircleMoveTargetPos(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void QueryVolvagiaGetAppearSignNumFromCurrentLife::destroy() {
+    finalize_game_ai__QueryVolvagiaGetAppearSignNumFromCurrentLife(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void QueryVolvagiaGetHolePos::destroy() {
+    finalize_game_ai__QueryVolvagiaGetHolePos(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void QueryVolvagiaGetHolePosNearOrderByInputNumber::destroy() {
+    finalize_game_ai__QueryVolvagiaGetHolePosNearOrderByInputNumber(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void QueryVolvagiaGetMoveTargetPosAndDir::destroy() {
+    finalize_game_ai__QueryVolvagiaGetMoveTargetPosAndDir(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void QueryVolvagiaGetRoomCenterPos::destroy() {
+    finalize_game_ai__QueryVolvagiaGetRoomCenterPos(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void QueryWallmasterGetIsTargetEnableGrab::destroy() {
+    finalize_game_ai__QueryWallmasterGetIsTargetEnableGrab(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void QueryWallmasterGetWarpPosFromAnchor::destroy() {
+    finalize_game_ai__QueryWallmasterGetWarpPosFromAnchor(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void QueryWallmasterSafetyCheckCeiling::destroy() {
+    finalize_game_ai__QueryWallmasterSafetyCheckCeiling(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void QueryWallmasterSafetyCheckFallAttackPosition::destroy() {
+    finalize_game_ai__QueryWallmasterSafetyCheckFallAttackPosition(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void QueryWarpMgrCanUseFaroreWind::destroy() {
+    finalize_game_ai__QueryWarpMgrCanUseFaroreWind(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void QueryWarpMgrIsForbidWarpPointFaroreWind::destroy() {
+    finalize_game_ai__QueryWarpMgrIsForbidWarpPointFaroreWind(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void QueryWeather::destroy() {
+    finalize_game_ai__QueryWeather(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void QueryWorldInfoGetDungeonRoomID::destroy() {
+    finalize_game_ai__QueryWorldInfoGetDungeonRoomID(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void QueryWorldInfoGetIsUnderRoof::destroy() {
+    finalize_game_ai__QueryWorldInfoGetIsUnderRoof(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void QueryWorldInfoGetSpecialEnvironment::destroy() {
+    finalize_game_ai__QueryWorldInfoGetSpecialEnvironment(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void QueryZeldaNotesSendRupeeResult::destroy() {
+    finalize_game_ai__QueryZeldaNotesSendRupeeResult(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void QyeryMorphaTentacleContactCheck::destroy() {
+    finalize_game_ai__QyeryMorphaTentacleContactCheck(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
+
+namespace game::ai {
+void _LocalModule_8237c653e758Module::destroy() {
+    finalize_game_ai___LocalModule_8237c653e758Module(this);
+    ::operator delete(this, sizeof(*this));
+}
+}  // namespace game::ai
 
 namespace game::cls {
-
-void QueryTargetGetAngularVelocity_82b0d770::destroy() {
-    finalizeQueryTargetGetAngularVelocity_82b0d770(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void QueryTargetGetIsActiveSkipASEvent_82b0da20::destroy() {
-    finalizeQueryTargetGetIsActiveSkipASEvent_82b0da20(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void QueryTargetGetLastLockOnCameraLookPos_82b0dd00::destroy() {
-    finalizeQueryTargetGetLastLockOnCameraLookPos_82b0dd00(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void QueryTargetGetTargetEquipedMirrorShieldAbsorbElement_82b0e520::destroy() {
-    finalizeQueryTargetGetTargetEquipedMirrorShieldAbsorbElement_82b0e520(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void QueryTargetGetTargetInfoPtr_82b119b0::destroy() {
-    finalizeQueryTargetGetTargetInfoPtr_82b119b0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void QueryTargetInfoIsActiveLastAtSensor_82b11fc0::destroy() {
-    finalizeQueryTargetInfoIsActiveLastAtSensor_82b11fc0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void QueryTargetIsAfterRevivalFairyInvincible_82b122d0::destroy() {
-    finalizeQueryTargetIsAfterRevivalFairyInvincible_82b122d0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void QueryTargetIsContactSurfaceMaterialAndSubMaterialOn_82b12880::destroy() {
-    finalizeQueryTargetIsContactSurfaceMaterialAndSubMaterialOn_82b12880(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void QueryTargetIsInAttackMotion_82b12ef0::destroy() {
-    finalizeQueryTargetIsInAttackMotion_82b12ef0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void QueryTargetIsInAttackMotionLastFrame_82b13210::destroy() {
-    finalizeQueryTargetIsInAttackMotionLastFrame_82b13210(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void QueryTargetIsInWater_82b13590::destroy() {
-    finalizeQueryTargetIsInWater_82b13590(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void QueryTargetIsLastLiftableOnGround_82b13d80::destroy() {
-    finalizeQueryTargetIsLastLiftableOnGround_82b13d80(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void QueryTargetIsMatchTargetSlot_82b141e0::destroy() {
-    finalizeQueryTargetIsMatchTargetSlot_82b141e0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void QueryTargetIsOnGround_82b14870::destroy() {
-    finalizeQueryTargetIsOnGround_82b14870(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void QueryTargetIsSuspiciousFlagOn_82b15410::destroy() {
-    finalizeQueryTargetIsSuspiciousFlagOn_82b15410(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void QueryTargetIsSwim_82b15ab0::destroy() {
-    finalizeQueryTargetIsSwim_82b15ab0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void QueryTargetIsUngettableInWater_82b16460::destroy() {
-    finalizeQueryTargetIsUngettableInWater_82b16460(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void QueryTargetIsValidTerrorEmitType_82b16d50::destroy() {
-    finalizeQueryTargetIsValidTerrorEmitType_82b16d50(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void QueryTektiteGetJumpHight_82b17cb0::destroy() {
-    finalizeQueryTektiteGetJumpHight_82b17cb0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void QueryTektiteGetMoveTarget_82b18720::destroy() {
-    finalizeQueryTektiteGetMoveTarget_82b18720(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void QueryTektiteIsLand_82b18c80::destroy() {
-    finalizeQueryTektiteIsLand_82b18c80(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void QueryTektiteReturnHomePosition_82b19390::destroy() {
-    finalizeQueryTektiteReturnHomePosition_82b19390(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void QueryTektiteWaitWaterCheck_82b198f0::destroy() {
-    finalizeQueryTektiteWaitWaterCheck_82b198f0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void QueryTentacleGetKnockBackDirection_82b19da0::destroy() {
-    finalizeQueryTentacleGetKnockBackDirection_82b19da0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void QueryTerrorEmitActorDebugInfo_82b1a080::destroy() {
-    finalizeQueryTerrorEmitActorDebugInfo_82b1a080(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void QueryTestSample_82b1a290::destroy() {
-    finalizeQueryTestSample_82b1a290(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void QueryTimerConvertFrameToMinuteAndSecondAndMilliSecond_82b1a670::destroy() {
-    finalizeQueryTimerConvertFrameToMinuteAndSecondAndMilliSecond_82b1a670(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void QueryTombStoneExistsSpiritActor_82b1a880::destroy() {
-    finalizeQueryTombStoneExistsSpiritActor_82b1a880(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void QueryTombstoneReceiveMoveEndMessage_82b1abb0::destroy() {
-    finalizeQueryTombstoneReceiveMoveEndMessage_82b1abb0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void QueryTrickyDoorDestructionOverwrite_82b1b340::destroy() {
-    finalizeQueryTrickyDoorDestructionOverwrite_82b1b340(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void QueryTwinrovaBeamIsHitGround_82b1b600::destroy() {
-    finalizeQueryTwinrovaBeamIsHitGround_82b1b600(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void QueryTwinrovaBulletIsShootChemicalArea_82b1bab0::destroy() {
-    finalizeQueryTwinrovaBulletIsShootChemicalArea_82b1bab0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void QueryTwinrovaCalcTargetPosAfterRushAttack_82b1c1c0::destroy() {
-    finalizeQueryTwinrovaCalcTargetPosAfterRushAttack_82b1c1c0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void QueryTwinrovaGetExpectedChargeBeamHitPos_82b1c4e0::destroy() {
-    finalizeQueryTwinrovaGetExpectedChargeBeamHitPos_82b1c4e0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void QueryTwinrovaGetOppositeSidePos_82b1cbb0::destroy() {
-    finalizeQueryTwinrovaGetOppositeSidePos_82b1cbb0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void QueryTwinrovaSelectMoveTargetPos_82b1d440::destroy() {
-    finalizeQueryTwinrovaSelectMoveTargetPos_82b1d440(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void QueryUIMessageDialogGetState_82b1d740::destroy() {
-    finalizeQueryUIMessageDialogGetState_82b1d740(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void QueryUserPerceptionGetDirX_82b1da30::destroy() {
-    finalizeQueryUserPerceptionGetDirX_82b1da30(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void QueryUserPerceptionGetDirZ_82b1dc90::destroy() {
-    finalizeQueryUserPerceptionGetDirZ_82b1dc90(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void QueryUserPerceptionIsInsideSphereAnyPos::destroy() {
-    finalizeQueryUserPerceptionIsInsideSphereAnyPos(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void QueryVFRCounter::destroy() {
-    finalizeQueryVFRCounter(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void QueryVolumeStatsIsTargetPosIndoor_82b1ef90::destroy() {
-    finalizeQueryVolumeStatsIsTargetPosIndoor_82b1ef90(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void QueryVolumeStatsUserIsPlayerInFirstRoom_82b1f1e0::destroy() {
-    finalizeQueryVolumeStatsUserIsPlayerInFirstRoom_82b1f1e0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void QueryVolvagiaCalcCircleMoveTargetPos_82b1f680::destroy() {
-    finalizeQueryVolvagiaCalcCircleMoveTargetPos_82b1f680(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void QueryVolvagiaGetAppearSignNumFromCurrentLife_82b1f960::destroy() {
-    finalizeQueryVolvagiaGetAppearSignNumFromCurrentLife_82b1f960(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void QueryVolvagiaGetHolePos_82b1fd30::destroy() {
-    finalizeQueryVolvagiaGetHolePos_82b1fd30(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void QueryVolvagiaGetHolePosNearOrderByInputNumber_82b20940::destroy() {
-    finalizeQueryVolvagiaGetHolePosNearOrderByInputNumber_82b20940(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void QueryVolvagiaGetMoveTargetPosAndDir_82b20d20::destroy() {
-    finalizeQueryVolvagiaGetMoveTargetPosAndDir_82b20d20(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void QueryVolvagiaGetRoomCenterPos_82b20fd0::destroy() {
-    finalizeQueryVolvagiaGetRoomCenterPos_82b20fd0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void QueryWallmasterGetIsTargetEnableGrab_82b21360::destroy() {
-    finalizeQueryWallmasterGetIsTargetEnableGrab_82b21360(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void QueryWallmasterGetWarpPosFromAnchor_82b217c0::destroy() {
-    finalizeQueryWallmasterGetWarpPosFromAnchor_82b217c0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void QueryWallmasterSafetyCheckCeiling_82b21c90::destroy() {
-    finalizeQueryWallmasterSafetyCheckCeiling_82b21c90(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void QueryWallmasterSafetyCheckFallAttackPosition_82b22450::destroy() {
-    finalizeQueryWallmasterSafetyCheckFallAttackPosition_82b22450(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void QueryWarpMgrCanUseFaroreWind_82b227d0::destroy() {
-    finalizeQueryWarpMgrCanUseFaroreWind_82b227d0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void QueryWarpMgrIsForbidWarpPointFaroreWind_82b22af0::destroy() {
-    finalizeQueryWarpMgrIsForbidWarpPointFaroreWind_82b22af0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void QueryWeather_82b22cc0::destroy() {
-    finalizeQueryWeather_82b22cc0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void QueryWorldInfoGetDungeonRoomID_82b23140::destroy() {
-    finalizeQueryWorldInfoGetDungeonRoomID_82b23140(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void QueryWorldInfoGetIsUnderRoof_82b23490::destroy() {
-    finalizeQueryWorldInfoGetIsUnderRoof_82b23490(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void QueryWorldInfoGetSpecialEnvironment_82b23830::destroy() {
-    finalizeQueryWorldInfoGetSpecialEnvironment_82b23830(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void QueryZeldaNotesSendRupeeResult_82b23ed0::destroy() {
-    finalizeQueryZeldaNotesSendRupeeResult_82b23ed0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void QyeryMorphaTentacleContactCheck_82b24af0::destroy() {
-    finalizeQyeryMorphaTentacleContactCheck_82b24af0(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void _LocalModule_8237c653e758Module_82b24f10::destroy() {
-    finalize_LocalModule_8237c653e758Module_82b24f10(this);
-    ::operator delete(this, sizeof(*this));
-}
-
-void Node_82b254f0::destroy() {
-    finalizeNode_82b254f0(this);
+void Class_84b169c0::destroy() {
+    finalize_game_cls__Class_84b169c0(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void _LocalModule_a8ae0c04cb08Module_82b25a30::destroy() {
-    finalize_LocalModule_a8ae0c04cb08Module_82b25a30(this);
+namespace game::ai {
+void _LocalModule_a8ae0c04cb08Module::destroy() {
+    finalize_game_ai___LocalModule_a8ae0c04cb08Module(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::ai
 
-void Node_82b26120::destroy() {
-    finalizeNode_82b26120(this);
+namespace game::cls {
+void Class_84b16f70::destroy() {
+    finalize_game_cls__Class_84b16f70(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
+namespace game::ai {
 void ActorCheckRotateModule::destroy() {
-    finalizeActorCheckRotateModule(this);
+    finalize_game_ai__ActorCheckRotateModule(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::ai
 
+namespace game::ai {
 void EnemyCommonCommonPerceptionSetEscapeTargetFromTerrorModule::destroy() {
-    finalizeEnemyCommonCommonPerceptionSetEscapeTargetFromTerrorModule(this);
+    finalize_game_ai__EnemyCommonCommonPerceptionSetEscapeTargetFromTerrorModule(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::ai
 
-void EnemycommonCheckChangeToReturnFromDamageBrainModule_82b29950::destroy() {
-    finalizeEnemycommonCheckChangeToReturnFromDamageBrainModule_82b29950(this);
+namespace game::ai {
+void EnemycommonCheckChangeToReturnFromDamageBrainModule::destroy() {
+    finalize_game_ai__EnemycommonCheckChangeToReturnFromDamageBrainModule(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::ai
 
-void RigidBodyCheckRotateModule_82b2a280::destroy() {
-    finalizeRigidBodyCheckRotateModule_82b2a280(this);
+namespace game::ai {
+void RigidBodyCheckRotateModule::destroy() {
+    finalize_game_ai__RigidBodyCheckRotateModule(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::ai
 
-void SelectTektitePerceptionAttack_82b2a860::destroy() {
-    finalizeSelectTektitePerceptionAttack_82b2a860(this);
+namespace game::ai {
+void SelectTektitePerceptionAttack::destroy() {
+    finalize_game_ai__SelectTektitePerceptionAttack(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::ai
 
-void SelectorAIScheduleCheckIsOwnerRidingNoAccessCheck_82b2ab70::destroy() {
-    finalizeSelectorAIScheduleCheckIsOwnerRidingNoAccessCheck_82b2ab70(this);
+namespace game::ai {
+void SelectorAIScheduleCheckIsOwnerRidingNoAccessCheck::destroy() {
+    finalize_game_ai__SelectorAIScheduleCheckIsOwnerRidingNoAccessCheck(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::ai
 
-void SelectorActorInFrontOfTarget_82b2d8b0::destroy() {
-    finalizeSelectorActorInFrontOfTarget_82b2d8b0(this);
+namespace game::ai {
+void SelectorActorInFrontOfTarget::destroy() {
+    finalize_game_ai__SelectorActorInFrontOfTarget(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::ai
 
-void SelectorAddInactive_82b2e1d0::destroy() {
-    finalizeSelectorAddInactive_82b2e1d0(this);
+namespace game::ai {
+void SelectorAddInactive::destroy() {
+    finalize_game_ai__SelectorAddInactive(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::ai
 
-void SelectorAgonyStone_82b2e930::destroy() {
-    finalizeSelectorAgonyStone_82b2e930(this);
+namespace game::ai {
+void SelectorAgonyStone::destroy() {
+    finalize_game_ai__SelectorAgonyStone(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::ai
 
-void SelectorBSAHorseLoopTargetAndWaitAI_82b2f700::destroy() {
-    finalizeSelectorBSAHorseLoopTargetAndWaitAI_82b2f700(this);
+namespace game::ai {
+void SelectorBSAHorseLoopTargetAndWaitAI::destroy() {
+    finalize_game_ai__SelectorBSAHorseLoopTargetAndWaitAI(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::ai
 
-void SelectorBSANoMoveAnimalInterruptAction_82b32690::destroy() {
-    finalizeSelectorBSANoMoveAnimalInterruptAction_82b32690(this);
+namespace game::ai {
+void SelectorBSANoMoveAnimalInterruptAction::destroy() {
+    finalize_game_ai__SelectorBSANoMoveAnimalInterruptAction(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::ai
 
-void SelectorBSAWanderDefault_82b335c0::destroy() {
-    finalizeSelectorBSAWanderDefault_82b335c0(this);
+namespace game::ai {
+void SelectorBSAWanderDefault::destroy() {
+    finalize_game_ai__SelectorBSAWanderDefault(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::ai
 
-void SelectorBSAWildHorseDefWanderAI_82b33b40::destroy() {
-    finalizeSelectorBSAWildHorseDefWanderAI_82b33b40(this);
+namespace game::ai {
+void SelectorBSAWildHorseDefWanderAI::destroy() {
+    finalize_game_ai__SelectorBSAWildHorseDefWanderAI(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::ai
 
+namespace game::ai {
 void SelectorDarkLinkBackFlip::destroy() {
-    finalizeSelectorDarkLinkBackFlip(this);
+    finalize_game_ai__SelectorDarkLinkBackFlip(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::ai
 
+namespace game::ai {
 void SelectorDarkLinkChargeSelector::destroy() {
-    finalizeSelectorDarkLinkChargeSelector(this);
+    finalize_game_ai__SelectorDarkLinkChargeSelector(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::ai
 
-void SelectorDarkLinkMirrorAction_82b39c30::destroy() {
-    finalizeSelectorDarkLinkMirrorAction_82b39c30(this);
+namespace game::ai {
+void SelectorDarkLinkMirrorAction::destroy() {
+    finalize_game_ai__SelectorDarkLinkMirrorAction(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::ai
 
+namespace game::ai {
 void SelectorDarkLinkSideStep::destroy() {
-    finalizeSelectorDarkLinkSideStep(this);
+    finalize_game_ai__SelectorDarkLinkSideStep(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::ai
 
-void SelectorDungeonBossDodongoAfterFireAttackActionRandomChoice_82b3a540::destroy() {
-    finalizeSelectorDungeonBossDodongoAfterFireAttackActionRandomChoice_82b3a540(this);
+namespace game::ai {
+void SelectorDungeonBossDodongoAfterFireAttackActionRandomChoice::destroy() {
+    finalize_game_ai__SelectorDungeonBossDodongoAfterFireAttackActionRandomChoice(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::ai
 
-void SelectorDungeonBossKotakeKoumeMoveAnimRandomChoice_82b3b190::destroy() {
-    finalizeSelectorDungeonBossKotakeKoumeMoveAnimRandomChoice_82b3b190(this);
+namespace game::ai {
+void SelectorDungeonBossKotakeKoumeMoveAnimRandomChoice::destroy() {
+    finalize_game_ai__SelectorDungeonBossKotakeKoumeMoveAnimRandomChoice(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::ai
 
-void SelectorFishShouldTurn_82b3c5e0::destroy() {
-    finalizeSelectorFishShouldTurn_82b3c5e0(this);
+namespace game::ai {
+void SelectorFishShouldTurn::destroy() {
+    finalize_game_ai__SelectorFishShouldTurn(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::ai
 
-void SelectorFloormasterDivideInEnlargementMoveByHoldActorSleepNum_82b3c960::destroy() {
-    finalizeSelectorFloormasterDivideInEnlargementMoveByHoldActorSleepNum_82b3c960(this);
+namespace game::ai {
+void SelectorFloormasterDivideInEnlargementMoveByHoldActorSleepNum::destroy() {
+    finalize_game_ai__SelectorFloormasterDivideInEnlargementMoveByHoldActorSleepNum(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::ai
 
-void SelectorGenericLoopChildSwitcher_82b3de90::destroy() {
-    finalizeSelectorGenericLoopChildSwitcher_82b3de90(this);
+namespace game::ai {
+void SelectorGenericLoopChildSwitcher::destroy() {
+    finalize_game_ai__SelectorGenericLoopChildSwitcher(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::ai
 
-void SelectorHorseDamageReaction_82b3ee60::destroy() {
-    finalizeSelectorHorseDamageReaction_82b3ee60(this);
+namespace game::ai {
+void SelectorHorseDamageReaction::destroy() {
+    finalize_game_ai__SelectorHorseDamageReaction(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::ai
 
-void SelectorHorseRidden_82b43bb0::destroy() {
-    finalizeSelectorHorseRidden_82b43bb0(this);
+namespace game::ai {
+void SelectorHorseRidden::destroy() {
+    finalize_game_ai__SelectorHorseRidden(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::ai
 
-void SelectorHorseRoot_82b44830::destroy() {
-    finalizeSelectorHorseRoot_82b44830(this);
+namespace game::ai {
+void SelectorHorseRoot::destroy() {
+    finalize_game_ai__SelectorHorseRoot(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::ai
 
-void SelectorJustAvoidForDinolfos_82b46070::destroy() {
-    finalizeSelectorJustAvoidForDinolfos_82b46070(this);
+namespace game::ai {
+void SelectorJustAvoidForDinolfos::destroy() {
+    finalize_game_ai__SelectorJustAvoidForDinolfos(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::ai
 
-void SelectorKotaleKoumeLandBattle_82b469e0::destroy() {
-    finalizeSelectorKotaleKoumeLandBattle_82b469e0(this);
+namespace game::ai {
+void SelectorKotaleKoumeLandBattle::destroy() {
+    finalize_game_ai__SelectorKotaleKoumeLandBattle(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::ai
 
-void SelectorLifterLessLiftGrade_82b46ce0::destroy() {
-    finalizeSelectorLifterLessLiftGrade_82b46ce0(this);
+namespace game::ai {
+void SelectorLifterLessLiftGrade::destroy() {
+    finalize_game_ai__SelectorLifterLessLiftGrade(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::ai
 
-void SelectorLifterLessOrEqualLiftGrade_82b46f80::destroy() {
-    finalizeSelectorLifterLessOrEqualLiftGrade_82b46f80(this);
+namespace game::ai {
+void SelectorLifterLessOrEqualLiftGrade::destroy() {
+    finalize_game_ai__SelectorLifterLessOrEqualLiftGrade(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::ai
 
-void SelectorMiniGameCatchCuccoHint_82b47f00::destroy() {
-    finalizeSelectorMiniGameCatchCuccoHint_82b47f00(this);
+namespace game::ai {
+void SelectorMiniGameCatchCuccoHint::destroy() {
+    finalize_game_ai__SelectorMiniGameCatchCuccoHint(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::ai
 
-void SelectorMiniGameDiggingHoleJudgeNearPoint_82b48a50::destroy() {
-    finalizeSelectorMiniGameDiggingHoleJudgeNearPoint_82b48a50(this);
+namespace game::ai {
+void SelectorMiniGameDiggingHoleJudgeNearPoint::destroy() {
+    finalize_game_ai__SelectorMiniGameDiggingHoleJudgeNearPoint(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::ai
 
-void SelectorMiniGameDiggingHoleSimpleLotteryResult_82b49810::destroy() {
-    finalizeSelectorMiniGameDiggingHoleSimpleLotteryResult_82b49810(this);
+namespace game::ai {
+void SelectorMiniGameDiggingHoleSimpleLotteryResult::destroy() {
+    finalize_game_ai__SelectorMiniGameDiggingHoleSimpleLotteryResult(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::ai
 
-void SelectorMiniGameDivingCheckClear_82b4a5c0::destroy() {
-    finalizeSelectorMiniGameDivingCheckClear_82b4a5c0(this);
+namespace game::ai {
+void SelectorMiniGameDivingCheckClear::destroy() {
+    finalize_game_ai__SelectorMiniGameDivingCheckClear(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::ai
 
-void SelectorMirrorShieldReflectAndAbsorb_82b4a960::destroy() {
-    finalizeSelectorMirrorShieldReflectAndAbsorb_82b4a960(this);
+namespace game::ai {
+void SelectorMirrorShieldReflectAndAbsorb::destroy() {
+    finalize_game_ai__SelectorMirrorShieldReflectAndAbsorb(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::ai
 
-void SelectorMorphaBattleFeeling_82b4b320::destroy() {
-    finalizeSelectorMorphaBattleFeeling_82b4b320(this);
+namespace game::ai {
+void SelectorMorphaBattleFeeling::destroy() {
+    finalize_game_ai__SelectorMorphaBattleFeeling(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::ai
 
-void SelectorNaviBlockState_82b4b700::destroy() {
-    finalizeSelectorNaviBlockState_82b4b700(this);
+namespace game::ai {
+void SelectorNaviBlockState::destroy() {
+    finalize_game_ai__SelectorNaviBlockState(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::ai
 
-void SelectorNaviSwimState_82b4bc80::destroy() {
-    finalizeSelectorNaviSwimState_82b4bc80(this);
+namespace game::ai {
+void SelectorNaviSwimState::destroy() {
+    finalize_game_ai__SelectorNaviSwimState(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::ai
 
-void SelectorNoAttackRangeKeepMove_82b4cd90::destroy() {
-    finalizeSelectorNoAttackRangeKeepMove_82b4cd90(this);
+namespace game::ai {
+void SelectorNoAttackRangeKeepMove::destroy() {
+    finalize_game_ai__SelectorNoAttackRangeKeepMove(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::ai
 
-void SelectorNoNavMeshBattle_82b4d2d0::destroy() {
-    finalizeSelectorNoNavMeshBattle_82b4d2d0(this);
+namespace game::ai {
+void SelectorNoNavMeshBattle::destroy() {
+    finalize_game_ai__SelectorNoNavMeshBattle(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::ai
 
-void SelectorNpcSecurityGuardCheckCustomLOSDistance_82b4e220::destroy() {
-    finalizeSelectorNpcSecurityGuardCheckCustomLOSDistance_82b4e220(this);
+namespace game::ai {
+void SelectorNpcSecurityGuardCheckCustomLOSDistance::destroy() {
+    finalize_game_ai__SelectorNpcSecurityGuardCheckCustomLOSDistance(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::ai
 
-void SelectorNpcShouldAlwaysPlayCrouchASWhenReactingThreat_82b4e4d0::destroy() {
-    finalizeSelectorNpcShouldAlwaysPlayCrouchASWhenReactingThreat_82b4e4d0(this);
+namespace game::ai {
+void SelectorNpcShouldAlwaysPlayCrouchASWhenReactingThreat::destroy() {
+    finalize_game_ai__SelectorNpcShouldAlwaysPlayCrouchASWhenReactingThreat(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::ai
 
+namespace game::ai {
 void SelectorNpcZoraRutoBSAInterruptAction::destroy() {
-    finalizeSelectorNpcZoraRutoBSAInterruptAction(this);
+    finalize_game_ai__SelectorNpcZoraRutoBSAInterruptAction(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::ai
 
-void SelectorPhantomGanonAppearPointActor_82b4fd20::destroy() {
-    finalizeSelectorPhantomGanonAppearPointActor_82b4fd20(this);
+namespace game::ai {
+void SelectorPhantomGanonAppearPointActor::destroy() {
+    finalize_game_ai__SelectorPhantomGanonAppearPointActor(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::ai
 
+namespace game::ai {
 void SelectorPlayerMainSchedulerBase::destroy() {
-    finalizeSelectorPlayerMainSchedulerBase(this);
+    finalize_game_ai__SelectorPlayerMainSchedulerBase(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::ai
 
+namespace game::ai {
 void SelectorPlayerSchedulerBase::destroy() {
-    finalizeSelectorPlayerSchedulerBase(this);
+    finalize_game_ai__SelectorPlayerSchedulerBase(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::ai
 
-void SelectorPlayerSchedulerReactionEaten_82b58e30::destroy() {
-    finalizeSelectorPlayerSchedulerReactionEaten_82b58e30(this);
+namespace game::ai {
+void SelectorPlayerSchedulerReactionEaten::destroy() {
+    finalize_game_ai__SelectorPlayerSchedulerReactionEaten(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::ai
 
-void SelectorPlayerSchedulerWallJump_82b5fb90::destroy() {
-    finalizeSelectorPlayerSchedulerWallJump_82b5fb90(this);
+namespace game::ai {
+void SelectorPlayerSchedulerWallJump::destroy() {
+    finalize_game_ai__SelectorPlayerSchedulerWallJump(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::ai
 
+namespace game::ai {
 void SelectorPlayerSelectorBase::destroy() {
-    finalizeSelectorPlayerSelectorBase(this);
+    finalize_game_ai__SelectorPlayerSelectorBase(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::ai
 
+namespace game::ai {
 void SelectorPlayerSubSchedulerBase::destroy() {
-    finalizeSelectorPlayerSubSchedulerBase(this);
+    finalize_game_ai__SelectorPlayerSubSchedulerBase(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::ai
 
-void SelectorQuadrupedUpdateStatusRiddenByEnemy_82b65ba0::destroy() {
-    finalizeSelectorQuadrupedUpdateStatusRiddenByEnemy_82b65ba0(this);
+namespace game::ai {
+void SelectorQuadrupedUpdateStatusRiddenByEnemy::destroy() {
+    finalize_game_ai__SelectorQuadrupedUpdateStatusRiddenByEnemy(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::ai
 
-void SelectorQuadrupedUpdateStatusRiddenByNPC_82b66a20::destroy() {
-    finalizeSelectorQuadrupedUpdateStatusRiddenByNPC_82b66a20(this);
+namespace game::ai {
+void SelectorQuadrupedUpdateStatusRiddenByNPC::destroy() {
+    finalize_game_ai__SelectorQuadrupedUpdateStatusRiddenByNPC(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::ai
 
-void SelectorScrubForestStageApproachTargetMessageReceiver_82b67540::destroy() {
-    finalizeSelectorScrubForestStageApproachTargetMessageReceiver_82b67540(this);
+namespace game::ai {
+void SelectorScrubForestStageApproachTargetMessageReceiver::destroy() {
+    finalize_game_ai__SelectorScrubForestStageApproachTargetMessageReceiver(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::ai
 
-void SelectorSearchHorseEscapePositionRiddenByNPC_82b67be0::destroy() {
-    finalizeSelectorSearchHorseEscapePositionRiddenByNPC_82b67be0(this);
+namespace game::ai {
+void SelectorSearchHorseEscapePositionRiddenByNPC::destroy() {
+    finalize_game_ai__SelectorSearchHorseEscapePositionRiddenByNPC(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::ai
 
+namespace game::ai {
 void SelectorSwitchStepOnOff::destroy() {
-    finalizeSelectorSwitchStepOnOff(this);
+    finalize_game_ai__SelectorSwitchStepOnOff(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::ai
 
+namespace game::ai {
 void SelectorSwitchStepOnOffForRuto::destroy() {
-    finalizeSelectorSwitchStepOnOffForRuto(this);
+    finalize_game_ai__SelectorSwitchStepOnOffForRuto(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::ai
 
-void SelectorTestSample_82b6a290::destroy() {
-    finalizeSelectorTestSample_82b6a290(this);
+namespace game::ai {
+void SelectorTestSample::destroy() {
+    finalize_game_ai__SelectorTestSample(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::ai
 
-void SelectorTorchSlugWander_82b6ade0::destroy() {
-    finalizeSelectorTorchSlugWander_82b6ade0(this);
+namespace game::ai {
+void SelectorTorchSlugWander::destroy() {
+    finalize_game_ai__SelectorTorchSlugWander(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::ai
 
-void Node_82b6b740::destroy() {
-    finalizeNode_82b6b740(this);
+namespace game::cls {
+void Class_84b2eef0::destroy() {
+    finalize_game_cls__Class_84b2eef0(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void _LocalModule_d015748393beModule_82b6c040::destroy() {
-    finalize_LocalModule_d015748393beModule_82b6c040(this);
+namespace game::ai {
+void EnemyDiscoveryResponsePorts::destroy() {
+    finalize_game_ai__EnemyDiscoveryResponsePorts(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::ai
 
-void _LocalModule_5a63495a8b35Module_82b6cd10::destroy() {
-    finalize_LocalModule_5a63495a8b35Module_82b6cd10(this);
+namespace game::ai {
+void _LocalModule_5a63495a8b35Module::destroy() {
+    finalize_game_ai___LocalModule_5a63495a8b35Module(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::ai
 
-void Node_82b78720::destroy() {
-    finalizeNode_82b78720(this);
+namespace game::cls {
+void Class_84b30240::destroy() {
+    finalize_game_cls__Class_84b30240(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
+namespace game::aischedule {
 void ChasePlayer::destroy() {
-    finalizeChasePlayer(this);
+    finalize_game_aischedule__ChasePlayer(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::aischedule
 
+namespace game::aischedule {
 void EachFrame::destroy() {
-    finalizeEachFrame(this);
+    finalize_game_aischedule__EachFrame(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::aischedule
 
+namespace game::aischedule {
 void EventEntryBase::destroy() {
-    finalizeEventEntryBase(this);
+    finalize_game_aischedule__EventEntryBase(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::aischedule
 
+namespace game::aischedule {
 void OnActorGathering::destroy() {
-    finalizeOnActorGathering(this);
+    finalize_game_aischedule__OnActorGathering(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::aischedule
 
+namespace game::aischedule {
 void OnStepStart::destroy() {
-    finalizeOnStepStart(this);
+    finalize_game_aischedule__OnStepStart(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::aischedule
 
-void ScheduleBase::destroy() {
-    finalizeScheduleBase(this);
+namespace game::aischedule {
+void ScheduleBaseObjectMembers::destroy() {
+    finalize_game_aischedule__ScheduleBaseObjectMembers(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::aischedule
 
-void Node_82b893a0::destroy() {
-    finalizeNode_82b893a0(this);
+namespace game::cls {
+void Class_84b31988::destroy() {
+    finalize_game_cls__Class_84b31988(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_82b894a0::destroy() {
-    finalizeNode_82b894a0(this);
+namespace game::cls {
+void Class_84b319a8::destroy() {
+    finalize_game_cls__Class_84b319a8(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void PlaceObj_82b89d30::destroy() {
-    finalizePlaceObj_82b89d30(this);
+namespace game::autoplace {
+void PlaceObj::destroy() {
+    finalize_game_autoplace__PlaceObj(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::autoplace
 
-void Node_82b8fbe0::destroy() {
-    finalizeNode_82b8fbe0(this);
+namespace game::cls {
+void Class_84e40140::destroy() {
+    finalize_game_cls__Class_84e40140(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_82b901f0::destroy() {
-    finalizeNode_82b901f0(this);
+namespace game::cls {
+void Class_84e401a8::destroy() {
+    finalize_game_cls__Class_84e401a8(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_82b90e10::destroy() {
-    finalizeNode_82b90e10(this);
+namespace game::param {
+void Class_84e40210::destroy() {
+    finalize_game_param__Class_84e40210(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::param
 
-void PlayerCameraParamAIBase::destroy() {
-    finalizePlayerCameraParamAIBase(this);
+namespace game::param {
+void PlayerCameraParamAIBase__vfn_0::destroy() {
+    finalize_game_param__PlayerCameraParamAIBase__vfn_0(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::param
 
-void PlayerCameraParamCameraFinder_82b96fb0::destroy() {
-    finalizePlayerCameraParamCameraFinder_82b96fb0(this);
+namespace game::camera {
+void CameraFinderFields::destroy() {
+    finalize_game_camera__CameraFinderFields(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::camera
 
-void PlayerCameraParamCommon::destroy() {
-    finalizePlayerCameraParamCommon(this);
+namespace game::camera {
+void PlayerCameraParamCommonRegistration::destroy() {
+    finalize_game_camera__PlayerCameraParamCommonRegistration(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::camera
 
-void PlayerCameraParamEventBase::destroy() {
-    finalizePlayerCameraParamEventBase(this);
+namespace game {
+void camera_84b32e08::destroy() {
+    finalize_game__camera_84b32e08(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game
 
-void PlayerCameraParamEventDefaultAIBase::destroy() {
-    finalizePlayerCameraParamEventDefaultAIBase(this);
+namespace game::param {
+void PlayerCameraParamEventDefaultAIBase__vfn_0::destroy() {
+    finalize_game_param__PlayerCameraParamEventDefaultAIBase__vfn_0(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::param
 
-void PlayerCameraParamEventTalkAIBase::destroy() {
-    finalizePlayerCameraParamEventTalkAIBase(this);
+namespace game {
+void camera_84b33320::destroy() {
+    finalize_game__camera_84b33320(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game
 
-void PlayerCameraParamEventTalkManualBase::destroy() {
-    finalizePlayerCameraParamEventTalkManualBase(this);
+namespace game::camera {
+void TalkCameraBaseFields::destroy() {
+    finalize_game_camera__TalkCameraBaseFields(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::camera
 
+namespace game::camera {
 void PlayerCameraParamTarget::destroy() {
-    finalizePlayerCameraParamTarget(this);
+    finalize_game_camera__PlayerCameraParamTarget(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::camera
 
-void Node_82baae40::destroy() {
-    finalizeNode_82baae40(this);
+namespace game::cls {
+void Class_84b34428::destroy() {
+    finalize_game_cls__Class_84b34428(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
+namespace game::cls {
 void GameCamera::destroy() {
-    finalizeGameCamera(this);
+    finalize_game_cls__GameCamera(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_82bb60f0::destroy() {
-    finalizeNode_82bb60f0(this);
+namespace game::cls {
+void Class_84b34738::destroy() {
+    finalize_game_cls__Class_84b34738(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_82bbd150::destroy() {
-    finalizeNode_82bbd150(this);
+namespace game::cls {
+void Class_84dfb510::destroy() {
+    finalize_game_cls__Class_84dfb510(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_82bc1880::destroy() {
-    finalizeNode_82bc1880(this);
+namespace game::cls {
+void Class_84b35178::destroy() {
+    finalize_game_cls__Class_84b35178(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
+namespace game::cls {
 void ActingShockwave::destroy() {
-    finalizeActingShockwave(this);
+    finalize_game_cls__ActingShockwave(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
+namespace game::cls {
 void FlamethrowerObj::destroy() {
-    finalizeFlamethrowerObj(this);
+    finalize_game_cls__FlamethrowerObj(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_82bcada0::destroy() {
-    finalizeNode_82bcada0(this);
+namespace game::cls {
+void Class_84b35f98::destroy() {
+    finalize_game_cls__Class_84b35f98(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_82bcc3d0::destroy() {
-    finalizeNode_82bcc3d0(this);
+namespace game::cls {
+void Class_84e40e28::destroy() {
+    finalize_game_cls__Class_84e40e28(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_82bcc670::destroy() {
-    finalizeNode_82bcc670(this);
+namespace game::cls {
+void Class_84e40e38::destroy() {
+    finalize_game_cls__Class_84e40e38(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_82bcc830::destroy() {
-    finalizeNode_82bcc830(this);
+namespace game::cls {
+void Class_84e40e48::destroy() {
+    finalize_game_cls__Class_84e40e48(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_82bcc9f0::destroy() {
-    finalizeNode_82bcc9f0(this);
+namespace game::cls {
+void Class_84e40e58::destroy() {
+    finalize_game_cls__Class_84e40e58(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_82bccbb0::destroy() {
-    finalizeNode_82bccbb0(this);
+namespace game::cls {
+void Class_84e40e68::destroy() {
+    finalize_game_cls__Class_84e40e68(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_82bccd70::destroy() {
-    finalizeNode_82bccd70(this);
+namespace game::cls {
+void Class_84e40e78::destroy() {
+    finalize_game_cls__Class_84e40e78(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_82bccf30::destroy() {
-    finalizeNode_82bccf30(this);
+namespace game::cls {
+void Class_84e40e88::destroy() {
+    finalize_game_cls__Class_84e40e88(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_82bcd0f0::destroy() {
-    finalizeNode_82bcd0f0(this);
+namespace game::cls {
+void Class_84e40e98::destroy() {
+    finalize_game_cls__Class_84e40e98(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_82bcd2b0::destroy() {
-    finalizeNode_82bcd2b0(this);
+namespace game::cls {
+void Class_84e40ea8::destroy() {
+    finalize_game_cls__Class_84e40ea8(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_82bcd470::destroy() {
-    finalizeNode_82bcd470(this);
+namespace game::cls {
+void Class_84e40eb8::destroy() {
+    finalize_game_cls__Class_84e40eb8(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_82bcd630::destroy() {
-    finalizeNode_82bcd630(this);
+namespace game::cls {
+void Class_84e40ec8::destroy() {
+    finalize_game_cls__Class_84e40ec8(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_82bcd7f0::destroy() {
-    finalizeNode_82bcd7f0(this);
+namespace game::cls {
+void Class_84e40ed8::destroy() {
+    finalize_game_cls__Class_84e40ed8(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_82bcd9b0::destroy() {
-    finalizeNode_82bcd9b0(this);
+namespace game::cls {
+void Class_84e40ee8::destroy() {
+    finalize_game_cls__Class_84e40ee8(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_82bcdb70::destroy() {
-    finalizeNode_82bcdb70(this);
+namespace game::cls {
+void Class_84e40ef8::destroy() {
+    finalize_game_cls__Class_84e40ef8(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_82bcdd30::destroy() {
-    finalizeNode_82bcdd30(this);
+namespace game::cls {
+void Class_84e40f08::destroy() {
+    finalize_game_cls__Class_84e40f08(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_82bcdef0::destroy() {
-    finalizeNode_82bcdef0(this);
+namespace game::cls {
+void Class_84e40f18::destroy() {
+    finalize_game_cls__Class_84e40f18(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_82bce0b0::destroy() {
-    finalizeNode_82bce0b0(this);
+namespace game::cls {
+void Class_84e40f28::destroy() {
+    finalize_game_cls__Class_84e40f28(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_82bce270::destroy() {
-    finalizeNode_82bce270(this);
+namespace game::cls {
+void Class_84e40f38::destroy() {
+    finalize_game_cls__Class_84e40f38(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_82bce430::destroy() {
-    finalizeNode_82bce430(this);
+namespace game::cls {
+void Class_84e40f48::destroy() {
+    finalize_game_cls__Class_84e40f48(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_82bce5f0::destroy() {
-    finalizeNode_82bce5f0(this);
+namespace game::cls {
+void Class_84e40f58::destroy() {
+    finalize_game_cls__Class_84e40f58(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_82bce7b0::destroy() {
-    finalizeNode_82bce7b0(this);
+namespace game::cls {
+void Class_84e40f68::destroy() {
+    finalize_game_cls__Class_84e40f68(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_82bce970::destroy() {
-    finalizeNode_82bce970(this);
+namespace game::cls {
+void Class_84e40f78::destroy() {
+    finalize_game_cls__Class_84e40f78(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_82bceb30::destroy() {
-    finalizeNode_82bceb30(this);
+namespace game::cls {
+void Class_84e40f88::destroy() {
+    finalize_game_cls__Class_84e40f88(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_82bcecf0::destroy() {
-    finalizeNode_82bcecf0(this);
+namespace game::cls {
+void Class_84e40f98::destroy() {
+    finalize_game_cls__Class_84e40f98(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_82bcedc0::destroy() {
-    finalizeNode_82bcedc0(this);
+namespace game::cls {
+void Class_84b37cb8::destroy() {
+    finalize_game_cls__Class_84b37cb8(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_82bcedf0::destroy() {
-    finalizeNode_82bcedf0(this);
+namespace game::cls {
+void Class_84b37ce0::destroy() {
+    finalize_game_cls__Class_84b37ce0(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_82bcf0a0::destroy() {
-    finalizeNode_82bcf0a0(this);
+namespace game::cls {
+void Class_84b37d08::destroy() {
+    finalize_game_cls__Class_84b37d08(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_82bcf0d0::destroy() {
-    finalizeNode_82bcf0d0(this);
+namespace game::cls {
+void Class_84b37d30::destroy() {
+    finalize_game_cls__Class_84b37d30(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_82bcf100::destroy() {
-    finalizeNode_82bcf100(this);
+namespace game::cls {
+void Class_84b37d58::destroy() {
+    finalize_game_cls__Class_84b37d58(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_82bcf130::destroy() {
-    finalizeNode_82bcf130(this);
+namespace game::cls {
+void Class_84b37d80::destroy() {
+    finalize_game_cls__Class_84b37d80(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_82bcf310::destroy() {
-    finalizeNode_82bcf310(this);
+namespace game::cls {
+void Class_84b37da8::destroy() {
+    finalize_game_cls__Class_84b37da8(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_82bcf640::destroy() {
-    finalizeNode_82bcf640(this);
+namespace game::cls {
+void Class_84b37dd0::destroy() {
+    finalize_game_cls__Class_84b37dd0(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_82bcf670::destroy() {
-    finalizeNode_82bcf670(this);
+namespace game::cls {
+void Class_84b37df8::destroy() {
+    finalize_game_cls__Class_84b37df8(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_82bcf6a0::destroy() {
-    finalizeNode_82bcf6a0(this);
+namespace game::cls {
+void Class_84b37e20::destroy() {
+    finalize_game_cls__Class_84b37e20(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_82bcf870::destroy() {
-    finalizeNode_82bcf870(this);
+namespace game::cls {
+void Class_84b37e48::destroy() {
+    finalize_game_cls__Class_84b37e48(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_82bcf8a0::destroy() {
-    finalizeNode_82bcf8a0(this);
+namespace game::cls {
+void Class_84b37e70::destroy() {
+    finalize_game_cls__Class_84b37e70(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_82bcfa70::destroy() {
-    finalizeNode_82bcfa70(this);
+namespace game::cls {
+void Class_84b37e98::destroy() {
+    finalize_game_cls__Class_84b37e98(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_82bcfaa0::destroy() {
-    finalizeNode_82bcfaa0(this);
+namespace game::cls {
+void Class_84b37ec0::destroy() {
+    finalize_game_cls__Class_84b37ec0(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_82bcfdd0::destroy() {
-    finalizeNode_82bcfdd0(this);
+namespace game::cls {
+void Class_84b37ee8::destroy() {
+    finalize_game_cls__Class_84b37ee8(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_82bcfe00::destroy() {
-    finalizeNode_82bcfe00(this);
+namespace game::cls {
+void Class_84b37f10::destroy() {
+    finalize_game_cls__Class_84b37f10(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_82bcfe30::destroy() {
-    finalizeNode_82bcfe30(this);
+namespace game::cls {
+void Class_84b37f38::destroy() {
+    finalize_game_cls__Class_84b37f38(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_82bcfe60::destroy() {
-    finalizeNode_82bcfe60(this);
+namespace game::cls {
+void Class_84b37f60::destroy() {
+    finalize_game_cls__Class_84b37f60(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_82bcfe90::destroy() {
-    finalizeNode_82bcfe90(this);
+namespace game::cls {
+void Class_84b37f88::destroy() {
+    finalize_game_cls__Class_84b37f88(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_82bd0060::destroy() {
-    finalizeNode_82bd0060(this);
+namespace game::cls {
+void Class_84b37fb0::destroy() {
+    finalize_game_cls__Class_84b37fb0(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_82bd0740::destroy() {
-    finalizeNode_82bd0740(this);
+namespace game::cls {
+void Class_84b37fd8::destroy() {
+    finalize_game_cls__Class_84b37fd8(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_82bd0920::destroy() {
-    finalizeNode_82bd0920(this);
+namespace game::cls {
+void Class_84b38000::destroy() {
+    finalize_game_cls__Class_84b38000(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_82bd0950::destroy() {
-    finalizeNode_82bd0950(this);
+namespace game::cls {
+void Class_84b38028::destroy() {
+    finalize_game_cls__Class_84b38028(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_82bd0980::destroy() {
-    finalizeNode_82bd0980(this);
+namespace game::cls {
+void Class_84b38050::destroy() {
+    finalize_game_cls__Class_84b38050(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_82bddce0::destroy() {
-    finalizeNode_82bddce0(this);
+namespace game::cls {
+void Class_84e410d0::destroy() {
+    finalize_game_cls__Class_84e410d0(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_82bde5c0::destroy() {
-    finalizeNode_82bde5c0(this);
+namespace game::cls {
+void Class_84b38900::destroy() {
+    finalize_game_cls__Class_84b38900(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_82bde740::destroy() {
-    finalizeNode_82bde740(this);
+namespace game::cls {
+void Class_84b38920::destroy() {
+    finalize_game_cls__Class_84b38920(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_82be0510::destroy() {
-    finalizeNode_82be0510(this);
+namespace game::cls {
+void Class_84e410e8::destroy() {
+    finalize_game_cls__Class_84e410e8(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_82be09a0::destroy() {
-    finalizeNode_82be09a0(this);
+namespace game::cls {
+void Class_84e410f8::destroy() {
+    finalize_game_cls__Class_84e410f8(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
+namespace game::effect {
 void EffectCloudRenderingParam::destroy() {
-    finalizeEffectCloudRenderingParam(this);
+    finalize_game_effect__EffectCloudRenderingParam(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::effect
 
+namespace game::effect {
 void EffectCloudWeatherParam::destroy() {
-    finalizeEffectCloudWeatherParam(this);
+    finalize_game_effect__EffectCloudWeatherParam(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::effect
 
-void EffectModuleParam::destroy() {
-    finalizeEffectModuleParam(this);
+namespace game::effect {
+void EffectModuleParamObjectMembers::destroy() {
+    finalize_game_effect__EffectModuleParamObjectMembers(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::effect
 
-void Node_82be7340::destroy() {
-    finalizeNode_82be7340(this);
+namespace game::cls {
+void Class_84b39660::destroy() {
+    finalize_game_cls__Class_84b39660(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_82be7970::destroy() {
-    finalizeNode_82be7970(this);
+namespace game::cls {
+void Class_84b3a640::destroy() {
+    finalize_game_cls__Class_84b3a640(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_82be7f90::destroy() {
-    finalizeNode_82be7f90(this);
+namespace game::cls {
+void Class_84b3ae30::destroy() {
+    finalize_game_cls__Class_84b3ae30(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_82be8040::destroy() {
-    finalizeNode_82be8040(this);
+namespace game::cls {
+void Class_84b3b2c0::destroy() {
+    finalize_game_cls__Class_84b3b2c0(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_82be87b0::destroy() {
-    finalizeNode_82be87b0(this);
+namespace game::cls {
+void Class_84b3b778::destroy() {
+    finalize_game_cls__Class_84b3b778(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_82bea400::destroy() {
-    finalizeNode_82bea400(this);
+namespace game::cls {
+void Class_84b3c820::destroy() {
+    finalize_game_cls__Class_84b3c820(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_82bec640::destroy() {
-    finalizeNode_82bec640(this);
+namespace game::cls {
+void Class_84b3d148::destroy() {
+    finalize_game_cls__Class_84b3d148(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_82beca90::destroy() {
-    finalizeNode_82beca90(this);
+namespace game::cls {
+void Class_84b3da88::destroy() {
+    finalize_game_cls__Class_84b3da88(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_82becac0::destroy() {
-    finalizeNode_82becac0(this);
+namespace game::cls {
+void Class_84b3de50::destroy() {
+    finalize_game_cls__Class_84b3de50(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_82becf70::destroy() {
-    finalizeNode_82becf70(this);
+namespace game::cls {
+void Class_84b3e778::destroy() {
+    finalize_game_cls__Class_84b3e778(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_82bed100::destroy() {
-    finalizeNode_82bed100(this);
+namespace game::cls {
+void Class_84b3ecd8::destroy() {
+    finalize_game_cls__Class_84b3ecd8(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_82bed130::destroy() {
-    finalizeNode_82bed130(this);
+namespace game::cls {
+void Class_84b3f0a0::destroy() {
+    finalize_game_cls__Class_84b3f0a0(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_82beddf0::destroy() {
-    finalizeNode_82beddf0(this);
+namespace game::cls {
+void Class_84b3fdd8::destroy() {
+    finalize_game_cls__Class_84b3fdd8(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_82bee080::destroy() {
-    finalizeNode_82bee080(this);
+namespace game::cls {
+void Class_84b3fe70::destroy() {
+    finalize_game_cls__Class_84b3fe70(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_82bf1c00::destroy() {
-    finalizeNode_82bf1c00(this);
+namespace game::cls {
+void Class_84b40420::destroy() {
+    finalize_game_cls__Class_84b40420(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
+namespace game::cls {
 void DyingMessage::destroy() {
-    finalizeDyingMessage(this);
+    finalize_game_cls__DyingMessage(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
+namespace game::event {
 void AdditionalMayaLocationParam::destroy() {
-    finalizeAdditionalMayaLocationParam(this);
+    finalize_game_event__AdditionalMayaLocationParam(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::event
 
-void AdditionalTraversePos_82bf27c0::destroy() {
-    finalizeAdditionalTraversePos_82bf27c0(this);
+namespace game::event {
+void AdditionalTraversePos::destroy() {
+    finalize_game_event__AdditionalTraversePos(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::event
 
-void CutChangeParam_82bf2e40::destroy() {
-    finalizeCutChangeParam_82bf2e40(this);
+namespace game::event {
+void CutChangeParam::destroy() {
+    finalize_game_event__CutChangeParam(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::event
 
-void FixedTerrainCalcCenter_82bf3620::destroy() {
-    finalizeFixedTerrainCalcCenter_82bf3620(this);
+namespace game::event {
+void FixedTerrainCalcCenter::destroy() {
+    finalize_game_event__FixedTerrainCalcCenter(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::event
 
-void GameEventBaseSetting::destroy() {
-    finalizeGameEventBaseSetting(this);
+namespace game::cls {
+void GameEventBaseSetting__vfn_0::destroy() {
+    finalize_game_cls__GameEventBaseSetting__vfn_0(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
+namespace game::event {
 void GameEventEffectSetting::destroy() {
-    finalizeGameEventEffectSetting(this);
+    finalize_game_event__GameEventEffectSetting(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::event
 
+namespace game::event {
 void GameEventSoundSetting::destroy() {
-    finalizeGameEventSoundSetting(this);
+    finalize_game_event__GameEventSoundSetting(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::event
 
+namespace game::event {
 void GameFunctionSetting::destroy() {
-    finalizeGameFunctionSetting(this);
+    finalize_game_event__GameFunctionSetting(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::event
 
+namespace game::event {
 void MayaLocationParam::destroy() {
-    finalizeMayaLocationParam(this);
+    finalize_game_event__MayaLocationParam(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::event
 
-void RecordMovieEventSetting_82bf79d0::destroy() {
-    finalizeRecordMovieEventSetting_82bf79d0(this);
+namespace game::event {
+void RecordMovieEventSetting::destroy() {
+    finalize_game_event__RecordMovieEventSetting(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::event
 
-void RecordedCameraInfoInAdvance_82bf82e0::destroy() {
-    finalizeRecordedCameraInfoInAdvance_82bf82e0(this);
+namespace game::event {
+void RecordedCameraInfoInAdvance::destroy() {
+    finalize_game_event__RecordedCameraInfoInAdvance(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::event
 
-void RecordedProfileInfoInAdvance_82bf8af0::destroy() {
-    finalizeRecordedProfileInfoInAdvance_82bf8af0(this);
+namespace game::event {
+void RecordedProfileInfoInAdvance::destroy() {
+    finalize_game_event__RecordedProfileInfoInAdvance(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::event
 
+namespace game::event {
 void RecordedProfileInfoInAdvanceFrame::destroy() {
-    finalizeRecordedProfileInfoInAdvanceFrame(this);
+    finalize_game_event__RecordedProfileInfoInAdvanceFrame(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::event
 
-void TerrainCalcCenterInfo_82bf9e30::destroy() {
-    finalizeTerrainCalcCenterInfo_82bf9e30(this);
+namespace game::event {
+void TerrainCalcCenterInfo::destroy() {
+    finalize_game_event__TerrainCalcCenterInfo(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::event
 
-void Node_82bfe4d0::destroy() {
-    finalizeNode_82bfe4d0(this);
+namespace game::cls {
+void Class_84b41738::destroy() {
+    finalize_game_cls__Class_84b41738(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_82bff7d0::destroy() {
-    finalizeNode_82bff7d0(this);
+namespace game::cls {
+void Class_84e40c10::destroy() {
+    finalize_game_cls__Class_84e40c10(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void Node_82c01380::destroy() {
-    finalizeNode_82c01380(this);
+namespace game::cls {
+void Class_84b41960::destroy() {
+    finalize_game_cls__Class_84b41960(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
+namespace game::foliage {
 void ResFlower::destroy() {
-    finalizeResFlower(this);
+    finalize_game_foliage__ResFlower(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::foliage
 
-void ResForest::destroy() {
-    finalizeResForest(this);
+namespace game::cls {
+void ResForest__vfn_0::destroy() {
+    finalize_game_cls__ResForest__vfn_0(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
+namespace game::foliage {
 void ResForestTex::destroy() {
-    finalizeResForestTex(this);
+    finalize_game_foliage__ResForestTex(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::foliage
 
+namespace game::foliage {
 void ResModColor::destroy() {
-    finalizeResModColor(this);
+    finalize_game_foliage__ResModColor(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::foliage
 
+namespace game::foliage {
 void ResMoss::destroy() {
-    finalizeResMoss(this);
+    finalize_game_foliage__ResMoss(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::foliage
 
-void ResNodeTreeShootBranch::destroy() {
-    finalizeResNodeTreeShootBranch(this);
+namespace game::cls {
+void ResNodeTreeShootBranch__vfn_0::destroy() {
+    finalize_game_cls__ResNodeTreeShootBranch__vfn_0(this);
     ::operator delete(this, sizeof(*this));
 }
+}  // namespace game::cls
 
-void ResNodeTreeShootLeaf::destroy() {
-    finalizeResNodeTreeShootLeaf(this);
+namespace game::cls {
+void ResNodeTreeShootLeaf__vfn_0::destroy() {
+    finalize_game_cls__ResNodeTreeShootLeaf__vfn_0(this);
     ::operator delete(this, sizeof(*this));
 }
-
 }  // namespace game::cls
